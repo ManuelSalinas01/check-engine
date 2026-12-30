@@ -1,0 +1,23 @@
+{
+ "name": "2013 Lexus IS 250",
+ "short": "IS 250",
+ "make": "Lexus",
+ "systems": {
+  "engine": "Engine",
+  "drivetrain": "Drivetrain",
+  "suspension": "Steering and suspension",
+  "brakes": "Brakes",
+  "wheels": "Wheels and tires",
+  "electrical": "Electrical",
+  "interior": "Interior",
+  "infotainment": "Screen and audio",
+  "hvac": "Heating and A/C",
+  "lighting": "Lighting",
+  "body": "Body",
+  "convertible": "Convertible roof",
+  "maintenance": "Maintenance",
+  "buying": "Buying and owning",
+  "modding": "Mods and upgrades",
+  "hidden-features": "Hidden features"
+ }
+}

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Check Engine</title>
+<meta name="description" content="Your cars as galaxies of problems, causes and fixes.">
+<style>
+:root{color-scheme:dark;--ink:#f7f7fc;--dim:#b2b8d0;--line:#a9b8ff33}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;min-height:100vh;background:#000;color:var(--ink);font:1rem/1.5 "Segoe UI Variable Text","Segoe UI",system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(60% 50% at 12% 15%,#5b1d6e88,transparent),radial-gradient(55% 55% at 92% 25%,#0b5a6488,transparent),radial-gradient(60% 50% at 70% 100%,#7a2f1a66,transparent)}
+main{max-width:1200px;margin:auto;padding:clamp(20px,4vw,48px) clamp(14px,4vw,40px)}
+h1{font-size:clamp(1.7rem,5vw,2.6rem);line-height:1.1;margin:0 0 6px}h2{margin:0 0 4px;font-size:1.3rem;line-height:1.2}
+p{margin:0 0 14px;color:var(--dim)}
+#cars{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:18px;margin:26px 0 40px;padding:0;list-style:none}
+.car,form{background:linear-gradient(160deg,#1a2145b0,#0a0d1ed0);border:1px solid var(--line);border-radius:18px;box-shadow:inset 0 1px #ffffff1f}
+.car{display:block;height:100%;padding:0 18px 16px;color:inherit;text-decoration:none;overflow:hidden}
+a.car:hover,a.car:focus-visible{border-color:#7fe6ff}.car canvas{display:block;width:100%;aspect-ratio:16/10}
+.car p{margin:0;font-size:.95rem}
+form{padding:clamp(16px,3vw,28px)}.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px;margin:0 0 16px}
+label{display:block;font-size:.92rem}input,textarea,select{display:block;width:100%;margin-top:4px;padding:10px 12px;min-height:44px;font:inherit;color:var(--ink);background:#05070f;border:1px solid var(--line);border-radius:10px}
+button,.send{font:inherit;font-weight:600;min-height:44px;padding:9px 18px;border-radius:10px;border:1px solid #7fe6ff88;background:#152048;color:var(--ink);cursor:pointer}
+.wide{grid-column:1/-1}#said{min-height:1.5em}
+</style>
+</head>
+<body>
+<main>
+  <h1>Your garage</h1>
+  <p>Pick a car to see what goes wrong with it, why, and how to fix it.</p>
+  <ul id="cars"></ul>
+  <form id="add">
+    <h2>Add a car</h2>
+    <p>It gets the full research: problems, causes, fixes, fault codes, parts and recalls. That takes hours, and the car appears here when it is done.</p>
+    <div class="fields">
+      <label class="wide">VIN, to fill in a US car for you (optional)<input name="vin" maxlength="17" autocomplete="off" spellcheck="false"></label>
+      <label>Year<input name="year" required inputmode="numeric" pattern="(19|20)[0-9]{2}" title="Four digits, like 2016"></label>
+      <label>Make<input name="make" required maxlength="40"></label>
+      <label>Model<input name="model" required maxlength="60"></label>
+      <label>Engine<input name="engine" maxlength="60" placeholder="2.4 four-cylinder"></label>
+      <label>Transmission<input name="transmission" maxlength="60" placeholder="Automatic"></label>
+      <label>Drive<select name="drive"><option value="">Not sure</option><option>Front-wheel</option><option>Rear-wheel</option><option>All-wheel</option><option>Four-wheel</option></select></label>
+      <label>Country<input name="country" required maxlength="40" value="United States"></label>
+    </div>
+    <button>Research this car</button>
+    <p id="said" role="status"></p>
+  </form>
+</main>
+<script id="data" type="application/json">{{DATA}}</script>
+<script>
+const D=JSON.parse(document.getElementById('data').textContent),$=id=>document.getElementById(id),F=$('add');
+const HEX={symptom:'#ff7186',cause:'#ffb75a',code:'#c793ff',fix:'#3fe0b2',part:'#c0c9dc',topic:'#72c8ff'};
+const el=(tag,text)=>{const e=document.createElement(tag);if(text)e.textContent=text;return e};
+const say=(text,href)=>{$('said').textContent=text;if(href){const a=el('a',' Open it on GitHub');a.href=href;a.style.color='#72c8ff';$('said').append(a)}};
+// one dot per entry of the car, in the colour of its kind, so a bigger galaxy means more research
+function galaxy(cv,c){
+  const w=cv.width=640,h=cv.height=400,x=cv.getContext('2d'),dots=Object.entries(c.kinds).flatMap(([k,n])=>Array(n).fill(HEX[k]));
+  let seed=[...c.id].reduce((s,ch)=>s*31+ch.charCodeAt(0)|0,7);const rnd=()=>((seed=Math.imul(seed^seed>>>15,2246822519)+1|0)>>>0)/2**32;
+  dots.sort(()=>rnd()-.5);x.globalCompositeOperation='lighter';
+  const g=x.createRadialGradient(w/2,h/2,0,w/2,h/2,190);g.addColorStop(0,'#ffe2c4');g.addColorStop(.12,'#b98bff88');g.addColorStop(1,'#0000');x.fillStyle=g;x.fillRect(0,0,w,h);
+  dots.forEach((col,i)=>{const r=Math.sqrt((i+2)/dots.length),a=r*5.5+(i%2)*Math.PI+(rnd()-.5)*.9;x.fillStyle=col;x.shadowColor=col;x.shadowBlur=9;x.beginPath();x.arc(w/2+Math.cos(a)*r*270,h/2+Math.sin(a)*r*150,1.6+rnd()*2.2,0,7);x.fill()});
+}
+for(const c of D.cars){
+  const li=el('li'),a=el('a'),cv=el('canvas');a.className='car';a.href=c.id+'/';cv.setAttribute('aria-hidden','true');
+  a.append(cv,el('h2',c.name),el('p',`${c.entries} entries in ${c.systems} systems`));li.append(a);$('cars').append(li);galaxy(cv,c);
+}
+// Cars still being researched are open GitHub issues with the label "car"; its workflow adds the stage as a second label.
+const STAGE={researching:'Being researched',checking:'Almost done',failed:'Stopped, see GitHub'};
+if(D.repo)fetch(`https://api.github.com/repos/${D.repo}/issues?labels=car&state=open&per_page=30`).then(r=>r.ok?r.json():[]).then(list=>{
+  for(const i of list){if(i.author_association!=='OWNER')continue;const li=el('li'),a=el('a'),s=i.labels.map(l=>STAGE[l.name]).find(Boolean)||'Waiting for the PC';a.className='car';a.href=i.html_url;a.style.paddingTop='18px';a.append(el('h2',i.title.replace(/^Add car: /,'')),el('p',s));li.append(a);$('cars').append(li)}
+}).catch(()=>{});
+F.vin.addEventListener('change',async()=>{
+  const v=F.vin.value.trim().toUpperCase();if(!/^[A-HJ-NPR-Z0-9]{17}$/.test(v))return say(v?'A VIN has 17 letters and digits, without I, O and Q.':'');
+  say('Looking up the car…');
+  try{ // the last six characters name one single car, so they stay here
+    const r=(await(await fetch(`https://vpic.nhtsa.dot.gov/api/vehicles/DecodeVinValues/${v.slice(0,11)}?format=json`)).json()).Results[0];
+    if(!r.Make||!r.Model)return say('That VIN was not recognized. Fill in the car below.');
+    const nice=s=>s.length>3?s.toLowerCase().replace(/(^|[\s-])\w/g,m=>m.toUpperCase()):s;
+    F.year.value=r.ModelYear;F.make.value=nice(r.Make);F.model.value=r.Model;
+    if(r.DisplacementL)F.engine.value=`${(+r.DisplacementL).toFixed(1)} L${r.EngineCylinders?`, ${r.EngineCylinders} cylinders`:''}`;
+    if(r.TransmissionStyle)F.transmission.value=r.TransmissionStyle;
+    F.drive.value=/4WD|4x4/i.test(r.DriveType)?'Four-wheel':/AWD/i.test(r.DriveType)?'All-wheel':/FWD/i.test(r.DriveType)?'Front-wheel':/RWD/i.test(r.DriveType)?'Rear-wheel':'';
+    say('Filled in from the VIN. Check it, then start.');
+  }catch{say('The lookup did not answer. Fill in the car below.')}
+});
+F.addEventListener('submit',e=>{
+  e.preventDefault();const f=Object.fromEntries(new FormData(F)),car=`${f.year} ${f.make.trim()} ${f.model.trim()}`;
+  const have=D.cars.find(c=>c.name.toLowerCase()===car.toLowerCase());if(have)return say(`${have.name} is already in the garage.`);
+  if(!D.repo)return say('This copy of the garage is not connected to GitHub yet, so it cannot start research.');
+  const q=new URLSearchParams({template:'add-car.yml',title:'Add car: '+car});for(const k of ['year','make','model','engine','transmission','drive','country'])if(f[k])q.set(k,f[k].trim()); // never the VIN
+  const url=`https://github.com/${D.repo}/issues/new?${q}`;open(url,'_blank','noopener');say('One more step: press "Create" on the GitHub page that opened.',url);
+});
+</script>
+</body>
+</html>

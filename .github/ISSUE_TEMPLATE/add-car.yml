@@ -1,0 +1,12 @@
+name: Add a car
+description: Ask for the full research on a car. This is public, so leave out your VIN and plate.
+title: "Add car: "
+labels: [car]
+body:
+  - {type: input, id: year, attributes: {label: Year}, validations: {required: true}}
+  - {type: input, id: make, attributes: {label: Make}, validations: {required: true}}
+  - {type: input, id: model, attributes: {label: Model}, validations: {required: true}}
+  - {type: input, id: engine, attributes: {label: Engine}}
+  - {type: input, id: transmission, attributes: {label: Transmission}}
+  - {type: input, id: drive, attributes: {label: Drive}}
+  - {type: input, id: country, attributes: {label: Country}, validations: {required: true}}

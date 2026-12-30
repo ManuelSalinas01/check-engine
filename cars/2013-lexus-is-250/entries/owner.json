@@ -1,0 +1,633 @@
+{
+ "nav-diagnostic-mode": {
+  "label": "Hidden nav service menu",
+  "type": "topic",
+  "system": "hidden-features",
+  "summary": "A hidden menu shows display checks and touch calibration. Owners of early cars describe these ways in; none is confirmed on a 2013. Try them only while parked.\n- Hold INFO and switch the parking lights off and on, about 3 to 6 times.\n- The same while holding DISPLAY.\n- Press DISPLAY, then tap the upper-left and lower-left screen corners in turn, repeatedly.\n- INFO > Maintenance > DISPLAY, then up, down, up, down and so on.\n- 2006 only: MENU > Audio, then tap the upper-left and lower-left corners in turn.\nTo leave, hold DISPLAY and switch the parking lights off and on again, which reboots the screen.\nChanges are saved, so touch nothing you do not understand.",
+  "also": "Hidden nav diagnostic / service menu / Hidden nav service/diagnostic menu (2nd-gen IS)",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/385081-hidden-menu.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/230203-diagnostic-menu.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/191734-another-interesting-service-menu-found-adjust-bluetooth-sensitivity.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/778171-is-hidden-menu-nav.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/252039-new-hidden-screen-on-nav.html"
+  ],
+  "related": [
+   "bluetooth-drops",
+   "nav-screen-black",
+   "nav-screen-reboot-trick",
+   "nav-touch-not-working",
+   "techstream"
+  ]
+ },
+ "hidden-features": {
+  "label": "Hidden features",
+  "type": "topic",
+  "system": "hidden-features",
+  "summary": "Owners found hidden navigation screens on early cars: a service menu, Bluetooth call volume settings and a \"navigation override\" that lifts the lock on many nav functions while driving.\nThe override is reported on 2006-2009 discs, not confirmed on a 2013, and has to be set again after every start. It removes a safety lock, and typing while driving is dangerous, so let a passenger do it or stop.",
+  "also": "Hidden features / owner hacks",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/225955-hidden-nav-screen.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/778171-is-hidden-menu-nav.html"
+  ],
+  "related": [
+   "nav-diagnostic-mode"
+  ]
+ },
+ "oil-viscosity-debate": {
+  "label": "Which oil to use",
+  "type": "topic",
+  "system": "maintenance",
+  "summary": "Use 0W-20 synthetic in a 2013 IS 250. If you cannot get it, the owner's manual allows 5W-20 until the next change.\n- Amount with a new filter: about 6.7 quarts (6.3 L) on rear-drive cars and the IS 250C, 6.8 quarts (6.4 L) on AWD. Check the dipstick and do not overfill, which can damage the engine.\n- Interval: 10,000 miles or 12 months, with a level check every 5,000 miles or 6 months.\n- Every 5,000 miles or 6 months if you mostly drive on dirt or dusty roads, idle a lot, or make trips under 5 miles in freezing weather.\nAdvice to use 5W-30 is for 2010 and older cars.",
+  "also": "Oil choice: 0W-20 vs 5W-20, 0W-30 or 5W-30 / Oil spec: 0W-20 (2011+) vs 5W-30 debate / oil capacity / oil change interval / L-TT-0142-13",
+  "sources": [
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=514",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B70U/pdf/OM53B70U.pdf#page=556",
+   "https://static.nhtsa.gov/odi/tsbs/2013/MC-10132142-9999.pdf",
+   "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-14IS250C/pdf/MY14_Lexus%20IS%20250C_WSG_lr.pdf#page=46",
+   "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-14IS250C/pdf/MY14_Lexus%20IS%20250C_WSG_lr.pdf#page=72",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/736473-engine-oil-5w30-0w30-or-0w20.html"
+  ],
+  "related": [
+   "catch-can",
+   "vvt-cam-gear-rattle"
+  ]
+ },
+ "nav-screen-reboot-trick": {
+  "label": "Reboot a frozen nav",
+  "type": "fix",
+  "system": "hidden-features",
+  "summary": "Hold DISPLAY and switch the parking lights on and off several times until the service menu appears. Doing the same again leaves the menu and reboots the nav.\nIt is an owner trick from 2008, not a Lexus procedure, and not confirmed on a 2013. Do it parked, because you are switching the lights.",
+  "also": "Rebooting a frozen nav with DISPLAY + parking lights",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/385081-hidden-menu.html"
+  ],
+  "related": [
+   "weak-battery"
+  ]
+ },
+ "bluetooth-sensitivity-service-menu": {
+  "label": "Bluetooth call volume",
+  "type": "topic",
+  "system": "hidden-features",
+  "summary": "If callers hear you badly, a page in the hidden service menu sets the Bluetooth microphone and call volumes. Owners reported it on 2006 cars with navigation; it is not confirmed on a 2013.\nParked, hold INFO for about 5 seconds, and while still holding it switch the parking lights off and on 5 or 6 times. Then open the Bluetooth menu.\nChanges are saved when you turn the car off, so note the old values and touch nothing else.",
+  "also": "Service-menu Bluetooth sensitivity adjustment",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/191734-another-interesting-service-menu-found-adjust-bluetooth-sensitivity.html"
+  ],
+  "related": [
+   "nav-diagnostic-mode"
+  ]
+ },
+ "key-fob-window-rolldown": {
+  "label": "Open windows from the fob",
+  "type": "topic",
+  "system": "hidden-features",
+  "summary": "The fob can open the windows, but this is off from the factory. A Lexus dealer has to turn it on, or an owner with Techstream.\n- Once on: with the car off and locked, press UNLOCK, press it again and hold. On sedans the moonroof can be set to open too.\n- The fob cannot close them on US cars.\n- Sedans can already do both with the metal key: take the cover off the driver's door handle, put the key in, then turn and hold it. Rearward opens the windows and moonroof, the other way closes them. The IS 250C manual does not list this.\nWatch the windows as they close, because they can trap fingers or a child.",
+  "also": "Opening windows/moonroof from the key fob",
+  "sources": [
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=544",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=496",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B70U/pdf/OM53B70U.pdf#page=44",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B70U/pdf/OM53B70U.pdf#page=588",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/519296-2010-is250-key-fob-open-window-feature-question.html"
+  ],
+  "related": [
+   "lexus-personalized-settings",
+   "moonroof-drain-clogged"
+  ],
+  "parts": [
+   "techstream"
+  ]
+ },
+ "lexus-personalized-settings": {
+  "label": "Lexus custom settings",
+  "type": "topic",
+  "system": "hidden-features",
+  "summary": "A Lexus dealer can change how the car behaves. The factory settings of a 2013:\n- Doors lock when you leave P and unlock when you return to P: on\n- Doors lock at speed, or all unlock when the driver's door opens: off\n- Steering wheel tilts away when you get out: on\n- Windows open from the fob: off\n- Daytime running lights: on, and US cars can have them switched off, which makes you harder to see\nYou can change the door-lock settings yourself with buttons. The rest needs the dealer's equipment, or Techstream. Some settings change together, so ask first.",
+  "also": "Lexus Personalized Settings (LPS): dealer vs DIY",
+  "sources": [
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=542",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=543",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=544",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B70U/pdf/OM53B70U.pdf#page=586",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/610254-personalizing-my-is-and-changing-some-features-for-newbies-like-me.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/659186-toyota-techstream-and-cable-for-35-sorry-no-pirated-software-discussions-allowed.html"
+  ],
+  "related": [
+   "reverse-mirror-tilt"
+  ],
+  "parts": [
+   "techstream"
+  ]
+ },
+ "auto-door-lock-programming": {
+  "label": "Auto door lock setup",
+  "type": "fix",
+  "system": "hidden-features",
+  "summary": "From the owner's manual:\n- Park, foot on the brake, all doors closed.\n- Switch to IGNITION ON. Do the next steps within 10 seconds (20 on the IS 250C).\n- Move the shifter to P or N, as listed.\n- Hold the driver's door lock switch for about 5 seconds, then let go. The doors lock and unlock to confirm.\nWhat you switch on or off:\n- P + lock side: doors lock when you shift out of P\n- P + unlock side: doors unlock when you shift into P\n- N + lock side: doors lock at about 12 mph\n- N + unlock side: all doors unlock when the driver's door opens within 45 seconds of switching off\nRepeat the same steps to undo it.",
+  "also": "DIY auto door lock/unlock programming",
+  "sources": [
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=50",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=51",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B70U/pdf/OM53B70U.pdf#page=48",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B70U/pdf/OM53B70U.pdf#page=49"
+  ],
+  "related": [
+   "lexus-personalized-settings",
+   "techstream"
+  ]
+ },
+ "reverse-mirror-tilt": {
+  "label": "Mirror dips in reverse",
+  "type": "topic",
+  "system": "hidden-features",
+  "summary": "Cars with driving position memory (the seat memory buttons) have this: in reverse, the outside mirrors tilt down so you can see the ground.\nSet the mirror switch to L or R to use it. In the middle position the mirrors stay put.\nWithout the memory buttons, the manual does not list it, and it is not among the settings a dealer can change.",
+  "also": "Side mirror tilt-down in reverse",
+  "sources": [
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=79",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B70U/pdf/OM53B70U.pdf#page=80",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/610254-personalizing-my-is-and-changing-some-features-for-newbies-like-me.html"
+  ]
+ },
+ "techstream": {
+  "label": "Techstream scan tool",
+  "type": "part",
+  "system": "maintenance",
+  "summary": "Toyota and Lexus dealer software for a laptop. It reads codes from each control unit, shows live data, registers tire sensors and changes convenience settings.\nOwners often use a cheap clone cable called Mini-VCI, about $35 in 2012. Older ones cannot run active tests, and the driver may need 32-bit Windows.\nThe clean route is Toyota's own subscription. Note the old value before you change a setting.",
+  "also": "Toyota Techstream + Mini-VCI cable (DIY dealer scan tool)",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/659186-toyota-techstream-and-cable-for-35-sorry-no-pirated-software-discussions-allowed.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/729695-help-with-is250-and-techstream-knockoff-will-it-work.html",
+   "https://www.clublexus.com/forums/ct-200h-model-2011-2017/773438-mini-vci-cable-techstream.html",
+   "https://techinfo.toyota.com/techInfoPortal/appmanager/t3/ti?_nfpb=true&_pageLabel=ti_subscriptions"
+  ],
+  "related": [
+   "tpms-warning-reset",
+   "warning-light-vsc-trac"
+  ]
+ },
+ "oil-filter-cartridge": {
+  "label": "Oil filter cartridge",
+  "type": "part",
+  "system": "maintenance",
+  "summary": "A paper cartridge inside a screw-on cap, not a spin-on can. Replace both the element and the rubber O-ring of the cap at every oil change; a missed O-ring can leak oil.\nA new filter takes about 0.4 L (half a quart) more oil than a change without one.",
+  "also": "Oil filter choice and housing (4GR-FSE)",
+  "sources": [
+   "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-14IS250C/pdf/MY14_Lexus%20IS%20250C_WSG_lr.pdf#page=72",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=514"
+  ],
+  "related": [
+   "oil-leak",
+   "oil-viscosity-debate"
+  ]
+ },
+ "spark-plug-change-4gr": {
+  "label": "Spark plug replacement",
+  "type": "fix",
+  "system": "maintenance",
+  "summary": "Due at 60,000 miles or 6 years, then again at 120,000. A bigger job than usual, because the upper intake has to come off to reach one side.\n- Plug: Lexus 90919-01249, which is Denso FK20HBR11. Do not adjust the gap. One owner's NGK plugs brought warning lights and rough running until Densos went in.\n- Labor: a Toyota dealer quoted $280 without parts in 2011.\n- Replace the intake gaskets, and check the ports for carbon.\nFuel here is under high pressure, so leave its lines closed.",
+  "also": "Spark plug change: why it's a \"manifold job\"",
+  "sources": [
+   "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-14IS250C/pdf/MY14_Lexus%20IS%20250C_WSG_lr.pdf#page=57",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=517",
+   "https://www.autopartsprime.com/p/2013-lexus-is250-spark-plug",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/899554-replace-is250-spark-plugs-manifold-removal-mandatory.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/586459-diy-guide-is250-spark-plug-change-3.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/586459-diy-guide-is250-spark-plug-change.html"
+  ]
+ },
+ "diff-fluid-change": {
+  "label": "Rear diff fluid change",
+  "type": "fix",
+  "system": "maintenance",
+  "summary": "Lexus only has the differential checked for leaks, with no set change. Owners change the oil anyway, at 60,000 to 90,000 miles.\n- Rear: 1.2 qt (1.15 L) of Toyota LT 75W-85 GL-5 gear oil\n- Front, AWD only: 0.74 qt (0.70 L) of GL-5 hypoid oil, SAE 90\nLoosen the fill plug first, so you know you can refill it. Use new washers. The car must sit level on proper stands, never on a jack alone.",
+  "also": "Rear differential fluid change (cheap and easy)",
+  "sources": [
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=518",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B70U/pdf/OM53B70U.pdf#page=561",
+   "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-14IS250C/pdf/MY14_Lexus%20IS%20250C_WSG_lr.pdf#page=71",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/919000-2010-is250-rwd-differential-fluid-change.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/901690-diff-fluid-changes-and-other-fluid-changes-90k.html"
+  ],
+  "related": [
+   "maintenance-100k-package",
+   "noise-clunk"
+  ]
+ },
+ "maintenance-100k-package": {
+  "label": "The 90k to 100k service",
+  "type": "topic",
+  "system": "maintenance",
+  "summary": "What Lexus schedules around this mileage:\n- Spark plugs: every 60,000 miles, so overdue if never done\n- Brake fluid, cabin filter and engine air filter: every 30,000 miles or 3 years\n- Coolant: first at 100,000 miles or 10 years, then every 50,000 miles or 5 years\nNot on the schedule: transmission fluid, which Lexus calls sealed, and differential oil, which is only checked for leaks. Many owners change both anyway.\nQuestion power steering fluid on a quote, because this car's steering is electric. Ask for an itemized price.",
+  "also": "What owners actually do at 90-100k",
+  "sources": [
+   "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-14IS250C/pdf/MY14_Lexus%20IS%20250C_WSG_lr.pdf#page=53",
+   "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-14IS250C/pdf/MY14_Lexus%20IS%20250C_WSG_lr.pdf#page=57",
+   "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-14IS250C/pdf/MY14_Lexus%20IS%20250C_WSG_lr.pdf#page=61",
+   "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-14IS250C/pdf/MY14_Lexus%20IS%20250C_WSG_lr.pdf#page=71",
+   "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-14IS250C/pdf/MY14_Lexus%20IS%20250C_WSG_lr.pdf#page=73",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/841912-lexus-is250-100k-maintenance-w-sewell-closed.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/774160-100-000-mile-servicing.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/540960-90k-service-necessary-which-ones-are.html"
+  ],
+  "related": [
+   "spark-plug-change-4gr",
+   "water-pump-failure"
+  ]
+ },
+ "dealer-vs-independent": {
+  "label": "Dealer or independent shop",
+  "type": "topic",
+  "system": "maintenance",
+  "summary": "Go to a Lexus dealer for recalls, which are free there, and for changing convenience settings. For routine work, an independent Toyota or Lexus shop is usually cheaper.\nOne owner in 2010 was quoted about $600 for a 90,000-mile service, against $300 to $400 at an independent. Compare any package with the Lexus schedule, line by line.\nA second opinion can pay off: one dealer offered a $189 seal for paint rubbing on an IS 250C, while another owner cured the same rubbing with a trunk adjustment.",
+  "also": "Dealer vs independent shop costs",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/540960-90k-service-necessary-which-ones-are.html",
+   "https://www.clublexus.com/forums/is-c/948556-top-rubbing-has-anyone-had-this-problem.html"
+  ],
+  "related": [
+   "maintenance-100k-package",
+   "spark-plug-change-4gr"
+  ]
+ },
+ "zla-zf7-warranty-extension": {
+  "label": "Carbon warranty extension",
+  "type": "topic",
+  "system": "buying",
+  "summary": "This does not cover a 2013. Lexus ran a customer support program for rough running and misfires from carbon on the 2006-2010 IS 250 and 250C and the 2006 GS 300.\nIt lasted 9 years from the first sale, with no mileage limit, so it has expired on those cars too. The repair was new pistons, or a top engine cleaning if the car already had them. Lexus paperwork may show the code ZLA.\nOn an early car, ask for the paperwork of that repair. One 2008 owner who came just too late was quoted $9,800, and Lexus offered $2,700 of it.",
+  "also": "Lexus carbon/engine warranty extension (early IS250s) / ZLA / customer support program / L-SB-0124-12 / L-SB-0068-11",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/655541-is250-carbon-build-up-csp.html",
+   "https://www.torquenews.com/1083/lexus-is250-gs300-carbon-build-what-you-need-know",
+   "https://carspecmn.com/lexus-is250-and-gs300-rough-idle-andor-p0301-p0302-p0303-p0304-p0305-p0306",
+   "https://australiancar.reviews/_pdfs/Lexus_IS_XE20_L-SB-0124-12.pdf",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/844969-2008-is250-carbon-build-up-warranty.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/462433-high-mileage-is250-is350s-12.html"
+  ]
+ },
+ "high-mileage-is250": {
+  "label": "Life past 200,000 miles",
+  "type": "topic",
+  "system": "buying",
+  "summary": "These cars can pass 200,000 miles, and service records matter more than the number.\n- A 2006 reached 265,000 on Mobil 1 oil changes, brakes every 50,000, an O2 sensor, a 120,000-mile tune-up and an A/C compressor. By 250,000 it slipped, knocked at the rear axles and overheated at long idles in 100°F heat. At 265,000 it no longer shifted past 3rd, and the owner planned to sell it as it was.\n- A 2008 at 214,000 had needed an engine overhaul, water pump and mounts at 134,000.\n- A 2009 passed 202,000. Its owner of three years had replaced only oil and brake pads.\n- Two 2012 cars had no faults reported at 102,000 and 117,000.",
+  "also": "200k-265k mile IS250s: what goes and what lasts",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/574271-2006-is250-250-000-miles-review.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/574271-2006-is250-250-000-miles-review-11.html",
+   "https://clublexus.com/articles/long-may-you-run-is-250-going-strong-after-202k-miles",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/462433-high-mileage-is250-is350s-12.html"
+  ],
+  "related": [
+   "noise-clunk",
+   "overheating-at-idle",
+   "pre-purchase-checklist",
+   "transmission-slipping",
+   "water-pump-failure"
+  ]
+ },
+ "pre-purchase-checklist": {
+  "label": "Used-car checklist",
+  "type": "topic",
+  "system": "buying",
+  "summary": "- Enter the VIN at nhtsa.gov/recalls. 2013 cars have Takata airbag recalls, and the repair is free.\n- Get full service records. Were the spark plugs changed at 60,000 miles?\n- Start it cold, then let it idle warm. Shaking or stumbling points to carbon or a misfire.\n- Scan for codes, also outside the engine.\n- Look for coolant leaks at the water pump, and for stuck rear brake calipers.\n- Check the headlights for bubbling paint or water, and test the moonroof and nav.\n- Check the inner edge of all tires, above all on a lowered car.\n- On a convertible, run the roof through several full cycles.\nPay an independent shop to inspect it before you buy.",
+  "also": "What owners say to check before buying a 2nd-gen IS250",
+  "sources": [
+   "https://static.nhtsa.gov/odi/rcl/2019/RCLRPT-19V005-9407.PDF",
+   "https://static.nhtsa.gov/odi/rcl/2018/RCLRPT-18V024-4786.PDF",
+   "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-14IS250C/pdf/MY14_Lexus%20IS%20250C_WSG_lr.pdf#page=57",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/872201-perfect-mileage-or-suggested-mileage-for-is250.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/873501-considering-buying-an-07-is250-reliability-at-high-mileage.html",
+   "https://static.nhtsa.gov/odi/tsbs/2013/MC-10131997-9999.pdf"
+  ],
+  "parts": [
+   "techstream"
+  ],
+  "related": [
+   "uneven-tire-wear",
+   "zla-zf7-warranty-extension",
+   "takata-recall",
+   "headlight-housing-tsb"
+  ]
+ },
+ "is250-vs-is350": {
+  "label": "IS 250 vs IS 350",
+  "type": "topic",
+  "system": "buying",
+  "summary": "The IS 350 is much quicker: 306 hp against 204. It also has a second set of fuel injectors that keeps the intake valves cleaner, so it avoids the IS 250's carbon problem.\nThe IS 250 uses a little less fuel. In a 2006 owner survey, rear-drive IS 250s got about 25 to 28 mpg in mixed driving, an AWD one 18 to 24, and IS 350s mostly 19 to 23. Both call for premium.\nOwners mostly choose the IS 250 for its lower price.",
+  "also": "IS250 vs IS350 (2nd gen): the eternal debate",
+  "sources": [
+   "https://pressroom.lexus.com/lexus-is-sport-sedan-line-features-awd-rwd-models/",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/194908-real-world-gas-mileage-250-vs-350-survey.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/735477-lexus-is250-vs-is350.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/800501-07-is250-vs-is350-cons-pros.html",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=526"
+  ],
+  "related": [
+   "tall-driver-rear-seat",
+   "why-is250-feels-slow"
+  ]
+ },
+ "why-is250-feels-slow": {
+  "label": "Why it feels slow",
+  "type": "topic",
+  "system": "buying",
+  "summary": "It is the car, not a fault, if it has always been this way: 204 hp from a 2.5 L V6, in a sedan of about 3,435 lb, or 3,651 lb with AWD.\nIf it became slower, look for a fault such as a misfire or a slipping transmission.\nBolt-on parts change little: owners put the F Sport intake at about 5 hp. The usual advice is to buy an IS 350 instead.",
+  "also": "Why the IS250 feels slow (2.5 L V6, about 204 hp)",
+  "sources": [
+   "https://pressroom.lexus.com/lexus-is-sport-sedan-line-features-awd-rwd-models/",
+   "https://www.iseecars.com/car/2013-lexus-is_250-specs",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/768418-must-have-accessories-customizations-for-stock-is250.html",
+   "https://www.clublexus.com/forums/performance/943518-performance-mods-for-is250-non-f-sport.html"
+  ]
+ },
+ "premium-fuel-debate": {
+  "label": "Premium or regular gas?",
+  "type": "topic",
+  "system": "buying",
+  "summary": "Use premium, 91 octane or higher. If you cannot get it, the owner's manual allows regular down to 87 as a stopgap.\nBelow 91 the engine may knock, a pinging sound under load. Knocking that does not stop can damage the engine, so refuel with a higher octane. A light, brief ping when accelerating or climbing is normal.\nNever use fuel with more than 10% ethanol, such as E15 or E85.",
+  "also": "Premium vs regular fuel in a 2nd-gen IS250",
+  "sources": [
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=526",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=528",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B70U/pdf/OM53B70U.pdf#page=569"
+  ],
+  "related": [
+   "is250-vs-is350"
+  ]
+ },
+ "f-sport-intake-exhaust": {
+  "label": "F Sport intake and exhaust",
+  "type": "part",
+  "system": "modding",
+  "summary": "Lexus accessories and popular first mods. Gains are small: owners say about 5 hp for the intake and 7 for the exhaust.\n- Intake PTR03-53100 fits the 2006-2013 IS 250 and is street legal in California.\n- It keeps the stock airflow sensor in its place.\n- Downsides: more noise, and a reusable filter you have to clean.",
+  "also": "Lexus F Sport intake and exhaust (first-mod classics)",
+  "sources": [
+   "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-628-9.pdf",
+   "https://www.clublexus.com/forums/performance/695921-official-f-sport-performance-air-lntake-thread.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/632286-hi-i-m-new-new-is350-starting-to-mod-regrets.html"
+  ],
+  "related": [
+   "f-sport-suspension-package",
+   "first-mods",
+   "why-is250-feels-slow"
+  ]
+ },
+ "f-sport-suspension-package": {
+  "label": "F Sport suspension",
+  "type": "part",
+  "system": "modding",
+  "summary": "Lexus sold F Sport springs, dampers and sway bars for this car. The rear bar is 19 mm, against 17 mm on the IS F, and owners like it for flatter cornering.\nWhat gets worse: a firmer ride and less ground clearance. One IS 250 on the springs wore the inner edges of its tires badly within about two months, so get an alignment right after fitting.\nThe manual warns that changing the suspension can upset the ABS, stability control and airbags.",
+  "also": "F Sport suspension/sway bars and IS F bar swaps",
+  "sources": [
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=196",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=109",
+   "https://clublexus.com/forums/is-f/492077-2is-isf-part-swap-compatibilty.html",
+   "https://clublexus.com/forums/suspension-and-brakes/384617-is250-w-fsport-springs-bad-rear-tire-wear.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/768418-must-have-accessories-customizations-for-stock-is250.html"
+  ],
+  "related": [
+   "camber-kit-adjustable-arms",
+   "is-f-parts-swap",
+   "uneven-tire-wear"
+  ]
+ },
+ "is-f-parts-swap": {
+  "label": "IS F parts: what fits",
+  "type": "topic",
+  "system": "modding",
+  "summary": "Few IS F parts are a simple swap, so check fitment first.\n- Front brakes: they need the IS F's own front hubs, which are marked left and right. Swapped sides set code P0500 and the \"Check VSC\" warning, so stability control cannot be relied on. The hubs also push each front wheel out about half an inch, which can make tires rub.\n- AWD cars: fit is not confirmed and owners doubt it, because a drive axle runs through the AWD hub.\n- Shocks: the two cars weigh different amounts, so shocks do not suit both.\n- Bumpers and seats: fit is not confirmed. Both sit next to airbag parts, so ask a Lexus dealer first.",
+  "also": "IS F parts on an IS250: what fits",
+  "sources": [
+   "https://clublexus.com/forums/suspension-and-brakes/579350-need-help-with-is-f-bbk-install.html",
+   "https://clublexus.com/forums/is-f/492077-2is-isf-part-swap-compatibilty.html",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=109"
+  ],
+  "related": [
+   "jdm-body-parts"
+  ]
+ },
+ "jdm-body-parts": {
+  "label": "JDM lips and spoilers",
+  "type": "part",
+  "system": "modding",
+  "summary": "Check body style and year before buying: sedan, IS 250C and IS F parts differ, F Sport bumpers may need their own lip, and 2014 and newer parts are for another car.\nA lip lowers the nose, so it scrapes sooner. The manual warns that changes to the front bumper can make an airbag fail or go off by accident, so ask a Lexus dealer before replacing or cutting a bumper.",
+  "also": "JDM / \"R-style\" lips, spoilers and fitment traps",
+  "sources": [
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=109"
+  ],
+  "related": [
+   "redesign-2014-contrast",
+   "stance-scraping"
+  ]
+ },
+ "cold-air-intake-cel": {
+  "label": "Aftermarket intake codes",
+  "type": "cause",
+  "system": "modding",
+  "summary": "An aftermarket intake can set lean codes P0171/P0174 and the check engine and \"Check VSC\" lights, on one car after a week or two. Stability control may then be off, so drive gently.\n- Usual causes: air leaking in after the airflow (MAF) sensor, a loose sensor plug, or a dirty sensor. On that car a new sensor did not cure it.\n- One 2008 AWD car was cured by refitting the factory air box and tube.\n- In California an intake needs a state approval number to pass the smog check.",
+  "how": [
+   "Check every intake coupler, clamp and breather hose for gaps, and check that the airflow sensor plug is pushed fully home.",
+   "Clean the airflow sensor with MAF-specific cleaner only. Let it dry fully, and don't touch the element.",
+   "Check for other vacuum leaks before blaming the intake.",
+   "If the codes return, refit the stock or F Sport intake and see if they stay away.",
+   "If they come back on the stock intake, have a shop diagnose it. Ease off and get it checked promptly if the check engine light flashes."
+  ],
+  "also": "Aftermarket intakes and lean codes (P0171/P0174) or CEL+VSC",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/1049153-engine-code-po174-after-adding-aftermarket-intake.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/989002-p0171-p0174-solved.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/774854-p0171-p0174-advice.html",
+   "https://www.clublexus.com/forums/performance/695921-official-f-sport-performance-air-lntake-thread.html"
+  ],
+  "related": [
+   "f-sport-intake-exhaust",
+   "first-mods",
+   "why-is250-feels-slow"
+  ],
+  "fixed_by": [
+   "maf-sensor",
+   "maf-cleaning"
+  ]
+ },
+ "hid-led-headlight-errors": {
+  "label": "LED/HID bulb swap trouble",
+  "type": "cause",
+  "system": "modding",
+  "summary": "Aftermarket bulbs can flicker, set off warnings and spoil the beam, because each housing is shaped for one type of bulb. That can dazzle others and shorten your view at night.\n- On older halogen cars the high beam doubles as the daytime light at reduced power, so an LED there may strobe.\n- One 2006 IS 250 got check engine, VSC and TRAC lights after an HID kit. Another owner blamed the kit, but the cause was never confirmed.\n- Factory HID headlights: owners advise keeping them, as LEDs give less light. They carry up to 20,000 volts, which can kill, so leave bulb changes to a dealer.",
+  "how": [
+   "Refit the original type of bulb and see if the flicker or warning lights go away.",
+   "If they do, leave the stock bulbs in. This also cures the glare.",
+   "If you keep LEDs, check the connectors and use a suitable decoder or load resistor. Resistors get hot, so mount them on metal away from wiring and plastic.",
+   "Have the headlight aim checked after any bulb change.",
+   "If the fault stays with stock bulbs, or the car has factory HIDs, go to a shop. HID systems use dangerous high voltage."
+  ],
+  "also": "LED/HID bulb swaps: flicker, errors and glare",
+  "sources": [
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=452",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/857505-led-headlight-bulbs.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/844920-need-help-changing-oem-headlight-bulb-to-led-bulb-for-2007-is250.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/727166-help-check-vsc-engine-light-trac-light-on.html"
+  ]
+ },
+ "stance-scraping": {
+  "label": "Living with a lowered car",
+  "type": "topic",
+  "system": "modding",
+  "summary": "One 2006 passed 250,000 miles sitting about 4 inches off the ground, so lowering does not have to kill the car. But it costs you:\n- Inner tire wear: one lowered IS went through front tires about every 10,000 miles, and shops could not adjust it out.\n- Fender rub, scraping and a harsher ride.\n- The manual warns that changing the suspension can upset the ABS, stability control and airbags.\nCheck the inner tire edges often. If cords show, do not drive on that tire.",
+  "also": "Stance/lowering realities",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/574271-2006-is250-250-000-miles-review.html",
+   "https://clublexus.com/forums/suspension-and-brakes/482271-alignment-camber-tire-wear-blah-blah-blah.html",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=196",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=109"
+  ],
+  "related": [
+   "uneven-tire-wear"
+  ]
+ },
+ "cheap-coilovers": {
+  "label": "Cheap coilover problems",
+  "type": "cause",
+  "system": "modding",
+  "summary": "Coilovers lower the car, and poor ones or a poor setup bring trouble.\n- Inner tire wear: one IS lowered about 2 inches on Megan coilovers kept too much camber even after an alignment.\n- As a rule of thumb, cheap sets also clunk, rattle and leak sooner, though that is general lore and not confirmed on this car.\nWhat gets worse: ride comfort and ground clearance. The manual warns that changing the suspension can upset the ABS, stability control and airbags.",
+  "how": [
+   "Check the inner edge of all four tires. If cords show, stop driving until the tire is replaced.",
+   "Get an alignment right after any height change, and ask for the rear toe and camber readings.",
+   "For clunks or rattles, have the top mounts, locking collars and sway bar links checked for looseness.",
+   "Look for oil on the damper body. A leaking damper needs a rebuild or replacement, ideally as a pair.",
+   "If the noise or tire wear continues, raise the car or go back to quality or stock-type suspension."
+  ],
+  "also": "Coilovers on a 2IS: quality matters",
+  "sources": [
+   "https://clublexus.com/forums/suspension-and-brakes/482271-alignment-camber-tire-wear-blah-blah-blah.html",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=196",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=109"
+  ],
+  "fixed_by": [
+   "camber-kit-adjustable-arms",
+   "strut-and-mount-wear"
+  ],
+  "related": [
+   "stance-scraping"
+  ]
+ },
+ "first-mods": {
+  "label": "Popular first mods",
+  "type": "topic",
+  "system": "modding",
+  "summary": "What owners usually do first:\n- Interior LED bulbs and window tint; check your state's tint limit\n- F Sport intake or exhaust: little power, more noise\n- Rear sway bar: flatter cornering, firmer ride\n- Performance tires, which one owner calls the best upgrade for grip; summer tires are poor in snow\nThe common regrets are money spent, which you do not get back when selling, and tire wear after lowering.",
+  "also": "Typical first mods owners actually do",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/678861-first-mod-you-did-to-your-is.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/939759-best-starter-mods-i-can-do-myself.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/768418-must-have-accessories-customizations-for-stock-is250.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/632286-hi-i-m-new-new-is350-starting-to-mod-regrets.html",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=413"
+  ],
+  "related": [
+   "camber-kit-adjustable-arms"
+  ]
+ },
+ "brake-upgrade": {
+  "label": "Brake upgrades",
+  "type": "part",
+  "system": "modding",
+  "summary": "Good pads and rotors in the stock size are the safe upgrade. Owners also fit the larger IS 350 brakes:\n- AWD cars need rotors that clear the AWD hub. The wrong ones rub or stop the wheel from turning freely. 2006-2008 rear-drive IS 350 rotors do not fit; order by part number.\n- At the rear, IS 350 pads leave about 10% of the rotor untouched.\n- Bigger brakes may not clear your wheels.\nIf a wheel drags, grinds or does not spin freely, do not drive. Have a shop check any brake work.",
+  "also": "Brake upgrades (rotors, pads, BBK)",
+  "sources": [
+   "https://www.clublexus.com/forums/suspension-and-brakes/754903-2012-is250-awd-upgrading-to-is350-calipers-big-failed.html",
+   "https://clublexus.com/forums/suspension-and-brakes/566149-is350-brakes-do-not-fit-is250-awd-2.html",
+   "https://clublexus.com/forums/suspension-and-brakes/1025565-is350-rotors-rubbing-inner-wheel-bearing.html"
+  ],
+  "related": [
+   "first-mods",
+   "high-mileage-is250",
+   "is-f-parts-swap"
+  ]
+ },
+ "tall-driver-rear-seat": {
+  "label": "Tall drivers and back seat",
+  "type": "topic",
+  "system": "buying",
+  "summary": "Tall drivers should try before buying. The seat sits high, headroom is tight, and the back seat is short on legroom.\n- A 6'5\" owner's head touched the roof even with the seat lowered and tilted back. A 6'3\" owner had about 2 inches to spare.\n- One owner says a driver with an inseam over 32\" leaves little room behind.\n- Owners disagree on the back: some have carried 6-footers there, others say a 6-footer did not fit.",
+  "also": "Tall drivers and the cramped back seat",
+  "sources": [
+   "https://www.carbuyer.co.uk/reviews/lexus/is/saloon/11951",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/199155-head-room-2.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/242656-rear-leg-room.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/222938-is-rear-space.html"
+  ]
+ },
+ "awd-vs-rwd": {
+  "label": "AWD or RWD?",
+  "type": "topic",
+  "system": "buying",
+  "summary": "AWD helps you get moving in snow, but tires matter more for stopping and turning. Owners say rear-drive cars do well on proper winter tires.\nWhat AWD adds:\n- About 216 lb of weight\n- A front differential to service\n- More transmission fluid: 9.9 qt against 7.9 qt\n- Its own brake rotors and front hubs, so order parts by VIN\nThe IS 250C came only with rear-wheel drive.",
+  "also": "IS250 AWD vs RWD",
+  "sources": [
+   "https://www.iseecars.com/car/2013-lexus-is_250-specs",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=518",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=519",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/724055-anyone-from-chicago-can-report-how-their-rwd-is-doing-in-this-snow-2.html",
+   "https://clublexus.com/forums/suspension-and-brakes/579350-need-help-with-is-f-bbk-install.html",
+   "https://www.clublexus.com/forums/suspension-and-brakes/754903-2012-is250-awd-upgrading-to-is350-calipers-big-failed.html"
+  ],
+  "related": [
+   "diff-fluid-change",
+   "is250-vs-is350",
+   "winter-tires-rwd"
+  ]
+ },
+ "winter-tires-rwd": {
+  "label": "Snow tires for RWD",
+  "type": "topic",
+  "system": "buying",
+  "summary": "Rear-drive cars struggle in snow on summer or all-season tires, and owners say winter tires transform them. One 2009 IS 250 could not leave a flat driveway on summer tires, then managed 6 inches of snow on Blizzaks.\n- Fit four winter tires of the stock size, never just two. Lexus sets a limit of 75 mph on them.\n- Chains go on the rear wheels only: at most 30 mph, or the chain's own limit if lower.\n- SNOW mode softens the power for slippery roads.\n- The car can store a second set of tire pressure sensors. A dealer registers them, and you then switch between \"MAIN\" and \"2ND\".",
+  "also": "RWD IS250 in winter: snow tires are mandatory lore",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/724055-anyone-from-chicago-can-report-how-their-rwd-is-doing-in-this-snow-2.html",
+   "https://clublexus.com/articles/right-tires-make-the-best-of-winter-driving-is-250-is-350",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=201",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=203",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=410",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=145"
+  ]
+ },
+ "redesign-2014-contrast": {
+  "label": "2013 vs 2014 redesign",
+  "type": "topic",
+  "system": "buying",
+  "summary": "The 2013 sedan is the last of its generation. The 2014 sedan is a new car, with a wheelbase nearly 3 inches longer and the big \"spindle\" grille, so do not assume its body or interior parts fit.\nThe convertible is the exception: the 2014 and 2015 IS 250C still belong to the older generation.\nCheck the year when you read advice or order parts, because \"IS 250\" is the name of both.",
+  "also": "2013 (last 2nd gen) vs 2014 (3rd gen) redesign",
+  "sources": [
+   "https://pressroom.lexus.com/lexus-third-generation-is-sport-sedan-2014/",
+   "https://media.lexus.ca/en/whats-new/2013/whats-new-for-the-2014-is-250350.html",
+   "https://static.nhtsa.gov/odi/rcl/2019/RCLRPT-19V005-9407.PDF"
+  ]
+ },
+ "coolant-service": {
+  "label": "Coolant service",
+  "type": "fix",
+  "system": "maintenance",
+  "summary": "First change at 100,000 miles or 10 years, whichever comes first, then every 50,000 miles or 5 years. By age, a 2013 is due now if it was never done.\nThe system holds 10.9 quarts (10.3 L). Use Toyota Super Long Life Coolant, which comes ready mixed in the US, or an equal long-life type without silicate, amine, nitrite or borate. Never fill with plain water alone.\nA level that keeps dropping means a leak.",
+  "how": [
+   "With the engine fully cold, check that the level in the reservoir is between LOW and FULL. Never open a hot cooling system, because it can spray scalding coolant.",
+   "If it is low, look for leaks at the hoses, radiator and water pump before just topping up.",
+   "Drain and refill with the coolant type named in the owner's manual. Don't mix types.",
+   "Bleed out trapped air, then watch the temperature gauge and recheck the level once cold.",
+   "Go to a shop if the level keeps falling. Catch old coolant and recycle it, as it is poisonous to pets."
+  ],
+  "also": "Coolant service",
+  "sources": [
+   "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-14IS250C/pdf/MY14_Lexus%20IS%20250C_WSG_lr.pdf#page=71",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=517",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=399",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B70U/pdf/OM53B70U.pdf#page=559"
+  ],
+  "related": [
+   "maintenance-100k-package",
+   "water-pump-failure"
+  ]
+ }
+}

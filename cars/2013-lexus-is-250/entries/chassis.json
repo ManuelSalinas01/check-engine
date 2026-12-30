@@ -1,0 +1,1347 @@
+{
+ "harsh-shifting": {
+  "label": "Harsh or delayed shifts",
+  "type": "symptom",
+  "system": "drivetrain",
+  "summary": "A common complaint on this generation: harsh upshifts, a lag, or hesitation on downshifts.\nWhat owners found:\n- Old or low transmission fluid. A 2008 at 75,000 miles felt smoother after a dealer fluid service of about $375.\n- Failing shift solenoids\n- Worn engine or transmission mounts, felt as a clunk or jolt\n- Shift habits the computer has learned\nIf it began right after an oil change, stop driving and have the transmission fluid checked: the wrong plug may have been drained.",
+  "how": [
+   "Read the codes first, including the transmission codes.",
+   "Think back: if it started after recent service, have the fluid level checked before driving on.",
+   "Have a shop check the fluid condition. If it is old but not burnt, change it with ATF WS.",
+   "If you feel a clunk as Drive or Reverse engages, check the engine and transmission mounts.",
+   "If it still shifts hard, have the learned shifts reset and the solenoids tested before you buy any parts.",
+   "If it slips, flares to high revs or bangs into gear, drive gently to a shop only, or have it towed."
+  ],
+  "also": "Harsh / clunky / delayed shifts",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/898821-140k-transmission-problems-whats-the-truth.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/913267-is250-transmission-lag.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/1025500-diagnosing-rough-shifting.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/956692-lexus-is250-transmission-downshift-hesitation.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/695076-need-help-is250-not-shifting-right.html"
+  ],
+  "caused_by": [
+   "atf-ws-lifetime-fluid-debate",
+   "engine-mount-wear",
+   "shift-solenoid-failure"
+  ],
+  "fixed_by": [
+   "fluid-drain-and-fill-procedure",
+   "transmission-adaptation-reset"
+  ],
+  "related": [
+   "limp-mode-stuck-in-3rd",
+   "noise-clunk",
+   "shift-flare-2-3"
+  ]
+ },
+ "noise-clunk": {
+  "label": "Clunk over bumps",
+  "type": "symptom",
+  "system": "suspension",
+  "summary": "The most-discussed suspension complaint on this generation. Suspects, roughly in the order owners name them:\n- Control arm bushings or the upper ball joint\n- Sway bar end links, then sway bar bushings\n- Lower ball joints\n- Struts or strut mounts\n- Loose suspension or brake caliper bolts\n- Worn engine or transmission mounts\nMany owners swap one part after another. A 2009 IS250 had struts, links and lower bushings replaced for nothing before control arm bushings cured it, so find the play first.",
+  "how": [
+   "Note when it happens: small bumps, big bumps, braking, turning or pulling away.",
+   "With the car safely on stands, check that every suspension bolt is tight and look for torn bushings and boots.",
+   "Pry gently on each joint to find play. Start with the upper control arms, then the sway bar links, lower arms and strut mounts.",
+   "Replace only what shows play, then get an alignment if you changed an arm.",
+   "Do not drive if a ball joint is loose or a wheel wobbles. Have the car towed."
+  ],
+  "also": "Clunk / knock over bumps",
+  "sources": [
+   "https://clublexus.com/how-tos/a/lexus-is-why-is-my-suspension-clunking-363499",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/962114-clunking-over-any-bump-front-driver-side.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/906829-front-end-noise.html",
+   "https://clublexus.com/forums/suspension-and-brakes/960292-another-suspension-clunker.html"
+  ],
+  "caused_by": [
+   "cheap-coilovers",
+   "driveshaft-vibration",
+   "engine-mount-wear",
+   "loose-suspension-bolts",
+   "lower-ball-joint-wear",
+   "lower-control-arm-bushing",
+   "strut-and-mount-wear",
+   "sway-bar-bushings",
+   "sway-bar-end-links",
+   "tie-rod-ends",
+   "upper-ball-joint",
+   "upper-control-arm-bushing-wear"
+  ],
+  "fixed_by": [
+   "clunk-diagnosis-method"
+  ],
+  "related": [
+   "steering-intermediate-shaft-clunk"
+  ]
+ },
+ "noise-whine": {
+  "label": "Whine or hum with speed",
+  "type": "symptom",
+  "system": "drivetrain",
+  "summary": "Usually tires, a wheel bearing or the rear differential. On AWD cars it can also be the front differential.\nThe usual test is to steer gently: a wheel bearing often changes its note, a differential does not. It can mislead. One IS250's bad bearing did not change at all, and owners have mixed the two up both ways.\nCheck the rear differential oil early. A leaking axle seal can empty it, and a dry one is ruined quickly.\nCupped or feathered tires make a similar hum.",
+  "how": [
+   "Check the tires first: run a hand over the tread for cupping or feathering, and set the pressures.",
+   "Look for oil on and around the differential, and have its level checked soon. Do not drive on if it is empty.",
+   "On an empty road, steer gently left and right at a steady speed and note whether the noise changes.",
+   "Have a shop put the car on a lift and listen at each hub and the differential, then replace the part that is confirmed noisy.",
+   "Do not drive if you hear grinding, feel a wheel wobble, or the noise gets worse quickly. Have it towed."
+  ],
+  "also": "Whine / hum that rises with speed",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/851987-rear-end-whine.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/680516-differential-broke.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/972446-rear-differential-replacement-help-needed.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/931696-diag-bad-wheel-bearing-2.html"
+  ],
+  "caused_by": [
+   "awd-front-diff-transfer-leak",
+   "rear-differential-whine",
+   "uneven-tire-wear",
+   "wheel-bearing-hum"
+  ],
+  "related": [
+   "vibration"
+  ]
+ },
+ "vibration": {
+  "label": "Vibration",
+  "type": "symptom",
+  "system": "drivetrain",
+  "summary": "- Only when braking: uneven rotors or pad deposits, often from seized caliper slide pins.\n- At cruise in 5th or 6th, or on light throttle around 30-45 mph: shudder from the transmission's torque converter clutch.\n- Changes with road speed: tire balance or wear, the driveshaft or its center bearing, or a CV axle on AWD cars.\n- At idle in Drive, gone once moving: worn engine mounts.\n- With stumbling or a check engine light: a misfire or carbon buildup.",
+  "how": [
+   "Work out when it happens: only while braking, at a steady cruise, rising with speed, or standing still in gear.",
+   "Rising with speed: check the tires and have the wheels balanced first. It is the cheapest and most common fix.",
+   "Only while braking: check the lug nuts, the rotors and the caliper slide pins.",
+   "At idle in Drive but gone once moving: check the engine mounts. With a check engine light, read the codes for a misfire.",
+   "If it starts suddenly, gets severe, or a wheel feels loose, stop where it is safe and have the car towed."
+  ],
+  "also": "Vibration (driving or braking)",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/1009225-5th-and-6th-gear-transmission-shake.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/1044753-06-2is-torque-converter-shuddering.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/1036217-easy-fix-or-nightmare-pulsating-brakes.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/904796-2nd-gen-is-problems-with-engine-mounts.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/493900-idle-vibration.html",
+   "https://static.nhtsa.gov/odi/tsbs/2016/MC-10132888-9999.pdf"
+  ],
+  "caused_by": [
+   "brake-pulsation-warped-rotors",
+   "carbon-buildup-intake-valves",
+   "cv-axle-boot",
+   "driveshaft-vibration",
+   "engine-mount-wear",
+   "misfire",
+   "throttle-body-dirty",
+   "torque-converter-shudder",
+   "uneven-tire-wear"
+  ],
+  "fixed_by": [
+   "engine-mount-replacement"
+  ],
+  "related": [
+   "violent-shake-on-start",
+   "wheel-bearing-hum"
+  ]
+ },
+ "warning-light-vsc-trac": {
+  "label": "VSC, TRAC and ABS lights",
+  "type": "symptom",
+  "system": "brakes",
+  "summary": "These lights usually come on together, and no single fault explains them.\n- With the check engine light on too, it is usually an engine or transmission fault, such as a misfire. The car switches stability control off with it, so fix the engine code first. A loose gas cap can be enough.\n- Without it, suspect a wheel speed sensor, the brake light switch or its fuse, the brake actuator, or mismatched tires on AWD.\nThe red BRAKE light is different: it means low brake fluid, a brake booster fault or the parking brake left on. If it stays on, stop where it is safe.",
+  "how": [
+   "If the red brake light stays on with the parking brake released, or the pedal feels soft, low or hard, stop driving and have the car towed.",
+   "Read the engine codes and the chassis (C) codes, and write them down. A basic reader often misses the chassis codes.",
+   "If there is an engine code, fix that first. Tighten the gas cap; the light needs several trips to go out.",
+   "If not, check the brake lights and their fuse, brake fluid level, and tire pressures and sizes. Then follow the chassis code.",
+   "If the check engine light flashes, ease off and stop soon: a misfire can ruin the catalytic converter.",
+   "Otherwise drive gently until it is fixed, since stability control may be off. Leave brake actuator work to a shop."
+  ],
+  "also": "\"Check VSC\" / TRAC OFF / VSC / ABS / brake lights on / CEL + VSC + TRAC all on at once",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/880112-check-vcs-pcs-brake-abs-light-no-check-engine-light.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/491431-check-vsc-check-engine-and-traction-control-lights-came-on-among-other-things.html",
+   "https://cararac.com/blog/check-vsc-lexus-is250-error-reasons-solutions.html",
+   "https://www.carcomplaints.com/Lexus/IS_250/2007/brakes/electronic_stability_control_esc.shtml",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=463",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=465",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=468"
+  ],
+  "caused_by": [
+   "brake-actuator-accumulator",
+   "brake-light-switch",
+   "check-engine-light",
+   "cold-air-intake-cel",
+   "hid-led-headlight-errors",
+   "limp-mode-stuck-in-3rd",
+   "wheel-speed-sensor-fault"
+  ]
+ },
+ "pulling-to-one-side": {
+  "label": "Pulls to one side",
+  "type": "symptom",
+  "system": "suspension",
+  "summary": "Usually tire pressure, a tire that pulls on its own, or alignment. If it pulls only while braking, suspect a sticking brake caliper.\nLexus accepts a small drift: up to 5 feet over 109 yards at 35 mph, and most roads slope to one side. Finding a pull is ordinary maintenance, not a warranty repair.\nSwap the two front tires first. An alignment done to hide a bad tire can wear the tires unevenly.\nRear-drive cars have no factory camber adjustment. AWD cars have a small one at the front.",
+  "how": [
+   "Set all four tires to the door placard pressure and test on a flat, straight road.",
+   "If your tires are not directional, swap the two front tires side to side. If the pull changes direction, a tire is the cause.",
+   "If it pulls only while braking, check for a sticking brake caliper.",
+   "If the pull stays the same, have the control arm bushings checked, then get an alignment with a before-and-after printout.",
+   "Do not drive if it starts suddenly, a wheel is hot, or the steering feels loose."
+  ],
+  "also": "Pulls / drifts to one side, L-SB-0023-20",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/670935-alignment-problem-need-help.html",
+   "https://static.nhtsa.gov/odi/tsbs/2020/MC-10177780-9999.pdf"
+  ],
+  "caused_by": [
+   "caliper-slide-pins-seized",
+   "upper-control-arm-bushing-wear"
+  ],
+  "fixed_by": [
+   "camber-kit-adjustable-arms"
+  ],
+  "related": [
+   "uneven-tire-wear"
+  ]
+ },
+ "uneven-tire-wear": {
+  "label": "Inner-edge tire wear",
+  "type": "symptom",
+  "system": "wheels",
+  "summary": "Wear on the inside edge is the typical tire complaint on this car. It is dangerous because you cannot see it from outside: owners have found the steel cords showing, one of them on the front tires of a 2013.\nWrong toe is the main cause. Lowering makes it worse by tilting the wheels inward (negative camber), but stock cars suffer too, some in under 40,000 miles. Worn lower control arm bushings can let the wheels toe out while driving, even when the printout looks fine.\nF Sport springs gave one owner bad rear wear, while others with the same springs had none.",
+  "how": [
+   "Turn the front wheels out and feel the inner edge of all four tires. If cords or cuts show, do not drive on that tire.",
+   "Look for anything the tire could be rubbing on, such as a pin or bracket on the suspension.",
+   "Have the control arm bushings, ball joints and tie rods checked for play. An alignment will not hold with worn parts.",
+   "Get an alignment and ask for the toe and camber readings, front and rear. Wrong toe wears tires fastest.",
+   "If the car is lowered, fit adjustable camber arms or raise it a little, then align it again.",
+   "Recheck the inner edges every few thousand miles."
+  ],
+  "also": "Uneven / inner-edge tire wear",
+  "sources": [
+   "https://clublexus.com/forums/suspension-and-brakes/992844-alignment-setting-to-minimize-inner-tire-wear.html",
+   "https://clublexus.com/forums/suspension-and-brakes/384617-is250-w-fsport-springs-bad-rear-tire-wear.html",
+   "https://www.clublexus.com/forums/suspension-and-brakes/780373-camber-wear.html",
+   "https://clublexus.com/forums/suspension-and-brakes/315228-tire-wear-alignment-questions.html",
+   "https://www.nhtsa.gov/?nhtsaId=10862390",
+   "https://clublexus.com/forums/suspension-and-brakes/628270-just-got-my-alignment-done.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/827615-rear-tire-wear-on-inside-is-there-a-fix-for-major-negative-camber.html"
+  ],
+  "fixed_by": [
+   "camber-kit-adjustable-arms"
+  ],
+  "caused_by": [
+   "cheap-coilovers",
+   "f-sport-suspension-package",
+   "lower-ball-joint-wear",
+   "lowered-camber-wear",
+   "strut-and-mount-wear",
+   "tie-rod-ends",
+   "upper-control-arm-bushing-wear",
+   "lower-control-arm-bushing"
+  ]
+ },
+ "a960e-transmission": {
+  "label": "A960E automatic gearbox",
+  "type": "part",
+  "system": "drivetrain",
+  "summary": "The 6-speed automatic of this generation. Lexus lists the A960E for the whole IS250 line; one parts specialist says AWD cars have the A760H, so order AWD parts by VIN.\n- Fluid: Toyota Genuine ATF WS, 7.9 qt (7.5 L) for rear-wheel drive, 9.9 qt (9.4 L) for AWD, which includes the transfer case section\n- Refill plug: 90341-18059, with O-ring 90301-15004, as listed for a 2006 IS250\nThe IS350 uses a different transmission, so do not buy its used unit by mistake.",
+  "also": "A960E 6-speed automatic (IS250), A960, A760H",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/894641-transmission-not-shifting-past-3rd-p0761-and-p0781-resolution.html",
+   "https://static.nhtsa.gov/odi/tsbs/2014/MC-10109426-9999.pdf",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=519"
+  ],
+  "related": [
+   "atf-ws-lifetime-fluid-debate",
+   "awd-transfer-case",
+   "shift-solenoid-failure",
+   "torque-converter-shudder"
+  ]
+ },
+ "atf-ws-lifetime-fluid-debate": {
+  "label": "Old transmission fluid",
+  "type": "cause",
+  "system": "drivetrain",
+  "summary": "Lexus calls the transmission sealed: no periodic check or change, and no dipstick. A Lexus bulletin asks only for an inspection at 100,000 miles and says the fluid lasts the life of the car.\nMany owners and transmission shops disagree and change it, at anything from 30,000 to 100,000 miles.\n- For: old fluid is blamed for harsh shifts and slipping. One car that failed at about 148,000 miles had dark, burnt fluid.\n- Against: a 2006 was only beginning to slip near 250,000 miles on what was said to be original fluid.\nFor one 2006, shudder began two weeks after a fluid service. Whatever you choose, use only Toyota ATF WS; Lexus warns that other fluids and additives can damage the transmission.",
+  "how": [
+   "Look through the service history to see whether it has ever been changed.",
+   "Have a shop check its color and smell. Red or light brown is fine. Dark and burnt means the clutches are already wearing.",
+   "If it is old but not burnt and you want it changed, choose a drain and fill with ATF WS, repeated 2 to 3 times, not a pressure flush.",
+   "If it is burnt or the gears already slip, see a transmission shop first. Fresh fluid will not save worn clutches."
+  ],
+  "also": "ATF WS \"lifetime fluid\" drain-and-fill debate, L-SB-0001-11, sealed transmission",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/643544-diy-transmission-fluid-change-question-for-is250.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/643544-diy-transmission-fluid-change-question-for-is250-2.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/643544-diy-transmission-fluid-change-question-for-is250-3.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/938963-transmission-issue-and-flush-drain-questions.html",
+   "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-14IS250C/pdf/MY14_Lexus%20IS%20250C_WSG_lr.pdf#page=73",
+   "https://static.nhtsa.gov/odi/tsbs/2014/MC-10109437-9999.pdf",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=519",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/1044753-06-2is-torque-converter-shuddering.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/894641-transmission-not-shifting-past-3rd-p0761-and-p0781-resolution.html"
+  ],
+  "related": [
+   "awd-transfer-case"
+  ],
+  "fixed_by": [
+   "fluid-drain-and-fill-procedure"
+  ]
+ },
+ "fluid-drain-and-fill-procedure": {
+  "label": "Change transmission fluid",
+  "type": "fix",
+  "system": "drivetrain",
+  "summary": "Lexus does not ask for this service, but many owners do it. Use only Toyota Genuine ATF WS. It holds 7.9 qt (rear-wheel drive) or 9.9 qt (AWD). One drain and fill replaces only part, so owners do it 2 to 3 times.\nThere is no dipstick:\n- Open the refill plug on the side first.\n- Drain the pan. Taking it off also lets you replace the filter.\n- Refill by pump with the amount that came out.\n- Set the level at the overflow plug: car level, engine idling, fluid within the narrow temperature window in the service manual. It should just trickle.\nHot fluid burns, and the car must be held up by stands, not a jack. If you cannot read the fluid temperature, use a shop.",
+  "also": "ATF WS drain-and-fill (DIY) / ATF WS drain-and-fill (the \"lifetime fluid\" debate)",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/894641-transmission-not-shifting-past-3rd-p0761-and-p0781-resolution.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/762890-is250-checking-automatic-transmission-fluid.html?nojs=1",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/236728-transmission-fluid-7.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/643544-diy-transmission-fluid-change-question-for-is250.html",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=519",
+   "https://static.nhtsa.gov/odi/tsbs/2014/MC-10109437-9999.pdf",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/643544-diy-transmission-fluid-change-question-for-is250-3.html"
+  ],
+  "parts": [
+   "a960e-transmission",
+   "techstream"
+  ],
+  "related": [
+   "awd-vs-rwd",
+   "high-mileage-is250",
+   "maintenance-100k-package",
+   "transmission-adaptation-reset"
+  ]
+ },
+ "transmission-adaptation-reset": {
+  "label": "Relearn the shift points",
+  "type": "fix",
+  "system": "drivetrain",
+  "summary": "The car's computer learns how each gear engages. After solenoid work, a rebuild or a used unit, shifts can feel rough until it relearns.\nA real reset needs a scan tool that covers Toyota transmissions, such as Techstream; after that, drive with many gentle upshifts and downshifts. Just driving also lets it adapt slowly.\nIf good shifts turn bad again within days, have the battery and the engine computer's ground wires checked, since both can wipe what it learned. A reset does not repair worn clutches or bad solenoids.",
+  "also": "Transmission adaptation / learned values reset",
+  "sources": [
+   "https://sonnax.com/tech_resources/260-diagnosing-a750e-f-2-3-flare-after-overhaul",
+   "https://vehicleservicepros.com/service-repair/the-garage/article/21185687/adapting-to-toyota-adapts",
+   "https://www.vehicleservicepros.com/service-repair/underhood/article/21187485/toyota-and-lexus-shift-complaints-after-rebuild",
+   "https://sonnax.com/tech_resources/670-u150-2-3-upshift-complaints-solutions"
+  ],
+  "related": [
+   "transmission-rebuild"
+  ]
+ },
+ "shift-flare-2-3": {
+  "label": "Revs flare between gears",
+  "type": "symptom",
+  "system": "drivetrain",
+  "summary": "Engine speed jumps during an upshift, before the next gear engages.\nOn other Toyota automatics a 2-3 flare comes from clutch pressure that builds too slowly: a bad solenoid, a leak in the valve body, or the wrong fluid. The usual order is to let the car relearn its shifts, then look at those.\nOn one IS250 that failed, early upshifts and slow downshifts came first, then slipping in the higher gears, then limp mode.",
+  "how": [
+   "Read the codes, and note which shift flares and whether the car is hot or cold.",
+   "Have a shop check the fluid level and condition. Dark, burnt-smelling fluid means worn clutches, which a relearn will not fix.",
+   "If the fluid is good, have the learned shifts reset and drive gently for a while.",
+   "If it still flares, have a transmission shop test the solenoids and valve body.",
+   "If gears slip or it goes into limp mode, drive only as far as a safe place or the nearest shop."
+  ],
+  "also": "1-2 / 2-3 shift flare (RPM rises during the upshift)",
+  "sources": [
+   "https://sonnax.com/tech_resources/260-diagnosing-a750e-f-2-3-flare-after-overhaul",
+   "https://sonnax.com/tech_resources/670-u150-2-3-upshift-complaints-solutions",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/894641-transmission-not-shifting-past-3rd-p0761-and-p0781-resolution.html"
+  ],
+  "caused_by": [
+   "atf-ws-lifetime-fluid-debate",
+   "shift-solenoid-failure"
+  ],
+  "fixed_by": [
+   "transmission-adaptation-reset"
+  ]
+ },
+ "shift-solenoid-failure": {
+  "label": "Failing shift solenoids",
+  "type": "cause",
+  "system": "drivetrain",
+  "summary": "Solenoids are the electric valves that control each shift. When one fails, shifts go wrong and the car can end up in limp mode.\n- When it works: a 2007 that slipped from 1st to 2nd, with code P2757, was cured by new solenoids and fresh fluid; a small hesitation followed.\n- When it does not: a 2006 shifted oddly from about 144,000 miles and went into limp mode near 148,000. A $200 online solenoid set did not save it, because the fluid was already dark and burnt.\nCheck the fluid first, and ask a dealer whether the transmission software is current. On an IS350 that stuck in 3rd, an update plus two quarts of fresh fluid had held for a few weeks.",
+  "how": [
+   "Write down every code before clearing anything.",
+   "Check the fluid first. If it is dark or smells burnt, new solenoids probably will not fix it.",
+   "If the fluid is clean, have the solenoids and their wiring tested, then replace what is faulty.",
+   "Refill with ATF WS, have the level set at the right temperature, and relearn the shift points.",
+   "If the clutches are burnt, compare a used transmission with a rebuild."
+  ],
+  "also": "Shift / pressure-control solenoid failure, P0894",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/894641-transmission-not-shifting-past-3rd-p0761-and-p0781-resolution.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/956692-lexus-is250-transmission-downshift-hesitation.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/802706-trans-problem.html"
+  ],
+  "caused_by": [
+   "atf-ws-lifetime-fluid-debate"
+  ],
+  "related": [
+   "transmission-adaptation-reset"
+  ],
+  "fixed_by": [
+   "used-transmission-swap"
+  ]
+ },
+ "limp-mode-stuck-in-3rd": {
+  "label": "Stuck in 3rd gear",
+  "type": "symptom",
+  "system": "drivetrain",
+  "summary": "When the computer sees a transmission fault, it holds 3rd gear to protect the gearbox and lights the check engine light, usually with the VSC and TRAC lights and the red triangle. The car can still be driven slowly, but it may drop out of drive.\nOn one 2006 new solenoids and fluid did not help. A used transmission did: $1,800 for the part, about 51,000 miles, 6-month warranty, fitted by the owner. Another member with 130,000 miles was quoted $2,400 plus tax for a rebuild. Dealers have quoted about $5,000 for a new one.\nAsk about a software update first: with two quarts of fresh fluid it had helped one IS350 for some weeks.",
+  "how": [
+   "Get off the highway and drive slowly to somewhere safe or the nearest shop.",
+   "Read every code, including the transmission codes, before clearing anything.",
+   "Have the fluid level and condition checked, and ask a dealer whether the software is current.",
+   "If the fluid is clean, test the solenoids and wiring. If it is burnt, skip them and price a used transmission and a rebuild.",
+   "Have the car towed if it slips badly, drops out of gear or will not pull away. Use a flatbed, so the driven wheels do not turn."
+  ],
+  "also": "Transmission limp mode (stuck in 3rd)",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/894641-transmission-not-shifting-past-3rd-p0761-and-p0781-resolution.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/802706-trans-problem.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/821837-transmission-issue-what-would-you-do.html",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=456"
+  ],
+  "caused_by": [
+   "shift-flare-2-3",
+   "shift-solenoid-failure",
+   "transmission-slipping"
+  ],
+  "fixed_by": [
+   "transmission-rebuild",
+   "used-transmission-swap"
+  ]
+ },
+ "code-p0761-p0781": {
+  "label": "P0761 shift solenoid codes",
+  "type": "code",
+  "system": "drivetrain",
+  "summary": "These codes point to the solenoids that control shifting:\n- P0761: shift solenoid C, performance or stuck off\n- P0766: shift solenoid D\n- P0781: problem with the 1-2 shift\n- P2714: pressure control solenoid D, performance or stuck off\nAll of them showed up over time on one 2006 IS250 that failed at about 148,000 miles. New solenoids did not fix it because the fluid was already burnt, so check the fluid before buying parts. On an IS350 with P0761, a dealer software update and some fresh fluid had cleared the code for a few weeks when last reported.",
+  "how": [
+   "Write down every stored code and when each one appeared, then clear them and see which return.",
+   "Have the transmission fluid level and condition checked. Dark, burnt-smelling fluid suggests internal damage that solenoids will not fix.",
+   "If the fluid is clean, have the wiring, connectors and solenoids tested electrically before replacing any.",
+   "If the fluid is burnt or gears slip, get quotes for a used transmission and a rebuild instead.",
+   "If the car is stuck in one gear or slipping, drive only slowly to a transmission shop, or have it towed."
+  ],
+  "also": "P0761 / P0766 / P0781 / P2714 (shift solenoid codes)",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/894641-transmission-not-shifting-past-3rd-p0761-and-p0781-resolution.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/802706-trans-problem.html"
+  ],
+  "related": [
+   "limp-mode-stuck-in-3rd",
+   "shift-flare-2-3"
+  ],
+  "caused_by": [
+   "shift-solenoid-failure"
+  ],
+  "fixed_by": [
+   "transmission-rebuild",
+   "used-transmission-swap"
+  ]
+ },
+ "torque-converter-shudder": {
+  "label": "Shudder at steady speed",
+  "type": "symptom",
+  "system": "drivetrain",
+  "summary": "Feels like driving over a rumble strip at a steady 30 to 45 mph with light throttle, or just after the shift into 5th or 6th. The lock-up clutch inside the torque converter is slipping. Codes such as P2757 may come later.\nFresh fluid is worth a try but is no sure cure. On a 2008 with 92,000 miles, new fluid and an additive helped for about 1,000 miles only. On a 2006 the shudder began two weeks after a fluid service, and the shop blamed the converter.\nThe lasting repair is the converter, and often a rebuild. Lexus warns against additives, which can damage the transmission.",
+  "how": [
+   "Confirm it: coast at 30 to 45 mph, add a little throttle, and feel for a rumble-strip shake.",
+   "Read the codes to rule out a misfire, which can feel the same.",
+   "Check the fluid. If it is old but not burnt, change it with ATF WS.",
+   "If it comes back, have a transmission shop check the lock-up solenoid and the torque converter.",
+   "Mild shudder can be driven gently to a shop. Stop and have the car towed if it slips, smells burnt or loses drive."
+  ],
+  "also": "Torque converter (lock-up) shudder / judder, TCC slip, judder, vibration at 40 mph",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/1044753-06-2is-torque-converter-shuddering.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/938875-is250-transmission-judder-issue.html",
+   "https://www.clublexus.com/forums/es-6th-gen-2013-2018/1044678-torque-converter-shudder-stutter.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/1009225-5th-and-6th-gear-transmission-shake.html",
+   "https://static.nhtsa.gov/odi/tsbs/2014/MC-10109437-9999.pdf"
+  ],
+  "caused_by": [
+   "atf-ws-lifetime-fluid-debate"
+  ],
+  "fixed_by": [
+   "fluid-drain-and-fill-procedure",
+   "transmission-rebuild"
+  ]
+ },
+ "code-p2757": {
+  "label": "P2757 converter lock-up",
+  "type": "code",
+  "system": "drivetrain",
+  "summary": "This code means the solenoid that controls torque converter lock-up is not performing properly or is stuck off.\nTwo IS250 cases, with different ends:\n- A 2007 that slipped from 1st to 2nd was cured by a new solenoid pack and fresh fluid, apart from a slight hesitation.\n- A 2008 with 167,000 miles first shook after the shift into 5th and 6th; the code came later. A misfire was suspected at first.\nSo test the solenoid, but check the fluid and the converter before paying for parts.",
+  "how": [
+   "Read all stored codes. A misfire can feel the same as this fault.",
+   "Have the transmission fluid level and condition checked, and change it with ATF WS if it is old but not burnt.",
+   "Have the lock-up solenoid, its wiring and its connector tested before replacing anything.",
+   "If the shudder continues with a good solenoid and clean fluid, have a transmission shop check the torque converter.",
+   "If gears slip or the car goes into limp mode, drive only slowly to a shop or have it towed."
+  ],
+  "also": "P2757 - torque converter clutch pressure control solenoid",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/956692-lexus-is250-transmission-downshift-hesitation.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/1009225-5th-and-6th-gear-transmission-shake.html"
+  ],
+  "caused_by": [
+   "torque-converter-shudder"
+  ]
+ },
+ "used-transmission-swap": {
+  "label": "Used transmission swap",
+  "type": "fix",
+  "system": "drivetrain",
+  "summary": "The common budget fix for a high-mileage IS250 with internal transmission damage.\nOne owner paid $1,800 for a unit from a crashed 2009 IS250 with about 51,000 miles and a 6-month warranty, and fitted it himself. The car then drove great. Another found low-mileage units at about $750 plus shipping, with 6 to 12 months of warranty. Labor comes on top. Dealers quoted about $5,000 for a new unit.\nTake one from a 2006-2013 IS250 with the same drive, rear or AWD. Ask for proof of its mileage, a warranty that includes labor, and fresh ATF WS.",
+  "also": "Used / junkyard A960E replacement",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/894641-transmission-not-shifting-past-3rd-p0761-and-p0781-resolution.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/821837-transmission-issue-what-would-you-do.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/802706-trans-problem.html"
+  ],
+  "parts": [
+   "a960e-transmission"
+  ]
+ },
+ "transmission-rebuild": {
+  "label": "Transmission rebuild",
+  "type": "fix",
+  "system": "drivetrain",
+  "summary": "A rebuild replaces the worn parts inside your own transmission.\nOne forum member was quoted $2,400 plus tax, labor included, at 130,000 miles. That covered an overhaul kit, clutches and a Transgo shift kit, but not every solenoid. Ask what is included, how long the warranty is, and whether the torque converter is replaced.\nOdd shifting is common afterward until the learned shifts are reset. Harsh shifts or shudder that stay can mean the wrong fluid, so insist on ATF WS.",
+  "also": "Transmission rebuild",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/894641-transmission-not-shifting-past-3rd-p0761-and-p0781-resolution.html",
+   "https://www.vehicleservicepros.com/service-repair/underhood/article/21187485/toyota-and-lexus-shift-complaints-after-rebuild"
+  ],
+  "related": [
+   "used-transmission-swap"
+  ]
+ },
+ "rear-differential-whine": {
+  "label": "Rear differential hum",
+  "type": "cause",
+  "system": "drivetrain",
+  "summary": "A hum or whine that grows with road speed. The usual cause is low oil from a leaking axle seal, which ruins the bearings and gears. Total failure is rare, but one car's differential was full of metal at 71,000 miles.\n- 2007: right axle seal leaked, oil low, metal on the drain plug. Fresh oil quieted it for the moment, but the seal and bearings still needed checking.\n- 2010 rear-drive: ran completely dry. New oil did not help, and the owner bought a new differential.\nOil costs little (1.20 qt of 75W-85 GL-5), so check the level at the first noise. On another car a \"differential\" whine was a wheel bearing.",
+  "how": [
+   "Have the level checked and look for oil on the differential and both axle seals.",
+   "Rule out the tires: look for cupped or feathered tread.",
+   "Steer gently left and right on an empty road. If the hum changes, look at the wheel bearings.",
+   "If oil was low, replace the leaking seal and refill. Some metal paste on the magnet is normal; flakes mean damage.",
+   "If the noise remains, have a shop confirm the source on a lift, then get quotes for a used differential or a bearing rebuild.",
+   "Do not drive if it is dry, grinds, clunks or binds. A failed differential can lock the rear wheels."
+  ],
+  "also": "Rear differential whine / bearing hum, rear differential leak, axle seal leak",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/848244-2007-is250-rear-differential.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/972446-rear-differential-replacement-help-needed.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/680516-differential-broke.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/851987-rear-end-whine.html",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=518"
+  ],
+  "related": [
+   "torsen-lsd-swap",
+   "wheel-bearing-hum"
+  ]
+ },
+ "awd-front-diff-transfer-leak": {
+  "label": "AWD front diff leaks",
+  "type": "cause",
+  "system": "drivetrain",
+  "summary": "A known weak spot on AWD cars: the seals of the front differential, where the axles and the driveshaft enter.\nCost depends on the seal. The left axle seal and the driveshaft seal are fairly simple. The right inner one sits against the engine: the differential must come off, with the engine lowered or out, about two days of shop work.\nLexus separates a leak (drops, needs repair) from a damp film, which is normal and needs none.\nIt holds only 0.74 qt, so a leak empties it quickly. On a 2007, the leak began days after a home oil change; overfilling or a blocked breather was suspected.",
+  "how": [
+   "Have the area cleaned and checked again after a short drive, so you know which seal is leaking before you agree to a repair.",
+   "Check the front CV boots too. Grease from a torn boot can look like a seal leak.",
+   "Have the front differential level checked and topped up with the oil named in the owner's manual.",
+   "Get a second quote. If the engine must come out, have both seals and the breather replaced at the same time.",
+   "Do not keep driving if it drips steadily or whines. Running low will ruin the differential."
+  ],
+  "also": "AWD front differential / transfer case seal leaks, L-SB-0002-20",
+  "sources": [
+   "https://www.clublexus.com/forums/maintenance/752078-2007-is250-awd-front-differrential-leak.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/900343-what-s-leaking-front-differental.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/1020971-front-differential-leak.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/1016254-what-is-this-drivetrain-leak.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/859492-leaking-transfer-case.html",
+   "https://www.clublexus.com/forums/gs-3rd-gen-2006-2011/611449-awd-front-transfer-case-axle-seal-leak.html",
+   "https://carspecmn.com/is250-is350-gs300-gs350-awd-front-differential-seal-leak-engine-out-seal-replacement/",
+   "https://static.nhtsa.gov/odi/tsbs/2020/MC-10179601-9999.pdf",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=518"
+  ],
+  "related": [
+   "awd-transfer-case",
+   "cv-axle-boot"
+  ],
+  "fixed_by": [
+   "front-diff-fluid-service"
+  ]
+ },
+ "awd-transfer-case": {
+  "label": "AWD transfer case",
+  "type": "part",
+  "system": "drivetrain",
+  "summary": "The transfer case sends power to the front wheels. According to owners it has no separate fill plug and shares its fluid with the automatic transmission, which is why AWD cars hold 9.9 qt of ATF WS against 7.9 qt.\nMismatched tire sizes put extra strain on it.\nIf the car breaks down, use a flatbed. An AWD car must not be towed with either pair of wheels rolling, unless they sit on a dolly.",
+  "also": "AWD transfer case (IS250 AWD)",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/983844-help-needed-with-awd-transfer-case-fluid.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/982315-is-2nd-gen-2006-2013-transfer-case.html",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=519",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=459"
+  ]
+ },
+ "front-diff-fluid-service": {
+  "label": "Front diff fluid and seals",
+  "type": "fix",
+  "system": "drivetrain",
+  "summary": "For AWD cars only. The front differential has its own oil: 0.74 qt of GL-5 hypoid gear oil, SAE 90 (80W-90 below 0 °F). Lexus only asks for leak inspections, with no fixed change interval.\nThe plugs are awkward to reach. Open the fill plug before the drain plug, and do not overfill: one car began leaking days after a home oil change.\nReplacing a seal ranges from a simple left axle seal to an engine-out job. Have the leak pinned down before you agree to a repair.",
+  "also": "Front differential fluid change / seal replacement (AWD)",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/1020971-front-differential-leak.html",
+   "https://carspecmn.com/is250-is350-gs300-gs350-awd-front-differential-seal-leak-engine-out-seal-replacement/",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=518",
+   "https://www.clublexus.com/forums/maintenance/752078-2007-is250-awd-front-differrential-leak.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/938963-transmission-issue-and-flush-drain-questions.html"
+  ]
+ },
+ "cv-axle-boot": {
+  "label": "Torn front CV boot",
+  "type": "part",
+  "system": "drivetrain",
+  "summary": "Only AWD cars have front drive axles. The rubber boot at each joint holds in grease. When it tears, grease is thrown onto the inside of the wheel and suspension, and dirt ruins the joint. Early on, a new boot and grease can be enough.\nLeft alone, a torn boot generally leads to clicking on turns and vibration. Do not drive on a joint that bangs or grinds.\nThis is ordinary wear, not a known fault of this car. Rear axles have the same boots on every IS250.",
+  "also": "Front CV axle / torn boot (AWD only)",
+  "sources": [],
+  "related": [
+   "front-diff-fluid-service",
+   "noise-clunk",
+   "steering-intermediate-shaft-clunk"
+  ]
+ },
+ "driveshaft-vibration": {
+  "label": "Driveshaft vibration",
+  "type": "cause",
+  "system": "drivetrain",
+  "summary": "The driveshaft carries power to the rear wheels. On the IS250 it has a center bearing and universal joints; the rubber couplings some guides mention belong to the IS350.\nFailures are rare. One 2006 IS250 AWD became very loud and shook; a wheel bearing was suspected until a lift showed a bad rear universal joint. The joints are not sold separately, so plan on a complete or used driveshaft. The center bearing can be bought alone.\nRule out the tires and transmission shudder first.",
+  "how": [
+   "Check tire condition and have the wheels balanced, since that is the cheaper and more likely cause.",
+   "Note when it happens. A shudder only at light, steady throttle points to the transmission instead.",
+   "Have a shop raise the car and check the center bearing and joints for play, cracks or loose bolts.",
+   "Replace the worn part and have the shaft balance checked. Never work under a car held up only by a jack.",
+   "Do not drive if the vibration becomes severe or you hear loud banging underneath. A broken shaft can tear up the underside. Have it towed."
+  ],
+  "also": "Driveshaft / center support bearing vibration",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/920915-bad-u-joint-help.html",
+   "https://clublexus.com/forums/is-3rd-gen-2014-present/941167-is250-driveshaft-from-2-to-3-generation-possible.html"
+  ],
+  "related": [
+   "torque-converter-shudder"
+  ]
+ },
+ "torsen-lsd-swap": {
+  "label": "Limited-slip diff swap",
+  "type": "fix",
+  "system": "drivetrain",
+  "summary": "The IS250 has an open rear differential, so one wheel can spin on its own. A Torsen limited-slip unit adds traction with gears instead of clutches.\nUnits owners have fitted come from the 2001-2005 IS300, the Scion FR-S and the Subaru BRZ. They suit the 205 mm differential of rear-drive sedans and 2009+ AWD cars. The IS 250C reportedly has the larger 208 mm unit of the IS350, so check first.\n- Match the gear ratio, or the speedometer reads wrong. On AWD, front and rear ratios must match or the drivetrain is damaged.\n- Removing the axles is the hard part, and new seals are needed.\nExpect a used unit at about $700 to $800 in 2011 prices.",
+  "also": "Torsen LSD swap (IS300 / FR-S / IS F units)",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/587914-success-installed-an-is300-torsen-lsd-in-my-is250.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/587914-success-installed-an-is300-torsen-lsd-in-my-is250-9.html",
+   "https://clublexus.com/forums/performance/719479-lsd-from-a-scion-frs-into-is250-rwd-automatic-11.html",
+   "https://clublexus.com/forums/performance/868593-2is-is-350-open-diff-to-lsd-thread.html",
+   "https://clublexus.com/forums/performance/893269-is250-lsd.html"
+  ]
+ },
+ "upper-control-arm-bushing-wear": {
+  "label": "Upper control arm bushings",
+  "type": "cause",
+  "system": "suspension",
+  "summary": "A leading suspect for front-end clunks on this generation. A 2009 IS250 kept clunking after new struts, sway bar links and lower bushings; control arm bushings cured it.\nThe usual fix is a whole upper arm, which includes the bushings and the ball joint. AWD and rear-drive arms are different parts. On AWD the original arm is 48610-39135, the same on both sides.\nCheck the ball joint too: on an older GS the noise was a joint close to breaking.",
+  "how": [
+   "With the car safely on stands, pry gently on the upper arm and look for movement or torn rubber.",
+   "Check the ball joint on the same arm, since they tend to wear together.",
+   "Replace the whole upper arm. AWD and rear-drive arms are different.",
+   "Tighten the bushing bolts with the car's weight on its wheels, not hanging, then get an alignment.",
+   "Do not drive if the ball joint has play or the wheel moves. Have the car towed."
+  ],
+  "also": "Front upper control arm (UCA) bushing wear",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/856225-upper-control-arm-is250-awd-3.html",
+   "https://clublexus.com/forums/suspension-and-brakes/856225-upper-control-arm-is250-awd-2.html",
+   "https://clublexus.com/forums/suspension-and-brakes/968776-rattle-clunk-in-gs300-front-end.html",
+   "https://clublexus.com/forums/suspension-and-brakes/438639-replaced-driver-s-side-upper-control-arm-yikes.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/906829-front-end-noise.html"
+  ],
+  "fixed_by": [
+   "control-arm-brands-oem-vs-aftermarket"
+  ]
+ },
+ "upper-ball-joint": {
+  "label": "Upper ball joint",
+  "type": "part",
+  "system": "suspension",
+  "summary": "The upper ball joint is the pivot between the upper control arm and the wheel hub. A good one has no play at all. A worn one can clunk over bumps or pop when you turn or brake.\nThe usual repair is a whole new upper arm, which includes the joint. Separate aftermarket joints exist, but on an AWD IS250 the retaining ring of one would not seat properly. The owner called it dangerous and advised buying the original arm.\nDo not drive on a loose joint. If it separates, you can lose control of the wheel.",
+  "also": "Front upper ball joint",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/856225-upper-control-arm-is250-awd-3.html",
+   "https://www.clublexus.com/forums/suspension-and-brakes/906849-front-suspension-noise.html"
+  ],
+  "related": [
+   "upper-control-arm-bushing-wear"
+  ]
+ },
+ "lower-ball-joint-wear": {
+  "label": "Lower ball joints",
+  "type": "cause",
+  "system": "suspension",
+  "summary": "These joints carry the car's weight, so take wear seriously. A slight up-and-down play can be normal; sideways play is not.\nOne 2012 IS250 owner was refused an alignment and quoted about $1,250: $305 and $174 for the left and right joints, $541 labor and a $210 lifetime alignment. Another member advised a second opinion, because a tiny amount of play is hard to notice.\nOriginal Lexus parts cost one owner about $30 more per side.\nOn the older GS, worn lower joints have separated while driving.",
+  "how": [
+   "Have a shop raise the car and show you the play. Any sideways movement means the joint needs replacing.",
+   "If you are quoted a big bill for a tiny amount of play, get a second opinion.",
+   "Replace the worn joint and check the other side at the same time. Owners recommend original Lexus parts.",
+   "Get an alignment afterward.",
+   "Do not drive on a loose ball joint. If it separates, you can lose control of the wheel."
+  ],
+  "also": "Front lower ball joint wear",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/1018170-is250-2012-lower-ball-joint-replacement.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/1045829-ball-joint-checking-confusion-new-post.html",
+   "https://www.clublexus.com/forums/suspension-and-brakes/955121-front-lower-ball-joint-replacement.html",
+   "https://clublexus.com/forums/suspension-and-brakes/255718-lower-ball-joints-19.html",
+   "https://www.clublexus.com/forums/suspension-and-brakes/906849-front-suspension-noise.html"
+  ],
+  "fixed_by": [
+   "control-arm-brands-oem-vs-aftermarket"
+  ]
+ },
+ "lower-control-arm-bushing": {
+  "label": "Lower control arm bushings",
+  "type": "cause",
+  "system": "suspension",
+  "summary": "These rubber bushings hold the lower control arm. When they wear, the front can clunk or creak over bumps, and the front wheels can shift under load, which eats the inner tire edges.\nThey are a suspect, not a sure cure: a 2006 IS250 still clunked after new sway bar links and arm bushings, and a 2009 did too until other control arm bushings were replaced.\nPutting silicone lubricant on one bushing at a time can show which one is noisy.",
+  "how": [
+   "Bounce the front of the parked car and listen for a creak or clunk low down.",
+   "Put a little silicone lubricant on one bushing at a time to find the noisy one. Avoid oil-based sprays, which attack rubber.",
+   "With the car on stands, pry gently on the arm and look for torn or loose rubber. Check the upper arms too.",
+   "Replace the bushing or the arm, tighten the bolts with the car's weight on its wheels, then get an alignment.",
+   "Do not drive if a bolt is loose or the wheel can be moved by hand."
+  ],
+  "also": "Lower control arm / tension-rod (strut bar) bushings",
+  "sources": [
+   "https://clublexus.com/forums/suspension-and-brakes/960292-another-suspension-clunker.html",
+   "https://clublexus.com/how-tos/a/lexus-is-why-is-my-suspension-clunking-363499",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/906829-front-end-noise.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/962114-clunking-over-any-bump-front-driver-side.html"
+  ],
+  "fixed_by": [
+   "control-arm-brands-oem-vs-aftermarket"
+  ]
+ },
+ "sway-bar-end-links": {
+  "label": "Sway bar end links",
+  "type": "part",
+  "system": "suspension",
+  "summary": "Small links that connect the sway bar to the suspension. They can be replaced at home and are a frequent cause of a sharp clank.\nThey are not always the answer: on a 2009 IS250 new links changed nothing, and control arm bushings were the cure.\nTo test, disconnect one link at the lower control arm, zip-tie it to the bar, and drive slowly over the same bumps. The car leans more in corners like this, so keep the test short and refit the link.",
+  "also": "Sway bar end links",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/906829-front-end-noise.html",
+   "https://www.clublexus.com/forums/suspension-and-brakes/906849-front-suspension-noise.html"
+  ]
+ },
+ "sway-bar-bushings": {
+  "label": "Sway bar bushings",
+  "type": "part",
+  "system": "suspension",
+  "summary": "Rubber mounts that hold the sway bar to the car. When dry, they squeak or clunk at slow speed over driveways and speed bumps.\nOn a 2009 IS250 AWD, lubricating them stopped the noise for at least two years. On a 2007 with a similar squeak, the dry rubber was in the top strut mounts instead.\nUse a silicone or rubber-safe product, since oil-based sprays can harm rubber.",
+  "also": "Sway bar (stabilizer) bushings",
+  "sources": [
+   "https://www.clublexus.com/forums/suspension-and-brakes/906849-front-suspension-noise.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/988126-squeaking-noises.html"
+  ],
+  "related": [
+   "sway-bar-end-links"
+  ]
+ },
+ "strut-and-mount-wear": {
+  "label": "Struts, mounts and springs",
+  "type": "part",
+  "system": "suspension",
+  "summary": "Struts control bounce, and their upper mounts are a suspect for clunks and squeaks.\n- Greasy, caked-on dirt on the strut body means it is leaking.\n- Look for broken coil springs too.\n- As a rule of thumb, worn struts also cup the tires.\nNew struts do not always cure a clunk, so prove it first. On another Lexus the noise was a loose brake caliper bolt.\nA compressed spring can kill. Leave work on the spring to a shop, or buy the strut already assembled.",
+  "also": "Struts / shocks, strut mounts, coil springs",
+  "sources": [
+   "https://clublexus.com/how-tos/a/lexus-is-why-is-my-suspension-clunking-363499",
+   "https://www.clublexus.com/forums/suspension-and-brakes/724485-odd-suspension-creaking-clunking.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/988126-squeaking-noises.html"
+  ]
+ },
+ "loose-suspension-bolts": {
+  "label": "Loose suspension bolts",
+  "type": "cause",
+  "system": "suspension",
+  "summary": "The first thing to check for a clunk, especially after recent brake or suspension work.\nCheck the bolts on the sway bar, strut bar, struts, control arms, tie rod ends, ball joints and brake calipers with a torque wrench.\nBolts that pass through rubber bushings should be tightened with the car at its normal ride height. Otherwise new bushings can bind and squeak.",
+  "how": [
+   "Think back to recent work. If the noise started afterward, return to that shop first.",
+   "Park on level ground and support the car on rated stands or ramps, never on a jack alone.",
+   "Check each suspension bolt with a torque wrench against the service manual figures, and replace any that are damaged.",
+   "Tighten bolts through rubber bushings with the car's weight on its wheels, then get an alignment if any arm was moved.",
+   "If a ball joint, tie rod, control arm or brake caliper bolt is loose or missing, do not drive the car. Have it towed."
+  ],
+  "also": "Loose suspension bolts (after prior work)",
+  "sources": [
+   "https://clublexus.com/how-tos/a/lexus-is-why-is-my-suspension-clunking-363499",
+   "https://www.clublexus.com/forums/suspension-and-brakes/724485-odd-suspension-creaking-clunking.html"
+  ]
+ },
+ "clunk-diagnosis-method": {
+  "label": "Track down a clunk",
+  "type": "fix",
+  "system": "suspension",
+  "summary": "Work through these in order:\n- Find a bump that always triggers it, such as a speed bump.\n- Check that all suspension and brake caliper bolts are tight.\n- Look over bushings and boots, then lubricate bushings one at a time.\n- Disconnect one end link to rule out the sway bar. Drive slowly, since the car leans more, and refit it.\n- Raise the whole front end, safely on stands, and pry on the control arms and ball joints. Upper ball joints should have no play.\n- Check the struts for leaks and the mounts for wear.\nDo not drive if a joint is loose or a wheel moves.",
+  "also": "How owners isolate a front-end clunk",
+  "sources": [
+   "https://clublexus.com/how-tos/a/lexus-is-why-is-my-suspension-clunking-363499",
+   "https://www.clublexus.com/forums/suspension-and-brakes/445410-front-suspension-feels-loose-and-makes-soft-clunking-noise.html",
+   "https://www.clublexus.com/forums/suspension-and-brakes/906849-front-suspension-noise.html"
+  ],
+  "related": [
+   "loose-suspension-bolts",
+   "lower-ball-joint-wear",
+   "lower-control-arm-bushing",
+   "sway-bar-end-links",
+   "upper-control-arm-bushing-wear"
+  ]
+ },
+ "control-arm-brands-oem-vs-aftermarket": {
+  "label": "Replace control arms",
+  "type": "fix",
+  "system": "suspension",
+  "summary": "Worn bushings and ball joints are usually cured by fitting a whole new control arm, followed by an alignment. AWD and rear-drive front arms are different parts.\nOwners lean toward original Lexus parts, at one owner's cost of about $30 more per side on ball joints. On an AWD car an aftermarket upper joint did not seat properly in the arm. Other brands mentioned:\n- Beck Arnley, \"usually top notch\"\n- TRW, lower ball joints and tie rods for rear-drive cars\nHow long the cheap brands last is not known. Check that every joint locks fully in place.",
+  "also": "OEM vs aftermarket control arms / ball joints",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/1018170-is250-2012-lower-ball-joint-replacement.html",
+   "https://www.clublexus.com/forums/suspension-and-brakes/906849-front-suspension-noise.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/856225-upper-control-arm-is250-awd-3.html"
+  ],
+  "related": [
+   "upper-ball-joint"
+  ]
+ },
+ "front-end-shimmy": {
+  "label": "Steering wheel shake",
+  "type": "symptom",
+  "system": "suspension",
+  "summary": "When it shakes tells you where to look.\n- Only when braking: the front rotors, uneven pad deposits on them, or lug nuts. Lexus says even one wrongly tightened lug nut can cause it.\n- At speed: wheel balance, a bent wheel, tire wear, or worn control arm bushings and ball joints.\nShaking right after new rotors and pads is usually an installation or lug nut problem. On one IS350, new front rotors alone did not end it.",
+  "how": [
+   "Note whether it shakes only when braking or also at a steady speed.",
+   "Check that the lug nuts are tightened evenly to spec, then inspect the tires and have the wheels balanced.",
+   "If it shakes only when braking, have the front rotors and pads measured and the calipers checked for sticking.",
+   "If balancing does not help, have a shop check the control arm bushings, ball joints and tie rods for play.",
+   "If the shake starts suddenly or a wheel feels loose, stop where it is safe and have the car towed. The wheel may be about to come off."
+  ],
+  "also": "Front-end shimmy / steering wheel shake",
+  "sources": [
+   "https://clublexus.com/forums/suspension-and-brakes/628886-shaking-after-replacing-rotors-and-pads.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/846831-lexus-is350-pulsating-when-braking.html",
+   "https://static.nhtsa.gov/odi/tsbs/2016/MC-10132888-9999.pdf"
+  ],
+  "caused_by": [
+   "brake-pulsation-warped-rotors",
+   "lower-ball-joint-wear",
+   "lower-control-arm-bushing",
+   "uneven-tire-wear"
+  ],
+  "related": [
+   "strut-and-mount-wear",
+   "vibration"
+  ]
+ },
+ "alignment-specs-camber": {
+  "label": "Factory camber limits",
+  "type": "topic",
+  "system": "wheels",
+  "summary": "You can adjust toe on every IS250. Camber, the lean of the wheel, has no factory adjustment on rear-drive cars; AWD cars have a small one at the front.\nOne stock-height 2009 IS250 read about -0.9° left and -0.8° right at the front after a dealer alignment, and still wore its inner front tread in 12,000 to 15,000 miles.\nAsk for a before-and-after printout and check that the shop picked the right version, rear-drive or AWD. Fix worn bushings and joints first.",
+  "also": "Factory alignment specs & non-adjustable camber",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/479274-factory-alignment-specs-for-2009-is250.html",
+   "https://www.clublexus.com/forums/suspension-and-brakes/769946-alignment-check.html",
+   "https://clublexus.com/forums/suspension-and-brakes/628270-just-got-my-alignment-done.html",
+   "https://clublexus.com/forums/suspension-and-brakes/601113-guess-what-i-found-out-today-sema-spc-camber-kit-5.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/670935-alignment-problem-need-help.html"
+  ],
+  "related": [
+   "lower-ball-joint-wear",
+   "lowered-camber-wear",
+   "pulling-to-one-side",
+   "tie-rod-ends",
+   "uneven-tire-wear",
+   "upper-control-arm-bushing-wear"
+  ]
+ },
+ "lowered-camber-wear": {
+  "label": "Camber wear when lowered",
+  "type": "cause",
+  "system": "wheels",
+  "summary": "Lowering the car on springs or coilovers, such as Tein, RSR or F Sport, tilts the wheels inward at both ends. The inner tire edges then wear out early, faster still if the wheels also point outward (toe-out).\nThe fix is slight toe-in or adjustable arms. One owner with staggered wheels suggested about -1° at the rear once camber arms are fitted, with more camber in front.",
+  "how": [
+   "Check the inner edge of all four tires now. Do not drive on a tire that shows cords.",
+   "Get an alignment and ask for the toe and camber numbers at both ends. Correct the toe first.",
+   "If camber is still far from stock, fit adjustable camber arms.",
+   "Align it again after every height change.",
+   "If the wear continues, raise the car closer to stock height."
+  ],
+  "also": "Excess negative camber when lowered",
+  "sources": [
+   "https://clublexus.com/forums/suspension-and-brakes/686909-alignment-specs-for-lowered-is-and-tein-cs-coils-questions-pleaseeeeee.html",
+   "https://clublexus.com/forums/suspension-and-brakes/508618-lowered-problem-alignment-issues-2.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/792626-lowered-with-staggered-wheels-and-tires.html",
+   "https://clublexus.com/forums/suspension-and-brakes/384617-is250-w-fsport-springs-bad-rear-tire-wear.html"
+  ],
+  "fixed_by": [
+   "camber-kit-adjustable-arms"
+  ],
+  "related": [
+   "staggered-rotation-limits",
+   "strut-and-mount-wear"
+  ]
+ },
+ "camber-kit-adjustable-arms": {
+  "label": "Adjustable camber arms",
+  "type": "fix",
+  "system": "suspension",
+  "summary": "Aftermarket parts let an alignment shop set camber beyond what the stock car allows. Lowered cars benefit most.\n- Front: SPC adjustable ball joints, sold for 2006-2012 rear-drive cars, not AWD. Ask about fit on a 2013. The older IS300 version has a different taper and can crack the spindle.\n- Rear: SPC, Megan or FIGS arms.\n- Several owners say toe, not camber, eats the inner tire edge, so set toe first. They disagree on whether -2.0° of camber is harmless.\n- Pulling camber back toward zero moves the top of the tire outward, closer to the fender.\nHave the car aligned right after fitting, and the bolts rechecked.",
+  "also": "Camber kits / adjustable control arms / Rear camber/toe arms after lowering",
+  "sources": [
+   "https://clublexus.com/forums/suspension-and-brakes/601113-guess-what-i-found-out-today-sema-spc-camber-kit-5.html",
+   "https://clublexus.com/forums/suspension-and-brakes/992844-alignment-setting-to-minimize-inner-tire-wear.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/915347-rear-camber-control-arms.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/827615-rear-tire-wear-on-inside-is-there-a-fix-for-major-negative-camber.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/765696-camber-help-front-and-rear.html",
+   "https://clublexus.com/forums/suspension-and-brakes/507796-camber-kits.html",
+   "https://clublexus.com/forums/suspension-and-brakes/399949-megan-racing-camber-kit-4.html"
+  ],
+  "related": [
+   "alignment-specs-camber",
+   "control-arm-brands-oem-vs-aftermarket",
+   "stance-scraping"
+  ]
+ },
+ "staggered-rotation-limits": {
+  "label": "Rotating staggered tires",
+  "type": "topic",
+  "system": "wheels",
+  "summary": "Rear-drive cars may have wider rear tires (225/40R18 front and 255/40R18 rear, or 225/45R17 and 245/45R17). Never swap those front to rear. Lexus warns that a rear wheel fitted at the front can touch the brake caliper and crack the rotor, or make it separate. The wheels can look identical. If one was swapped and left marks on the caliper, do not drive; have the rotor replaced.\nYou can swap side to side only, and only with non-directional tires. Directional 17- and 18-inch tires cannot be rotated at all.\nCars with four equal tires, such as AWD, can be rotated normally.",
+  "also": "Staggered tires: no front-to-rear rotation, L-TT-0257-19",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/792626-lowered-with-staggered-wheels-and-tires.html",
+   "https://static.nhtsa.gov/odi/tsbs/2019/MC-10155230-9999.pdf",
+   "https://clublexus.com/forums/suspension-and-brakes/903300-don-t-get-your-alignment-until-you-read-this-hunter-specs-are-off.html",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=406",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=407",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=523"
+  ],
+  "related": [
+   "uneven-tire-wear"
+  ]
+ },
+ "awd-tire-matching": {
+  "label": "AWD tires must match",
+  "type": "topic",
+  "system": "wheels",
+  "summary": "On an AWD IS250, keep all four tires the same size and model, with similar tread depth. Mismatched tires strain the transfer case and can trigger the VSC and TRAC lights.\nLexus gave a tire dealer no figure, only that the depths should match. The advice owners get is within 2/32 inch, and at most 4/32.\nIf one tire is ruined, ask a tire shop to shave the new one to match. If the others are well worn, replace all four. Owners disagree on whether replacing just two is safe.",
+  "also": "AWD tire matching requirement",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/982788-awd-tread-depth-difference.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/744844-popped-tires-do-i-need-to-replace-all-4-or-just-2-a.html",
+   "https://clublexus.com/forums/wheels-tires-and-brakes-forum/609880-awd-and-tread-depth.html",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=406"
+  ],
+  "related": [
+   "awd-transfer-case",
+   "run-flat-vs-regular",
+   "staggered-rotation-limits",
+   "warning-light-vsc-trac"
+  ]
+ },
+ "run-flat-vs-regular": {
+  "label": "Run-flat or regular tires",
+  "type": "topic",
+  "system": "wheels",
+  "summary": "The owner's manual for the sedan gives ordinary tires and a compact spare. Some IS 250C convertibles came with run-flat tires instead, marked \"RFT\" or \"DSST\" on the sidewall, and those have no spare. Tires may have been changed since, so look at the sidewall and in the trunk now.\nA flat run-flat can go at most 100 miles below 50 mph, less in hot weather. An ordinary flat tire must not be driven on.\nIf you switch from run-flats to regular tires, carry a spare or an inflator kit. Keep the tire pressure sensors.",
+  "also": "Run-flat vs regular tires",
+  "sources": [
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B70U/pdf/OM53B70U.pdf#page=522",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=487"
+  ],
+  "related": [
+   "tpms-warning-reset"
+  ]
+ },
+ "tpms-warning-reset": {
+  "label": "Reset the tire light",
+  "type": "fix",
+  "system": "wheels",
+  "summary": "You reset it with the switches on the steering wheel, not a button under the dash:\n- Engine off, tires cold, set to 35 psi front and 38 psi rear, or as the door placard says.\n- Ignition on, engine off. Press the arrow buttons until the tire pressure setting display appears.\n- Hold ON/OFF until the tire light blinks slowly three times.\n- Wait a few minutes with the ignition on, then switch off.\nNever do this to hide a low tire: it stores the current pressures as normal. Repeat it after rotating the tires or changing their size.\nIf it does not blink three times, or blinks for a minute and stays on after about 20 minutes of driving, see a shop. New sensors must be registered first.",
+  "also": "TPMS warning light & reset button / TPMS initialization / reset after a tire or pressure change",
+  "sources": [
+   "https://www.clublexus.com/forums/is-c/1016542-tpms-giving-false-indication.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/1041075-tpms-fixed.html",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=409",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=414",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B70U/pdf/OM53B70U.pdf#page=433"
+  ],
+  "related": [
+   "winter-tires-rwd"
+  ]
+ },
+ "tpms-sensor-failure": {
+  "label": "Dead tire pressure sensor",
+  "type": "cause",
+  "system": "wheels",
+  "summary": "Each wheel has a pressure sensor with a sealed battery that lasts about 10 years. When it dies, or the car does not know its number, the tire light blinks for a minute and then stays on.\nFirst check the sensor set. The car can store two, \"MAIN\" and \"2ND\", for summer and winter wheels, and you can switch between them with the steering wheel buttons. On one 2011 IS 250C, putting it back to MAIN turned the light off.\nNew sensors must be registered to the car with Techstream or a tire sensor tool. One owner's aftermarket sensors would not work.",
+  "how": [
+   "Set all the tires to the door placard pressure.",
+   "In the display, check that the sensor set (MAIN or 2ND) matches the wheels on the car.",
+   "If the light still blinks for a minute and stays on, have a tire shop scan the sensors to find the dead one.",
+   "Replace it. The others are the same age, so consider doing all four with your next set of tires.",
+   "Have the new sensors registered to the car, then initialize the system.",
+   "You can drive meanwhile if the tires are properly inflated. Check them with a gauge often."
+  ],
+  "also": "TPMS sensor failure / registration DTC",
+  "sources": [
+   "https://www.clublexus.com/forums/is-c/1016542-tpms-giving-false-indication.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/1041075-tpms-fixed.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/902636-tpms-issue-new-sensors.html",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=411",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=412"
+  ],
+  "related": [
+   "tpms-warning-reset"
+  ]
+ },
+ "wheel-bearing-hum": {
+  "label": "Worn wheel bearing",
+  "type": "cause",
+  "system": "wheels",
+  "summary": "A drone that rises with speed. It often changes when you weave or steer, but not always: one IS250's bad bearing was loud, had no play and did not change at all when steering.\nIt is easily confused with a rear differential. One AWD owner blamed the differential until a new rear bearing cured the whine; another car had good bearings and a ruined differential.\nCheap bearings can fail again: one owner's aftermarket one lasted about a year.\nThis is ordinary wear, not a known fault of the 2013.",
+  "how": [
+   "Check the tires for cupping first, since they can make the same noise.",
+   "On an empty road, steer gently each way. A noise that changes points to a bearing, but no change does not clear it.",
+   "Have a shop raise the car and check each wheel for play and roughness.",
+   "Replace the worn hub or bearing, and check that the wheel speed sensor and its wiring are not damaged in the process.",
+   "Do not drive if the wheel wobbles, grinds or feels loose. A failed bearing can let the wheel come off."
+  ],
+  "also": "Wheel bearing / hub hum",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/931696-diag-bad-wheel-bearing-2.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/851987-rear-end-whine.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/680516-differential-broke.html"
+  ]
+ },
+ "eps-steering-fault": {
+  "label": "Power steering failure",
+  "type": "symptom",
+  "system": "suspension",
+  "summary": "This car has electric power steering. When its warning light comes on, the wheel can become extremely heavy. Some owners had no warning.\nReports come mainly from 2006-2007 cars: the assist cuts out or the wheel nearly locks. Computer, rack or wiring were replaced, and some faults came back: one 2007 owner paid $1,700 for a computer and wiring.\nHarmless causes: a low battery can light the lamp, and long parking maneuvers can make the wheel heavy until it rests for 10 minutes. No steering recall covers the 2013.\nIf the wheel is stuck only at start and the button flashes green, turn it left and right while pressing START.",
+  "how": [
+   "If the wheel becomes heavy, grip it firmly, slow down and stop where it is safe. It can take great force to turn.",
+   "Do not drive again until it is found, even if a restart brings the assist back. Have the car towed.",
+   "Test the battery and charging system first, and clean the battery terminals.",
+   "Have the steering codes read with a scan tool that covers the steering system.",
+   "Let a shop check wiring, connectors and sensors before replacing the steering rack or its computer."
+  ],
+  "also": "EPS fault / heavy steering / P/S warning, steering wheel locked, L-TT-0114-13",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/984501-power-steering-issue-is250.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/1045487-steering-seize.html",
+   "https://www.carcomplaints.com/Lexus/IS_250/2006/steering/steering.shtml",
+   "https://static.nhtsa.gov/odi/tsbs/2013/MC-10133865-9999.pdf",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=195",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=468",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=142",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B70U/pdf/OM53B70U.pdf#page=497"
+  ],
+  "related": [
+   "steering-intermediate-shaft-clunk",
+   "warning-light-vsc-trac"
+  ],
+  "caused_by": [
+   "weak-battery"
+  ]
+ },
+ "steering-intermediate-shaft-clunk": {
+  "label": "Steering shaft clunk",
+  "type": "cause",
+  "system": "suspension",
+  "summary": "A clunk, click or notch felt in the steering wheel at low speed or when parking. The intermediate shaft links the steering wheel to the rack, and its joints can wear. Worn tie rods feel similar.\nDo not buy the shaft on suspicion. The owner of a 2008 AWD car with 147,000 miles, whose wheel also locked for a second or two, was first told it was the shaft ($600 to $800). The shop then found the steering rack and its motor at fault, quoted at about $3,600.\nNo Lexus repair bulletin covers this on the IS250.",
+  "how": [
+   "With the car parked, turn the wheel a little each way and feel for a click, a notch or looseness.",
+   "Have a shop check the inner and outer tie rods for play, then the shaft's joints and bolts, then the rack and its motor.",
+   "Replace the part that is proven bad. Greasing a worn shaft at best quiets it for a while.",
+   "Leave this job to a shop: the wheels and steering wheel must stay centered so the airbag wiring in the column is not damaged.",
+   "Do not drive if the steering locks, binds, feels loose or has a dead spot. Have the car towed."
+  ],
+  "also": "Steering intermediate shaft clunk / clicking",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/906119-intermediate-shaft-on-awd.html",
+   "https://static.nhtsa.gov/odi/tsbs/2013/MC-10133837-9999.pdf"
+  ],
+  "related": [
+   "tie-rod-ends"
+  ]
+ },
+ "tie-rod-ends": {
+  "label": "Tie rod ends",
+  "type": "part",
+  "system": "suspension",
+  "summary": "Tie rods connect the steering rack to the front wheels. A good one has no play. When they wear, the steering feels loose around center, the alignment shifts and the front tires wear unevenly. They are also on the usual list of clunk suspects.\nAlways get an alignment after replacing one.\nDo not drive on a loose tie rod. If it comes apart, you lose the steering of that wheel.",
+  "also": "Inner / outer tie rod ends",
+  "sources": [
+   "https://clublexus.com/how-tos/a/lexus-is-why-is-my-suspension-clunking-363499",
+   "https://www.clublexus.com/forums/suspension-and-brakes/906849-front-suspension-noise.html"
+  ]
+ },
+ "brake-pulsation-warped-rotors": {
+  "label": "Pulsing brakes",
+  "type": "symptom",
+  "system": "brakes",
+  "summary": "A common complaint on this car. Rotors rarely truly warp. The usual causes are pad material left unevenly on the rotor, uneven rotor thickness, stuck caliper slide pins, or lug nuts tightened unevenly.\nLexus tells its shops that even one lug nut that is too tight or too loose can bring on front brake vibration over time. The nuts belong at 76 ft-lb, tightened in a star pattern without an impact gun.\nSteering wheel shake points to the front brakes. Pulsing in the pedal or seat points to the rear.\nNew parts alone may not last: on one IS350 it came back about 1,500 miles after new pads and rotors, although the calipers were free.",
+  "how": [
+   "Note where you feel it. Steering wheel shake points to the front brakes, and pedal or seat pulsing to the rear.",
+   "Have the lug nuts loosened and tightened again by hand, evenly and to spec.",
+   "Check the caliper slide pins before buying parts. If one is seized and you leave it, the problem will return.",
+   "Have the rotors measured, resurface or replace the uneven ones, clean the hub faces, fit new pads and bed them in.",
+   "Mild pulsing can be driven gently to a shop. Do not drive if the pedal is soft, a wheel is very hot, or you hear grinding."
+  ],
+  "also": "Brake pulsation / \"warped\" rotors",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/1036217-easy-fix-or-nightmare-pulsating-brakes.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/782268-continuously-warping-rotors.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/846831-lexus-is350-pulsating-when-braking.html",
+   "https://clublexus.com/forums/suspension-and-brakes/897545-should-i-change-my-rotors.html",
+   "https://static.nhtsa.gov/odi/tsbs/2016/MC-10132888-9999.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2013/MC-10132273-9999.pdf",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=489"
+  ],
+  "related": [
+   "brake-squeal",
+   "parking-brake-adjustment"
+  ],
+  "caused_by": [
+   "caliper-slide-pins-seized"
+  ],
+  "fixed_by": [
+   "is350-brake-upgrade"
+  ]
+ },
+ "caliper-slide-pins-seized": {
+  "label": "Seized caliper slide pins",
+  "type": "cause",
+  "system": "brakes",
+  "summary": "The best-known brake fault of this generation: the lower slide pin of the rear calipers rusts in place. Fronts can seize too.\nThe rubber boot lets moisture in, the pad then wears on one side only, the rotor runs hot and the brakes pull or pulse. Owners report it from about 60,000 to 100,000 miles.\nCampaign 9LB fitted new boots, but only to 2006-2007 cars, and some seized again. Later cars got an updated caliper. No free repair covers the 2013.\n- Caught early: clean and grease the pins, about once a year on salted roads.\n- Stuck fast, or the piston is seized too: replace the caliper. Rebuilt ones cost from about $80 each, but one owner's seized again within a year or so.",
+  "how": [
+   "After a drive, notice whether one wheel is much hotter or dustier than the others. Do not touch the rotor.",
+   "Support the car on stands, remove the wheel and check that the caliper slides freely and both pads are worn evenly.",
+   "If the pins move, clean them, fit new boots sealed at both ends, and use brake-rated grease. Keep it off the pads and rotors.",
+   "If a pin or the piston is stuck, replace the caliper. The brakes must then be bled, so use a shop if you have not done this before.",
+   "Replace unevenly worn pads and damaged rotors too, and pump the pedal until firm before driving.",
+   "Do not drive if a wheel smokes, smells burnt or drags, or if the pedal feels soft."
+  ],
+  "also": "Seized / dry caliper slide pins, rear caliper stuck, 9LB, brake dragging, hot wheel",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/782268-continuously-warping-rotors.html",
+   "https://clublexus.com/how-tos/a/lexus-is-how-to-change-brake-disc-362562",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/854587-seized-rear-calipers.html",
+   "https://carspecmn.com/lexus-is250-is350-gs300-gs350-gs430-gs450h-seized-rear-caliper-repair",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/629509-rear-caliper-pins-seized-up-dealer-says-it-s-not-covered-2.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/859842-250-and-250-rear-brakes-issue-theory-for-you-guys.html"
+  ]
+ },
+ "is350-brake-upgrade": {
+  "label": "IS350 brake upgrade",
+  "type": "fix",
+  "system": "brakes",
+  "summary": "A popular upgrade using IS350 calipers, rotors and pads. Owners like the stronger brakes, but IS350 owners get pulsing brakes too, so it is no cure for that.\n- Rear-wheel drive: bolts on, except that the dust shields must be trimmed, bent or swapped.\n- AWD: rear-drive IS350 front rotors do not fit. Use the ones for an AWD IS350 or AWD GS350.\n- Rear calipers were updated during this generation, with bigger bolts, so match caliper and bracket to each other.\n- Factory 17-inch wheels fit; smaller ones do not, and some aftermarket 17s may touch.\nThe fluid lines are opened, so the brakes must be bled before the car is driven.",
+  "also": "IS350 / GS350 brake upgrade for IS250",
+  "sources": [
+   "https://www.clublexus.com/forums/suspension-and-brakes/710591-is250-awd-brake-upgrade-to-is350-brakes.html",
+   "https://clublexus.com/forums/suspension-and-brakes/798591-2007-is250-awd-brake-upgrade-is350-gs350-awd-parts.html",
+   "https://clublexus.com/forums/suspension-and-brakes/566149-is350-brakes-do-not-fit-is250-awd.html",
+   "https://www.clublexus.com/forums/suspension-and-brakes/861664-is350-brake-upgrade-on-is250-parts-confirmation-2.html",
+   "https://clublexus.com/forums/suspension-and-brakes/397299-is350-brakes-on-is250.html",
+   "https://clublexus.com/forums/suspension-and-brakes/652417-the-difference-between-the-250-and-350-a.html"
+  ],
+  "related": [
+   "torsen-lsd-swap"
+  ]
+ },
+ "brake-squeal": {
+  "label": "Squealing brakes",
+  "type": "symptom",
+  "system": "brakes",
+  "summary": "Usually caused by the pad material, missing or worn shims, too little anti-squeal grease, or dry caliper slides.\nLexus has a repair bulletin for squeaking rear brakes, but only for the 2014-2015 IS250, which is the next generation. It gives a 2013 no free repair.\nA constant squeal can also be the wear indicator telling you the pads are nearly finished.",
+  "how": [
+   "Check pad thickness first. A constant squeal can be the wear indicator telling you the pads are nearly finished.",
+   "Check that the shims and clips are in place and the rotors are not grooved or glazed.",
+   "Clean and grease the caliper slides and the backs of the pads with brake grease. Keep it off the pad faces and rotors.",
+   "If it still squeals, fit good-quality pads with new shims and bed them in as the maker directs.",
+   "Grinding means metal on metal. Do not keep driving; have the car towed and the brakes repaired."
+  ],
+  "also": "Brake squeal / squeak, L-SB-0105-14",
+  "sources": [
+   "https://clublexus.com/forums/suspension-and-brakes/813801-brake-question.html",
+   "https://static.nhtsa.gov/odi/tsbs/2014/MC-10109386-9999.pdf"
+  ],
+  "caused_by": [
+   "caliper-slide-pins-seized"
+  ]
+ },
+ "brake-actuator-accumulator": {
+  "label": "Brake actuator and pump",
+  "type": "part",
+  "system": "brakes",
+  "summary": "This hydraulic unit and its pump run the anti-lock and stability systems. A failing one sets the ABS, VSC and brake warnings and is expensive to replace.\nIt is not a known fault of this car, so rule out a wheel speed sensor, low fluid and the brake light switch first. No recall or free repair for it covers the 2013 IS250.\nIf the red brake light is on or the pedal feels wrong, do not drive.",
+  "also": "Brake actuator / accumulator pump (ABS/VSC hydraulic unit)",
+  "sources": [],
+  "related": [
+   "brake-squeal"
+  ]
+ },
+ "abs-fault": {
+  "label": "ABS warning light",
+  "type": "symptom",
+  "system": "brakes",
+  "summary": "The ABS light usually comes on along with the VSC, TRAC and brake lights.\nCommon causes:\n- A wheel speed sensor, its wiring or its tone ring\n- Low brake fluid\n- The brake light switch\n- The brake actuator\nRead the chassis codes with a capable scanner. Basic code readers often cannot see them.",
+  "how": [
+   "If the red brake light is also on, or the pedal feels soft or low, stop where it is safe and have the car towed.",
+   "Check the brake fluid level. Low fluid means worn pads or a leak, so find out why before topping it up.",
+   "Read the chassis (C) codes with a scanner that covers ABS.",
+   "Inspect the wheel speed sensor and wiring at the wheel the code names, and clean or replace it if damaged.",
+   "Until it is fixed, assume anti-lock braking is off and leave extra distance. Leave actuator work to a shop."
+  ],
+  "also": "ABS warning / ABS fault",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/244113-abs-vsc-4wd-issues.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/880112-check-vcs-pcs-brake-abs-light-no-check-engine-light.html",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=463",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=465"
+  ],
+  "related": [
+   "warning-light-vsc-trac"
+  ],
+  "caused_by": [
+   "brake-actuator-accumulator",
+   "brake-light-switch",
+   "wheel-speed-sensor-fault"
+  ]
+ },
+ "brake-light-switch": {
+  "label": "Brake light switch",
+  "type": "part",
+  "system": "brakes",
+  "summary": "The car needs the brake signal for push-button start. If it is missing, the button light stays amber instead of turning green and the engine will not crank. It can also light the VSC and ABS warnings, and code P0504 may be stored.\nCheck the fuses before buying a switch. Two owners replaced the switch for nothing: one car had a blown fuse in the box under the glove box, the other a cracked main fuse. A third was cured by a 7.5 A fuse in that same box.\nDo not drive if the brake lights do not work.",
+  "also": "Brake light (stop lamp) switch, P0504, no brake lights, start button stays amber",
+  "sources": [
+   "https://cararac.com/blog/check-vsc-lexus-is250-error-reasons-solutions.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/922313-p0504-after-brake-switch-replacement.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/917831-car-wont-start.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/933281-lexus-is250-wont-start-no-brake-lights-2.html"
+  ],
+  "related": [
+   "abs-fault"
+  ]
+ },
+ "parking-brake-adjustment": {
+  "label": "Parking brake adjustment",
+  "type": "fix",
+  "system": "brakes",
+  "summary": "The parking brake is a small drum brake inside each rear rotor, worked by a floor pedal. The pedal should go down 7 to 9 clicks. If it goes further, or the car creeps on a hill, have the shoes checked and adjusted. A star-shaped wheel inside the drum sets them, and the cable can be adjusted too.\nNew shoes or rotors need bedding in, which Lexus leaves to the dealer.\nIf a rear rotor will not come off or go on, release the parking brake, then back off the star wheel. A brake that drags overheats, so do not drive with it on.",
+  "also": "Parking brake (drum-in-hat) adjustment",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/947732-really-need-some-help.html",
+   "https://static.nhtsa.gov/odi/tsbs/2013/MC-10133849-9999.pdf",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=131",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=519"
+  ]
+ },
+ "wheel-speed-sensor-fault": {
+  "label": "Bad wheel speed sensor",
+  "type": "cause",
+  "system": "brakes",
+  "summary": "Each wheel has a sensor that tells the car how fast it is turning. If one fails or its wiring is damaged, ABS and stability control switch off and several lights come on at once. On a 2008 IS250, a failed right-front sensor set off AFS OFF, VSC and ABS, because the headlights also use vehicle speed. The dealer repair cost about $679.\nThe wiring near the hub can be damaged during suspension or wheel bearing work, so check there first if the lights appeared after a repair.",
+  "how": [
+   "Have the ABS codes read. They name the wheel with the problem.",
+   "Check that wheel's sensor and wiring for dirt, damage or a loose plug, and clean it.",
+   "Replace the sensor if the fault stays, then clear the codes and test drive.",
+   "Drive gently until it is fixed, because ABS and stability control may be off. Do not drive if the red brake light comes on or the pedal feels soft."
+  ],
+  "also": "Wheel speed sensor failure / Wheel speed (ABS) sensor",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/847621-afs-off-light-blinking-2008-is-250-a.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/244113-abs-vsc-4wd-issues.html"
+  ],
+  "related": [
+   "wheel-bearing-hum"
+  ]
+ },
+ "tpms-light-on": {
+  "label": "Tire pressure light on",
+  "type": "symptom",
+  "system": "wheels",
+  "summary": "On steadily: at least one tire is low, often just from cold weather. Set all of them cold to 35 psi front and 38 psi rear, or as the door placard says; the light goes out after a few minutes.\nBlinking for a minute, then steady: the system itself has a fault, usually a sensor, or the wrong sensor set is selected.\nWith the compact spare fitted the light stays on. That spare needs 60 psi and is limited to 50 mph.",
+  "how": [
+   "If it comes on while driving, slow down, avoid hard steering and braking, and stop where it is safe. Look at the tires.",
+   "Check all the tires with a gauge while they are cold, and set them to the door placard pressure.",
+   "If one was low, look for a nail and check it again the next day.",
+   "If the light blinks for a minute and then stays on, check the sensor set in the display, then have a tire shop scan the sensors.",
+   "Do not drive on a tire that is flat, has a bulge or shows cords."
+  ],
+  "also": "Tpms light on",
+  "sources": [
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=466",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=468",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=520",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=489"
+  ],
+  "related": [
+   "winter-tires-rwd"
+  ],
+  "caused_by": [
+   "tpms-sensor-failure"
+  ],
+  "fixed_by": [
+   "tpms-warning-reset"
+  ]
+ },
+ "transmission-slipping": {
+  "label": "Transmission slipping",
+  "type": "symptom",
+  "system": "drivetrain",
+  "summary": "Slipping means the engine revs rise without the car speeding up to match, or gears engage late. Low or worn fluid, a control fault or worn clutches can cause it, and driving on makes the damage worse.\nIf it starts right after an oil change, stop: the transmission may have been drained by mistake. That was suspected on a 2012 IS250 with 17,600 miles.\nOn older cars, slipping with dark, burnt fluid usually ended in a used transmission or a rebuild, not in new fluid.",
+  "how": [
+   "If it began after an oil change or other service, do not drive until the transmission fluid level is checked.",
+   "Look for red or brown fluid under the car, and have the codes read, including transmission codes.",
+   "Have a shop check the fluid level and condition with the correct procedure. If it is low, find and fix the leak.",
+   "If slipping continues, get a transmission specialist's diagnosis before choosing a rebuild or a used unit.",
+   "Stop driving if it loses drive, smells burnt or overheats. Have it towed on a flatbed: towing with the driven wheels on the ground ruins the transmission."
+  ],
+  "also": "Transmission slipping",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/695076-need-help-is250-not-shifting-right.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/894641-transmission-not-shifting-past-3rd-p0761-and-p0781-resolution.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/898821-140k-transmission-problems-whats-the-truth.html",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf#page=456"
+  ],
+  "caused_by": [
+   "atf-ws-lifetime-fluid-debate",
+   "shift-solenoid-failure"
+  ],
+  "fixed_by": [
+   "fluid-drain-and-fill-procedure",
+   "transmission-rebuild",
+   "used-transmission-swap"
+  ]
+ }
+}

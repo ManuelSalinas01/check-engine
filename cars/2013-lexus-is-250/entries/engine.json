@@ -1,0 +1,1616 @@
+{
+ "check-engine-light": {
+  "label": "Check engine light",
+  "type": "symptom",
+  "system": "engine",
+  "summary": "The light only says a fault is stored, so read the code before buying parts. VSC and TRAC lights usually come on with it, because stability control shuts off when an engine or transmission fault is stored.\n- Engine: P0300-P0306 (misfire), P0171/P0174 (lean), P0172/P0175 (rich), P0011/P0014 (cam timing), P0087 (fuel pressure), P0101 (airflow sensor)\n- Emissions: P0420/P0430 (catalyst, often a side effect), P0441 (fuel vapor)\n- Transmission: P0761, P0766, P0781, P2714, P2757\nA weak battery can also set several codes at once.",
+  "how": [
+   "If the light is flashing, ease off and stop driving as soon as it is safe. A flashing light means a misfire that can ruin the catalytic converter.",
+   "Read the codes with an OBD-II scanner or at a parts store, and write down all of them plus the freeze-frame data.",
+   "Check the simple things: oil level, gas cap, and battery condition.",
+   "Fix misfire and lean codes first, then clear the codes and see what comes back.",
+   "Go to a shop if the car loses power, shifts oddly, or the same code returns."
+  ],
+  "also": "Check engine light (MIL on)",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/621750-vsc-and-check-engine-lights-is250-2007-a.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/894641-transmission-not-shifting-past-3rd-p0761-and-p0781-resolution.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/989002-p0171-p0174-solved.html",
+   "https://www.alldata.com/us/en/Lexus-IS-250-MIL-On"
+  ],
+  "caused_by": [
+   "af-o2-sensors",
+   "brake-light-switch",
+   "carbon-buildup-intake-valves",
+   "code-p0011-p0014-vvt",
+   "code-p0087-low-fuel-pressure",
+   "code-p0101-maf",
+   "code-p0171-p0174",
+   "code-p0172-p0175",
+   "code-p0300-p0306",
+   "code-p0420-p0430",
+   "code-p0441-p0455-evap",
+   "code-p0761-p0781",
+   "code-p2757",
+   "limp-mode-stuck-in-3rd",
+   "cold-air-intake-cel",
+   "misfire",
+   "shift-solenoid-failure",
+   "weak-battery"
+  ],
+  "related": [
+   "eps-steering-fault",
+   "harsh-shifting",
+   "hid-led-headlight-errors",
+   "loss-of-power",
+   "poor-fuel-economy",
+   "premium-fuel-debate",
+   "techstream",
+   "warning-lights-random"
+  ]
+ },
+ "loss-of-power": {
+  "label": "Loss of power",
+  "type": "symptom",
+  "system": "engine",
+  "summary": "The usual drivetrain cause is transmission limp mode: the car holds 3rd gear, feels gutless from a stop, and revs high on the highway. One 2006 IS250 at about 147,700 miles ended up needing a used transmission.\nEngine causes include a misfire, low fuel pressure (P0087), heavy carbon, and overheating. On one 2013 IS 250 the fuel pump failed on the highway: the engine died and would not restart until a dealer replaced the pump.\nA clogged catalytic converter is possible but rare, and follows long-term misfiring.",
+  "how": [
+   "Check the temperature gauge first. If it is high, pull over and shut the engine off.",
+   "Read the codes. Transmission codes point to limp mode, P0300-P0306 to a misfire, and P0087 to fuel pressure.",
+   "Note whether the car is stuck in one gear. If it is, have a transmission shop diagnose it before you drive far.",
+   "With no codes, check the air filter, then have fuel pressure and exhaust restriction tested.",
+   "Stop driving if the car stalls, drops into neutral, overheats, or cannot keep up with traffic. Have it towed."
+  ],
+  "also": "Loss of power or sluggishness",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/894641-transmission-not-shifting-past-3rd-p0761-and-p0781-resolution.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/961203-p0087-need-some-help.html",
+   "https://www.nhtsa.gov/?nhtsaId=11318502"
+  ],
+  "caused_by": [
+   "carbon-buildup-intake-valves",
+   "catalytic-converter-damage",
+   "code-p0087-low-fuel-pressure",
+   "high-pressure-fuel-pump",
+   "limp-mode-stuck-in-3rd",
+   "misfire",
+   "overheating",
+   "shift-solenoid-failure"
+  ],
+  "related": [
+   "shift-flare-2-3"
+  ]
+ },
+ "rough-idle": {
+  "label": "Rough idle",
+  "type": "symptom",
+  "system": "engine",
+  "summary": "This is the signature IS 250 complaint: shaking at stop lights once warm, engine speed surging or dropping, and stalling in bad cases.\n- Most common causes: carbon on the intake valves, then oil in the spark plug tubes, then worn engine mounts (felt in gear at idle).\n- Less common: a PCV valve or vacuum leak, a dirty throttle body, or rarely a weak injector.\nOn a 2013, rule out the mounts and plug-tube oil before blaming carbon. Lexus bulletin L-SB-0124-12 covers 2006-2010 cars only.",
+  "how": [
+   "Read the codes, including pending ones, even if the check engine light is off.",
+   "At a stop, shift from Drive to Neutral. If the shake fades, suspect the engine mounts.",
+   "Look for oil in the spark plug wells, then do the coil and plug swap test.",
+   "Check the PCV valve and vacuum hoses, and clean the throttle body.",
+   "If it is still rough, have a shop look at the intake valves with a camera and walnut blast them if they are caked."
+  ],
+  "also": "Rough or shaky idle",
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2013/MC-10132188-9999.pdf",
+   "https://carspecmn.com/lexus-is250-and-gs300-rough-idle-andor-p0301-p0302-p0303-p0304-p0305-p0306",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/847429-carbon-build-up-advice-lexus-is250.html",
+   "https://australiancar.reviews/_pdfs/Lexus_IS_XE20_L-SB-0124-12.pdf"
+  ],
+  "caused_by": [
+   "carbon-buildup-intake-valves",
+   "cold-air-intake-cel",
+   "engine-mount-wear",
+   "injector-fault",
+   "misfire",
+   "pcv-valve-failure",
+   "purge-vsv",
+   "spark-plug-tube-seal-leak",
+   "throttle-body-dirty",
+   "vacuum-leak"
+  ],
+  "related": [
+   "short-trip-driving",
+   "tsb-l-sb-0029-10",
+   "vibration"
+  ],
+  "fixed_by": [
+   "spark-plug-change-4gr",
+   "throttle-body-cleaning",
+   "walnut-blasting"
+  ]
+ },
+ "misfire": {
+  "label": "Engine misfire",
+  "type": "symptom",
+  "system": "engine",
+  "summary": "A misfire feels like a stumble and may flash the check engine light. The classic cause is carbon flaking off an intake valve and holding it open for seconds to minutes. On 2006-2010 cars it usually starts around 60,000 miles, sometimes as early as 16,000-29,000.\nA 2013 owner also reported misfires and stalling at 40,000 miles. He blamed carbon; the dealer blamed the fuel.\nOther causes are oil in the plug wells, a failed coil, a worn plug, or a clogged injector.\nMany owners replace plugs and coils only to see P0300 return, so do the coil and plug swap test first.",
+  "how": [
+   "If the check engine light flashes, ease off and stop driving as soon as it is safe. A misfire can ruin the catalytic converter.",
+   "Read the codes. P0301 to P0306 tell you which cylinder.",
+   "Look for oil in that cylinder's plug well.",
+   "Do the coil and plug swap test, and replace the part the misfire follows.",
+   "If it stays in the same cylinder, have a shop check the injector and look for carbon on the intake valves."
+  ],
+  "also": "Engine misfire (felt stumble, flashing or steady CEL)",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/638052-is250-engine-misfire-explained.html",
+   "https://www.nhtsa.gov/?nhtsaId=11114087"
+  ],
+  "caused_by": [
+   "carbon-buildup-intake-valves",
+   "head-gasket-warp",
+   "ignition-coil-failure",
+   "injector-fault",
+   "spark-plug-tube-seal-leak",
+   "spark-plugs"
+  ],
+  "fixed_by": [
+   "coil-plug-swap-test",
+   "spark-plug-change-4gr",
+   "walnut-blasting"
+  ],
+  "related": [
+   "violent-shake-on-start"
+  ]
+ },
+ "hesitation": {
+  "label": "Hesitation or stumble",
+  "type": "symptom",
+  "system": "engine",
+  "summary": "A stumble when pulling away or coming to a stop often points to carbon on the intake valves or a misfire.\nLess likely causes are a lean mixture from a PCV or vacuum leak, or low fuel pressure (P0087).\nOne 2006 IS 250 at 160,000 km hesitated, used more fuel and responded slowly in 1st and 2nd gear. Spray cleaning did not cure it, but walnut blasting did.",
+  "how": [
+   "Read the codes, including pending ones, even if the check engine light is off.",
+   "Check for oil in the plug wells and do the coil and plug swap test if a misfire code shows.",
+   "Listen for hissing and inspect the PCV and vacuum hoses for cracks or loose ends.",
+   "If those check out, have a shop inspect the intake valves for carbon and test fuel pressure. Leave the high-pressure fuel system to a professional.",
+   "Stop driving if the car stalls in traffic or the check engine light flashes."
+  ],
+  "also": "Hesitation, stumble or bog (often when coming to a stop)",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/847429-carbon-build-up-advice-lexus-is250.html"
+  ],
+  "caused_by": [
+   "carbon-buildup-intake-valves",
+   "code-p0087-low-fuel-pressure",
+   "high-pressure-fuel-pump",
+   "maf-sensor",
+   "misfire",
+   "vacuum-leak"
+  ],
+  "related": [
+   "loss-of-power",
+   "stall-at-stop"
+  ],
+  "fixed_by": [
+   "walnut-blasting"
+  ]
+ },
+ "stall-at-stop": {
+  "label": "Stalling at idle",
+  "type": "symptom",
+  "system": "engine",
+  "summary": "Heavy carbon on the intake valves can progress from a rough idle to actual stalling. A 2013 owner reported stalling from misfires at 40,000 miles.\nIf the car stalls while driving or will not restart, suspect the fuel system too. On another 2013 IS 250 the fuel pump failed on the highway, and the dealer replaced it.",
+  "how": [
+   "Read the codes. Misfire codes point toward carbon or ignition, and P0087 points to fuel pressure.",
+   "Check the easy items: a dirty throttle body, loose or cracked vacuum hoses, and battery and charging condition.",
+   "If it idled rough before it began stalling, have the intake valves inspected and cleaned.",
+   "If it stalls mainly when hot, have a shop test fuel pressure. Do not open high-pressure fuel lines yourself.",
+   "Do not drive it until it is fixed if it stalls in traffic, because power steering and brake assist can drop. Have it towed."
+  ],
+  "also": "Stalling or near-stall at idle",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/992452-lexus-is250-carbon-build-up.html",
+   "https://diag.net/discussion/skrzuuvvsxuxh4rgyueb0b7xcy",
+   "https://diag.net/discussion/spc1kzsot20nvjaln00zqfofb9",
+   "https://www.nhtsa.gov/?nhtsaId=11114087",
+   "https://www.nhtsa.gov/?nhtsaId=11318502"
+  ],
+  "caused_by": [
+   "carbon-buildup-intake-valves",
+   "high-pressure-fuel-pump",
+   "low-pressure-fuel-pump",
+   "rough-idle"
+  ],
+  "fixed_by": [
+   "walnut-blasting"
+  ]
+ },
+ "violent-shake-on-start": {
+  "label": "Violent shake at start",
+  "type": "symptom",
+  "system": "engine",
+  "summary": "Hard shaking right after a cold start is a misfire. On this engine it can come from carbon holding a valve open or from the piston rings.\nLexus described it on 2006-2010 cars. Bulletin L-SB-0124-12 fixed it with new pistons and rings, cleaned valves and cylinders, and new valve stem seals. It does not cover a 2013.",
+  "how": [
+   "Read the codes right after it happens. If the check engine light flashes, shut the engine off.",
+   "Note how often it happens, and keep track of how much oil the engine uses.",
+   "Have a shop look at the intake valves with a camera, and clean them if they are caked.",
+   "If it also burns oil, ask for a compression or leak-down test to check the piston rings.",
+   "Get two quotes before agreeing to ring work, and compare them with a used engine."
+  ],
+  "also": "Violent shaking at cold start",
+  "sources": [
+   "https://australiancar.reviews/_pdfs/Lexus_IS_XE20_L-SB-0124-12.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2015/MC-10152274-9999.pdf"
+  ],
+  "caused_by": [
+   "carbon-buildup-intake-valves"
+  ],
+  "fixed_by": [
+   "tsb-l-sb-0068-11-pistons-rings"
+  ]
+ },
+ "noise-cold-start": {
+  "label": "Cold start rattle",
+  "type": "symptom",
+  "system": "engine",
+  "summary": "A brief metallic clatter for 1-3 seconds on a cold start usually comes from the VVT-i cam gears, which adjust valve timing. Lexus bulletin L-SB-0155-08 fits new gears on early IS 250s, mostly 2006-2008.\nA 2012 IS 250 did it only on a restart after sitting 30-60 minutes. Some owners have driven tens of thousands of miles with the rattle and noticed no harm.\nA failing water pump bearing can also clank at start-up.\nThe powertrain warranty that once paid for this has long expired on a 2013.",
+  "how": [
+   "Check the oil level, and change the oil if it is low, dirty or overdue.",
+   "Time it. One to 3 seconds points to the cam gears. A noise that carries on points to the timing chain or water pump.",
+   "Look for pink crust or wetness around the water pump.",
+   "If it is getting longer or louder, have a shop confirm the source before replacing the cam gears.",
+   "Stop driving if the rattle is loud and constant."
+  ],
+  "also": "Rattle, grind or knock at cold start (1–3 seconds)",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/920929-is250-cam-gear-rattle-inquiry.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/743354-is250-engine-rattle-only-when-warm.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/516837-water-pump-replacement.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/610037-is250-cold-engine-start-up-noise.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/560193-l-sb-0155-08-camshaft-gear-assembly.html"
+  ],
+  "related": [
+   "oil-viscosity-debate"
+  ],
+  "fixed_by": [
+   "tsb-l-sb-0155-08"
+  ],
+  "caused_by": [
+   "timing-chain-tensioner",
+   "vvt-cam-gear-rattle",
+   "water-pump-failure"
+  ]
+ },
+ "engine-ticking": {
+  "label": "Engine ticking",
+  "type": "symptom",
+  "system": "engine",
+  "summary": "A steady tick is often normal. The high-pressure fuel pump and direct injectors tick on engines like this one.\nRule out an exhaust manifold leak or a noisy valve lifter if the sound is new, louder, or changes with engine speed.",
+  "how": [
+   "Check the oil level first and top it up if it is low.",
+   "Compare cold and warm. A tick that fades as the engine warms up can be an exhaust leak.",
+   "Look for black soot around the exhaust manifold joints with the engine cold.",
+   "If the tick is new or getting louder, have a shop pinpoint it with a stethoscope.",
+   "Shut the engine off and do not drive if the tick becomes a deep knock or the oil pressure light comes on."
+  ],
+  "also": "Ticking noise from the engine bay",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/970619-mysterious-ticking-noise-from-the-engine-bay.html"
+  ],
+  "caused_by": [
+   "exhaust-leak-y-pipe"
+  ],
+  "related": [
+   "high-pressure-fuel-pump",
+   "injector-fault",
+   "noise-cold-start"
+  ]
+ },
+ "oil-leak": {
+  "label": "Oil leak",
+  "type": "symptom",
+  "system": "engine",
+  "summary": "- Most common: valve cover gaskets and plug tube seals, usually replaced together.\n- Cam bearing caps or cam housing, which look like a valve cover leak.\n- Timing cover seam. One 2007 car at 65,000 miles was quoted $3,400.\n- Front crank seal.\nOil on the exhaust causes a burning smell and can catch fire. Oil dripping on rubber hoses can soften them.",
+  "how": [
+   "Check the oil level and top it up.",
+   "Clean the engine, drive briefly, then find the highest wet point. A shop can add UV dye.",
+   "Start with the valve cover gaskets and plug tube seals, which are the usual source.",
+   "If it still leaks, check the cam bearing caps, the timing cover and the front crank seal.",
+   "Do not drive if oil drips onto the exhaust, you see smoke, or the level drops quickly. Fix it soon if it reaches the drive belt or hoses."
+  ],
+  "also": "Oil leak (drips, residue, burning smell)",
+  "sources": [
+   "https://diag.net/discussion/s0fl3wz9rkgvkkljrfiiuud5mb",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/626102-timing-cover-leak.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/969018-oil-leak-near-water-pump-and-crankshaft.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/640003-bad-news-valve-cover-gasket-has-a-leak.html"
+  ],
+  "caused_by": [
+   "cam-bearing-cap-leak",
+   "spark-plug-tube-seal-leak",
+   "timing-cover-leak",
+   "valve-cover-gasket-leak"
+  ],
+  "fixed_by": [
+   "valve-cover-gasket-replacement"
+  ]
+ },
+ "coolant-leak": {
+  "label": "Coolant leak",
+  "type": "symptom",
+  "system": "engine",
+  "summary": "The usual source is the water pump at the front of the engine, from its weep hole or seal. Look for pink crust, a low reservoir, or a sweet smell.\nConfirm the fluid before paying for a pump: coolant is pink and oil is brown. Timing cover and crank seal oil leaks have been mistaken for pump leaks.\nOil from a leaking valve cover can also soften coolant hoses.",
+  "how": [
+   "Wait until the engine is fully cold. Never open a hot cooling system.",
+   "Check the color. Pink is coolant, and brown is oil.",
+   "Look at the water pump first, then the hoses, the radiator and its cap.",
+   "If you cannot see the leak, have a shop pressure test the system.",
+   "Refill with the correct coolant, and stop driving if the temperature gauge climbs."
+  ],
+  "also": "Coolant leak (pink crust, low reservoir, sweet smell)",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/914586-leaking-water-pump.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/687362-coolant-spilled-everywhere-possible-water-pump-failure.html",
+   "https://clublexus.com/forums/gs-3rd-gen-2006-2011/989339-06-gs-300-oil-leak-at-water-pump.html"
+  ],
+  "caused_by": [
+   "coolant-hose-failure",
+   "radiator-cap-failure",
+   "water-pump-failure",
+   "head-gasket-warp"
+  ],
+  "related": [
+   "oil-leak",
+   "thermostat-failure",
+   "timing-cover-leak"
+  ],
+  "fixed_by": [
+   "water-pump-replacement"
+  ]
+ },
+ "overheating": {
+  "label": "Overheating",
+  "type": "symptom",
+  "system": "engine",
+  "summary": "Stop driving if the gauge climbs. The aluminum engine block and heads can warp. Never open the radiator cap while the engine is hot.\n- Water pump failure: one 2008 IS 350 made a strange noise at 72,000 miles, then the gauge went to maximum.\n- Coolant leaks.\n- A stuck thermostat, which can also cause wrong gauge readings.\n- A radiator cap that comes apart, reported on one 2006 IS 250 at 155,000 miles.",
+  "how": [
+   "Pull over safely and shut the engine off. Have the car towed if it will not stay cool.",
+   "Let it cool completely before opening anything. Hot coolant causes serious burns.",
+   "Check the coolant level, look for leaks, and see whether the radiator fans run.",
+   "Have the radiator cap, thermostat and water pump checked, and replace what is faulty.",
+   "If it got very hot, have the head gasket tested before you rely on the car."
+  ],
+  "also": "Overheating or temperature gauge climbing",
+  "sources": [
+   "https://www.clublexus.com/how-tos/a/lexus-is-250-how-to-replace-thermostat-362360",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/737053-is250-thermostat.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/516837-water-pump-replacement-3.html"
+  ],
+  "caused_by": [
+   "coolant-hose-failure",
+   "coolant-leak",
+   "radiator-cap-failure",
+   "thermostat-failure",
+   "water-pump-failure"
+  ],
+  "fixed_by": [
+   "thermostat-replacement"
+  ]
+ },
+ "oil-consumption": {
+  "label": "Burning oil",
+  "type": "symptom",
+  "system": "engine",
+  "summary": "Oil burning is mostly a 2006-2010 problem tied to the piston rings.\nLexus counted a loss of more than 1 quart in 1,200 miles as a fault on those cars, and repaired it with new pistons and rings (L-SB-0124-12). A 2013 is not covered, but the figure is a useful yardstick.\nSome 2008 owners saw about a quart gone in 2,000 miles, which Lexus calls acceptable.\nA failed PCV valve can pull oil vapor into the intake, adding to both oil use and carbon.",
+  "how": [
+   "Fill the oil to the full mark, write down the mileage, and check it every 500 miles to measure the real loss.",
+   "Rule out leaks at the valve covers and timing cover.",
+   "Check the PCV valve and replace it if it is stuck or gummed up. It is a cheap part.",
+   "Before paying for piston rings, ask for a compression and leak-down test.",
+   "Keep the oil topped up. Running low can destroy the engine."
+  ],
+  "also": "Oil consumption or burning oil / L-SB-0068-11",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/624151-2008-is250-burning-oil-part-3-a.html",
+   "https://australiancar.reviews/_pdfs/Lexus_IS_XE20_L-SB-0124-12.pdf"
+  ],
+  "related": [
+   "oil-leak",
+   "oil-viscosity-debate",
+   "piston-ring-revision-2011"
+  ],
+  "caused_by": [
+   "pcv-valve-failure",
+   "valve-stem-seals"
+  ],
+  "fixed_by": [
+   "pcv-valve-replacement",
+   "tsb-l-sb-0068-11-pistons-rings"
+  ]
+ },
+ "poor-fuel-economy": {
+  "label": "Poor fuel economy",
+  "type": "symptom",
+  "system": "engine",
+  "summary": "EPA ratings are 21 city / 29 highway / 24 combined for RWD, and 21 / 27 / 23 for AWD. If you get much less, look for:\n- a misfire or heavy carbon\n- a rich mixture (P0172/P0175), for example from a bad PCV valve\n- a sticking purge valve, dirty airflow sensor, or slow air/fuel sensor\n- a thermostat stuck open, so the engine never fully warms up",
+  "how": [
+   "Set tire pressures, check the air filter, and measure mileage over a few full tanks.",
+   "Read the codes, including pending ones, and fix any misfire or mixture fault first.",
+   "Watch the temperature gauge. If it warms up slowly or drops on the highway, suspect the thermostat.",
+   "Clean the airflow sensor with MAF-specific spray only.",
+   "If nothing stands out, have a shop review fuel trims and air/fuel sensor data."
+  ],
+  "also": "Poor fuel economy (below EPA 21/29/24 RWD, 21/27/23 AWD)",
+  "sources": [
+   "https://www.alldata.com/us/en/Lexus-IS-250-MIL-On",
+   "https://mpgbuddy.com/cars/lexus/is-250-is-250c/2013",
+   "https://mpgbuddy.com/cars/lexus/is-250-awd/2013"
+  ],
+  "caused_by": [
+   "af-o2-sensors",
+   "carbon-buildup-intake-valves",
+   "code-p0172-p0175",
+   "maf-sensor",
+   "misfire",
+   "purge-vsv",
+   "thermostat-failure"
+  ],
+  "fixed_by": [
+   "maf-cleaning",
+   "thermostat-replacement"
+  ]
+ },
+ "burning-oil-smell": {
+  "label": "Burning oil smell",
+  "type": "symptom",
+  "system": "engine",
+  "summary": "This is usually oil from the valve covers or spark plug tubes dripping onto the hot exhaust.\nFix the leak early. Oil on a hot exhaust can catch fire, and oil can soften rubber hoses.",
+  "how": [
+   "Check the oil level and top it up if needed.",
+   "With the engine cold, look for wet oil around the valve covers, down the back of the engine, and near the exhaust.",
+   "Rule out recently spilled oil from an oil change, which burns off by itself.",
+   "Replace the valve cover gaskets and plug tube seals together if they are the source.",
+   "If you see smoke from under the hood, pull over where it is safe, shut the engine off and get away from the car. Do not drive it until the leak is fixed."
+  ],
+  "also": "Burning oil smell (cabin or engine bay)",
+  "sources": [],
+  "caused_by": [
+   "oil-leak",
+   "valve-cover-gasket-leak"
+  ],
+  "fixed_by": [
+   "valve-cover-gasket-replacement"
+  ]
+ },
+ "sweet-smell": {
+  "label": "Sweet coolant smell",
+  "type": "symptom",
+  "system": "engine",
+  "summary": "A sweet, syrup-like smell means coolant is leaking onto hot parts, usually from the water pump or a hose.",
+  "how": [
+   "With the engine fully cold, check the coolant reservoir level. Never open the radiator cap hot, because it can spray scalding coolant.",
+   "Look for pink crust or wetness around the water pump, hoses, and radiator.",
+   "If the smell is inside the car or the windows fog up, suspect the heater core.",
+   "Have a shop pressure test the cooling system if you cannot see the leak, then replace the leaking part.",
+   "Stop driving if the temperature gauge climbs. Clean up puddles, because coolant is poisonous to pets."
+  ],
+  "also": "Sweet (coolant) smell",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/914586-leaking-water-pump.html"
+  ],
+  "caused_by": [
+   "coolant-leak",
+   "water-pump-failure"
+  ],
+  "fixed_by": [
+   "water-pump-replacement"
+  ]
+ },
+ "blue-smoke": {
+  "label": "Blue exhaust smoke",
+  "type": "symptom",
+  "system": "engine",
+  "summary": "Blue or grey smoke means the engine is burning oil. It gets in past the piston rings or valve stem seals, or is pulled in by a bad PCV valve.\nLexus bulletin L-SB-0124-12 replaced the pistons, rings and valve stem seals on 2006-2010 cars. It does not cover a 2013.",
+  "how": [
+   "Note when you see it. A puff at start-up points to the valve stem seals, and smoke under acceleration to the piston rings.",
+   "Check the oil level straight away.",
+   "Check the PCV valve first and replace it if it is stuck, because it is the cheap fix.",
+   "Ask for a compression and leak-down test before agreeing to engine work.",
+   "Stop driving if the smoke is heavy. It can ruin the catalytic converter."
+  ],
+  "also": "Blue or grey exhaust smoke (on start or when revving)",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/638052-is250-engine-misfire-explained.html",
+   "https://australiancar.reviews/_pdfs/Lexus_IS_XE20_L-SB-0124-12.pdf"
+  ],
+  "caused_by": [
+   "oil-consumption",
+   "pcv-valve-failure",
+   "valve-stem-seals"
+  ],
+  "fixed_by": [
+   "tsb-l-sb-0068-11-pistons-rings"
+  ]
+ },
+ "carbon-buildup-intake-valves": {
+  "label": "Intake valve carbon",
+  "type": "cause",
+  "system": "engine",
+  "summary": "This is the engine's best-known weakness. Fuel sprays straight into the cylinders, so it does not wash the intake valves, and oil vapor bakes onto them. Flakes can hold a valve open and cause a rough idle, stumbles, and stalls.\n- Lexus' own repair covered 2006-2010 cars. Later cars are said to suffer less, but one 2013 owner blamed carbon for stalling at 40,000 miles.\n- It often shows around 60,000 miles, sometimes at 16,000-29,000. Short trips are blamed for early cases.\n- Shops have charged owners about $500 to $675 (Canadian) for walnut blasting. One owner suggests it every 30,000 miles, another every 50,000.\n- Additives in the gas tank cannot reach the valves.",
+  "how": [
+   "Confirm it first. On a 2013, rule out the coils, plugs, plug-well oil and engine mounts, then have a shop look at the valves with a camera.",
+   "If they are caked, walnut blasting is the reliable fix. Spray cleaners are a cheap first try.",
+   "Do the spark plugs and intake gaskets while the intake is off.",
+   "Check the PCV valve. Some owners add an oil catch can to slow the buildup.",
+   "Change the oil on time, and take the car on regular longer drives."
+  ],
+  "also": "Intake-valve carbon buildup (the 4GR-FSE's signature flaw)",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/638052-is250-engine-misfire-explained.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/992452-lexus-is250-carbon-build-up.html",
+   "https://enginepatrol.com/lexus-is-250-common-problems/",
+   "https://carspecmn.com/lexus-is250-and-gs300-intake-valve-cleaning-with-walnut-blasting/",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/988094-yet-another-carbon-buildup-thread-how-common-is-it.html",
+   "https://www.tacomaworld.com/threads/lexus-is250-carbon-buildup.582648/",
+   "https://www.nhtsa.gov/?nhtsaId=11114087",
+   "https://australiancar.reviews/_pdfs/Lexus_IS_XE20_L-SB-0124-12.pdf",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/847429-carbon-build-up-advice-lexus-is250.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/822505-is250-walnut-blasting-valves-diy.html"
+  ],
+  "fixed_by": [
+   "catch-can",
+   "chemical-intake-cleaning",
+   "tsb-l-sb-0068-11-pistons-rings",
+   "walnut-blasting"
+  ],
+  "related": [
+   "is250-vs-is350",
+   "italian-tune-up",
+   "oil-viscosity-debate",
+   "piston-ring-revision-2011",
+   "pre-purchase-checklist",
+   "spark-plug-change-4gr",
+   "tsb-l-sb-0029-10",
+   "zla-zf7-warranty-extension"
+  ],
+  "caused_by": [
+   "oil-consumption",
+   "pcv-valve-failure",
+   "short-trip-driving",
+   "valve-stem-seals"
+  ]
+ },
+ "piston-ring-revision-2011": {
+  "label": "2011 piston ring update",
+  "type": "topic",
+  "system": "engine",
+  "summary": "A 2013 car should already have the improved pistons and rings, which is why it is less prone to oil burning.\nLexus repaired earlier cars with updated pistons and rings under bulletin L-SB-0124-12. It covers all 2006-2009 IS 250s and 2010 cars built before a change during that model year. Cars built after it are not covered.\nA 2013 can still build some carbon because of its direct injection.",
+  "also": "Piston and ring revision (why 2011–2013 are less affected) / L-SB-0068-11",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/638052-is250-engine-misfire-explained.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/992452-lexus-is250-carbon-build-up.html",
+   "https://australiancar.reviews/_pdfs/Lexus_IS_XE20_L-SB-0124-12.pdf"
+  ],
+  "related": [
+   "tsb-l-sb-0068-11-pistons-rings"
+  ]
+ },
+ "spark-plug-tube-seal-leak": {
+  "label": "Oil in spark plug wells",
+  "type": "cause",
+  "system": "engine",
+  "summary": "Oil seeps past worn seals into the spark plug tubes. It fouls the plug and can short the coil, causing a misfire in one cylinder, such as P0303.\nLook in the tubes for oil before chasing carbon. One 2007 owner with P0306 found only that plug soaked in oil. A loose plug can also let oil past its threads.\nReplace the tube seals together with the valve cover gaskets.",
+  "how": [
+   "With the engine cool, take out the coil on the misfiring cylinder and look down the well with a flashlight.",
+   "Soak up the oil before removing the plug, so it does not run into the cylinder.",
+   "Replace the plug tube seals together with the valve cover gasket.",
+   "Clean the coil boot. Replace the plug, and the coil too if the misfire stays.",
+   "Clear the codes and check the well again after a few weeks."
+  ],
+  "also": "Spark plug tube seal leak (oil in the plug wells)",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/859153-please-help-cylinder-3-misfire-rough-idle-is250.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/892391-help-cylinder-6-spark-plug-covered-with-oil.html"
+  ],
+  "related": [
+   "spark-plugs",
+   "valve-cover-gasket-leak"
+  ],
+  "fixed_by": [
+   "valve-cover-gasket-replacement"
+  ]
+ },
+ "valve-cover-gasket-leak": {
+  "label": "Valve cover gasket leak",
+  "type": "cause",
+  "system": "engine",
+  "summary": "This is a common age-related oil leak, and the spark plug tube seals tend to fail along with it. One IS owner found the plugs soaked in oil at 90,000 miles.\nThe parts are cheap and most of the bill is labor. One owner's mechanic charged $210 for it.\nIt is a moderate DIY job, but the driver side is harder to reach, and the high-pressure fuel pump sits on the passenger-side cover. Leave that side to a shop, because its fuel lines are under dangerous pressure.",
+  "how": [
+   "With the engine cold, look for wet oil around the edge of the valve covers and down the back of the engine.",
+   "Have the gaskets and the spark plug tube seals replaced together. Do not open the high-pressure fuel lines yourself.",
+   "Clean off the old oil, so you can see whether the leak is really gone.",
+   "Squeeze the coolant hoses below. Replace any that have gone soft from the oil.",
+   "If it still leaks, ask the shop to check the cam bearing caps. Do not drive if oil drips onto the exhaust or you see smoke."
+  ],
+  "also": "Valve cover gasket leak",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/640003-bad-news-valve-cover-gasket-has-a-leak.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/749272-water-pump-valve-cover-gasket-r-and-r.html"
+  ],
+  "fixed_by": [
+   "valve-cover-gasket-replacement"
+  ]
+ },
+ "cam-bearing-cap-leak": {
+  "label": "Cam bearing cap leak",
+  "type": "cause",
+  "system": "engine",
+  "summary": "Oil can leak from the cam bearing caps or the cam housing under the valve covers. It looks just like a valve cover leak, so it is often misdiagnosed.\nOne 2009 IS250 AWD at about 130,000 miles still leaked after its valve covers were resealed, and the shop traced the oil to a cam bearing cap. Other technicians said the engine should come out for the repair, so it is expensive.\nAn early Lexus bulletin for 2006 cars did the same work with the engine removed.",
+  "how": [
+   "Check the oil level and keep it topped up while you diagnose.",
+   "Clean the area with the engine cold, drive briefly, then look for where fresh oil first appears.",
+   "If the valve cover gaskets were already replaced and it still leaks, ask the shop to check the cam bearing caps.",
+   "Have a shop do the repair. The caps must be resealed and tightened in the correct order to protect the camshafts.",
+   "Do not keep driving if oil is dripping onto the exhaust or the level drops quickly."
+  ],
+  "also": "Cam bearing cap or cam housing leak",
+  "sources": [
+   "https://diag.net/discussion/s0fl3wz9rkgvkkljrfiiuud5mb",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/626102-timing-cover-leak.html"
+  ],
+  "related": [
+   "valve-cover-gasket-leak"
+  ]
+ },
+ "timing-cover-leak": {
+  "label": "Timing cover leak",
+  "type": "cause",
+  "system": "engine",
+  "summary": "Oil seeps where the timing chain cover is sealed to the engine with liquid gasket.\nThe sealant is cheap but the labor is not, because the engine comes out: about 18 hours. One 2007 IS250 at 65,000 miles was quoted $3,400. The dealer told him it could wait a couple of years.\nGet a second opinion. One IS 350 owner was quoted $3,500, but another mechanic resealed a small cover above the timing cover for $85.\nIt is often confused with a water pump leak, so check whether the fluid is brown oil or pink coolant.",
+  "how": [
+   "Identify the fluid first: brown is oil, pink is coolant.",
+   "Have the front of the engine cleaned and checked with UV dye to rule out the valve covers, crank seal, and water pump.",
+   "If it is only a light seep, watch the oil level and ask whether the repair can wait.",
+   "For a real leak, have a shop reseal the cover. Get a second quote, because the job is mostly labor.",
+   "Fix it promptly if oil reaches the drive belt, coolant hoses, or exhaust."
+  ],
+  "also": "Timing chain cover leak (FIPG seam)",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/626102-timing-cover-leak.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/775776-is350-timing-cover-repair-2.html",
+   "https://clublexus.com/forums/gs-3rd-gen-2006-2011/989339-06-gs-300-oil-leak-at-water-pump.html"
+  ],
+  "related": [
+   "water-pump-failure"
+  ]
+ },
+ "water-pump-failure": {
+  "label": "Water pump failure",
+  "type": "cause",
+  "system": "engine",
+  "summary": "The water pump is a known wear item. Signs are pink crust, a low reservoir, a start-up clank from a bad bearing, and overheating in the worst case.\nFailure mileage varies a lot. Owners of 2007-2009 IS 250s replaced theirs at 28,000 to about 78,000 miles, while one 2007 had no trouble at 92,000.\nFor a 2013 IS250, YourMechanic estimates about $942, and $1,058-$1,379 at a shop or dealer. It can be done at home, but expect a lot of coolant to pour out.",
+  "how": [
+   "With the engine cold, look for pink crust around the pump and a low coolant level.",
+   "Make sure it is coolant. A timing cover oil leak is often mistaken for a bad pump.",
+   "Replace the pump and the drive belt together, then refill with pink Toyota coolant and bleed out the air.",
+   "Watch the temperature gauge, and recheck the level once the engine is cold.",
+   "Stop driving if the gauge climbs or the pump squeals or grinds. If it seizes, it can throw the belt, and the engine overheats within minutes."
+  ],
+  "also": "Water pump weep, seal leak or bearing failure",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/516837-water-pump-replacement.html",
+   "https://clublexus.com/forums/performance/715710-waterpump-replaced-at-50k.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/788606-is-250-water-pump.html",
+   "https://yourmechanic.com/estimates/lexus/is250/water-pump-replacement",
+   "https://clublexus.com/forums/is-second-generation/725467-diy-how-to-replace-the-water-pump-on-the-is-250-a.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/624668-thinking-of-acquiring-a-high-mileage-is250-thoughts-2.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/747577-how-long-will-a-is-250-last.html"
+  ],
+  "fixed_by": [
+   "water-pump-replacement"
+  ]
+ },
+ "thermostat-failure": {
+  "label": "Bad thermostat",
+  "type": "cause",
+  "system": "engine",
+  "summary": "A worn thermostat can cause wrong gauge readings, overheating, and possibly leaks.\n- Stuck closed: the engine overheats.\n- Stuck open: slow warm-up, a weak heater, and poor fuel economy.\nOne guide suggests replacing it around 145,000 miles as a precaution against a warped cylinder head.",
+  "how": [
+   "Watch the gauge. A slow warm-up or a weak heater means it is stuck open. A climbing gauge means it is stuck closed.",
+   "If the gauge climbs, pull over and shut the engine off.",
+   "With the engine fully cold, replace the thermostat and its seal.",
+   "Refill with the correct coolant, bleed out the air, and recheck the level after a few drives.",
+   "If it still overheats, check the water pump, the fans and the radiator cap."
+  ],
+  "also": "Thermostat stuck open or closed",
+  "sources": [
+   "https://www.clublexus.com/how-tos/a/lexus-is-250-how-to-replace-thermostat-362360",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/737053-is250-thermostat.html"
+  ],
+  "fixed_by": [
+   "thermostat-replacement"
+  ]
+ },
+ "radiator-cap-failure": {
+  "label": "Failed radiator cap",
+  "type": "cause",
+  "system": "engine",
+  "summary": "The radiator cap can come apart and cause overheating, as reported on one 2006 IS250 at 155,000 miles. The valve inside the cap had broken off.\nIt is cheap to replace as a precaution.",
+  "how": [
+   "Let the engine cool completely. Never open the cap hot, because it can spray scalding coolant.",
+   "Remove the cap and check for cracked rubber, a weak spring, or loose pieces.",
+   "Replace it with a cap of the same pressure rating if there is any doubt.",
+   "Top up with the correct coolant and watch the temperature gauge on the next drives.",
+   "If it still overheats, stop driving and have the cooling system tested."
+  ],
+  "also": "Radiator cap coming apart",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/737053-is250-thermostat.html"
+  ]
+ },
+ "coolant-hose-failure": {
+  "label": "Burst coolant hose",
+  "type": "cause",
+  "system": "engine",
+  "summary": "Oil dripping from a leaking valve cover softens rubber coolant hoses, and age does the same. A soft hose can burst and dump the coolant. Fixing the oil leak protects the hoses.\nThis is ordinary wear, not a known fault of this car.",
+  "how": [
+   "With the engine cold, squeeze the hoses. Replace any that feel mushy, swollen, cracked, or oily.",
+   "Find and fix the oil leak above them, or the new hoses will fail too.",
+   "Replace the hoses and clamps, then refill with the correct coolant and bleed out the air.",
+   "If a hose bursts while driving, pull over and shut the engine off. Stay clear of the steam and do not open the cap until it is cold.",
+   "Have the car towed rather than driving it without coolant."
+  ],
+  "also": "Coolant hose softening or burst",
+  "sources": [],
+  "caused_by": [
+   "oil-leak",
+   "valve-cover-gasket-leak"
+  ]
+ },
+ "head-gasket-warp": {
+  "label": "Warped cylinder head",
+  "type": "cause",
+  "system": "engine",
+  "summary": "This is damage caused by overheating, not a common failure on its own.\nThe best protection is to stop at once when the gauge climbs, and to fix a weak water pump, thermostat or coolant leak early.",
+  "how": [
+   "Stop driving if the engine has overheated. Every extra mile can make the damage worse.",
+   "Look for warning signs: coolant loss with no visible leak, white exhaust smoke, or milky oil.",
+   "Have a shop confirm it with a cooling system pressure test, a combustion gas test, and a compression or leak-down test.",
+   "If confirmed, the heads must come off to be checked for warping and fitted with new gaskets. Compare the quote with a used engine.",
+   "Fix whatever caused the overheating at the same time."
+  ],
+  "also": "Warped head or head gasket damage after overheating",
+  "sources": [],
+  "caused_by": [
+   "overheating"
+  ]
+ },
+ "vvt-cam-gear-rattle": {
+  "label": "Cam gear rattle",
+  "type": "cause",
+  "system": "engine",
+  "summary": "The VVT-i cam gears, which adjust valve timing, can rattle briefly on a cold start before oil pressure builds.\nLexus bulletin L-SB-0155-08 fits new gears on early IS 250s. L-SB-0156-08 is the IS 350 version. The rattle is mainly discussed on 2006-2008 cars, but a 2012 IS 250 had it too.\nWarranty no longer pays, and the labor is heavy, so ask whether it can wait. Owners have driven 25,000 to 70,000 miles with the rattle and noticed no harm. On some cars it came back after the repair.\nThe IS350 safety recall for loosening cam gear bolts does not apply to the IS250 engine.",
+  "how": [
+   "Confirm that it lasts only 1 to 3 seconds, on a cold start.",
+   "Check the oil level, and use fresh oil of the right grade.",
+   "If it stays short and there are no codes, ask a shop whether it can wait.",
+   "If it is getting worse or sets cam timing codes, have the cam gears replaced. Confirm the part number by VIN.",
+   "Stop driving if the rattle is loud and constant."
+  ],
+  "also": "VVT-i cam gear (actuator) rattle",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/830961-clarification-on-tsib-for-cold-start-rattle.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/799712-cam-gear-rattle.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/610037-is250-cold-engine-start-up-noise.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/560193-l-sb-0155-08-camshaft-gear-assembly.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/516353-diesel-engine-sound-for-2-seconds-after-start-is250.html",
+   "https://carspecmn.com/toyota-and-lexus-v6-cold-start-engine-rattle-2gr3gr4gr",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/920929-is250-cam-gear-rattle-inquiry.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/743354-is250-engine-rattle-only-when-warm.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/243607-engine-cranking-startup-noise-merged-threads-32.html"
+  ],
+  "fixed_by": [
+   "tsb-l-sb-0155-08"
+  ]
+ },
+ "timing-chain-tensioner": {
+  "label": "Timing chain noise",
+  "type": "cause",
+  "system": "engine",
+  "summary": "This engine uses timing chains, and chain or tensioner failure is not a known pattern on it.\nA short start-up rattle almost always comes from the cam gears instead (L-SB-0155-08). Suspect the chain only if the rattle lasts more than a few seconds.",
+  "how": [
+   "Check the oil level and condition first, and change the oil if it is low, dirty, or overdue.",
+   "Time the noise on a cold start. A second or two points to the cam gears, not the chain.",
+   "Read the codes. Cam timing codes along with a rattle make a timing problem more likely.",
+   "If the rattle continues once running, have a shop locate it and inspect the chain and tensioner.",
+   "Stop driving if the rattle is loud and constant. A slipped chain can destroy the engine."
+  ],
+  "also": "Timing chain or tensioner noise",
+  "sources": [
+   "https://clublexus.com/forums/is-second-generation/243607-engine-cranking-startup-noise-merged-threads-32.html"
+  ],
+  "related": [
+   "vvt-cam-gear-rattle"
+  ]
+ },
+ "pcv-valve-failure": {
+  "label": "Bad PCV valve",
+  "type": "cause",
+  "system": "engine",
+  "summary": "The PCV valve vents oil vapor from the engine. When it fails it can pull in too much oil vapor, which adds to carbon and oil use, or act as a vacuum leak and set lean codes P0171/P0174.\nOn one 2012 IS 250 it caused rich codes P0172/P0175 on and off. Vacuum at the dipstick tube was only 10 inHg at idle, and a new valve fixed it.\nThe part is cheap, and the job is easy to moderate at home.",
+  "how": [
+   "Check the PCV hose for cracks, a loose end or oil pooling inside.",
+   "Remove the valve and replace it if it is stuck or gummed up. It is cheap enough to replace on suspicion.",
+   "Replace the hose too if it feels hard or cracked.",
+   "Clear the codes and drive, then check whether they return."
+  ],
+  "also": "PCV valve stuck or failed",
+  "sources": [
+   "https://www.alldata.com/us/en/Lexus-IS-250-MIL-On",
+   "https://vehicleservicepros.com/training-and-resources/ask-the-expert-and-tech-tips/blog/21275664/alldata-corp-case-study-lexus-is-250-mil-on-intermittently-sets-dtcs-p0172-and-p0175"
+  ],
+  "related": [
+   "vacuum-leak"
+  ],
+  "fixed_by": [
+   "pcv-valve-replacement"
+  ]
+ },
+ "vacuum-leak": {
+  "label": "Vacuum leak",
+  "type": "cause",
+  "system": "engine",
+  "summary": "Extra air slipping into the intake causes lean codes P0171/P0174 and a rough idle.\nLikely spots are the PCV hose, the purge valve hoses, and the brake booster line.\nFixing the leak can reveal other codes. One 2008 IS250 had an aftermarket air intake with an open breather that let in unmetered air. Refitting the factory air box cured P0171/P0174, but P0420/P0430 then appeared.",
+  "how": [
+   "Listen for hissing at idle and look for cracked, loose, or disconnected hoses.",
+   "Check the PCV hose, purge valve hoses, brake booster line, and the air duct behind the airflow sensor.",
+   "If you see nothing, have a shop do a smoke test, which finds small leaks quickly.",
+   "Replace the bad hose or gasket, clear the codes, and drive to confirm they stay away.",
+   "If the brake pedal feels hard, do not drive. The brake booster may be losing its vacuum."
+  ],
+  "also": "Vacuum or intake leak (hoses, purge line, intake gasket)",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/989002-p0171-p0174-solved.html"
+  ],
+  "fixed_by": [
+   "pcv-valve-replacement"
+  ]
+ },
+ "ignition-coil-failure": {
+  "label": "Bad ignition coil",
+  "type": "cause",
+  "system": "engine",
+  "summary": "A failed coil causes a misfire in one cylinder. Oil in the spark plug tube is a common trigger because it can short the coil.\nSwap the coil to another cylinder and see if the misfire follows it. Coils and plugs are often replaced needlessly: one IS 250 owner fitted six new coils and new plugs and still had P0303.",
+  "how": [
+   "Read the code to find the cylinder. P0303, for example, is cylinder 3.",
+   "With the engine off and cool, take out that coil and look for oil in the well.",
+   "Swap it with the coil from another cylinder, clear the codes and drive.",
+   "If the misfire moves with the coil, replace the coil with a genuine or Denso part.",
+   "If it stays put, test the spark plug, then the injector and the intake valves."
+  ],
+  "also": "Ignition coil failure (coil-on-plug)",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/859153-please-help-cylinder-3-misfire-rough-idle-is250.html"
+  ],
+  "fixed_by": [
+   "coil-plug-swap-test"
+  ],
+  "caused_by": [
+   "spark-plug-tube-seal-leak"
+  ]
+ },
+ "injector-fault": {
+  "label": "Bad fuel injector",
+  "type": "cause",
+  "system": "engine",
+  "summary": "A clogged or failed injector is a less common cause of a single-cylinder misfire than carbon or ignition faults.\nOne owner at 250,000 miles fitted rebuilt Denso injectors, coils and plugs, and had the valves blasted, yet P0303 stayed and the cause was never found. On a 2007 the suspect was the driver module or wiring between the engine computer and the injector.\nReplacement is very expensive: YourMechanic estimates about $6,400 for a 2013 IS250, and more at a dealer. Prove the fault first, and ask for one injector, not the set.",
+  "how": [
+   "Rule out the coil, the plug, plug-well oil and intake valve carbon first. They are all more likely.",
+   "Have a shop confirm which injector is at fault, and test its wiring and driver module too.",
+   "Ask whether a specialist can clean and flow-test the injector before you pay for a new one.",
+   "Replace only the injectors that fail testing.",
+   "Leave this job to a professional, because the fuel is under very high pressure. Do not drive if the check engine light flashes or you smell fuel."
+  ],
+  "also": "Direct injector clogged or failed (D-4)",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/859153-please-help-cylinder-3-misfire-rough-idle-is250.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/845793-fuel-injector-problem-open-circuit.html",
+   "https://yourmechanic.com/estimates/lexus/is250/fuel-injector-replacement"
+  ],
+  "fixed_by": [
+   "injector-cleaning"
+  ]
+ },
+ "high-pressure-fuel-pump": {
+  "label": "High-pressure fuel pump",
+  "type": "part",
+  "system": "engine",
+  "summary": "This engine-driven pump feeds the direct injectors. When it is weak it can set P0087 and cut power.\nOne 2013 IS 250 AWD set P0087 and would not rev past about 2,000 rpm. A new fuel pressure sensor did not help; a new high-pressure pump fixed it.\nOn a 2009 the opposite happened: a new high-pressure pump did not cure P0087, but a new in-tank pump did. So test both before buying. This fuel is under dangerous pressure, so leave the work to a shop.",
+  "also": "High-pressure fuel pump (cam-driven, D-4)",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/961203-p0087-need-some-help.html",
+   "https://diag.net/discussion/spc1kzsot20nvjaln00zqfofb9"
+  ],
+  "related": [
+   "low-pressure-fuel-pump"
+  ]
+ },
+ "low-pressure-fuel-pump": {
+  "label": "In-tank fuel pump",
+  "type": "part",
+  "system": "engine",
+  "summary": "This pump in the tank feeds the high-pressure pump. When it is weak it can set P0087, stall the engine, or stop it restarting when hot.\nOne 2013 IS 250 owner reported a fuel pump that failed on the highway in 2020: the engine died and the car was towed to a dealer, who replaced the pump.\nThe Denso fuel pump recalls (20V-012 / 20V-682) do not list the 2013 IS 250, so you would pay for it. If the engine cuts out while driving, do not drive the car until the pump is tested.",
+  "also": "In-tank (low-pressure) fuel pump and filter",
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11318502",
+   "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=20V012000",
+   "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=20V682000",
+   "https://diag.net/discussion/spc1kzsot20nvjaln00zqfofb9"
+  ]
+ },
+ "fuel-pressure-sensor": {
+  "label": "Fuel pressure sensor",
+  "type": "part",
+  "system": "engine",
+  "summary": "This sensor reads the pressure in the high-pressure fuel rail, and a bad one can set P0087.\nHave it tested before buying one. If its reading does not change between idle and revving, the sensor is suspect; if it does, look at the pumps. On one 2013 IS 250 a new sensor did not cure P0087, and the high-pressure pump was the fault.",
+  "also": "Fuel rail pressure sensor",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/961203-p0087-need-some-help.html",
+   "https://clublexus.com/forums/gs-3rd-gen-2006-2011/924021-p0087-low-fuel-pressure-very-unhappy-gs.html"
+  ],
+  "related": [
+   "high-pressure-fuel-pump"
+  ]
+ },
+ "purge-vsv": {
+  "label": "EVAP purge valve",
+  "type": "part",
+  "system": "engine",
+  "summary": "This valve in the engine bay sends fuel vapor from the tank to the engine. It is a main suspect for P0441, along with its hoses and wiring.\nCheck the hose first. On one IS the code appeared right after a spark plug change, because the hose had been left off.\nA valve stuck open can upset the fuel mixture at idle.",
+  "also": "EVAP purge VSV (engine bay)",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/1006836-code-p0441-evap-incorrect-purge-flow.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/864149-p0441-c1210-already-replaced-gas-cap.html"
+  ],
+  "related": [
+   "vacuum-leak"
+  ]
+ },
+ "maf-sensor": {
+  "label": "MAF airflow sensor",
+  "type": "part",
+  "system": "engine",
+  "summary": "The mass airflow (MAF) sensor measures air entering the engine. Dirt, an air leak behind it, or bad wiring can set P0101 as easily as a failed sensor.\nOne 2010 owner still had P0101 after cleaning the sensor, trying another one, and replacing the air filter and PCV valve.\nClean it with MAF-specific spray only.",
+  "also": "Mass airflow (MAF) sensor",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/911826-p0101-with-new-maf.html"
+  ],
+  "fixed_by": [
+   "maf-cleaning"
+  ]
+ },
+ "af-o2-sensors": {
+  "label": "Oxygen sensors",
+  "type": "part",
+  "system": "engine",
+  "summary": "The upstream air/fuel sensors control the fuel mixture. The downstream O2 sensors watch the catalytic converters and play a part in codes P0420/P0430.\nThey wear with age: ordinary wear, not a known fault of this car. One 2006 IS 250 had needed one O2 sensor by about 250,000 miles.",
+  "also": "Air/fuel (upstream) and O2 (downstream) sensors",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/574271-2006-is250-250-000-miles-review.html"
+  ]
+ },
+ "catalytic-converter-damage": {
+  "label": "Worn catalytic converter",
+  "type": "cause",
+  "system": "engine",
+  "summary": "Codes P0420/P0430 do not always mean a bad converter. On these cars a small exhaust leak near the Y-pipe is a well-known cause.\nFix misfires and lean codes first. A long-running misfire can overheat and ruin the converter.\nSome owners fit spacers on the rear O2 sensors to hide the code. That only fools the emission check, is illegal in most places, and repairs nothing.",
+  "how": [
+   "Read all the codes and fix any misfire or lean code first.",
+   "Check for exhaust leaks and a corroded Y-pipe ahead of the rear sensors.",
+   "Have a shop compare the upstream and downstream sensor readings to confirm the converter is weak.",
+   "Replace the converter only after the root cause is fixed, or the new one can fail too.",
+   "Stop driving if the check engine light flashes, the car badly loses power, or you smell something burning underneath."
+  ],
+  "also": "Catalytic converter efficiency loss",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/916090-p0420-help.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/896783-p0420-code-replacing-catalyst-converter.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/989002-p0171-p0174-solved.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/620192-06-is250-cel-p0420.html"
+  ],
+  "caused_by": [
+   "carbon-buildup-intake-valves",
+   "misfire"
+  ],
+  "related": [
+   "exhaust-leak-y-pipe"
+  ]
+ },
+ "exhaust-leak-y-pipe": {
+  "label": "Exhaust or Y-pipe leak",
+  "type": "cause",
+  "system": "engine",
+  "summary": "A small leak at or near the Y-pipe, often hidden under the heat shield, is a well-known cause of P0420/P0430 on these cars. It can also cause ticking and a raw exhaust smell.\nOn one 2009 IS250 AWD at 92,000 miles, fixing such a leak cleared P0420. An exhaust shop can often cut out and weld the bad section: one IS owner paid $150.",
+  "how": [
+   "With the exhaust cold, look for rust holes, broken joints, and black soot around the Y-pipe and flanges.",
+   "Listen for ticking or puffing on a cold start, outdoors.",
+   "Have an exhaust shop confirm the leak and replace the gasket, weld the pipe, or fit a new section.",
+   "Clear P0420 and see if it returns before buying a catalytic converter.",
+   "If you smell exhaust inside the car, stop driving it until it is fixed. Carbon monoxide can kill."
+  ],
+  "also": "Exhaust leak or corroded Y-pipe",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/916090-p0420-help.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/896783-p0420-code-replacing-catalyst-converter.html"
+  ]
+ },
+ "throttle-body-dirty": {
+  "label": "Dirty throttle body",
+  "type": "cause",
+  "system": "engine",
+  "summary": "Deposits in the throttle body change the airflow at idle and can make it low or rough.\nCleaning may help a little. One owner of a different Lexus model reported a slightly higher idle and less vibration.\nThe car may need to relearn its idle afterward.",
+  "how": [
+   "With the engine off and cool, remove the intake duct and look at the throttle plate.",
+   "Wipe off the deposits with throttle body cleaner on a soft cloth. Do not force the plate open, because it is motor-driven.",
+   "Refit the duct tightly, so no air leaks in behind the airflow sensor.",
+   "Let the engine idle for a few minutes. The idle can be odd until the car relearns it.",
+   "If it is still rough, go on to vacuum leaks, engine mounts and carbon."
+  ],
+  "also": "Dirty electronic throttle body",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/904796-2nd-gen-is-problems-with-engine-mounts.html"
+  ],
+  "fixed_by": [
+   "throttle-body-cleaning"
+  ]
+ },
+ "engine-mount-wear": {
+  "label": "Worn engine mounts",
+  "type": "cause",
+  "system": "engine",
+  "summary": "Mounts hold the engine and transmission in place, and their rubber ages. This is ordinary wear, not a known fault of this car.\n- Signs: vibration at idle in Drive that goes away once moving, a clunk when shifting between Drive and Reverse, a lurch on the throttle, or a knock over bumps\n- Mounts or carbon? If the shake changes between Neutral and Drive, suspect the mounts.\nOne owner replaced both engine mounts and the transmission mount, and the vibration was \"completely solved\". For a 2013 IS250, YourMechanic estimates about $855, and $1,033-$1,448 at a shop or dealer.",
+  "how": [
+   "At a stop with your foot on the brake, compare the shake in Drive and in Neutral. If it fades in Neutral, suspect the mounts.",
+   "With the engine cool, look for cracks through the rubber or fluid leaking from the mounts.",
+   "Have a shop watch how far the engine moves while someone shifts from Drive to Reverse.",
+   "Replace both engine mounts and the transmission mount together. The engine has to be supported, so leave it to a shop unless you have the equipment.",
+   "If the shake stays the same in every gear, look at the rough idle causes instead."
+  ],
+  "also": "Worn engine or transmission mounts (fluid-filled) / Motor mounts around 100k+ / Engine & transmission mounts",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/904796-2nd-gen-is-problems-with-engine-mounts.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/914600-2007-is250-engine-mount-replacement-help-needed.html",
+   "https://www.yourmechanic.com/estimates/lexus/is250/engine-mount-replacement",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/574271-2006-is250-250-000-miles-review.html",
+   "https://clublexus.com/how-tos/a/lexus-is-why-is-my-suspension-clunking-363499",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/582804-is350-transmission-clunky-at-low-speed.html"
+  ],
+  "fixed_by": [
+   "engine-mount-replacement"
+  ],
+  "related": [
+   "high-mileage-is250"
+  ]
+ },
+ "valve-stem-seals": {
+  "label": "Valve stem seals",
+  "type": "part",
+  "system": "engine",
+  "summary": "Worn seals let oil run down the valve stems. That causes blue smoke at start-up and adds to the deposits on the valves.\nLexus replaced them along with the pistons and rings under bulletin L-SB-0124-12, which covers 2006-2010 cars and not a 2013.",
+  "also": "Valve stem seals",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/638052-is250-engine-misfire-explained.html",
+   "https://australiancar.reviews/_pdfs/Lexus_IS_XE20_L-SB-0124-12.pdf"
+  ],
+  "fixed_by": [
+   "tsb-l-sb-0068-11-pistons-rings"
+  ]
+ },
+ "spark-plugs": {
+  "label": "Spark plugs",
+  "type": "part",
+  "system": "engine",
+  "summary": "The right plug is Denso FK20HBR11, Toyota part 90919-01249. Do not fit 90919-01247 (FK20HR11), which belongs to other Lexus V6 engines. Watch for counterfeit Denso plugs sold cheaply online.\nLexus lists them for every 60,000 miles or 6 years, so by age a 2013 is due if they were never changed.\nOily plugs point to leaking tube seals. New plugs do not cure a carbon misfire.",
+  "also": "Spark plugs (Denso iridium FK20HBR11 / Toyota 90919-01249)",
+  "sources": ["https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-14IS250C/pdf/MY14_Lexus%20IS%20250C_WSG_lr.pdf#page=57", 
+   "https://lexuspartsnow.com/parts/lexus-plug-spark~90919-01247.html",
+   "https://clublexus.com/forums/performance/883852-spark-plugs.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/853171-is250-still-misfiring.html",
+   "https://www.autopartsprime.com/p/2013-lexus-is250-spark-plug",
+   "https://lexuspartsnow.com/parts/lexus-plug-spark~90919-01249.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/502691-spark-plugs-need-to-be-changed-at-60k-2.html",
+   "https://clublexus.com/forums/is-3rd-gen-2014-present/972293-recommended-spark-plug-gap.html"
+  ]
+ },
+ "drive-belt": {
+  "label": "Drive belt and tensioner",
+  "type": "part",
+  "system": "engine",
+  "summary": "This belt drives the water pump, so owners usually replace it at the same time as the pump.\nIf it breaks or comes off, the water pump and alternator stop. Shut the engine off where it is safe and do not drive on.",
+  "also": "Serpentine belt and tensioner (drives the water pump)",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/516837-water-pump-replacement.html"
+  ],
+  "related": [
+   "water-pump-failure"
+  ]
+ },
+ "code-p0300-p0306": {
+  "label": "P0300-P0306 misfire",
+  "type": "code",
+  "system": "engine",
+  "summary": "These codes mean a misfire: P0300 is random, and P0301-P0306 name the cylinder. They are the defining codes of 2006-2010 cars, often with rough running at a stop, but a 2013 owner reported misfires too.\nLikely causes, in order: carbon on the intake valves, oil in the plug tubes or a bad coil, a worn plug, then an injector.\nSome owners saw misfires return even after the Lexus piston and ring repair.",
+  "how": [
+   "If the light is flashing, stop driving as soon as it is safe.",
+   "P0301 to P0306 name one cylinder. Look for oil in that plug well first.",
+   "Swap that coil and plug with another cylinder, then see whether the code moves.",
+   "If it does not move, have the injector checked and the intake valves inspected for carbon.",
+   "With P0300 on its own, think of causes that affect every cylinder: carbon, a vacuum leak or low fuel pressure."
+  ],
+  "also": "P0300–P0306 random or cylinder-specific misfire",
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2015/MC-10152274-9999.pdf",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/899447-misfire-recall-tsb-continuing-issue.html",
+   "https://diag.net/discussion/sz05gtbtblpxneuufktiboayg7",
+   "https://www.nhtsa.gov/?nhtsaId=11114087"
+  ],
+  "caused_by": [
+   "carbon-buildup-intake-valves",
+   "ignition-coil-failure",
+   "injector-fault",
+   "spark-plug-tube-seal-leak"
+  ],
+  "related": [
+   "misfire"
+  ],
+  "fixed_by": [
+   "coil-plug-swap-test",
+   "walnut-blasting"
+  ]
+ },
+ "code-p0171-p0174": {
+  "label": "P0171/P0174 running lean",
+  "type": "code",
+  "system": "engine",
+  "summary": "The engine is getting too much air or too little fuel. The usual causes are a vacuum leak, the PCV valve or its hose, or the purge valve.\nFixing it may reveal P0420/P0430, because the car cannot run its catalytic converter test while P0171 is stored.",
+  "how": [
+   "Look and listen for loose, cracked, or hissing intake and vacuum hoses, including the PCV hose.",
+   "Check the PCV valve and the purge valve. A purge valve that never fully closes acts like a leak.",
+   "Clean the airflow sensor with MAF-specific spray.",
+   "If the leak is still hidden, have a shop do a smoke test and check fuel pressure.",
+   "Clear the codes and drive. Get it fixed soon if the engine misfires or loses power."
+  ],
+  "also": "P0171 / P0174 system too lean (bank 1 / bank 2)",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/989002-p0171-p0174-solved.html"
+  ],
+  "related": [
+   "code-p0420-p0430",
+   "rough-idle"
+  ],
+  "caused_by": [
+   "pcv-valve-failure",
+   "purge-vsv",
+   "vacuum-leak"
+  ],
+  "fixed_by": [
+   "pcv-valve-replacement"
+  ]
+ },
+ "code-p0172-p0175": {
+  "label": "P0172/P0175 running rich",
+  "type": "code",
+  "system": "engine",
+  "summary": "The engine is getting too much fuel for the air coming in.\nOn one 2012 IS 250, a new PCV valve fixed it. The clue was low vacuum at the dipstick tube, about 10 inHg.",
+  "how": [
+   "Replace the PCV valve first. It is cheap, and it is what fixed a 2012 IS 250.",
+   "Clean the airflow sensor with MAF-specific cleaner, and check the air filter.",
+   "Have the purge valve tested, in case it is stuck open.",
+   "If the codes return, have a shop check the fuel pressure and the injectors.",
+   "Do not leave it. Running rich ruins the catalytic converter. If you smell raw fuel, stop and have the car towed."
+  ],
+  "also": "P0172 / P0175 system too rich",
+  "sources": [
+   "https://www.alldata.com/ca/en/Lexus-IS-250-MIL-On",
+   "https://vehicleservicepros.com/training-and-resources/ask-the-expert-and-tech-tips/blog/21275664/alldata-corp-case-study-lexus-is-250-mil-on-intermittently-sets-dtcs-p0172-and-p0175"
+  ],
+  "caused_by": [
+   "pcv-valve-failure",
+   "purge-vsv"
+  ],
+  "fixed_by": [
+   "pcv-valve-replacement"
+  ]
+ },
+ "code-p0420-p0430": {
+  "label": "P0420/P0430 catalyst",
+  "type": "code",
+  "system": "engine",
+  "summary": "These codes say the catalytic converter is not cleaning the exhaust well enough, but the converter is not always at fault.\nFirst check for an exhaust leak near the Y-pipe, a misfire or lean codes, and a slow downstream O2 sensor. One 2009 IS250 AWD lost its P0420 once a leak was fixed.\nOn a 2008, new rear O2 sensors did not help and the converters tested weak. O2 sensor spacers only hide the code, and are illegal in most places.",
+  "how": [
+   "Read all the codes and fix any misfire or lean code first.",
+   "Inspect the Y-pipe and exhaust joints for leaks with the exhaust cold.",
+   "Have the downstream O2 sensor readings checked on a scan tool, and replace the sensor if it is slow.",
+   "Clear the codes and drive for a while. Replace the converter only if the code returns and testing confirms it.",
+   "Stop driving if the check engine light flashes, because that misfire can destroy the converter."
+  ],
+  "also": "P0420 / P0430 catalyst efficiency below threshold",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/989002-p0171-p0174-solved.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/916090-p0420-help.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/896783-p0420-code-replacing-catalyst-converter.html"
+  ],
+  "fixed_by": [
+   "af-o2-sensors"
+  ],
+  "caused_by": [
+   "carbon-buildup-intake-valves",
+   "catalytic-converter-damage",
+   "exhaust-leak-y-pipe",
+   "misfire"
+  ]
+ },
+ "code-p0441-p0455-evap": {
+  "label": "P0441/P0455 EVAP fault",
+  "type": "code",
+  "system": "engine",
+  "summary": "These codes are about the system that captures fuel vapor.\n- P0441 (wrong purge flow): suspect the purge valve in the engine bay, its hose and its wiring. A gas cap is not a likely cause.\n- P0455 (large leak): check the gas cap first, then the hoses and charcoal canister.\nOn one IS a hose left off after a spark plug change caused P0441. On a 2007 it went away after a cleaning and tightening the hoses.",
+  "how": [
+   "Tighten the gas cap and check its seal for cracks. Replace the cap if it looks worn.",
+   "For P0441, check that the purge hose is attached, then have the purge valve tested and replace it if it sticks or leaks.",
+   "For P0455, inspect the vapor hoses and canister for cracks or loose connections.",
+   "If you find nothing, have a shop do an EVAP smoke test.",
+   "The car is usually fine to drive with only these codes. If you smell raw fuel, do not drive it, keep flames away and have it towed."
+  ],
+  "also": "P0441 incorrect purge flow / P0455 large EVAP leak",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/1006836-code-p0441-evap-incorrect-purge-flow.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/864149-p0441-c1210-already-replaced-gas-cap.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/984225-ocv-vvt-solenoid-replacement.html"
+  ],
+  "related": [
+   "vacuum-leak"
+  ],
+  "caused_by": [
+   "purge-vsv"
+  ]
+ },
+ "code-p0087-low-fuel-pressure": {
+  "label": "P0087 low fuel pressure",
+  "type": "code",
+  "system": "engine",
+  "summary": "Fuel pressure to the direct injectors is too low. Test in this order, so you do not buy the expensive pump first:\n- leaks on the high-pressure side\n- the fuel rail pressure sensor\n- the in-tank pump and filter\n- the high-pressure pump\nOne 2013 IS 250 AWD would not rev past about 2,000 rpm. A new sensor did nothing, and a new high-pressure pump fixed it. On a 2009 the in-tank pump was the cure.",
+  "how": [
+   "Make sure there is enough fuel in the tank. If you smell fuel or see a leak, do not start the car. Have it towed.",
+   "Have a shop check for high-pressure leaks. Never loosen these lines yourself, because the spray can pierce skin and catch fire.",
+   "Have the fuel rail pressure sensor tested, and replace it only if its reading is wrong.",
+   "Test the in-tank pump and filter, and replace them if weak.",
+   "Replace the high-pressure pump only if the other tests pass. Do not drive if the car stalls, loses power or smells of fuel."
+  ],
+  "also": "P0087 fuel rail or system pressure too low",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/961203-p0087-need-some-help.html",
+   "https://clublexus.com/forums/gs-3rd-gen-2006-2011/924021-p0087-low-fuel-pressure-very-unhappy-gs.html",
+   "https://diag.net/discussion/spc1kzsot20nvjaln00zqfofb9"
+  ],
+  "caused_by": [
+   "fuel-pressure-sensor",
+   "high-pressure-fuel-pump",
+   "low-pressure-fuel-pump"
+  ]
+ },
+ "code-p0101-maf": {
+  "label": "P0100-P0102 airflow",
+  "type": "code",
+  "system": "engine",
+  "summary": "These codes point to the airflow (MAF) sensor or its circuit: a dirty or failed sensor, an air leak behind it, or damaged wiring.\nOne 2010 owner's P0101 stayed even after swapping in a known good sensor, so check the wiring and connector before buying a new one.",
+  "how": [
+   "Check the 12V battery and charging, since low voltage can confuse any sensor.",
+   "Check the sensor's plug and wiring for damage or a loose fit.",
+   "Make sure the air filter and intake duct are sealed, especially with an aftermarket intake.",
+   "Clean the sensor with MAF-specific cleaner only, and let it dry fully.",
+   "If the code returns, have the wiring tested before replacing the sensor."
+  ],
+  "also": "P0100–P0102 MAF circuit or range",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/911826-p0101-with-new-maf.html"
+  ],
+  "caused_by": [
+   "maf-sensor"
+  ],
+  "related": [
+   "poor-fuel-economy"
+  ],
+  "fixed_by": [
+   "maf-cleaning"
+  ]
+ },
+ "code-p0011-p0014-vvt": {
+  "label": "P0011/P0014 cam timing",
+  "type": "code",
+  "system": "engine",
+  "summary": "The camshaft timing is not where the engine computer wants it. P0021/P0024 are the same faults on the other side of the engine.\n- Check first: low or dirty oil.\n- Then: a sticking oil control valve, a clogged screen, or a wiring fault in its circuit.\n- Less simple: a faulty cam gear actuator.\nThere are four oil control valves, two on each valve cover.",
+  "how": [
+   "Check the oil level and condition. Change the oil if it is low, dirty or overdue, using the right grade.",
+   "Clear the code and see whether it returns.",
+   "If it does, have the oil control valve and its small filter screen cleaned or replaced.",
+   "Have the valve's wiring and connector checked.",
+   "If the code stays or you hear a rattle, have the cam gears and timing chain inspected. Stop driving if the rattle is loud."
+  ],
+  "also": "P0011 / P0014 (and P0021/P0024) cam timing over-advanced",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/808648-multiple-codes-help-06-is250awd.html",
+   "https://www.clublexus.com/forums/performance/916507-ocv-vvt-locations-2nd-gen-is250.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/984225-ocv-vvt-solenoid-replacement.html"
+  ],
+  "related": [
+   "oil-viscosity-debate",
+   "timing-chain-tensioner",
+   "vvt-cam-gear-rattle"
+  ],
+  "fixed_by": [
+   "ocv-replacement"
+  ]
+ },
+ "walnut-blasting": {
+  "label": "Walnut blasting",
+  "type": "fix",
+  "system": "engine",
+  "summary": "The most thorough way to clean carbon off the intake valves. A shop removes the intake manifold, closes each cylinder's valves, and blasts them with crushed walnut shell while vacuuming it out. Scraping them by hand with solvent also works.\n- Cost: one shop charged $500, and one Canadian owner paid $675 CAD with gaskets and an oil change. Both are older prices. One owner did it himself for under $150.\n- How often: owners suggest every 30,000 to 50,000 miles.\n- The intake has to come off, so change the spark plugs at the same time.\nAsk whether the shop has a nozzle small enough for this engine.",
+  "also": "Walnut blasting the intake valves / Decarbonizing: walnut blast, CRC GDI, Seafoam",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/822505-is250-walnut-blasting-valves-diy.html",
+   "https://carspecmn.com/lexus-is250-and-gs300-intake-valve-cleaning-with-walnut-blasting/",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/899228-carbon-build-up-2.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/988094-yet-another-carbon-buildup-thread-how-common-is-it.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/847429-carbon-build-up-advice-lexus-is250.html"
+  ],
+  "related": [
+   "dealer-vs-independent",
+   "spark-plug-change-4gr"
+  ]
+ },
+ "chemical-intake-cleaning": {
+  "label": "Spray intake cleaning",
+  "type": "fix",
+  "system": "engine",
+  "summary": "Spray cleaners such as CRC GDI or Seafoam are the cheap first try. Walnut blasting is the more certain fix.\nResults are mixed. One owner used 3 cans, 15 minutes apart, and the valves came out clean. Others saw no change, and one found baked-on carbon had to be scraped off.\nChange the oil afterward. Do not use brake or carburetor cleaner, which may attack the valve stem seals. Cleaners added to the gas tank never reach these valves.",
+  "also": "Chemical intake valve cleaning (CRC GDI IVD, Seafoam spray, dealer top-clean)",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/939921-crc-intake-valve-cleaning-review-3.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/992452-lexus-is250-carbon-build-up-2.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/853171-is250-still-misfiring.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/847429-carbon-build-up-advice-lexus-is250.html"
+  ],
+  "related": [
+   "italian-tune-up",
+   "valve-stem-seals",
+   "walnut-blasting"
+  ]
+ },
+ "catch-can": {
+  "label": "Oil catch can",
+  "type": "fix",
+  "system": "engine",
+  "summary": "A catch can sits between the engine's crankcase vent (PCV) and the intake, and traps oil mist before it reaches the valves. Many IS 250 owners recommend one, but opinions are split. It may slow carbon buildup but will not stop it, and some call it a waste.\nDrain it regularly, especially in winter when condensation collects. Owners pair it with periodic carbon cleaning and shorter oil change intervals.",
+  "also": "Oil catch can (PCV line) / Oil catch can (PCV) as carbon prevention",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/992452-lexus-is250-carbon-build-up.html",
+   "https://www.tractorbynet.com/forums/goto/post?id=4421844",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/988094-yet-another-carbon-buildup-thread-how-common-is-it.html"
+  ],
+  "related": [
+   "oil-consumption",
+   "pcv-valve-failure",
+   "walnut-blasting"
+  ]
+ },
+ "italian-tune-up": {
+  "label": "Carbon cleaning myths",
+  "type": "topic",
+  "system": "engine",
+  "summary": "Hard driving, premium fuel, and fuel additives are often recommended against carbon, but there is no good evidence they clean the intake valves.\nFuel is sprayed into the cylinders, not onto those valves, and high revs cannot remove baked-on deposits.\nStill use premium fuel, because it is the listed requirement for this car.",
+  "also": "\"Italian tune-up\", premium fuel and fuel additive myths",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/736473-engine-oil-5w30-0w30-or-0w20.html",
+   "https://mpgbuddy.com/cars/lexus/is-250-is-250c/2013",
+   "https://mpgbuddy.com/cars/lexus/is-250-awd/2013"
+  ]
+ },
+ "injector-cleaning": {
+  "label": "Fuel injector cleaning",
+  "type": "fix",
+  "system": "engine",
+  "summary": "A specialist can remove the injectors, clean them and test their flow. It is worth asking about before replacement, which YourMechanic estimates at about $6,400 for a 2013 IS250.\nConfirm the injector is really at fault first. One owner fitted rebuilt Denso injectors and the misfire stayed. Leave removal to a shop, because the fuel is under very high pressure.",
+  "also": "Direct injector cleaning or service",
+  "sources": [
+   "https://yourmechanic.com/estimates/lexus/is250/fuel-injector-replacement",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/859153-please-help-cylinder-3-misfire-rough-idle-is250.html"
+  ],
+  "related": [
+   "italian-tune-up"
+  ]
+ },
+ "coil-plug-swap-test": {
+  "label": "Coil and plug swap test",
+  "type": "fix",
+  "system": "engine",
+  "summary": "This cheap test shows whether a coil or spark plug is causing a misfire. Check the plug wells for oil while you are there.\n- Move the coil from the misfiring cylinder to another one and clear the codes. If the misfire follows, replace the coil.\n- If not, swap the spark plug the same way.\n- If neither follows, suspect the injector, carbon, or low compression.",
+  "also": "Coil and plug swap diagnostic",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/859153-please-help-cylinder-3-misfire-rough-idle-is250.html"
+  ],
+  "related": [
+   "spark-plug-tube-seal-leak",
+   "spark-plugs"
+  ]
+ },
+ "valve-cover-gasket-replacement": {
+  "label": "Replace valve cover gasket",
+  "type": "fix",
+  "system": "engine",
+  "summary": "Replace the valve cover gaskets and spark plug tube seals together. The driver side is harder to reach.\nThe high-pressure fuel pump sits on the passenger-side cover, so leave that side to a shop: the fuel is under dangerous pressure. Confirm part numbers by VIN.",
+  "also": "Valve cover gasket and plug tube seal replacement",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/749272-water-pump-valve-cover-gasket-r-and-r.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/640003-bad-news-valve-cover-gasket-has-a-leak.html"
+  ]
+ },
+ "water-pump-replacement": {
+  "label": "Replace water pump",
+  "type": "fix",
+  "system": "engine",
+  "summary": "For a 2013 IS250, YourMechanic estimates about $942, and $1,058-$1,379 at a shop or dealer. Experienced owners do it at home in about 3 hours.\nReplace the drive belt at the same time and refill with pink Toyota Super Long Life Coolant (SLLC). Work only on a fully cold engine.",
+  "also": "Water pump replacement",
+  "sources": [
+   "https://clublexus.com/forums/is-second-generation/725467-diy-how-to-replace-the-water-pump-on-the-is-250-a.html",
+   "https://yourmechanic.com/estimates/lexus/is250/water-pump-replacement"
+  ],
+  "parts": [
+   "drive-belt"
+  ]
+ },
+ "thermostat-replacement": {
+  "label": "Replace thermostat",
+  "type": "fix",
+  "system": "engine",
+  "summary": "A new thermostat fixes one that is stuck open or closed. One guide suggests replacing it as a precaution around 145,000 miles.\nLet the engine cool completely before opening the cooling system.",
+  "also": "Thermostat replacement",
+  "sources": [
+   "https://www.clublexus.com/how-tos/a/lexus-is-250-how-to-replace-thermostat-362360"
+  ]
+ },
+ "pcv-valve-replacement": {
+  "label": "Replace PCV valve",
+  "type": "fix",
+  "system": "engine",
+  "summary": "This is a cheap part, and it fixed rich codes P0172/P0175 on a 2012 IS 250.\nChecking the vacuum at the dipstick tube helps confirm the valve is bad.",
+  "also": "PCV valve replacement",
+  "sources": [
+   "https://www.alldata.com/us/en/Lexus-IS-250-MIL-On"
+  ]
+ },
+ "throttle-body-cleaning": {
+  "label": "Clean throttle body",
+  "type": "fix",
+  "system": "engine",
+  "summary": "With the key off, clean the throttle plate and bore with throttle body cleaner.\nExpect a small gain at best: a slightly higher idle and less vibration. The car may need to relearn its idle afterward.",
+  "also": "Throttle body cleaning",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/904796-2nd-gen-is-problems-with-engine-mounts.html"
+  ]
+ },
+ "maf-cleaning": {
+  "label": "Clean airflow sensor",
+  "type": "fix",
+  "system": "engine",
+  "summary": "This is the cheap first step for code P0101. Use only spray made for MAF (airflow) sensors.\nIt does not always work. One 2010 owner's code stayed even with a different sensor fitted.",
+  "also": "MAF cleaning (MAF-specific spray)",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/911826-p0101-with-new-maf.html"
+  ]
+ },
+ "engine-mount-replacement": {
+  "label": "Replace engine mounts",
+  "type": "fix",
+  "system": "engine",
+  "summary": "Replace both engine mounts and the transmission mount together, using original-type fluid-filled mounts.\nFor a 2013 IS250, YourMechanic estimates about $855, and $1,033-$1,448 at a shop or dealer.",
+  "also": "Engine and transmission mount replacement",
+  "sources": [
+   "https://www.yourmechanic.com/estimates/lexus/is250/engine-mount-replacement",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/904796-2nd-gen-is-problems-with-engine-mounts.html"
+  ]
+ },
+ "ocv-replacement": {
+  "label": "Oil control valve service",
+  "type": "fix",
+  "system": "engine",
+  "summary": "The oil control valves steer the variable cam timing and sit on the valve covers.\nFor P0011/P0014, first make sure the oil is full and fresh. Then clean the valve's screen or replace the valve. Some owners do this at home.",
+  "also": "VVT oil control valve (OCV) replacement or cleaning",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/984225-ocv-vvt-solenoid-replacement.html"
+  ]
+ },
+ "tsb-l-sb-0068-11-pistons-rings": {
+  "label": "Piston and ring repair",
+  "type": "fix",
+  "system": "engine",
+  "summary": "This was Lexus' own repair for misfires and oil burning on 2006-2010 IS 250 cars: engine out, new pistons and rings, cleaned valves, and new valve stem seals. It does not apply to a 2013.\nBulletin L-SB-0124-12 replaced L-SB-0068-11. A special coverage (code ZLA) paid for the repair for 9 years from the first sale, with unlimited miles. It has expired.\nSome owners report misfires returning after the repair.",
+  "also": "TSIB L-SB-0068-11 / L-SB-0124-12 (pistons, rings, valve clean, stem seals): 2006–2010",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/638052-is250-engine-misfire-explained.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/655541-is250-carbon-build-up-csp.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/851932-possibility-of-carbon-issues-even-after-piston-replacement.html",
+   "https://australiancar.reviews/_pdfs/Lexus_IS_XE20_L-SB-0124-12.pdf",
+   "https://carspecmn.com/lexus-is250-and-gs300-rough-idle-andor-p0301-p0302-p0303-p0304-p0305-p0306"
+  ]
+ },
+ "tsb-l-sb-0029-10": {
+  "label": "Rough idle bulletin",
+  "type": "topic",
+  "system": "engine",
+  "summary": "Lexus bulletin L-SB-0029-10 was the first answer to rough idle and misfires on 2006-2010 IS250 cars: the shop removes the intake manifold and soaks the valves and cylinders with top engine cleaner.\nLater bulletin L-SB-0124-12 went further, with new pistons and rings. Neither covers a 2013, so an owner pays for any cleaning.",
+  "also": "TSIB L-SB-0029-10 rough idle (2006–2010 IS250)",
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2013/MC-10132188-9999.pdf",
+   "https://carspecmn.com/lexus-is250-and-gs300-rough-idle-andor-p0301-p0302-p0303-p0304-p0305-p0306",
+   "https://australiancar.reviews/_pdfs/Lexus_IS_XE20_L-SB-0124-12.pdf"
+  ],
+  "related": [
+   "tsb-l-sb-0068-11-pistons-rings"
+  ]
+ },
+ "tsb-l-sb-0155-08": {
+  "label": "Cam gear bulletin",
+  "type": "fix",
+  "system": "engine",
+  "summary": "Bulletin L-SB-0155-08 covers a brief knock or rattle on a cold start of early IS 250s, mostly 2006-2008. The fix is new camshaft timing gears. Owners name part 13050-31121, which is not confirmed, so have the dealer look it up by VIN. L-SB-0156-08 is the IS 350 version.\nThe old powertrain warranty paid for it. On a 2013 you would pay yourself, and the job takes many hours of labor.",
+  "also": "TSB L-SB-0155-08: brief knock or rattle on cold start (cam gears 13050-31121)",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/830961-clarification-on-tsib-for-cold-start-rattle.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/560193-l-sb-0155-08-camshaft-gear-assembly.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/610037-is250-cold-engine-start-up-noise.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/516353-diesel-engine-sound-for-2-seconds-after-start-is250.html"
+  ]
+ },
+ "short-trip-driving": {
+  "label": "Too many short trips",
+  "type": "cause",
+  "system": "engine",
+  "summary": "Owners blame early carbon buildup on short trips where the engine rarely reaches full temperature.\nCommon advice is regular hard highway runs, and one 2008 owner holds 2nd or 3rd gear on short trips to keep the revs up.\nThis is folk wisdom, not measured, though owners are consistent about it.",
+  "how": [
+   "Combine errands so the engine fully warms up, and add a regular highway drive.",
+   "Let the engine warm up before using high revs.",
+   "Keep up with oil changes, and lean toward shorter intervals if most trips are short.",
+   "If the idle is already rough or the check engine light is on, have the codes read. Driving harder won't remove heavy carbon.",
+   "If a shop confirms heavy buildup on the intake valves, have them cleaned."
+  ],
+  "also": "Short trips and \"Italian tune-up\" lore",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/988094-yet-another-carbon-buildup-thread-how-common-is-it.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/624668-thinking-of-acquiring-a-high-mileage-is250-thoughts-2.html"
+  ],
+  "fixed_by": [
+   "walnut-blasting"
+  ]
+ },
+ "overheating-at-idle": {
+  "label": "Overheats at idle",
+  "type": "symptom",
+  "system": "engine",
+  "summary": "If the car runs hot when stopped but cools down once moving, too little air may be passing through the radiator, often from a cooling fan fault. Low coolant, a bad thermostat or a worn water pump can also do it. One 2006 IS 250 near 250,000 miles overheated after about 15 minutes of idling in 100-degree heat. Overheating can ruin an engine quickly.",
+  "how": [
+   "If the gauge climbs toward red, pull over safely and shut the engine off. Don't keep driving; have it towed.",
+   "Let it cool completely before opening anything. Hot coolant can cause serious burns.",
+   "Check the coolant level and look for leaks. Then see if the radiator fans run with the A/C on, keeping hands clear.",
+   "Clear leaves and debris from the front of the radiator and check the fan fuses.",
+   "If the level and fans are fine, have a shop test the thermostat, water pump and radiator."
+  ],
+  "also": "Overheating at idle",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/574271-2006-is250-250-000-miles-review.html"
+  ],
+  "caused_by": [
+   "thermostat-failure",
+   "water-pump-failure"
+  ],
+  "fixed_by": [
+   "thermostat-replacement",
+   "water-pump-replacement"
+  ]
+ }
+}

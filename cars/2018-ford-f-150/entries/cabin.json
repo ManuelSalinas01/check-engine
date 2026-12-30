@@ -1,0 +1,3338 @@
+{
+ "no-start": {
+  "label": "Will not start",
+  "type": "symptom",
+  "system": "electrical",
+  "also": "no start, no crank, clicks but won't crank, dead truck, cranks but won't start, won't turn over, starter clicks, exceeded cranking time, SSM 48563, SSM 47503, SSM 48108",
+  "summary": "Listen first: the sound shows where to look.\n- Only silence or a click: battery, terminals, starter, or the wiring harness along the transmission.\n- It cranks only once the truck is warm: a frozen starter (3.3 V6 and 3.5 EcoBoost).\n- Silence, and keys cannot be programmed either: a damaged body control module, see Key or ignition trouble.\n- It cranks but never starts: fuel or ignition.\nAfter 60 seconds of cranking in all, the truck blocks the starter for at least 15 minutes.",
+  "how": [
+   "Watch the lights while someone turns the key. If they go dim or dark, start with the battery.",
+   "Check that both battery terminals are clean and tight, then try a jump start. Keep sparks and flames away from the battery.",
+   "Try the second key, and try to start in N with your foot on the brake.",
+   "Read the codes. Several codes for lost communication point to wiring, not to the starter.",
+   "If the engine turns but does not start, have the fuel pressure checked. If you smell gasoline, stop trying and have the truck towed.",
+   "Still nothing with a charged battery: have the starter and its cables tested before you buy parts."
+  ],
+  "caused_by": [
+   "weak-battery",
+   "frozen-starter",
+   "loose-gearbox-harness",
+   "key-trouble"
+  ],
+  "related": [
+   "scan-tool",
+   "battery-monitor-reset"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-48563.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-47503.shtml",
+   "https://static.nhtsa.gov/odi/tsbs/2019/MC-10163593-0001.pdf",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=173"
+  ]
+ },
+ "weak-battery": {
+  "label": "Weak battery",
+  "type": "cause",
+  "system": "electrical",
+  "also": "dead battery, old battery, flat battery, low voltage, bad battery terminal, corroded terminal, battery cable clamp, SSM 48123, slow crank, jump start",
+  "summary": "Rule this out first when several unrelated things go wrong at once. Low voltage confuses the computers: warnings pile up, the phone app goes silent and power steps stop moving.\n- Long parking drains it. Ford's manual says to disconnect the cables if the truck stands for more than 30 days without charging.\n- A corroded clamp acts just like a bad battery. Ford sells it alone (positive BT4Z-14450-AA, negative BT4Z-14450-BA), so you need no new cable.",
+  "how": [
+   "Look at the date on the battery and for white or green crust on the terminals.",
+   "Ignition off, gloves and safety glasses on. Take the cables off, the negative one first. Clean posts and clamps with a wire brush, baking soda and water, then put the positive cable back first and tighten both.",
+   "Charge it fully, with the charger's negative clamp on bare metal of the body, not on the battery post.",
+   "Have it load tested. A battery can show normal voltage and still fail under load.",
+   "If it fails the test, replace it and reset the battery monitor.",
+   "If it passes but goes flat again, look for something that drains it overnight."
+  ],
+  "caused_by": [
+   "battery-drain",
+   "charging-fault"
+  ],
+  "leads_to": [
+   "warning-lights-random",
+   "fordpass-offline",
+   "running-boards-off",
+   "remote-start-fails",
+   "seat-heater-dead"
+  ],
+  "related": [
+   "battery-monitor-reset",
+   "battery-saver"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=362",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=363",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-48123.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-50154.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-50975.shtml"
+  ],
+  "fixed_by": [
+   "battery-replacement"
+  ]
+ },
+ "warning-lights-random": {
+  "label": "Random warning lights",
+  "type": "symptom",
+  "system": "electrical",
+  "also": "all lights on, christmas tree dash, wrench light, multiple warnings, electrical gremlins, gauges dead, black instrument cluster, alarm goes off by itself, hazards by themselves",
+  "summary": "Many warnings at once, dead gauges, or locks and lights that act on their own rarely mean that many parts have died. The truck's computers (modules) have lost power or contact with each other.\n- First suspect: battery, terminals, charging.\n- Then water in the body control module or in a tail light with radar, chewed wiring, or the harness along the transmission.\nOn one 5.0 V8 the cluster went black and the steering assist quit on the road; in the end only a jump start got it going.",
+  "how": [
+   "Photograph every message before anything is cleared.",
+   "Test the battery, clean the terminals and check the charging voltage with the engine running.",
+   "Read the codes of all modules, not only the engine. Look for codes that begin with U.",
+   "Feel the carpet on both front sides and look into the tail lights for water.",
+   "Look under the hood for chewed wires and nests.",
+   "If gauges, steering assist or brakes drop out while you drive, stop and have the truck towed."
+  ],
+  "caused_by": [
+   "wet-control-module",
+   "u0140-u0401",
+   "rodent-wiring-damage",
+   "wet-tail-light"
+  ],
+  "related": [
+   "abs-traction-lights"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11474204",
+   "https://www.nhtsa.gov/?nhtsaId=11585017",
+   "https://www.nhtsa.gov/?nhtsaId=11600501",
+   "https://www.nhtsa.gov/?nhtsaId=11496501",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-48563.shtml",
+   "https://www.thedrive.com/news/how-this-2018-ford-f-150s-faulty-taillight-turned-into-a-5600-repair"
+  ]
+ },
+ "battery-drain": {
+  "label": "Battery keeps dying",
+  "type": "symptom",
+  "system": "electrical",
+  "also": "parasitic drain, battery drain, battery dead overnight, battery dead after a few days, keeps draining, brake controller drain, SSM 47755, SSM 50804",
+  "summary": "A good battery that is flat after a night or a few days is being emptied by something that will not go to sleep. For 2018 trucks Ford names two culprits:\n- a short inside the parking brake switch,\n- phone apps from other makers that keep waking the truck.\nOn one truck the cab lamps stayed on; the owner suspects a frayed door harness. On another, at 41,000 miles, a shop blamed the \"brake controller\", but a new one did not help.",
+  "how": [
+   "Have the battery itself tested first. An old one fails the same way.",
+   "Remove plug-in devices: diagnostic dongles, dash cameras, chargers.",
+   "Delete phone apps that can lock or start the truck and are not Ford's own.",
+   "Lock the truck, wait an hour and look for lamps or screens that are still on.",
+   "Have a shop measure the current at rest and pull fuses one by one until it drops.",
+   "Repair that circuit. Leaving a fuse out is no cure if brakes or lights depend on it."
+  ],
+  "caused_by": [
+   "parking-brake-switch-short",
+   "phone-app-drain",
+   "wet-control-module",
+   "door-ajar-warning"
+  ],
+  "related": [
+   "battery-monitor-reset"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-47755.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-47544.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-50804.shtml",
+   "https://www.nhtsa.gov/?nhtsaId=11491942",
+   "https://www.nhtsa.gov/?nhtsaId=11551357"
+  ]
+ },
+ "parking-brake-switch-short": {
+  "label": "Parking brake switch short",
+  "type": "cause",
+  "system": "electrical",
+  "also": "electronic parking brake switch, EPB switch, fuse F70, ABS module stays awake, SSM 47544, SSM 47755",
+  "summary": "A short inside the electronic parking brake switch keeps the brake module awake, and the parked truck's battery goes flat. The test is simple: if the drain is gone once fuse F70 is out, suspect the switch. It is a small part, so refuse a new brake module before this test. Show the dealer Ford's service message 47755.",
+  "how": [
+   "Park on level ground, chock the wheels and select P before anyone works on the parking brake circuit.",
+   "Have the current at rest measured with the truck locked and asleep.",
+   "Pull the fuse of the parking brake circuit. If the current falls to normal, the switch is the suspect.",
+   "Put the fuse back before you drive: the brake electronics need it.",
+   "Install a new switch and check that the parking brake applies and releases."
+  ],
+  "related": [
+   "epb-service-mode"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-47755.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-47544.shtml"
+  ]
+ },
+ "phone-app-drain": {
+  "label": "Phone app drains battery",
+  "type": "cause",
+  "system": "electrical",
+  "also": "third-party app, non-Ford app, modem drain, SSM 50804, TCU awake, smart watch app, truck never sleeps",
+  "summary": "Only trucks with the built-in modem (SYNC Connect, option 60M). Apps from other makers that lock, start or locate the truck keep waking the modem, and the battery goes flat. Ford's answer is to delete such apps on every phone. Its own app, FordPass, is not meant.",
+  "how": [
+   "List every app, watch face and smart home link that has your Ford login.",
+   "Delete the ones that are not Ford's own, on every phone in the family.",
+   "Change the password of your Ford account so that old logins stop working.",
+   "Charge the battery fully and leave the truck locked overnight.",
+   "If it goes flat again, look for another drain."
+  ],
+  "related": [
+   "fordpass-offline"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-50804.shtml",
+   "https://www.f150forum.com/attachments/f118/476108-2018-f150-order-guide-2018-f150-order-guide.pdf"
+  ]
+ },
+ "battery-monitor-reset": {
+  "label": "Battery monitor reset",
+  "type": "fix",
+  "system": "electrical",
+  "also": "BMS reset, battery management system, reset battery sensor, battery saver message, system off to save battery, flash high beams 5 times, brake pedal 3 times",
+  "summary": "A sensor on the battery tells the truck how full it is. After a new battery, and sometimes after charging it, the truck has to learn that again.\nThe 2018 manual only asks for rest: ignition off, truck locked, eight hours.\nOwners use a quicker way that Ford printed in the 2022 manual, not in the 2018 one. Do it all within 10 seconds:\n- Ignition on, engine off.\n- Flash the high beams five times, ending with them off.\n- Press and release the brake pedal three times.\n- The battery lamp then flashes three times.\nA 2018 that stayed dead with a new battery ran normally after this. Owners disagree whether the eight hours also erase the old battery's age.",
+  "related": [
+   "auto-stop-inactive",
+   "fordpass-offline",
+   "battery-replacement",
+   "battery-saver"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=363",
+   "https://www.f150forum.com/f129/reset-bms-after-installing-new-battery-566042/?nojs=1",
+   "https://www.nhtsa.gov/?nhtsaId=11522475"
+  ]
+ },
+ "charging-fault": {
+  "label": "Alternator not charging",
+  "type": "symptom",
+  "system": "electrical",
+  "also": "service charging system now, battery light, alternator, alternator replacement, P0626, P065B, charging system warning, voltage low while driving",
+  "summary": "The dash says Service Charging System Now, or the battery lamp stays on while the engine runs. It is not always the alternator.\n- With code P0626 or P065B look first for a broken control wire in the harness on the frame, below the battery box.\n- On a 3.5 EcoBoost at about 55,000 miles leaking engine oil had killed the alternator. Cure the leak first, or the new one dies as well.",
+  "how": [
+   "Switch off what you do not need and drive straight to a shop. The engine stops once the battery is empty.",
+   "With the engine off, check the belt and the battery terminals.",
+   "Measure the voltage at the battery with the engine running, hands and clothes away from belt and fan. Hardly more than at rest means no charge.",
+   "Switch the engine off, then follow the harness from the alternator down to the frame and look for rubbed or broken wires.",
+   "Look for fresh oil above the alternator.",
+   "Replace the alternator only after plug and wiring have been tested."
+  ],
+  "caused_by": [
+   "oil-leak"
+  ],
+  "leads_to": [
+   "warning-lights-random",
+   "stalling"
+  ],
+  "fixed_by": [
+   "wiring-repair",
+   "alternator-replacement"
+  ],
+  "sources": [
+   "https://www.f150forum.com/f118/charging-system-troubleshooting-555113/",
+   "https://www.nhtsa.gov/?nhtsaId=11596574"
+  ]
+ },
+ "frozen-starter": {
+  "label": "Frozen or worn starter",
+  "type": "cause",
+  "system": "electrical",
+  "also": "starter motor, starter solenoid, click but no crank, starter frozen in cold, bad starter, SSM 47503, JL3Z-11002-E",
+  "summary": "On 2017-2018 trucks with the 3.3 V6 or the 3.5 EcoBoost the starter can freeze: in freezing weather the engine does not turn, and once it is warm everything is normal. Ford's answer is a new starter, JL3Z-11002-E.\nStarters that simply wear out are rare in owner reports; one V8 needed a new one at 46,000 miles.",
+  "how": [
+   "Write down the temperature each time. Trouble only in frost points to the starter.",
+   "Rule out the battery with a load test and clean terminals.",
+   "Listen: one loud click with bright lights points to the starter, rapid clicking to the battery.",
+   "Warm the truck in a garage or in the sun. Turn the key only for a few seconds at a time, and drive it out as soon as it runs: exhaust gas is poisonous.",
+   "Disconnect the battery before anyone touches the starter: its cable is always live.",
+   "Have the starter replaced with the revised part."
+  ],
+  "related": [
+   "auto-stop-no-restart",
+   "winter-care"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-47503.shtml",
+   "https://www.nhtsa.gov/?nhtsaId=11617786"
+  ],
+  "fixed_by": [
+   "starter-replacement"
+  ]
+ },
+ "loose-gearbox-harness": {
+  "label": "Loose transmission harness",
+  "type": "cause",
+  "system": "electrical",
+  "also": "transmission wiring harness, harness 15525, P061A, chafed harness, wiring not secured, SSM 48563, SSM 47097",
+  "summary": "On 2017-2020 trucks the wiring harness from the back of the engine to the transmission may not be fastened properly. It hangs or rubs, and odd things happen together: the engine does not turn, auto stop-start is dead, warning lights come on, shifts are rough and many codes report lost contact.\nThe repair is to mend the harness and fasten it, not to replace modules. Show the dealer Ford's service message 48563.",
+  "how": [
+   "Read the codes of all modules and note which ones report lost contact.",
+   "With the engine off and cool and the truck on stands, follow the harness from the back of the engine to the transmission.",
+   "Look for missing clips, rubbed insulation and wires close to the exhaust.",
+   "Have damaged wires repaired and the harness fastened away from hot and moving parts.",
+   "Clear the codes and drive. If you have no lift, leave this to a shop: never lie under a truck that rests on a jack."
+  ],
+  "leads_to": [
+   "u0140-u0401",
+   "harsh-shifting",
+   "auto-stop-inactive",
+   "warning-lights-random",
+   "check-engine-light"
+  ],
+  "fixed_by": [
+   "wiring-repair"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-48563.shtml"
+  ]
+ },
+ "u0140-u0401": {
+  "label": "U-codes: lost contact",
+  "type": "code",
+  "system": "electrical",
+  "also": "U0140, U0401, U0100, U0101, U0121, U0126, U0131, U0074, U0037, U0198, P061A, lost communication, CAN bus fault, network codes, module not responding, SSM 48563",
+  "summary": "Codes that begin with U mean that one computer no longer hears another. U0140 is the body control module, U0101 the transmission computer, U0074 the data line. The named module is seldom dead. First look for a weak battery, a loose harness at the transmission, chewed wires, and water in the body control module or a tail light with radar.",
+  "how": [
+   "Charge and test the battery, clear the codes and drive. Codes from low voltage stay away.",
+   "Read all modules with a tool that goes beyond the engine, and note which name keeps coming back.",
+   "Look for water: front carpets, tail lights, trailer plug.",
+   "Check harness, plugs and ground points near the module that is named most.",
+   "Have a shop measure the data lines before a module is replaced."
+  ],
+  "caused_by": [
+   "wet-control-module",
+   "wet-tail-light",
+   "weak-battery"
+  ],
+  "fixed_by": [
+   "wiring-repair"
+  ],
+  "related": [
+   "scan-tool",
+   "check-engine-light"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-48563.shtml",
+   "https://www.f150forum.com/f118/corroded-tail-lights-causing-multiple-issues-571490/",
+   "https://www.thedrive.com/news/how-this-2018-ford-f-150s-faulty-taillight-turned-into-a-5600-repair"
+  ]
+ },
+ "wet-control-module": {
+  "label": "Water in the body module",
+  "type": "cause",
+  "system": "electrical",
+  "also": "BCM, body control module, water damage, module corroded, flashers by themselves, horn by itself, locks by themselves",
+  "summary": "The body control module, the computer for locks, lights, horn, alarm and tailgate, sits low in front of the passenger's feet. Rain that gets in below the windshield ends up there.\n- One 3.5 EcoBoost had flashers, horn and tailgate acting on their own, shutdowns and a drained battery.\n- On a 2.7 EcoBoost the locks, a window switch and the keypad quit after water from the windshield had damaged a module; the owner does not say which one.\nCure the leak first, or the new module drowns as well.",
+  "how": [
+   "Disconnect the battery if things switch on by themselves.",
+   "Feel the carpet and the side trim at the passenger's feet and look for water marks.",
+   "Look at the module's plugs for green or white crust.",
+   "Find the leak with a gentle hose test and seal it before anything else.",
+   "Dry and clean the plugs, or have the module replaced. A new one must be programmed to the truck.",
+   "Do not drive a truck that shuts down or drops its tailgate on the road."
+  ],
+  "caused_by": [
+   "cowl-seam-leak"
+  ],
+  "leads_to": [
+   "tailgate-opens-itself",
+   "door-lock-dead"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11496501",
+   "https://www.nhtsa.gov/?nhtsaId=11784573",
+   "https://www.f150forum.com/f118/water-leak-cowl-seam-474781/"
+  ],
+  "related": [
+   "leak-sealing"
+  ]
+ },
+ "rodent-wiring-damage": {
+  "label": "Wiring chewed by rodents",
+  "type": "cause",
+  "system": "electrical",
+  "also": "mice, rats, squirrels, chewed wires, rodent damage, nest under hood, wire harness eaten",
+  "summary": "Mice and squirrels chew the insulation, and it looks like a dozen separate faults. Five owners report it:\n- 63,000 miles: mirrors, A/C and heat dead, airbag and ABS messages.\n- 26,000 miles: tailgate opened by itself, windows quit; the fault came back after the repair.\n- 6,000 miles: steering assist gone.\nOne paid over $2,000 for wiring, another over $3,000 for a chewed fuel line.",
+  "how": [
+   "Look for droppings, nests and shredded insulation under the hood and on top of the engine.",
+   "Do not drive with brake, steering or airbag messages on, or if you smell fuel.",
+   "Take photos and ask your insurer: comprehensive coverage may pay.",
+   "Have the wires repaired and sealed one by one, or the damaged harness replaced.",
+   "Clear out the nest with gloves and a mask, and park away from trash, seed and tall grass."
+  ],
+  "leads_to": [
+   "weak-ac",
+   "airbag-light",
+   "tailgate-opens-itself",
+   "abs-traction-lights",
+   "u0140-u0401",
+   "no-heat"
+  ],
+  "fixed_by": [
+   "wiring-repair"
+  ],
+  "related": [
+   "damaged-fuel-line"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11785535",
+   "https://www.nhtsa.gov/?nhtsaId=11307731",
+   "https://www.nhtsa.gov/?nhtsaId=11194343",
+   "https://www.nhtsa.gov/?nhtsaId=11123411",
+   "https://www.nhtsa.gov/?nhtsaId=11665894"
+  ]
+ },
+ "wiring-repair": {
+  "label": "Wiring repair",
+  "type": "fix",
+  "system": "electrical",
+  "also": "splice, harness repair, pigtail, connector cleaning, dielectric grease, corroded ground, ground wire, loom",
+  "summary": "Disconnect the battery first, and leave yellow plugs to a shop: they belong to the airbags.\n- Cut back to bright copper, join the ends and cover them with glue-lined heat-shrink tube.\n- Put the sleeve back on and clip the harness where it cannot rub.\n- Clean corroded pins, then use dielectric grease.",
+  "fixes": [
+   "seat-heater-dead",
+   "rear-camera-blank",
+   "driver-aids-drop-out",
+   "corroded-trailer-socket",
+   "loose-fuel-pump-plug"
+  ],
+  "sources": [
+   "https://www.f150forum.com/f118/charging-system-troubleshooting-555113/",
+   "https://www.f150forum.com/f118/heated-cooling-seat-fix-upgrade-preventative-fix-440863/",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-48563.shtml"
+  ]
+ },
+ "key-trouble": {
+  "label": "Key or ignition trouble",
+  "type": "symptom",
+  "system": "electrical",
+  "also": "key won't turn, key hard to insert, key stuck, ignition lock, ignition switch, key programming, key chime with key out, SSM 51122, SSM 48108, error 232, key won't come out",
+  "summary": "For trucks that start with a key, which means every XLT.\n- Key hard to insert or turn: dirt in the lock. Vacuum it out before you pay for a new lock.\n- Starter silent and keys cannot be programmed: the body control module may be damaged inside. It is replaced only if the dealer's tool shows error 232.\n- Chime with the key out: one dealer found a short in the ignition switch.",
+  "how": [
+   "Turn the steering wheel a little while you turn the key, in case the steering lock is binding.",
+   "Try the second key. If it works better, the first one is worn.",
+   "Take the key out, hold a vacuum cleaner over the lock for half a minute and try again. Do not spray oil into it.",
+   "If the key turns but the engine does not, treat it as a starting problem.",
+   "If the lock still sticks, have the lock cylinder repaired before the key breaks off in it.",
+   "Key will not come out: move the shifter firmly into P, turn the steering wheel a little and try again."
+  ],
+  "related": [
+   "key-fob-tricks"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-51122.shtml",
+   "https://static.nhtsa.gov/odi/tsbs/2019/MC-10163593-0001.pdf",
+   "https://www.nhtsa.gov/?nhtsaId=11220152",
+   "https://www.nhtsa.gov/?nhtsaId=11420704",
+   "https://www.f150forum.com/attachments/f118/476108-2018-f150-order-guide-2018-f150-order-guide.pdf"
+  ],
+  "fixed_by": [
+   "ignition-lock-cleaning"
+  ]
+ },
+ "wipers-run-on": {
+  "label": "Wipers will not stop",
+  "type": "symptom",
+  "system": "electrical",
+  "also": "wipers stay on, wipers come on by themselves, wipers run with turn signal, wipers won't turn off, multifunction switch, turn signal switch",
+  "summary": "The wipers sweep with the switch off, every few seconds, or when you use the turn signal. Six owners told NHTSA about it; it comes and goes. The usual cure is a new turn signal and wiper switch on the steering column, not a new motor. With rain-sensing wipers, rule out the automatic mode first.",
+  "how": [
+   "Move the turn signal and the wiper switch. If that sets the wipers off, the switch is the suspect.",
+   "If your truck has rain-sensing wipers, turn that function off in the settings and test again.",
+   "Keep the glass wet. Dry wiping scratches the windshield.",
+   "Replace the switch on the steering column.",
+   "If they still run, have the wiper relay and the body control module tested."
+  ],
+  "fixed_by": [
+   "wiper-switch-replacement"
+  ],
+  "related": [
+   "wipers-dead"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11342085",
+   "https://www.nhtsa.gov/?nhtsaId=11507947",
+   "https://www.nhtsa.gov/?nhtsaId=11571366",
+   "https://www.nhtsa.gov/?nhtsaId=11535572",
+   "https://www.f150forum.com/f118/wipers-wont-stop-429491/?nojs=1"
+  ]
+ },
+ "wiper-switch-replacement": {
+  "label": "New wiper switch",
+  "type": "fix",
+  "system": "electrical",
+  "also": "multifunction switch, turn signal stalk, turn signal won't cancel, SW-7917, SW-7918, FL3Z-13K359-AC, combination switch, blinker switch",
+  "summary": "Turn signal and wipers share one switch on the steering column. One owner swapped it in 10 to 15 minutes: FL3Z-13K359-AC (Motorcraft SW-7917), $33 to $41 in 2018, three screws of the column cover and two T10 screws. Disconnect the battery first and leave yellow plugs alone: they belong to the airbag. Rain-sensing wipers may need another number.",
+  "sources": [
+   "https://www.f150forum.com/f118/wipers-wont-stop-429491/?nojs=1"
+  ]
+ },
+ "wipers-dead": {
+  "label": "Wipers slow or dead",
+  "type": "symptom",
+  "system": "electrical",
+  "also": "wipers stopped working, wiper motor, wiper linkage seized, wiper transmission, wiper arm broke, washer fluid freezes, washer lines frozen",
+  "summary": "Owners report three faults: a motor that got slower and then quit, seized rods below the windshield (the linkage), and wiper arms broken at the small metal key that holds them. Rusted linkages were recalled in Canada on 2015-2020 F-150s (Transport Canada 2024-779), not in the US.\nIn deep frost the washer lines can freeze although the fluid in the tank does not; on one truck that happened with fluid good to 20 below zero.",
+  "how": [
+   "Check the fuse, and free the blades from ice before you switch them on.",
+   "Listen at the base of the windshield. A motor that hums while the arms stand still points to the linkage or a loose arm.",
+   "Tighten the nut of an arm that stands still while the shaft under it turns.",
+   "With the ignition off and the key out, take off the plastic cover below the windshield and unhook the rods from the motor. Only then must they swing freely by hand.",
+   "Replace linkage or motor, whichever is stiff or dead.",
+   "Do not drive in rain or snow until the wipers work."
+  ],
+  "related": [
+   "cowl-seam-leak",
+   "winter-care",
+   "filters-belts-wipers"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11775202",
+   "https://www.nhtsa.gov/?nhtsaId=11507541",
+   "https://www.nhtsa.gov/?nhtsaId=11510127",
+   "https://www.nhtsa.gov/?nhtsaId=11397365",
+   "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2024779-ford"
+  ],
+  "fixed_by": [
+   "wiper-motor-replacement"
+  ]
+ },
+ "remote-start-fails": {
+  "label": "Remote start fails",
+  "type": "symptom",
+  "system": "electrical",
+  "also": "vehicle failed to start, remote start not working, hood open message, hood ajar, hood latch switch, horn honks twice when locking, SSM 48858, SSM 50726",
+  "summary": "For trucks with factory remote start (XLT 302A, Lariat 501A and up, an option on the XLT 301A). The horn sounds when it refuses: hood open, shifter out of Park, ignition on, weak battery, engine light on, or the feature switched off in the menu.\nIf the dash says that the hood is open although it is shut, the switch in the hood latch is at fault. If only the phone fails to start the truck, look at the modem.",
+  "how": [
+   "Lock the truck twice and count the honks. Two mean that a door or the hood is not seen as closed.",
+   "Close doors and hood firmly and read the message in the instrument cluster.",
+   "Check in the cluster menu that remote start is switched on.",
+   "Clean the hood latch, its switch and its plug, then lubricate the latch. Keep fingers clear of the fan: the engine can start by remote.",
+   "Look for other warnings and test the battery. An engine light or a weak battery blocks remote start too."
+  ],
+  "caused_by": [
+   "check-engine-light"
+  ],
+  "related": [
+   "fordpass-offline",
+   "door-ajar-warning",
+   "remote-start-tricks"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=63",
+   "https://www.nhtsa.gov/?nhtsaId=11470081",
+   "https://www.f150forum.com/attachments/f118/476108-2018-f150-order-guide-2018-f150-order-guide.pdf"
+  ]
+ },
+ "door-wont-latch": {
+  "label": "Door will not latch",
+  "type": "symptom",
+  "system": "body",
+  "also": "door won't close, door won't stay shut, door bounces back, door freezes, door latch frozen, door opens while driving, door won't open in cold",
+  "summary": "In freezing weather the door opens and then will not stay shut: it bounces back as if there were no latch. It is the most reported body fault of the 2018 F-150, in about 170 of 1,967 owner complaints. Doors have swung open in turns and on the highway.\nThe usual cause is water that freezes in the handle cable. Ford repairs that free, as a rule once per truck. If a door also fails on warm days, suspect the latch itself: one rear latch was quoted at $472 plus labor.",
+  "how": [
+   "Do not drive with a door that is tied or held shut by hand. It can open in a turn.",
+   "Warm up the cab and the door, then pull the outside handle several times until it springs back.",
+   "Never pour hot water over it. The water freezes again inside the cable.",
+   "Film the fault and note the temperature, so that the dealer accepts the claim.",
+   "Ask a dealer for Ford's door latch program with your VIN.",
+   "If it also fails in warm weather, have the latch and its cable replaced."
+  ],
+  "caused_by": [
+   "frozen-latch-cable"
+  ],
+  "leads_to": [
+   "door-ajar-warning"
+  ],
+  "fixed_by": [
+   "door-latch-repair"
+  ],
+  "related": [
+   "door-lock-dead",
+   "winter-care"
+  ],
+  "sources": [
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=F-150%20SUPER%20CREW&modelYear=2018",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-19n06.shtml",
+   "https://www.nhtsa.gov/?nhtsaId=11499784",
+   "https://www.nhtsa.gov/?nhtsaId=11165935",
+   "https://www.nhtsa.gov/?nhtsaId=11768226"
+  ]
+ },
+ "frozen-latch-cable": {
+  "label": "Frozen door latch cable",
+  "type": "cause",
+  "system": "body",
+  "also": "frozen latch, door handle cable, Bowden cable, water in door cable, door frozen, 19N06, 18N03, 19N02, TSB 19-2007, TSB 19-2081",
+  "summary": "Rain or wash water gets into the cable between the outside handle and the latch and freezes. The cable no longer springs back, the latch stays open, and the door has nothing to catch.\nFord's free repair does not always last: more than fifteen owners report frozen latches after it, the newest in December 2026. On one truck at 95,415 miles the dealer found water and rust in the cables and wanted new ones.",
+  "how": [
+   "Check the pattern: trouble only below freezing, gone after an hour in the warmth.",
+   "Look at the outside handle. If it does not spring back fully, the cable is stuck.",
+   "Dry the door in a warm garage overnight.",
+   "Have the cable sealed and lubricated, with the clip that keeps water out.",
+   "If it freezes again after that repair, ask for new cables instead of more grease."
+  ],
+  "fixed_by": [
+   "door-latch-repair"
+  ],
+  "related": [
+   "door-lock-dead"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2019/MC-10167305-0001.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2019/MC-10156540-0001.pdf",
+   "https://www.nhtsa.gov/?nhtsaId=11783730",
+   "https://www.nhtsa.gov/?nhtsaId=11643980",
+   "https://www.nhtsa.gov/?nhtsaId=11500782",
+   "https://www.nhtsa.gov/?nhtsaId=11643105",
+   "https://www.nhtsa.gov/?nhtsaId=11571809",
+   "https://www.nhtsa.gov/?nhtsaId=11459778"
+  ],
+  "leads_to": [
+   "door-ajar-warning"
+  ]
+ },
+ "door-latch-repair": {
+  "label": "Free door latch repair",
+  "type": "fix",
+  "system": "body",
+  "also": "18N03, 19N02, 19N06, customer satisfaction program, door latch recall, free latch fix, frozen door recall, October 31 2029",
+  "summary": "Free, once per program, at any mileage, also for later owners. The build date (driver's door label) decides:\n- From April 13, 2018 (Dearborn, 11th VIN character F) or April 4, 2018 (Kansas City, K): program 19N06, until October 31, 2029, once a latch has frozen. Rear doors only on a SuperCrew.\n- Earlier: 18N03, until October 31, 2028, once a latch has frozen. If that was done before February 20, 2019, the improved repair 19N02 is free too, until the same day.\nNo refunds. Two owners were refused for living in a warm area, but 19N06 names no such limit.",
+  "related": [
+   "recall-check",
+   "warranty-left"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2019/MC-10167305-0001.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2019/MC-10156540-0001.pdf",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-18n03-s7.shtml",
+   "https://www.nhtsa.gov/?nhtsaId=11499139",
+   "https://www.nhtsa.gov/?nhtsaId=11495839",
+   "https://static.nhtsa.gov/odi/tsbs/2019/MC-10153986-9999.pdf"
+  ]
+ },
+ "door-lock-dead": {
+  "label": "Power door lock dead",
+  "type": "symptom",
+  "system": "body",
+  "also": "door lock actuator, door won't lock, door won't unlock, power lock not working, fob won't unlock one door, grinding lock, door keypad dead, SecuriCode keypad not working, 20M04",
+  "summary": "One door no longer follows the fob or the switch: water has got into the lock actuator, the small motor that moves the lock, and has frozen or corroded it. Ford pays for that for 10 years or 150,000 miles, whichever comes first, if the VIN is in its program. Until the repair, lock by hand, with the knob on the door panel or the key.\nIf several doors, the windows and the keypad quit together, look for a leaking windshield and water in an electronic module instead; one owner's shop found that.",
+  "how": [
+   "Test the door with the fob and with the switch inside. If both fail on one door only, it is that door.",
+   "Listen at the door while someone presses the button. Silence or a weak click points to the actuator.",
+   "Lock it by hand for now, and seat nobody beside a door that will not open.",
+   "If all doors fail at once, check fuse, battery and body control module.",
+   "Ask the dealer about Ford's longer coverage before you pay for an actuator."
+  ],
+  "fixed_by": [
+   "lock-actuator-program"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2021/MC-10199478-0001.pdf",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-20m04.shtml",
+   "https://www.nhtsa.gov/?nhtsaId=11385563",
+   "https://www.nhtsa.gov/?nhtsaId=11340788",
+   "https://www.nhtsa.gov/?nhtsaId=11784573"
+  ]
+ },
+ "lock-actuator-program": {
+  "label": "Free lock actuator repair",
+  "type": "fix",
+  "system": "body",
+  "also": "20M04, 21M04, extended coverage, door lock actuator recall, lock actuator warranty, reimbursement",
+  "summary": "Ford replaces a failed door lock actuator free for 10 years or 150,000 miles from the first sale, whichever comes first, also for later owners (program 20M04). The cause must be freezing or corrosion. The refund deadline passed in 2021. A later program, 21M04, covers the same fault; its terms are not confirmed, so have the dealer check your VIN for both.",
+  "related": [
+   "recall-check",
+   "door-latch-repair",
+   "warranty-left",
+   "bulletins-explained"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2021/MC-10199478-0001.pdf",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-20m04.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-21m04.shtml"
+  ]
+ },
+ "door-ajar-warning": {
+  "label": "Door ajar warning",
+  "type": "symptom",
+  "system": "body",
+  "also": "door ajar light, door open message, dome light stays on, alarm goes off at night, interior lights stay on, door ajar sensor, false door warning",
+  "summary": "The dash says that a door is open although it looks shut. The cab lamps may stay on and empty the battery, and the alarm can go off at night. Take it seriously in any weather:\n- In frost the latch can freeze open. Ford repairs that free, as a rule once per truck.\n- At 42,000 miles two doors of one truck did not latch securely. The dealer repaired the mount of the check arm, but the fault came back.\n- One owner suspects a frayed harness in a rear door.",
+  "how": [
+   "Pull on every door. If one moves, it is not latched and the warning is true.",
+   "Open and shut the doors one by one and watch which one changes the message.",
+   "Clean the latch, work it by hand and spray it with a dry lubricant.",
+   "Look at the rubber sleeve between door and pillar and feel for broken wires inside.",
+   "Switch the cab lamps off at the overhead switch so that the battery survives the night.",
+   "If it stays, have the latch replaced: the switch that reports an open door is part of it."
+  ],
+  "fixed_by": [
+   "door-latch-repair"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2019/MC-10167305-0001.pdf",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-18n03-s7.shtml",
+   "https://www.nhtsa.gov/?nhtsaId=11566276",
+   "https://www.nhtsa.gov/?nhtsaId=11434266",
+   "https://www.nhtsa.gov/?nhtsaId=11628056",
+   "https://www.nhtsa.gov/?nhtsaId=11551357"
+  ]
+ },
+ "water-leak": {
+  "label": "Water in the cab",
+  "type": "symptom",
+  "system": "body",
+  "also": "wet carpet, wet floor, leak, water intrusion, sloshing, foggy windows, damp headliner, mold, passenger floor wet, rain gets in",
+  "summary": "Where it is wet tells you where to look.\n- Passenger front floor, with the A/C on: the A/C drain. After rain: the seam below the windshield (cowl), the windshield, the top of the rear door (water runs forward) or the seal behind the door panels.\n- Behind the rear seat: the rear window or the vents in the rear wall.\n- Roof lining stained at the back: the third brake light first.\n- Roof lining elsewhere, or door sills: the moonroof, the riveted roof trim or the top of a rear door.\nDeep floor liners hide it: two owners found it only by chance. Dry the padding too, or mold follows.",
+  "how": [
+   "Lift the floor liners and press the carpet in all four footwells.",
+   "Note whether it gets wet from rain, from the car wash or from the A/C.",
+   "Let someone sit inside while you run a hose without pressure, from the bottom up, several minutes per area.",
+   "Clear leaves from the tray below the windshield and, if you have a moonroof, from its drains.",
+   "Seal the spot, lift the carpet and dry the padding with a fan for days, not hours. If a seat is in the way, leave it to a shop: airbag wiring runs into it.",
+   "If water reaches wiring near the passenger's feet, disconnect the battery and have it checked."
+  ],
+  "caused_by": [
+   "ac-drain-leak",
+   "cowl-seam-leak",
+   "rear-window-leak",
+   "cab-vent-leak",
+   "broken-moonroof-bracket"
+  ],
+  "leads_to": [
+   "musty-smell",
+   "wet-control-module"
+  ],
+  "fixed_by": [
+   "leak-sealing"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11669357",
+   "https://www.nhtsa.gov/?nhtsaId=11307725",
+   "https://www.nhtsa.gov/?nhtsaId=11322782",
+   "https://www.nhtsa.gov/?nhtsaId=11324136",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-tsb-20-2170.shtml",
+   "https://www.f150forum.com/f118/water-leak-cowl-seam-474781/",
+   "https://www.f150forum.com/f118/leaking-3rd-brake-light-458677/"
+  ]
+ },
+ "rear-window-leak": {
+  "label": "Leak around rear window",
+  "type": "cause",
+  "system": "body",
+  "also": "sliding rear window leak, back glass leak, third brake light leak, high mount stop lamp, headliner stain, wet rear seat",
+  "summary": "Two places let rain in behind the rear seat.\n- The window itself: one owner of a sliding one (an option on the XLT) reports heavy leaks after any rain; on another truck the dealer found no cure.\n- Third brake light above it: a crimped or dried-out gasket stains the headliner at a rear corner. Owners of 2015 and 2016 trucks installed a new lamp or resealed the old one.",
+  "how": [
+   "Press on the headliner above the rear window and on the seat backs, and look for stains.",
+   "Let a hose without pressure run over the lamp only, then over the glass only, with someone inside.",
+   "Check that the sliding pane closes fully and that its track is clean.",
+   "Lamp: take it out, clean the opening, fit a new gasket or lamp and tighten it evenly.",
+   "Glass: have a glass shop reseal or replace it."
+  ],
+  "fixed_by": [
+   "leak-sealing",
+   "rear-window-replacement"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11763544",
+   "https://www.nhtsa.gov/?nhtsaId=11161199",
+   "https://www.f150forum.com/f118/leaking-3rd-brake-light-458677/",
+   "https://www.f150forum.com/attachments/f118/476108-2018-f150-order-guide-2018-f150-order-guide.pdf"
+  ]
+ },
+ "cowl-seam-leak": {
+  "label": "Cowl or windshield leak",
+  "type": "cause",
+  "system": "body",
+  "also": "cowl seam, seam sealer, firewall leak, windshield molding, windshield leak, water on BCM, water behind dash, wet passenger carpet",
+  "summary": "Rain finds a gap at the base of the windshield and runs behind the dash.\n- Cowl, the tray under the plastic cover below the windshield: water runs through its seam with the inner fender over the body control module's plugs into the passenger carpet, and can drip on the driver's pedals. The owner of a 2017 closed the seam himself with $22 of sealer.\n- Windshield: a shop blamed it for the water that ruined a control module on an XLT Sport in 2026; the molding had decayed.",
+  "how": [
+   "Take off the plastic cowl cover and clear out the leaves.",
+   "Look at the seam between cowl, inner fender and firewall for cracked or missing sealer.",
+   "Pour a cup of water along it while someone watches under the dash with a flashlight.",
+   "Clean and dry the paint and close the gap with automotive seam sealer.",
+   "If the water comes from the glass, have a glass shop reseal it. A camera behind it must be calibrated afterward.",
+   "Dry the carpet and check the control module's plugs for corrosion."
+  ],
+  "fixed_by": [
+   "leak-sealing",
+   "windshield-replacement"
+  ],
+  "related": [
+   "wind-noise"
+  ],
+  "sources": [
+   "https://www.f150forum.com/f118/water-leak-cowl-seam-474781/",
+   "https://www.nhtsa.gov/?nhtsaId=11784573",
+   "https://www.nhtsa.gov/?nhtsaId=11496501"
+  ]
+ },
+ "cab-vent-leak": {
+  "label": "Leaking cab vents",
+  "type": "cause",
+  "system": "body",
+  "also": "rear cab vents, air extractor, pressure relief vent, body vent, dust in cab, dirt enters cab, dusty interior, SSM 51263, water behind rear seat",
+  "summary": "Flaps in the back wall of the cab, hidden by the bed, let air out when you shut a door. If they do not seal, water comes in behind the rear seat. On one truck the bed had to come off for new vents.\nWhile the air recirculates, dust also gets in, through vents and doors. On dusty roads Ford advises closed windows and defrost.",
+  "how": [
+   "Look behind the rear seat for dust trails or water marks around the vents.",
+   "Shut a door and check that the flaps move freely and fall closed again.",
+   "Run water without pressure between cab and bed while someone watches inside.",
+   "Clean the frame of the vent and seat it again. Replace it if the seal is bent.",
+   "If it can only be reached from outside, the bed has to be raised or taken off: a job for a shop."
+  ],
+  "fixed_by": [
+   "leak-sealing"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11307735",
+   "https://www.nhtsa.gov/?nhtsaId=11307725",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-51263.shtml"
+  ]
+ },
+ "leak-sealing": {
+  "label": "Find and seal the leak",
+  "type": "fix",
+  "system": "body",
+  "also": "water leak repair, seam sealer, hose test, water test, reseal, dry carpet, leak detection, silicone",
+  "summary": "Find the leak first: silicone on a guess only moves the water. Run a hose without pressure over one area at a time, from the bottom up.\n- Cowl seam: automotive seam sealer on clean paint.\n- Third brake light: new gasket or lamp.\n- Cab vents: new ones, with the bed off.\n- A/C drain: an added elbow.\nThen dry the padding under the carpet, or mold follows.",
+  "fixes": [
+   "ac-drain-leak",
+   "wet-tail-light"
+  ],
+  "sources": [
+   "https://www.f150forum.com/f118/water-leak-cowl-seam-474781/",
+   "https://www.f150forum.com/f118/leaking-3rd-brake-light-458677/",
+   "https://www.nhtsa.gov/?nhtsaId=11307735",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-tsb-20-2170.shtml",
+   "https://www.nhtsa.gov/?nhtsaId=11450972"
+  ]
+ },
+ "rear-window-shatters": {
+  "label": "Rear window shatters",
+  "type": "symptom",
+  "system": "body",
+  "also": "back glass exploded, rear glass broke by itself, back window shattered, rear defroster explosion, glass burst, sliding rear window broken",
+  "summary": "The rear glass bursts with a bang, parked or driving, without a stone. About 40 of 1,967 owner complaints describe it. Some windows burst as a door was shut, after a remote start or with the rear defroster on; many had none of these. The cause is not settled and there is no recall.\nWith the defroster on, two owners also had smoke in the cab and a third truck burned out, so look for burn marks before new glass goes in. It is usually an insurance claim; one owner had a $1,000 deductible.",
+  "how": [
+   "Switch the rear defroster off. If you see smoke or smell burning, get everyone out and call 911.",
+   "Keep bare hands away from the glass. Take photos and note the temperature and what was switched on.",
+   "Ask your insurer about glass coverage before you order anything.",
+   "Look at the defroster contacts and wires for burns or melted plastic.",
+   "Have a glass shop fit the new window and check the frame for anything that presses on the glass.",
+   "Report it to NHTSA. Recalls start with such reports."
+  ],
+  "caused_by": [
+   "rear-defroster-fault"
+  ],
+  "fixed_by": [
+   "rear-window-replacement"
+  ],
+  "related": [
+   "remote-start-tricks"
+  ],
+  "sources": [
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=F-150%20SUPER%20CREW&modelYear=2018",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://www.nhtsa.gov/?nhtsaId=11497066",
+   "https://www.nhtsa.gov/?nhtsaId=11504512",
+   "https://www.nhtsa.gov/?nhtsaId=11446091",
+   "https://www.nhtsa.gov/?nhtsaId=11375579",
+   "https://www.nhtsa.gov/?nhtsaId=11175021",
+   "https://www.nhtsa.gov/?nhtsaId=11419184",
+   "https://www.nhtsa.gov/?nhtsaId=11307478"
+  ]
+ },
+ "rear-defroster-fault": {
+  "label": "Rear defroster fault",
+  "type": "cause",
+  "system": "body",
+  "also": "defroster not working, defroster terminal broke off, heated rear window, grid lines, defroster smoke, SSM 48490, defroster tab",
+  "summary": "Only trucks with a rear defroster. The wire contacts on the glass come off or overheat. On glass whose contacts sit under a molded plastic cover Ford allows no repair: once a contact is off, the whole rear window has to be replaced. If a dealer offers to glue it, show them Ford's service message 48490.\nThere is a reason. On one XLT a dealer glued the wires back at 13,542 miles; two days later the window burst and the truck burned. Another owner had two of three sections dead, and the warranty was refused.",
+  "how": [
+   "Switch it on for a few minutes on a misty window and see which lines clear.",
+   "Switch it off at once if you smell burning or see smoke.",
+   "Look at the side contacts, where the wires meet the glass, for loose tabs and brown marks. Do not pull on them.",
+   "Do not glue or solder a loose contact. Leave the defroster off until the glass is replaced.",
+   "If nothing works at all, check the fuse and the relay first."
+  ],
+  "leads_to": [
+   "burning-smell"
+  ],
+  "fixed_by": [
+   "rear-window-replacement"
+  ],
+  "related": [
+   "battery-saver"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2020/MC-10170985-0001.pdf",
+   "https://www.nhtsa.gov/?nhtsaId=11307478",
+   "https://www.nhtsa.gov/?nhtsaId=11184319"
+  ]
+ },
+ "rear-window-replacement": {
+  "label": "New rear window",
+  "type": "fix",
+  "system": "body",
+  "also": "back glass replacement, rear glass, power sliding window glass, back window cost, auto glass, sliding window track",
+  "summary": "Tell the glass shop: fixed or sliding, with or without defroster, which tint. An online Ford parts store asked $307 to $337 for fixed glass in December 2026, before labor. Ask your insurer first. On a power sliding window have the track checked too: at about 60,000 miles one came loose at the top, and the window almost fell out.",
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2020/MC-10170985-0001.pdf",
+   "https://www.nhtsa.gov/?nhtsaId=11497066",
+   "https://www.nhtsa.gov/?nhtsaId=11601577",
+   "https://www.fordpartsgiant.com/parts-list/2018-ford-f_150/body_and_paint/back_window_glass.html"
+  ]
+ },
+ "moonroof-sticks": {
+  "label": "Moonroof sticks or leaks",
+  "type": "symptom",
+  "system": "body",
+  "also": "panoramic roof, sunroof, twin-panel moonroof, vista roof, moonroof won't close, moonroof noise, option 43V, sunroof opens by itself",
+  "summary": "Only the twin-panel moonroof (43V) of SuperCrews, an option on most trims from XLT 301A up; not the single one (43M) of SuperCabs. It binds, stays open or shut, chatters or lets rain in. 23 of 1,967 owner complaints are about it, 17 of them from the 3.5 EcoBoost, at 36,000 to 90,500 miles (own count).\nRepairs cost two owners $4,300 and $5,507. In one truck a metal piece fell into the driver's lap; on another the roof began to come off at 75 mph. A rattle from the roof is the early sign: stop using it then.",
+  "how": [
+   "Keep hands and children away from the opening. The motor is strong.",
+   "Stop using it as soon as it rattles or moves crooked. One more try can break the bracket.",
+   "Clean sand and leaves out of the tracks.",
+   "Pour a little water into the corner drains and check that it runs out below the truck.",
+   "Have a shop look at the glass brackets and guides before a whole new frame is ordered.",
+   "If it is stuck open, cover it from outside and park indoors. Do not pry it shut."
+  ],
+  "caused_by": [
+   "broken-moonroof-bracket"
+  ],
+  "leads_to": [
+   "water-leak"
+  ],
+  "fixed_by": [
+   "moonroof-repair"
+  ],
+  "sources": [
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=F-150%20SUPER%20CREW&modelYear=2018",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://static.nhtsa.gov/odi/tsbs/2021/MC-10201618-0001.pdf",
+   "https://www.nhtsa.gov/?nhtsaId=11400118",
+   "https://www.nhtsa.gov/?nhtsaId=11625401",
+   "https://www.nhtsa.gov/?nhtsaId=11570355",
+   "https://www.nhtsa.gov/?nhtsaId=11676285",
+   "https://www.nhtsa.gov/?nhtsaId=11322615",
+   "https://www.f150forum.com/attachments/f118/476108-2018-f150-order-guide-2018-f150-order-guide.pdf",
+   "https://www.nhtsa.gov/?nhtsaId=11307727"
+  ]
+ },
+ "broken-moonroof-bracket": {
+  "label": "Broken moonroof bracket",
+  "type": "cause",
+  "system": "body",
+  "also": "glass bracket cracked, moonroof track, moonroof guide, sunroof rail, moonroof frame, TSB 21-2292, TSB 18-2374, TSB 19-2169, TSB 19-2374, SSM 46899, SSM 46946, SSM 47014, SSM 47067, SSM 47395",
+  "summary": "Only trucks with the twin-panel moonroof. The brackets that carry the glass crack, the panel runs crooked, and tracks and guides break next. Owners report a failed roof at 36,000 to 90,500 miles (own count), and rain can follow. Show the dealer Ford's repair bulletin 21-2292 (2015-2021 trucks): it replaces only the glass brackets, both of them, not the whole roof frame.",
+  "how": [
+   "Open only the shade and look along the front edge of the glass. One corner higher than the other points to a broken bracket.",
+   "Leave the roof shut and do not press the switch again.",
+   "Have the glass lifted out and brackets, guides and tracks checked.",
+   "Replace cracked brackets and bent tracks together, then let the roof relearn its end positions.",
+   "Check the drains while the glass is out."
+  ],
+  "leads_to": [
+   "noise-rattle"
+  ],
+  "fixed_by": [
+   "moonroof-repair"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2021/MC-10201618-0001.pdf",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-46899.shtml",
+   "https://www.nhtsa.gov/?nhtsaId=11570355",
+   "https://www.nhtsa.gov/?nhtsaId=11519104",
+   "https://www.nhtsa.gov/?nhtsaId=11428674",
+   "https://www.nhtsa.gov/?nhtsaId=11532703",
+   "https://www.nhtsa.gov/?nhtsaId=11625401",
+   "https://www.nhtsa.gov/?nhtsaId=11676285",
+   "https://www.nhtsa.gov/?nhtsaId=11322615"
+  ]
+ },
+ "moonroof-repair": {
+  "label": "Moonroof repair",
+  "type": "fix",
+  "system": "body",
+  "also": "panoramic roof repair cost, moonroof replacement, sunroof frame, moonroof bracket replacement, vista roof price, FL3Z-1651070-E, TSB 21-2292",
+  "summary": "Only trucks with the twin-panel moonroof. Ford's bulletin replaces just the glass brackets (guide kit FL3Z-1651070-E): 1.1 hours of labor if the glass still reaches the vent position, 2.9 if the motors must be reset. Without warranty one owner paid $4,300, another $5,507 for a broken track. Ask which parts are broken before you agree to a whole roof.",
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2021/MC-10201618-0001.pdf",
+   "https://www.nhtsa.gov/?nhtsaId=11400118",
+   "https://www.nhtsa.gov/?nhtsaId=11625401"
+  ]
+ },
+ "paint-bubbles": {
+  "label": "Paint bubbles or flakes",
+  "type": "symptom",
+  "system": "body",
+  "also": "paint peeling, bubbling paint, corrosion under paint, aluminum corrosion, white powder, white dust, TSB 20-2233, TSB 19-2026, hood corrosion",
+  "summary": "Aluminum does not rust, but it corrodes: the paint bubbles or peels, with or without white dust. Ford recommends a new panel, by now at your cost: the body corrosion warranty ran 5 years.\nPaint that flakes off clean metal is a paint fault instead; one owner reports it on roof and tailgate at about 27,000 miles. Rinse off bird droppings and spilled fuel at once.",
+  "how": [
+   "Look under the edge of the bubble. White powder means corrosion, clean metal means paint that does not stick.",
+   "Touch up stone chips soon, before water gets under the edge.",
+   "Ask a body shop that keeps separate tools for aluminum. Steel dust starts new corrosion.",
+   "If only the paint lifts, have the panel stripped and painted.",
+   "If the metal has corroded, plan for a new panel. Sanding and repainting does not last."
+  ],
+  "fixed_by": [
+   "panel-replacement"
+  ],
+  "related": [
+   "frame-rust"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2020/MC-10177863-0001.pdf",
+   "https://www.nhtsa.gov/?nhtsaId=11661636",
+   "https://static.nhtsa.gov/odi/inv/2024/INRD-PE24030-27773.pdf",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=375"
+  ]
+ },
+ "panel-replacement": {
+  "label": "New body panel",
+  "type": "fix",
+  "system": "body",
+  "also": "fender replacement, hood replacement, bed side replacement, aluminum repair, aluminum body shop, panel price, tailgate shell",
+  "summary": "Bare Ford panels at an online store in December 2026, before paint and labor: front fender $267 to $294, hood about $890, bed side for the 5.5-foot bed $1,170 to $1,350, plain tailgate $606, fuel door $36. Body and bed are aluminum: pick a shop with separate tools. Dents from a tailgate that opened by itself may be Ford's bill.",
+  "related": [
+   "tailgate-program"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2020/MC-10177863-0001.pdf",
+   "https://www.fordpartsgiant.com/parts-list/2018-ford-f_150/body_and_paint/dash_panel_and_front_fenders.html",
+   "https://www.fordpartsgiant.com/parts-list/2018-ford-f_150/body_and_paint/hood_and_related_parts.html",
+   "https://www.fordpartsgiant.com/parts-list/2018-ford-f_150/body_and_paint/pick_up_box_tailgate_and_tonneau.html",
+   "https://static.nhtsa.gov/odi/tsbs/2022/MC-10211996-0001.pdf",
+   "https://www.fordpartsgiant.com/parts-list/2018-ford-f_150/body_and_paint/fuel_tank_filler_door_and_controls.html"
+  ]
+ },
+ "frame-rust": {
+  "label": "Rusty frame and axle",
+  "type": "symptom",
+  "system": "body",
+  "also": "frame rust, undercarriage rust, rear axle rust, surface rust, undercoating, POR-15, road salt, spare tire winch rusted",
+  "summary": "Frame and axles are steel, and they turn brown early: one 2018 was rusty after a few months in a driveway. A brown film on hard metal is only surface rust; flakes, holes or soft spots are not, above all near suspension mounts and brake lines.\nLower the spare tire once a year: on one truck the lock of its winch had rusted solid by 105,000 miles.",
+  "how": [
+   "Look under the truck with a lamp after winter: frame, axles, brake lines, spare tire winch.",
+   "Support the truck on stands on level ground before you go under it. Never rely on a jack.",
+   "Tap and scrape a few spots. Brown dust on hard metal is surface rust; flakes and soft spots are not.",
+   "Rinse the underside after salt, above all the inside of the frame.",
+   "Treat and paint surface rust while it is still thin.",
+   "Have a shop look at flaking rust near suspension mounts and brake lines before you drive on."
+  ],
+  "related": [
+   "winter-care"
+  ],
+  "sources": [
+   "https://www.f150forum.com/f118/frame-rust-460552/index2/",
+   "https://www.nhtsa.gov/?nhtsaId=11759756"
+  ],
+  "fixed_by": [
+   "rust-treatment"
+  ]
+ },
+ "wind-noise": {
+  "label": "Wind noise at speed",
+  "type": "symptom",
+  "system": "body",
+  "also": "whistling, whistle at highway speed, wind whistle mirror, windshield whistle, door seal noise, mirror foam",
+  "summary": "A whistle or roar that starts at about 40 to 50 mph usually comes from one small gap.\n- Mirror: the owner of a 2019 found that the foam in the mirror base had shrunk. Added foam ended the noise.\n- Windshield: one 2018 owner hears it from there; the cause was not found.\n- Doors: a flat or folded seal, or a door that does not sit flush.\nPainter's tape finds the gap: cover one spot at a time.",
+  "how": [
+   "Drive at the speed where it starts and let a passenger find the side.",
+   "Cover one suspect at a time with painter's tape: mirror base, windshield edge, door seams. Drive again after each.",
+   "Close the gap that the tape has found, with new foam, a new seal or a new molding.",
+   "Check that the door sits flush and that its seal is not folded.",
+   "If the windshield edge is the source, have a glass shop test it for leaks as well."
+  ],
+  "related": [
+   "mirror-fault",
+   "noise-rattle"
+  ],
+  "sources": [
+   "https://www.f150forum.com/f118/wind-mirror-noise-there-fix-337448/",
+   "https://www.nhtsa.gov/?nhtsaId=11492469"
+  ]
+ },
+ "mirror-fault": {
+  "label": "Power mirrors act up",
+  "type": "symptom",
+  "system": "body",
+  "also": "power fold mirror, mirror clicking, mirror won't fold, mirror vibrates, loose mirror, tow mirror, memory mirror, double image, SSM 51937, SSM 51265, SSM 47075, SSM 49217, SSM 51829, broken mirror, mirror glass, side mirror",
+  "summary": "Mostly trucks with power folding or memory mirrors, which a plain XLT does not have. If one clicks, goes dead or hangs loose, it was usually folded by hand and has lost its position. Have it synchronized before anything is replaced: show the dealer Ford's service message 51937.\nMemory mirrors that move and click by themselves (trucks built up to January 18, 2020) need new software in the door modules.",
+  "how": [
+   "Do not fold power mirrors by hand, and switch them in before a car wash.",
+   "Run the power fold in and out a few times with the switch, until the mirror catches. One loud click is normal.",
+   "If only the glass has stopped moving, check the fuse and the mirror's plug.",
+   "Check that the mirror is bolted tight to the door.",
+   "Ask the dealer for the synchronization before you pay for a new mirror."
+  ],
+  "caused_by": [
+   "rodent-wiring-damage"
+  ],
+  "leads_to": [
+   "noise-rattle"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-51937.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-49217.shtml",
+   "https://www.nhtsa.gov/?nhtsaId=11271179",
+   "https://www.f150forum.com/attachments/f118/476108-2018-f150-order-guide-2018-f150-order-guide.pdf"
+  ],
+  "fixed_by": [
+   "mirror-replacement"
+  ]
+ },
+ "running-boards-off": {
+  "label": "Power steps do not move",
+  "type": "symptom",
+  "system": "body",
+  "also": "power running boards, deployable running boards, running boards stuck, running boards won't come out, U3003, SSM 50154",
+  "summary": "Only trucks with power running boards, from Lariat 502A up; no 2018 XLT left the factory with them. After a low battery the truck can switch them from Auto to Off by itself, with code U3003:16. The steps are fine. Charge or replace the battery, then set them back to Auto under Advanced Settings in the instrument cluster.",
+  "how": [
+   "Open the settings in the instrument cluster and set the running boards to Auto.",
+   "Test and charge the battery, or the setting drops out again.",
+   "Open each door and listen. If only one side fails, look for ice, stones or a dead motor.",
+   "Clear ice and stones from the hinges, and keep your hands out while a door moves.",
+   "If one side stays dead, have the motor and its plug tested."
+  ],
+  "fixed_by": [
+   "battery-replacement"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-50154.shtml",
+   "https://www.f150forum.com/attachments/f118/476108-2018-f150-order-guide-2018-f150-order-guide.pdf"
+  ]
+ },
+ "raptor-roof-rivets": {
+  "label": "Missing roof rivets",
+  "type": "cause",
+  "system": "body",
+  "also": "17V-598, 17S29, Raptor SuperCab recall, roof brace, roof rail rivets",
+  "summary": "Only certain 2018 Raptor SuperCabs without a moonroof; no XLT is affected. Rivets may be missing where the roof braces meet the roof rail, so the roof protects less in a rollover. In recall 17V-598 (Ford 17S29) the dealer adds them free of charge, a shop visit and not a software update.",
+  "how": [
+   "Check the VIN for the recall, online or at a dealer.",
+   "If it is open, book the free shop visit.",
+   "Keep the repair order with the truck's papers."
+  ],
+  "fixed_by": [
+   "recall-check"
+  ],
+  "sources": [
+   "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=f-150&modelYear=2018"
+  ]
+ },
+ "tailgate-opens-itself": {
+  "label": "Tailgate opens by itself",
+  "type": "symptom",
+  "system": "bed-towing",
+  "also": "tailgate drops, tailgate falls open, tailgate pops open, tailgate opens while driving, tailgate unlatches, power release tailgate, lost cargo",
+  "summary": "The tailgate drops while the truck is parked or on the road; one owner counted more than 15 times in four months. 60 of 1,967 owner complaints mention the tailgate, about 50 because it opened by itself. It has fallen on trailers and trailer jacks.\nTwo faults, two free repairs: water in the wiring of the power release (program 21M06), and latches that let go, also on manual tailgates (recall 21V-983, only Dearborn trucks built February 7 to April 16, 2018). Ford names harmless causes too: the fob button pressed by accident, or a bed cover that keeps the tailgate from latching.",
+  "how": [
+   "Check the VIN for the latch recall, and ask a dealer about the tailgate wiring program.",
+   "Until it is repaired, strap the tailgate shut and tie down every load.",
+   "Close it firmly and pull on both upper corners. A bed cover or rail must not keep it from latching.",
+   "Do not park with a trailer jack or a raised hitch right behind the tailgate.",
+   "After it has dropped, listen for a relay that keeps clicking in the dash. That points to the wiring.",
+   "Take photos of any dents, because the program can cover them. If it opens again after the repair, go back."
+  ],
+  "caused_by": [
+   "wet-tailgate-wiring",
+   "faulty-tailgate-latch"
+  ],
+  "fixed_by": [
+   "tailgate-program",
+   "recall-check"
+  ],
+  "related": [
+   "tailgate-tricks"
+  ],
+  "sources": [
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=F-150%20SUPER%20CREW&modelYear=2018",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://www.nhtsa.gov/?nhtsaId=11171071",
+   "https://www.nhtsa.gov/?nhtsaId=11190416",
+   "https://www.nhtsa.gov/?nhtsaId=11616350",
+   "https://www.nhtsa.gov/?nhtsaId=11220555",
+   "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://static.nhtsa.gov/odi/tsbs/2022/MC-10211996-0001.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2020/MC-10174387-0001.pdf",
+   "https://static.nhtsa.gov/odi/rcl/2021/RCMN-21V983-9694.pdf"
+  ]
+ },
+ "wet-tailgate-wiring": {
+  "label": "Water in tailgate wiring",
+  "type": "cause",
+  "system": "bed-towing",
+  "also": "C408 connector, tailgate harness, tailgate release switch, tailgate handle switch, frame connector corroded, relay clicking in dash, 20N01, 20N03",
+  "summary": "Only tailgates with the power release. Water gets into the wiring, above all at the connector on the left frame rail near the rear (C408), and the short acts like a press on the button. Ford's repair bypasses the connector and adds a new release switch. It does not always last: one tailgate opened again on the road in September 2026, 16 months after the repair.",
+  "how": [
+   "Note whether it happens mostly after rain or a car wash.",
+   "Look at the connector on the left frame rail near the rear for green pins.",
+   "Do not just unplug it and drive off: other rear functions may run through it.",
+   "Ask for Ford's free wiring repair instead of a cleaned plug.",
+   "Keep the repair order, so that you can claim again if it returns."
+  ],
+  "fixed_by": [
+   "tailgate-program"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2020/MC-10174387-0001.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2022/MC-10211996-0001.pdf",
+   "https://www.nhtsa.gov/?nhtsaId=11190416",
+   "https://www.nhtsa.gov/?nhtsaId=11770761"
+  ]
+ },
+ "faulty-tailgate-latch": {
+  "label": "Faulty tailgate latches",
+  "type": "cause",
+  "system": "bed-towing",
+  "also": "21V-983, 21S53, tailgate latch recall, tailgate latch replacement, manual tailgate, both latches",
+  "summary": "Recall 21V-983 (Ford 21S53) covers only 2018 F-150s built in Dearborn (11th VIN character F) from February 7 to April 16, 2018, with manual and with power release tailgates. The latches may let go while you drive, and cargo ends up on the road. In a free shop visit the dealer checks both and replaces each one that has a black plastic housing; silver metal ones are fine. That does not cure the wiring fault of the power release, so one truck can need the recall and the wiring program.",
+  "how": [
+   "Check the VIN for the recall, online or at a dealer.",
+   "Until then strap the tailgate shut and tie down all cargo.",
+   "Close it firmly and pull on both upper corners. Both sides must hold.",
+   "Have both latches checked and each faulty one replaced, free of charge.",
+   "With a power release, ask about the wiring program on the same visit."
+  ],
+  "fixed_by": [
+   "recall-check"
+  ],
+  "sources": [
+   "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://www.nhtsa.gov/?nhtsaId=11512866",
+   "https://static.nhtsa.gov/odi/rcl/2021/RCMN-21V983-9694.pdf"
+  ]
+ },
+ "tailgate-program": {
+  "label": "Free tailgate repair",
+  "type": "fix",
+  "system": "bed-towing",
+  "also": "20N01, 20N03, 21M06, 21M08, 20S01, tailgate customer satisfaction program, tailgate extended warranty, tailgate release switch, GB5Z-9C888-A, LL3Z-14A411-D",
+  "summary": "For power release tailgates that open by themselves.\n- 21M06 (2015-2020): free for 10 years or 150,000 miles from the first sale, whichever comes first, as often as needed, also for later owners, but not with a canceled warranty (salvage title). Photos of a dented tailgate can bring payment.\n- 20N03 (certain 2015-2018): one repair, until April 3, 2030 or 150,000 miles.\nThe dealer bypasses the wet connector and fits a new switch. Afterward the button may need two presses.",
+  "related": [
+   "recall-check",
+   "warranty-left",
+   "bulletins-explained"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2022/MC-10211996-0001.pdf",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-21m06-s1.shtml",
+   "https://static.nhtsa.gov/odi/tsbs/2020/MC-10174387-0001.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2022/MC-10214132-0001.pdf",
+   "https://www.nhtsa.gov/?nhtsaId=11512866"
+  ]
+ },
+ "tailgate-stuck": {
+  "label": "Tailgate will not open",
+  "type": "symptom",
+  "system": "bed-towing",
+  "also": "tailgate won't open, tailgate actuator, tailgate button dead, tailgate stuck closed, tailgate release motor, tailgate control module",
+  "summary": "The button does nothing, or the tailgate only lets go halfway. With a weak battery or while the truck moves it never opens. Otherwise owners name a dead release motor (actuator), at 26,000 miles and refused by the extended warranty, or a failed tailgate control module.\nNever let a child or an animal ride under a bed cover: behind one stuck tailgate an animal died, because even the dealer could not open it.",
+  "how": [
+   "Unlock the truck, then press the button while someone pushes the tailgate inward. Stand to the side: it drops when it lets go.",
+   "Listen. Silence points to a weak battery, fuse, switch or actuator; a motor that runs without effect points to a stiff latch.",
+   "Try both the button and the fob, if yours can release the tailgate.",
+   "Reach the inner panel from the bed, take it off and work the latches by hand. Keep fingers clear and have someone hold the tailgate, because it can fall open.",
+   "Clean and grease both latches before you buy an actuator."
+  ],
+  "caused_by": [
+   "weak-battery"
+  ],
+  "related": [
+   "tailgate-opens-itself",
+   "wet-tailgate-wiring",
+   "tailgate-tricks"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11431589",
+   "https://www.nhtsa.gov/?nhtsaId=11343951",
+   "https://www.nhtsa.gov/?nhtsaId=11566383",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=75"
+  ],
+  "fixed_by": [
+   "tailgate-latch-parts"
+  ]
+ },
+ "tailgate-step-sticks": {
+  "label": "Tailgate step sticks",
+  "type": "symptom",
+  "system": "bed-towing",
+  "also": "tailgate step, man step, tailgate ladder, step won't open, step pops up while driving, step cover warped, SSM 50590, SSM 48899, SSM 51185",
+  "summary": "Only tailgates with the fold-out step. It jams, will not come out, or pops up while you drive. Ford suspects a wrong adjustment, not a broken part, on 2018-2022 trucks. If only the plastic cover of the step is warped or loose, that cover is sold separately.",
+  "how": [
+   "Clean sand and ice out of the slot and the hinges.",
+   "Move the step slowly by hand and feel where it rubs.",
+   "Tighten loose screws, and use a dry lubricant. Grease collects grit.",
+   "Strap the step down if it does not stay latched while you drive.",
+   "Have a dealer do Ford's adjustment before any part is ordered."
+  ],
+  "related": [
+   "tailgate-stuck",
+   "tailgate-tricks",
+   "panel-replacement"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-50590.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-51185.shtml",
+   "https://www.fordpartsgiant.com/parts-list/2018-ford-f_150/body_and_paint/pick_up_box_tailgate_and_tonneau.html"
+  ],
+  "fixed_by": [
+   "tailgate-step-adjustment"
+  ]
+ },
+ "dash-top-lifts": {
+  "label": "Dash top lifts",
+  "type": "symptom",
+  "system": "interior",
+  "also": "dashboard warped, dash bubble, dash coming up, gap at windshield, defroster vent lifting, dash panel warping, TSB 20-2268, TSB 19-2041, SSM 47270",
+  "summary": "On XL and XLT trucks the upper dash panel warps and rises at the defroster vents. Nine owners report it, one with a three-inch gap. It takes defroster air from the windshield, and in two trucks the plastic over the passenger airbag bulged too.\nFord's repair is a new upper section: show the dealer repair bulletin 20-2268 (2015-2020 trucks). Ford pays only while a warranty or service plan covers the truck.",
+  "how": [
+   "Take dated photos with a ruler, so that you can show whether it grows.",
+   "Use a windshield shade and park out of the sun. Heat makes the plastic move.",
+   "Check that the defroster still clears the glass.",
+   "Do not glue, screw or tape anything over the passenger airbag.",
+   "Ask the dealer, your service plan and Ford customer service before you pay.",
+   "Leave the replacement to a shop that works on airbags."
+  ],
+  "fixed_by": [
+   "dash-panel-replacement"
+  ],
+  "related": [
+   "noise-rattle"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2021/MC-10194511-0001.pdf",
+   "https://www.nhtsa.gov/?nhtsaId=11110895",
+   "https://www.nhtsa.gov/?nhtsaId=11614902",
+   "https://www.nhtsa.gov/?nhtsaId=11297254",
+   "https://www.nhtsa.gov/?nhtsaId=11102663"
+  ]
+ },
+ "dash-panel-replacement": {
+  "label": "New upper dash panel",
+  "type": "fix",
+  "system": "interior",
+  "also": "KL3Z-1504320-SC, dash replacement cost, dashboard replacement, instrument panel upper section, dash cap, dash cover, TSB 20-2268",
+  "summary": "Ford's repair for the warped top on XL and XLT trucks: upper section KL3Z-1504320-SC. Ford allows 6.2 hours of labor (bench seat), 6.5 (console) or 7.0 (floor shifter), so get a written quote. One replaced panel warped again. A stick-on cover only hides the gap. Shop work: the passenger airbag is involved, and nothing may ever lie over it.",
+  "related": [
+   "heater-box-repair"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2021/MC-10194511-0001.pdf",
+   "https://www.nhtsa.gov/?nhtsaId=11297254"
+  ]
+ },
+ "interior-lids-stick": {
+  "label": "Glove box or bin sticks",
+  "type": "symptom",
+  "system": "interior",
+  "also": "glove box won't close, glove box crooked, glove box latch, console bin stuck, media bin door, console lid, TSB 19-2341, TSB 19-2285, TSB 19-2206, TSB 19-2071, TSB 18-2306, TSB 18-2364",
+  "summary": "Two small faults, each quickly repaired.\n- Glove box crooked or hard to latch: often its two rubber bumpers stand too tall because the door was left open, or the mat in the tray has slipped. Ford adjusts first and replaces the door only if it is still crooked.\n- Bin in the console stuck: the small switch that locks it in a crash (inertia switch) has jammed. A dealer frees it in about 20 minutes; only if that fails does it need a new bin.",
+  "how": [
+   "Empty the glove box and straighten the mat at the bottom of the tray.",
+   "Pull off its two rubber bumpers and close it. If it shuts now, put them back and shut it hard, so that both sides latch.",
+   "Leave it closed for a day; the bumpers then settle.",
+   "If it is still crooked, check that the catches and both hinge pins are fully seated.",
+   "Console bin: press it firmly shut, then release it. Do not pry it open with a screwdriver.",
+   "If the bin stays stuck, have the dealer free the switch behind it."
+  ],
+  "related": [
+   "noise-rattle"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2019/MC-10168756-0001.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2019/MC-10153915-9999.pdf"
+  ],
+  "fixed_by": [
+   "glove-box-adjustment"
+  ]
+ },
+ "cracked-airbag-cover": {
+  "label": "Cracked airbag cover",
+  "type": "symptom",
+  "system": "interior",
+  "also": "steering wheel cracked, horn pad cracked, driver airbag, airbag cover split, SSM 50786, SSM 50419, steering wheel center crack",
+  "summary": "The pad in the middle of the steering wheel splits. Ford knows it from 2015-2020 trucks and has an updated airbag: show the dealer service message 50786. There is no special program: the repair is free only while a warranty or extended plan still covers the truck. One cover replaced in 2019 had cracked again by 2021. Never glue, tape or cover it: that changes how the airbag opens.",
+  "how": [
+   "Look along the middle of the pad for a fine line in good light. Do not press or pick at it.",
+   "Do not glue, tape, paint or cover it.",
+   "Do not take the airbag out yourself. It is an explosive part.",
+   "Have a trained shop fit the updated airbag, and ask the dealer for goodwill first.",
+   "Report it to NHTSA. Recalls start with such reports."
+  ],
+  "related": [
+   "airbag-light",
+   "recall-check"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2022/MC-10212120-0001.pdf",
+   "https://www.nhtsa.gov/?nhtsaId=11450256",
+   "https://www.nhtsa.gov/?nhtsaId=11446327",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=50",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=51"
+  ],
+  "fixed_by": [
+   "driver-airbag-replacement"
+  ]
+ },
+ "airbag-light": {
+  "label": "Airbag light on",
+  "type": "symptom",
+  "system": "interior",
+  "also": "SRS light, air bag warning, restraint system message, clock spring, seat connector, passenger airbag light",
+  "summary": "With this light on, airbags and belt tensioners may not work in a crash. For the 2018 F-150 no bulletin or recall names a typical cause. One owner's restraint warning came from wiring that rodents had chewed, at 63,000 miles.\nOn cars in general the plugs under the front seats and the coiled cable in the steering wheel (clock spring) are the usual suspects. If a seat was moved or taken out shortly before, start there.",
+  "how": [
+   "Read the code with a scan tool that can talk to the airbag module. It names the circuit.",
+   "Think back: was a seat moved, taken out or cleaned underneath?",
+   "Do not unplug, measure or bridge anything there. An airbag can go off.",
+   "Look for chewed wires and water below the seats without touching the yellow plugs.",
+   "Have a shop repair it soon. Never silence the light or fit a resistor: the airbag may then fail in a crash."
+  ],
+  "related": [
+   "scan-tool",
+   "seat-heater-dead"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11785535"
+  ]
+ },
+ "airbag-label": {
+  "label": "Missing airbag label",
+  "type": "topic",
+  "system": "interior",
+  "also": "24V-852, 24C39, airbag warning label, dashboard label, label recall",
+  "summary": "The mildest recall on the list: on certain 2018-2024 F-150s the airbag warning label may be missing from the dashboard (24V-852, Ford 24C39). The airbags are fine. You need no dealer visit: Ford mails the label free of charge. The letters went out on December 19, 2024, so a used truck's may have gone to an earlier owner. Ford's number is 1-866-436-7332.",
+  "related": [
+   "recall-check",
+   "cracked-airbag-cover"
+  ],
+  "sources": [
+   "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=f-150&modelYear=2018"
+  ]
+ },
+ "belt-fire-risk": {
+  "label": "Seat belt fire risk",
+  "type": "cause",
+  "system": "interior",
+  "also": "18V-568, 18S27, seat belt pretensioner recall, B-pillar fire, belt tensioner sparks, fire after crash",
+  "summary": "Recall for certain Regular Cab and SuperCrew trucks of 2015-2018. In a crash a small charge pulls the front belts tight, and its sparks can light carpet or insulation at the pillar beside the seat (18V-568, Ford 18S27).\nIt has happened: about a dozen 2018 owners report a fire at a front seat after a crash, several of them minutes later. The free remedy is a shop visit: insulation and wiring tape come out, heat-resistant tape goes in.",
+  "how": [
+   "Check the VIN for the recall, online or at a dealer.",
+   "Book the free repair, even if the truck drives perfectly.",
+   "After a crash that set off airbags or belts, leave the truck if you can do so safely, and watch the pillars between the doors for smoke. Move badly hurt people only if there is smoke, fire or another danger.",
+   "Do not open the pillar trim yourself. The belt tensioner behind it is an explosive part."
+  ],
+  "fixed_by": [
+   "recall-check"
+  ],
+  "sources": [
+   "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://www.nhtsa.gov/?nhtsaId=11124717",
+   "https://www.nhtsa.gov/?nhtsaId=11119626",
+   "https://www.nhtsa.gov/?nhtsaId=11127993",
+   "https://www.nhtsa.gov/?nhtsaId=11111822",
+   "https://www.nhtsa.gov/?nhtsaId=11129828"
+  ]
+ },
+ "loose-recliner": {
+  "label": "Loose seatback recliner",
+  "type": "cause",
+  "system": "interior",
+  "also": "19V-633, 19C07, seat back recall, seatback falls back, recliner pawl, manual seat recall, seat won't lock upright",
+  "summary": "Recall for certain 2018-2020 trucks with front seatbacks moved by hand, as in the XLT 300A. The hinge with the lever (recliner) may lack a locking tooth, so the seatback is loose and may not hold you in a crash (19V-633, Ford 19C07). The dealer inspects the seat and replaces the structure if needed, free of charge.\nTwo XLT reports, perhaps by one owner, describe a driver's seatback that falls back while driving. Do not drive on such a seat, recall or not.",
+  "how": [
+   "Rock the seatback hard with both hands. It must not move or click.",
+   "Check the VIN for the recall.",
+   "Do not drive on a seat whose back gives way.",
+   "Have the seat structure inspected and replaced. A side airbag sits in it, so this is shop work."
+  ],
+  "leads_to": [
+   "seat-moves"
+  ],
+  "fixed_by": [
+   "recall-check"
+  ],
+  "sources": [
+   "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://www.nhtsa.gov/?nhtsaId=11281698",
+   "https://www.nhtsa.gov/?nhtsaId=11311963",
+   "https://www.f150forum.com/attachments/f118/476108-2018-f150-order-guide-2018-f150-order-guide.pdf"
+  ]
+ },
+ "seat-moves": {
+  "label": "Seat moves or clunks",
+  "type": "symptom",
+  "system": "interior",
+  "also": "seat rocks, loose driver seat, seat shifts in turns, seat clunk, seat pan, seat slides back, TSB 22-2104, TSB 21-2236, TSB 18-2361",
+  "summary": "The front seat shifts sideways or clunks in turns. That is a known weakness of the seat track, and the repair is small: two pieces of hose with clamps, no new seat.\nA driver's seat that slides back by itself, or a back that falls, is another matter. Two owners report a seat that slid back, at 3,797 and at 11,000 miles, two more reports describe a back that fell while driving. A loose back may be covered by the free recall 19V-633. Treat it as dangerous, because you can lose the pedals: have it repaired before you drive on.",
+  "how": [
+   "With the truck parked, push the cushion left, right and back with both hands.",
+   "Look for bottles or tools that jam the rails, and keep your hands off the wiring.",
+   "Have the seat bolts checked for tightness. They are part of the safety system.",
+   "If the pan itself clunks, ask for Ford's repair with hose and clamps instead of a new seat.",
+   "Stop driving if the seat slides or the back falls by itself.",
+   "Leave removal to a shop: airbag wiring runs into the seat."
+  ],
+  "leads_to": [
+   "noise-rattle"
+  ],
+  "related": [
+   "noise-clunk",
+   "airbag-light"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2022/MC-10209209-0001.pdf",
+   "https://www.nhtsa.gov/?nhtsaId=11404890",
+   "https://www.nhtsa.gov/?nhtsaId=11395752",
+   "https://www.nhtsa.gov/?nhtsaId=11281698",
+   "https://www.nhtsa.gov/?nhtsaId=11311963"
+  ],
+  "fixed_by": [
+   "seat-clamp-repair"
+  ]
+ },
+ "seat-heater-dead": {
+  "label": "Heated seat fault",
+  "type": "symptom",
+  "system": "interior",
+  "also": "seat heater not working, heated seats stopped, cooled seats, ventilated seat, seat module, massage seat, multicontour seat, seat buzz, SSM 47814, TSB 19-2293, TSB 19-2390",
+  "summary": "If heated seats switch off by themselves, look at the battery first: the truck cuts them to save it. On an XLT only the 302A has them.\nIf the button lights up but the seat stays cold, have the big plug under the passenger seat checked. On a 2015 Lariat a pin had melted there; cleaning or a $40 connector kit cured it.\nSeats that also cool (2018-2019) and buzz or go dead: a loose pin, Ford's service message 47814.",
+  "how": [
+   "Check the fuse and try both seats. If both are dead, look at the supply, not at the heating mat.",
+   "Watch the button light. If it goes out by itself, the module has found a fault.",
+   "Airbag wiring runs under the seats. Disconnect the battery and wait a few minutes before anyone touches a plug there, and leave yellow plugs to a shop.",
+   "Look at the module's plug for brown or melted pins.",
+   "Have the plug repaired, or the heating mat measured and replaced."
+  ],
+  "related": [
+   "battery-saver"
+  ],
+  "sources": [
+   "https://www.f150forum.com/f118/heated-cooling-seat-fix-upgrade-preventative-fix-440863/",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-47814.shtml",
+   "https://www.f150forum.com/attachments/f118/476108-2018-f150-order-guide-2018-f150-order-guide.pdf",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=362"
+  ]
+ },
+ "noise-rattle": {
+  "label": "Rattles in the cab",
+  "type": "symptom",
+  "system": "interior",
+  "also": "rattle, squeak, creak, interior rattle, door creaks, door pops when opening, dash rattle, buzzing in cabin, check arm, TSB 20-2235",
+  "summary": "Find the place first; some noises have a definite source.\n- Door creaks or pops as you open it: dirt on the check arm, the strap that holds the door. Clean it.\n- Clunk from the seat in turns: the seat track.\n- Rattle from the roof: the twin-panel moonroof, if you have one. Stop using it.\n- Click at a door mirror: memory or power folding mirrors.\nFor dash, console and door panels Ford has no bulletin: let a passenger press on one panel at a time.",
+  "how": [
+   "Empty glove box, console, door pockets and the storage under the rear seat.",
+   "Drive a rough road with a passenger who presses on one panel at a time.",
+   "Open and close each door slowly, listen at the hinge side, then clean and grease the check arm.",
+   "Push on the seats, the dash top and the roof lining while the truck stands.",
+   "Put felt tape where two plastic parts touch, but never on or near an airbag.",
+   "A clunk from below over bumps is the suspension, not the cab."
+  ],
+  "related": [
+   "noise-clunk"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-tsb-20-2235.shtml",
+   "https://static.nhtsa.gov/odi/tsbs/2022/MC-10209209-0001.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2021/MC-10201618-0001.pdf"
+  ]
+ },
+ "sync-black-screen": {
+  "label": "Black or frozen screen",
+  "type": "symptom",
+  "system": "infotainment",
+  "also": "SYNC 3 black screen, blue screen, screen frozen, touchscreen not responding, screen flashing, radio dead, infotainment not working, SSM 47380, SSM 47379",
+  "summary": "The 8-inch SYNC 3 screen stays black or blue, flashes, freezes or ignores your finger. Radio, camera picture and the climate controls on the screen go with it. More than 30 of 1,967 owner complaints describe such trouble.\nWork from cheap to expensive: restart it, have the software updated, then have the module tested. Ford found that some modules sent back as faulty only had old software. A plug behind the dash or the display itself can fail as well.",
+  "how": [
+   "Switch the truck off, open the door, wait a few minutes and start again.",
+   "Restart the system with the radio buttons.",
+   "Unplug phones, USB sticks and adapters and try once more.",
+   "Have the software updated before anyone sells you parts.",
+   "If it stays dark, have power and ground at the module and the cable to the display checked.",
+   "Until it works, get out and look before you back up: the camera is off too."
+  ],
+  "caused_by": [
+   "old-sync-software",
+   "failed-sync-module"
+  ],
+  "leads_to": [
+   "rear-camera-blank"
+  ],
+  "fixed_by": [
+   "sync-restart",
+   "sync-update"
+  ],
+  "sources": [
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=F-150%20SUPER%20CREW&modelYear=2018",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://static.nhtsa.gov/odi/tsbs/2025/MC-11025837-0001.pdf",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-47380.shtml",
+   "https://www.nhtsa.gov/?nhtsaId=11439939",
+   "https://www.nhtsa.gov/?nhtsaId=11510780",
+   "https://www.nhtsa.gov/?nhtsaId=11421389"
+  ]
+ },
+ "phone-connection-drops": {
+  "label": "CarPlay or phone drops",
+  "type": "symptom",
+  "system": "infotainment",
+  "also": "Apple CarPlay not working, Android Auto disconnects, Bluetooth drops, USB hub, phone won't connect, no sound, volume knob not working, Waze, SSM 47538, SSM 48908, SSM 47100, SSM 47171, SSM 48152",
+  "summary": "Calls, music or navigation cut out, or the phone is not seen at all.\n- Charging stops as well: the cable or the USB port.\n- Bluetooth drops and the screen is slow: SYNC 3 itself.\n- Android Auto menu missing after the update to 3.0: normal. It appears once you connect an Android phone; no repair is needed.\n- Volume control dead in CarPlay: update the iPhone and Waze, then restart phone and truck.\nTrucks with the 4.2-inch screen have neither CarPlay nor Android Auto.",
+  "how": [
+   "Try a short cable from the phone's maker, and the other USB port.",
+   "Clean the phone's socket and the truck's port with a wooden pick.",
+   "Delete the pairing on the phone and in the truck, then pair again.",
+   "Restart SYNC 3, then update both the phone and SYNC 3.",
+   "If charging stops with every cable, have the USB ports replaced.",
+   "If the whole screen is slow or freezes as well, look at the SYNC 3 module."
+  ],
+  "caused_by": [
+   "old-sync-software",
+   "failed-sync-module"
+  ],
+  "fixed_by": [
+   "sync-restart",
+   "sync-update"
+  ],
+  "related": [
+   "screen-cluster-upgrade"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11365134",
+   "https://www.nhtsa.gov/?nhtsaId=11495359",
+   "https://www.nhtsa.gov/?nhtsaId=11460549",
+   "https://static.nhtsa.gov/odi/tsbs/2018/MC-10149770-9999.pdf",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-48908.shtml",
+   "https://www.f150forum.com/attachments/f118/476108-2018-f150-order-guide-2018-f150-order-guide.pdf"
+  ]
+ },
+ "old-sync-software": {
+  "label": "Old SYNC 3 software",
+  "type": "cause",
+  "system": "infotainment",
+  "also": "outdated SYNC, SYNC 3.0, SYNC 3.4, slow screen, laggy screen, map missing, wrong GPS position, navigation wrong, half the map, no voice prompts, SSM 47444, SSM 48053, SSM 48340, SSM 50375",
+  "summary": "A SYNC 3 that was never updated gets slow, drops phones, freezes or goes black. New software is still Ford's first repair for 2016-2018 trucks.\n- No spoken directions after a map update: it was incomplete. Run it again from the same USB stick until the screen says it is complete.\n- Map only on the left half of the screen: an aftermarket device had installed the Ford GT theme. A dealer can have it restored.",
+  "how": [
+   "Look up the software version in the settings of the screen.",
+   "Ask a dealer which version is the newest for your VIN.",
+   "Restart the system and see whether the trouble stays away for a week.",
+   "Have it updated, with the battery on a charger and without interruption."
+  ],
+  "fixed_by": [
+   "sync-update"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2025/MC-11025837-0001.pdf",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-50375.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-48340.shtml",
+   "https://static.nhtsa.gov/odi/tsbs/2019/MC-10168810-0001.pdf"
+  ]
+ },
+ "failed-sync-module": {
+  "label": "Failed SYNC 3 module",
+  "type": "cause",
+  "system": "infotainment",
+  "also": "APIM, APIM failure, accessory protocol interface module, SYNC module, bad APIM, update failed, settings lost at every start",
+  "summary": "The SYNC module (APIM) is the computer behind the screen. When it dies, screen, radio, Bluetooth, USB ports and camera go together, for good or on and off. About 15 owners name it, at 28,000 to 102,500 miles (own count); two failed during or after a software update.\nTypical signs: it asks the first setup questions at every start, refuses updates, or shows the reverse camera while you drive forward. Insist on an update first, because some modules that were sent back were healthy.",
+  "how": [
+   "Restart the system, then update it. If the update runs through, the module may be fine.",
+   "Note what fails together. Screen, sound, USB ports and camera at once point to the module.",
+   "Have its power and ground checked. A bad ground looks just the same.",
+   "Have it replaced and loaded with your truck's own settings.",
+   "Test camera, climate controls and steering wheel buttons before you pay."
+  ],
+  "leads_to": [
+   "rear-camera-blank"
+  ],
+  "fixed_by": [
+   "sync-module-replacement"
+  ],
+  "sources": [
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=F-150%20SUPER%20CREW&modelYear=2018",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://www.nhtsa.gov/?nhtsaId=11460549",
+   "https://www.nhtsa.gov/?nhtsaId=11632659",
+   "https://www.nhtsa.gov/?nhtsaId=11667773",
+   "https://www.nhtsa.gov/?nhtsaId=11523098",
+   "https://www.nhtsa.gov/?nhtsaId=11651359",
+   "https://static.nhtsa.gov/odi/tsbs/2025/MC-11025837-0001.pdf"
+  ]
+ },
+ "sync-restart": {
+  "label": "SYNC 3 restart",
+  "type": "fix",
+  "system": "infotainment",
+  "also": "SYNC reset, soft reset, hard reset, reboot radio, system reset, power and seek right, seek up and power, master reset",
+  "summary": "Two ways to wake a frozen SYNC 3, both from the 2018 manual.\n- System reset, only while parked: press and hold the seek-up button (>>|), then hold the radio's power button as well. Keep both down for about 5 seconds until the screen goes black. It needs 1 to 2 minutes to come back. Paired phones and settings stay.\n- Full restart: switch the engine off, open and close the door, lock it and wait 2 to 3 minutes. The screen must be black and the light at the USB port off.\nThe master reset in the menu is something else: it also deletes personal profiles. If you need a restart every week, the software or the module is the real fault.",
+  "related": [
+   "sync3-test-menu"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=554",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=542",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=553"
+  ]
+ },
+ "sync-update": {
+  "label": "SYNC 3 software update",
+  "type": "fix",
+  "system": "infotainment",
+  "also": "SG3v202505, TSB 25-2570, TSB 24-2165, USB update, update over WiFi, 24B47, SYNC 3.4, SSM 47711",
+  "summary": "For 2016-2018 trucks with SYNC 3 the dealer loads software SG3v202505 or later from a USB drive, in 20 to 30 minutes: show them Ford's repair bulletin 25-2570. It does not extend the warranty, so ask the price first. The free program 24B47 covered only 2019-2020 trucks and has ended. Never interrupt the update; two owners' modules failed during or after one.",
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2025/MC-11025837-0001.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2025/MC-11012217-0001.pdf",
+   "https://www.nhtsa.gov/?nhtsaId=11651359",
+   "https://www.nhtsa.gov/?nhtsaId=11651016"
+  ]
+ },
+ "sync-module-replacement": {
+  "label": "New SYNC 3 module",
+  "type": "fix",
+  "system": "infotainment",
+  "also": "APIM replacement, APIM cost, used APIM, refurbished APIM, APIM programming, as-built data, FORScan APIM",
+  "summary": "Dealers quoted 2018 owners $1,008 in 2021, $1,200 and $1,400 in 2025. One owner found the module alone online for under $300. New or used, it must be loaded with the truck's own factory settings, or functions are missing. Ask who does that before you buy one. No recall and no free program covers the module on a 2018.",
+  "related": [
+   "sync-update"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11425635",
+   "https://www.nhtsa.gov/?nhtsaId=11651016",
+   "https://www.nhtsa.gov/?nhtsaId=11644840",
+   "https://www.f150forum.com/f118/upgrading-sync-sync-3-a-398618/index19/"
+  ]
+ },
+ "fordpass-offline": {
+  "label": "FordPass app offline",
+  "type": "symptom",
+  "system": "infotainment",
+  "also": "FordPass not working, SYNC Connect, modem, TCU, telematics, deep sleep, vehicle in deep sleep, remote start from phone fails, hotspot not working, U0198, U2100, B156D, SSM 50726, SSM 50975, SSM 48757, SSM 50251, SSM 50346, SSM 49803, SSM 47821, SSM 47219, SSM 49541, SSM 49292, SSM 49284, SSM 48279, SSM 48558, SSM 49820, SSM 50873, SSM 49795, TSB 17-2227",
+  "summary": "Only trucks with the built-in modem (60M, an option on XLT 301A and 302A). The app cannot lock, start or find the truck.\n- Deep sleep message: the truck was not started for 14 days, or its battery is at 9.5 volts or lower or less than half full. Start it with the key and drive; that ends it.\n- Healthy battery, app still dead: Ford has the modem's fuse pulled for five minutes and then reprograms the modem.\nAsk Ford first whether the service still runs on your truck.",
+  "how": [
+   "Start the truck with the key, drive for half an hour and open the app again.",
+   "Check on the truck's screen that the modem is switched on and your phone is authorized.",
+   "Test the battery. The modem is one of the first things the truck switches off to save power.",
+   "Pull the modem's fuse for five minutes and put it back.",
+   "Remove the truck from the app and add it again.",
+   "If it stays offline, have a dealer program the modem."
+  ],
+  "related": [
+   "battery-saver"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-50975.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-50726.shtml",
+   "https://www.f150forum.com/attachments/f118/476108-2018-f150-order-guide-2018-f150-order-guide.pdf"
+  ]
+ },
+ "rear-camera-blank": {
+  "label": "Rear camera picture fails",
+  "type": "symptom",
+  "system": "infotainment",
+  "also": "backup camera not working, backup camera black, blurry camera, camera unavailable, blue camera screen, foggy camera, reverse camera, camera flickers, camera washer, corroded camera connector, TSB 20-2267",
+  "summary": "Black, blue, blurred or flickering in reverse, or a camera unavailable message.\n- The rest of the screen works: usually the camera or its plug. Ask for Ford's free program 25N17 before you pay. One owner paid over $800; another installed a camera himself for about $100.\n- The whole screen is dead: SYNC 3, not the camera.\n- Corroded plug: one owner was quoted over $500 for the wiring. The program names only the camera.\nUntil it works, get out and look before you back up.",
+  "how": [
+   "Clean the lens at the tailgate with water and a soft cloth.",
+   "Check whether radio and touchscreen still work. If not, restart the screen.",
+   "Open the picture from the menu. If it is right there but wrong in reverse, the fault is not in the lens.",
+   "Look at the camera's plug for water and green pins.",
+   "Have a dealer check the VIN for the free camera.",
+   "Until it works, get out and look behind the truck before you back up."
+  ],
+  "fixed_by": [
+   "rear-camera-program"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2026/MC-11030282-0002.pdf",
+   "https://www.nhtsa.gov/?nhtsaId=11671451",
+   "https://www.nhtsa.gov/?nhtsaId=11626028",
+   "https://www.nhtsa.gov/?nhtsaId=11656808",
+   "https://www.nhtsa.gov/?nhtsaId=11632659"
+  ]
+ },
+ "rear-camera-program": {
+  "label": "Free rear camera program",
+  "type": "fix",
+  "system": "infotainment",
+  "also": "25N17, backup camera recall, free camera replacement, customer satisfaction program camera, reimbursement, 25S89, 25N15",
+  "summary": "Ford's program 25N17 pays for one new rear camera, parts and labor, within 15 years of the first sale, at any mileage and for later owners too. It covers certain 2015-2020 F-150s; the VIN decides, and the dealer must first find a blank or distorted picture. Parts were announced as scarce until October 2026.\nPaid before? Send Ford the original receipt before April 30, 2027. Test everything afterward: one truck lost blind spot and tire pressure sensors after this and the headlight recall.",
+  "related": [
+   "recall-check",
+   "blind-spot-fault",
+   "warranty-left",
+   "bulletins-explained"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2026/MC-11030282-0002.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2026/MC-11031781-0001.pdf",
+   "https://www.nhtsa.gov/?nhtsaId=11760931"
+  ]
+ },
+ "driver-aids-drop-out": {
+  "label": "Driver aids drop out",
+  "type": "symptom",
+  "system": "infotainment",
+  "also": "adaptive cruise not working, adaptive cruise unavailable, pre-collision assist, automatic braking, lane keeping, lane departure, head-up warning, cruise control fault, SSM 48042, SSM 47540, SSM 47638, SSM 48934, SSM 49001",
+  "summary": "Adaptive cruise, automatic braking and lane keeping start at Lariat 502A; no 2018 XLT has them.\n- Adaptive cruise dead without a code: have the brake computer's power and ground tested under load.\n- False warnings on 2018-2019 trucks with the head-up crash warning on the windshield: that display can disturb the data network. The dealer unplugs it as a test.\n- A light pull or shake at the wheel can be lane keeping.\nNever rely on them: at 45 to 50 mph one truck warned but did not brake, and crashed.",
+  "how": [
+   "Clean the sensor at the front of the truck and the windshield in front of the camera.",
+   "Check the settings, and whether tires of another size or parts in front of the grille were installed.",
+   "Note the weather. Heavy rain, snow and low sun switch these systems off on purpose.",
+   "Have the codes read, and the power and ground of the brake module tested under load.",
+   "After a new windshield or a bumper repair, have camera and radar calibrated.",
+   "Brake yourself. None of these systems sees everything."
+  ],
+  "related": [
+   "blind-spot-fault",
+   "abs-traction-lights",
+   "pulling-to-one-side"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-48042.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-49001.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-47638.shtml",
+   "https://www.nhtsa.gov/?nhtsaId=11469732",
+   "https://www.nhtsa.gov/?nhtsaId=11426753",
+   "https://www.f150forum.com/attachments/f118/476108-2018-f150-order-guide-2018-f150-order-guide.pdf",
+   "https://www.manualslib.com/manual/1255844/Ford-F-150-2018.html?page=243"
+  ]
+ },
+ "blind-spot-fault": {
+  "label": "Blind spot system fault",
+  "type": "symptom",
+  "system": "infotainment",
+  "also": "BLIS, blind spot monitor, cross traffic alert fault, blind spot sensor blocked, radar in tail light, side detection",
+  "summary": "An option on XLT 302A (17B). The radar sits in the tail lights, so water in a lamp is the first suspect. On a 2018 Limited at about 95,000 miles it also took down radio and climate buttons, and the repair came to about $5,600.\nNot every silence is a fault. The system works only in Drive above 5 mph. With a trailer it must be set up in the cluster menu, and it switches off for fifth wheels, goosenecks and trailers over 8.5 feet wide or 33 feet long.",
+  "how": [
+   "Clean both tail lights and remove mud, ice and stickers.",
+   "Check the trailer setting in the menu of the instrument cluster.",
+   "Look for mist or water inside the lamps.",
+   "Take the lamp out, check both plugs for green pins, dry and clean them.",
+   "Read the codes. If a radar no longer answers, have lamp or radar replaced and set up."
+  ],
+  "caused_by": [
+   "wet-tail-light"
+  ],
+  "fixed_by": [
+   "tail-light-replacement"
+  ],
+  "related": [
+   "phantom-trailer-message"
+  ],
+  "sources": [
+   "https://www.thedrive.com/news/how-this-2018-ford-f-150s-faulty-taillight-turned-into-a-5600-repair",
+   "https://www.manualslib.com/manual/1255844/Ford-F-150-2018.html?page=255",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=261",
+   "https://www.f150forum.com/attachments/f118/476108-2018-f150-order-guide-2018-f150-order-guide.pdf"
+  ]
+ },
+ "weak-ac": {
+  "label": "Weak A/C",
+  "type": "symptom",
+  "system": "hvac",
+  "also": "AC not cold, AC blows warm, no cold air, air conditioner not working, AC stops after a while, no airflow, cooling fans always on, SSM 48135, SSM 50937",
+  "summary": "What it does tells you the cause.\n- Cold at first, then hardly any air while the cooling fans never stop: the evaporator behind the dash ices up.\n- Never really cold: low refrigerant, often from a leaking condenser.\n- Dead from one day to the next: have the refrigerant amount and the A/C clutch fuse checked first, then the compressor with Ford's valve tester.\n- Stuck at one temperature after you changed the setting: a blend door.\nThere may be no warning light.",
+  "how": [
+   "Set it to coldest, recirculation and full fan, and put a thermometer into a vent.",
+   "If the air fades, switch the A/C off, leave the fan on and see whether strong air comes back once the ice has melted.",
+   "With the engine off, clean leaves and dirt from the condenser in front of the radiator, and check the cabin filter.",
+   "Have a shop weigh the refrigerant instead of just topping it up.",
+   "If it is low, have the leak found with dye before the system is filled again.",
+   "Never open an A/C line yourself: the refrigerant is under pressure and can freeze skin and eyes."
+  ],
+  "caused_by": [
+   "leaking-ac-condenser",
+   "iced-evaporator",
+   "bad-ac-compressor",
+   "stuck-blend-door"
+  ],
+  "fixed_by": [
+   "ac-repair"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2022/MC-10209031-0001.pdf",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-47343.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-48135.shtml",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=338",
+   "https://www.nhtsa.gov/?nhtsaId=11613613"
+  ]
+ },
+ "leaking-ac-condenser": {
+  "label": "Leaking A/C condenser",
+  "type": "cause",
+  "system": "hvac",
+  "also": "condenser leak, receiver dryer cap, refrigerant leak, AC leak, Freon leak, UV dye, SSM 47343",
+  "summary": "The A/C slowly loses its cold. On 2015-2018 trucks Ford points to the condenser, the A/C radiator at the front of the truck, which can leak near the cap of its dryer. Dye and an ultraviolet lamp show the leak; the repair is a new condenser. A refill alone leaks out again.",
+  "how": [
+   "Look for an oily, dusty patch on the condenser near the round cap at its side.",
+   "Have a shop add dye and look again with an ultraviolet lamp after a few days.",
+   "Do not open a line or a valve yourself.",
+   "Have the condenser replaced with new seals and the refrigerant weighed in.",
+   "Check the vent temperature again after a month."
+  ],
+  "fixed_by": [
+   "ac-repair"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-47343.shtml"
+  ]
+ },
+ "iced-evaporator": {
+  "label": "Iced-up evaporator",
+  "type": "cause",
+  "system": "hvac",
+  "also": "evaporator frozen, evaporator temperature sensor, evaporator sensor, AC freezes up, no air from vents, foggy windows, TSB 22-2089, TSB 21-2404, TSB 21-2250",
+  "summary": "The cold core behind the dash freezes over and blocks the air. Signs: good cold at first, then weak airflow, foggy windows and cooling fans that never rest. The usual cause is a sensor that reads too warm.\nFord's test holds a thermometer in the vent. If the vent is colder than the sensor claims, the shop weighs the refrigerant next. Only if the amount is right within 1 ounce is a new evaporator with its sensor the repair. Show the dealer Ford's repair bulletin 22-2089 (2015-2022 trucks).",
+  "how": [
+   "Switch the A/C off and leave the fan on. If strong air returns after a while, ice was in the way.",
+   "Check the cabin filter. A blocked one also starves the evaporator of air.",
+   "Until the repair, choose a warmer setting and a higher fan speed, and give the A/C a pause now and then.",
+   "Have a shop compare the evaporator sensor with a thermometer in the vent.",
+   "If the sensor reads too warm, have the refrigerant weighed before anything is replaced.",
+   "If the amount is right, have the evaporator replaced together with its sensor."
+  ],
+  "fixed_by": [
+   "heater-box-repair"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2022/MC-10209031-0001.pdf",
+   "https://www.nhtsa.gov/?nhtsaId=11613613"
+  ]
+ },
+ "bad-ac-compressor": {
+  "label": "A/C compressor fault",
+  "type": "cause",
+  "system": "hvac",
+  "also": "compressor clutch, compressor control valve, EVDC compressor, P06A0, seized clutch, AC clutch not engaging, SSM 48135, SSM 47850, SSM 47967, SSM 47012",
+  "summary": "Do not let a compressor be replaced on a guess. An electric valve sets its output, and code P06A0 points to that circuit. Ford wants the refrigerant charge checked first and the valve measured with its own tester, to avoid new compressors that nobody needed: show the dealer Ford's service message 48135.\nNo air at all from the vents, on a truck built up to December 1, 2017: the compressor's clutch may have seized. Then a new clutch can be enough.",
+  "how": [
+   "Read the codes, including those of the climate control.",
+   "Listen near the compressor while someone switches the A/C on, hands and clothes away from belt and fan. No change at all points to clutch, valve or wiring.",
+   "Have the refrigerant weighed before anything else is tested.",
+   "Have the control valve and its wiring measured.",
+   "Only then let a shop replace the compressor, and have the system flushed if there is metal in the oil. The refrigerant is under pressure, so do not open anything yourself."
+  ],
+  "fixed_by": [
+   "ac-repair"
+  ],
+  "related": [
+   "noise-after-shutoff"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-48135.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-47967.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-47012.shtml"
+  ]
+ },
+ "ac-repair": {
+  "label": "A/C repair and refill",
+  "type": "fix",
+  "system": "hvac",
+  "also": "AC recharge, refrigerant, R-1234yf, R-134a, Freon, refrigerant capacity, 29 ounces, compressor oil, AC recharge cost, leak test",
+  "summary": "Ask for this order: leak test with dye, repair, vacuum test, refill by weight (29 ounces of R-1234yf and 2.7 fluid ounces of oil in the 2018 manual). The label under the hood decides: some trucks take R-134a. R-1234yf is flammable and needs its own machine: shop work. Never add a can for older cars or a sealer.",
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=438",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-47343.shtml",
+   "https://static.nhtsa.gov/odi/tsbs/2022/MC-10209031-0001.pdf"
+  ]
+ },
+ "no-heat": {
+  "label": "No heat in the cab",
+  "type": "symptom",
+  "system": "hvac",
+  "also": "heater blows cold, weak heat, heater not working, one side cold, heater core, blend door, defroster cold",
+  "summary": "What you feel points to the cause.\n- Weak heat in deep cold: residue from the coolant can clog the heater core, the small radiator behind the dash, on trucks with the 3.3, 3.5 EcoBoost or 5.0 built up to January 1, 2019.\n- Only hot or only cold, whatever you set: a stuck flap, the blend door.\n- Heat that fades at a stop: check the coolant level; a leak shows here early.\n- Neither hot nor cold air: fan, fuse or wiring. On one 3.3 V6 the shop suspected a bad ground wire.",
+  "how": [
+   "With the engine cold, check the coolant level. Never open the cap of a hot engine.",
+   "Warm up the engine and switch it off. Briefly touch both heater hoses where they enter the cab wall (firewall); they can be very hot. One hot and one cool means a blocked heater core.",
+   "Move the temperature from cold to hot and listen for clicks behind the dash.",
+   "Check the cabin filter if little air comes out.",
+   "If the engine itself never gets warm, have the thermostat checked.",
+   "Without heat there is no defroster. Do not drive if the windshield does not stay clear."
+  ],
+  "caused_by": [
+   "clogged-heater-core",
+   "stuck-blend-door",
+   "coolant-leak",
+   "thermostat-housing-leak"
+  ],
+  "fixed_by": [
+   "heater-box-repair"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2020/MC-10171861-0001.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2023/MC-10234593-0002.pdf",
+   "https://www.nhtsa.gov/?nhtsaId=11454893"
+  ]
+ },
+ "clogged-heater-core": {
+  "label": "Clogged heater core",
+  "type": "cause",
+  "system": "hvac",
+  "also": "heater core blocked, coolant residue, heater core flush, TSB 20-2034, TSB 19-2122, TSB 19-2121, TSB 18-2244, TSB 18-2250, block heater",
+  "summary": "Weak heat on a truck with the 3.3, the 3.5 EcoBoost or the 5.0, built up to January 1, 2019, that is driven constantly below about -4°F: residue from the coolant has clogged the heater core, the small radiator behind the dash.\nFord's repair is a flush of the cooling system plus a new heater core, about 8 to 9 hours of labor. Show the dealer bulletin 20-2034 (trucks with a block heater) or 19-2122 (without). If both heater hoses get equally hot, it is something else.",
+  "how": [
+   "With the engine cold, check level and color of the coolant. Brown or gritty coolant fits this fault.",
+   "Warm up the engine and switch it off. Briefly touch both heater hoses where they enter the cab wall (firewall); they can be very hot. A big difference means little flow.",
+   "Have thermostat and hoses ruled out.",
+   "Have the cooling system flushed and the heater core replaced.",
+   "Have the air bled out. After this repair the truck runs on Motorcraft Yellow coolant, so top up only with that."
+  ],
+  "fixed_by": [
+   "heater-box-repair"
+  ],
+  "related": [
+   "coolant-type"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2020/MC-10171861-0001.pdf",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-tsb19-2122.shtml"
+  ]
+ },
+ "stuck-blend-door": {
+  "label": "Stuck blend door",
+  "type": "cause",
+  "system": "hvac",
+  "also": "blend door actuator, B1081, B1081:07, temperature door, clicking behind dash, hot on one side cold on the other, TSB 23-2115, TSB 20-2236, TSB 21-2144, TSB 21-2199",
+  "summary": "The flap that mixes hot and cold air sticks in the heater housing: you change the temperature and nothing happens, or one side of the cab stays hot or cold. Code B1081:07 fits.\nThe small repair comes first. In Ford's bulletin 23-2115 (2015-2020 trucks) the shop takes off the actuator, the little motor, and turns the flap by hand. If it moves freely, a new cam is enough and the old motor goes back. The heater housing has to come out only if the flap binds or the new cam does not cure it.",
+  "how": [
+   "Move the temperature slowly from one end to the other and listen for clicks or a groan behind the dash.",
+   "Disconnect the battery for a few minutes, so that the flaps look for their end stops again.",
+   "Read the codes of the climate control.",
+   "Have the shop take off the actuator and turn the flap by hand before any part is bought.",
+   "If it moves freely, have the cam replaced and the actuator sealed against dirt.",
+   "If it binds, or the new cam does not help, the heater housing has to come out. Combine that with other work behind the dash."
+  ],
+  "fixed_by": [
+   "blend-door-cam",
+   "heater-box-repair"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2023/MC-10234593-0002.pdf"
+  ]
+ },
+ "heater-box-repair": {
+  "label": "Heater box repair",
+  "type": "fix",
+  "system": "hvac",
+  "also": "evaporator replacement, heater core replacement, blend door repair, HVAC housing, dash out, dash removal, evaporator cost",
+  "summary": "Evaporator, heater core and blend doors share one housing behind the dash. Getting it out is most of the 5 to 6 hours for the evaporator or a stuck flap, so have all three checked while it is open. One owner was quoted $2,800 for the evaporator. Shop work: the refrigerant must be recovered first, and airbags are in the way.",
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2022/MC-10209031-0001.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2023/MC-10234593-0002.pdf",
+   "https://www.nhtsa.gov/?nhtsaId=11613613"
+  ]
+ },
+ "ac-drain-leak": {
+  "label": "A/C drain leaks inside",
+  "type": "cause",
+  "system": "hvac",
+  "also": "wet passenger floor, evaporator drain, condensation leak, drain tube, AC water leak, wet carpet passenger side, TSB 20-2170, TSB 19-2345",
+  "summary": "Water from the A/C should drip under the truck. If it slips past the seal of the drain tube, it soaks the passenger front floor; some owners found mold under the carpet.\nFord adds an elbow to the drain, 0.6 hour (bulletin 20-2170), but only on trucks built from August 31, 2018 to February 2, 2020, so few 2018s are on the list. One owner was told that the truck is not on the list and the repair is not free; another says the first version of this repair did not work. Ask for the elbow anyway.",
+  "how": [
+   "Run the A/C for 15 minutes in the driveway. A puddle should form under the truck.",
+   "If it stays dry there, press the carpet below the glove box.",
+   "With the engine off and the exhaust cool, clear the end of the drain tube under the truck with a soft plastic line.",
+   "Have the seal checked and the elbow installed, even if your build date is not on the list.",
+   "Lift the carpet and dry the padding. Replace it if it is moldy."
+  ],
+  "leads_to": [
+   "musty-smell"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2020/MC-10175894-0001.pdf",
+   "https://www.nhtsa.gov/?nhtsaId=11450972",
+   "https://www.nhtsa.gov/?nhtsaId=11485956",
+   "https://www.nhtsa.gov/?nhtsaId=11669357",
+   "https://www.nhtsa.gov/?nhtsaId=11628257"
+  ]
+ },
+ "musty-smell": {
+  "label": "Musty smell from vents",
+  "type": "symptom",
+  "system": "hvac",
+  "also": "AC smells, moldy smell, dirty sock smell, urine smell from AC, sour smell, cabin air filter, FP-79, mildew",
+  "summary": "Moisture in the A/C or in the carpet feeds mold. Owners describe vinegar, mold and even urine when the A/C runs, one from the first summer on; dealers offered only a cleaning. As a rule of thumb, a smell only in the first minute points to the evaporator, a constant smell to wet carpet. Replace the cabin filter at the same time (Motorcraft FP-79).",
+  "how": [
+   "Lift the floor liners and feel for wet carpet.",
+   "Check that water drips under the truck while the A/C runs.",
+   "Replace the cabin filter.",
+   "Clean the evaporator with a foam made for it.",
+   "Switch the A/C off a few minutes before you park and leave the fan on, so that it dries.",
+   "If the smell always returns, have the evaporator inspected."
+  ],
+  "fixed_by": [
+   "leak-sealing"
+  ],
+  "parts": [
+   "filters-belts-wipers"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11541346",
+   "https://www.nhtsa.gov/?nhtsaId=11492697",
+   "https://www.nhtsa.gov/?nhtsaId=11763544",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=420"
+  ]
+ },
+ "weak-headlights": {
+  "label": "Weak or dead headlights",
+  "type": "symptom",
+  "system": "lighting",
+  "also": "dim headlights, headlights not bright, headlight out, headlight flickers, headlights cut out, low beam out, halogen headlights, LED headlight upgrade",
+  "summary": "Three 3.5 EcoBoost owners call their headlights weak, above all in rain. An XLT has halogen lamps, so fresh bulbs, clear lenses and correct aim are what you can do.\nLamps that go out while you drive are a fault. One owner lost the low beams now and then while the high beams still worked, and a mechanic found nothing. On a V8 the lamps flashed on and off; a new body control module and fuse box did not cure it.",
+  "how": [
+   "Clean the lenses and check whether they are dull or yellow.",
+   "Check the aim on level ground, 25 feet from a wall, with your usual load in the bed.",
+   "Replace the bulbs in pairs, with the lights off and the old ones cooled down. Old halogen bulbs lose light long before they fail.",
+   "If one side is out, swap the bulbs left and right and see whether the fault moves. Look for melted plastic at plug and lamp: one owner's fog lamp had melted and burned.",
+   "If the lights go out while you drive, switch to high beam and stop safely. Have wiring and body control module tested.",
+   "Factory LED lamps have no bulb to change, and xenon lamps installed later carry high voltage. Leave both to a shop."
+  ],
+  "fixed_by": [
+   "exterior-bulbs"
+  ],
+  "related": [
+   "led-headlight-swap"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11129300",
+   "https://www.nhtsa.gov/?nhtsaId=11176055",
+   "https://www.nhtsa.gov/?nhtsaId=11279119",
+   "https://www.nhtsa.gov/?nhtsaId=11486891",
+   "https://www.nhtsa.gov/?nhtsaId=11579298",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=364",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=370",
+   "https://www.nhtsa.gov/?nhtsaId=11765028"
+  ],
+  "caused_by": [
+   "cloudy-headlights"
+  ]
+ },
+ "headlight-condensation": {
+  "label": "Mist in the headlights",
+  "type": "symptom",
+  "system": "lighting",
+  "also": "condensation in headlight, foggy headlight, moisture in headlight, water in headlight, fogged lens, headlight fogging",
+  "summary": "A thin mist inside is normal, because the lamps breathe through vents. The 2018 manual accepts it on less than half of the lens, without streaks or drops; it can take 48 hours of dry weather to clear. A puddle, large drops or streaks mean a leaking or cracked lamp. One lamp cracked from the inside at 1,900 miles, and Ford wanted the owner to pay.",
+  "how": [
+   "Park in a dry garage or drive with the lights on, and look again after two days.",
+   "Look for puddles, large drops or water lines. A light mist can stay.",
+   "Check the covers and seals at the back of the lamp and that its vents are clear.",
+   "Look along the edge of the lens for cracks.",
+   "Replace the lamp if water stays inside. Do not drill holes into it."
+  ],
+  "related": [
+   "weak-headlights",
+   "wet-tail-light"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=92",
+   "https://www.nhtsa.gov/?nhtsaId=11230090"
+  ],
+  "fixed_by": [
+   "headlight-replacement"
+  ]
+ },
+ "bright-running-lights": {
+  "label": "Running lights too bright",
+  "type": "symptom",
+  "system": "lighting",
+  "also": "20V-097, 20C03, 26V-373, 26C28, daytime running lights recall, DRL stays bright, DRL won't dim, LED headlight recall",
+  "summary": "Only certain 2018-2020 trucks with factory LED headlights and automatic lights. When you turn the switch from automatic to headlamps on, the daytime lights stay at full brightness and dazzle other drivers. Two recalls, both free software updates at the dealer:\n- 20V-097 (Ford 20C03), from March 2020.\n- 26V-373 (Ford 26C28), for trucks whose first update went wrong; letters went out on July 17, 2026.\nSo check the VIN again, even if the first recall was done.",
+  "how": [
+   "Stand in front of the truck at dusk while someone turns the switch from automatic to on. The daytime strips must dim.",
+   "Check the VIN again, even if the first recall was done.",
+   "Have the dealer update the module free of charge.",
+   "Repeat the test before you leave the dealer."
+  ],
+  "fixed_by": [
+   "recall-check"
+  ],
+  "related": [
+   "weak-headlights",
+   "led-headlight-swap"
+  ],
+  "sources": [
+   "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://www.nhtsa.gov/?nhtsaId=11344078"
+  ]
+ },
+ "wet-tail-light": {
+  "label": "Water in the tail lights",
+  "type": "cause",
+  "system": "lighting",
+  "also": "tail light condensation, tail light leaking, tail light corroded, water in tail lamp, tail light bulb keeps blowing, radar water damage",
+  "summary": "Rain gets into the lamp. Plain lamps lose their bulbs, on one truck twice in six months. In lamps with blind spot radar the water kills the radar and can upset the truck's other computers.\nA dealer asked $3,000 for both lamps at 18,000 miles and refused the warranty because of light scuff marks. Owners have drained and dried the lamp and sealed its seams with silicone, with no trouble since.",
+  "how": [
+   "Shine a flashlight into both lamps after rain and look for a water line.",
+   "Take the lamp out, pour out the water, and dry lamp and plugs.",
+   "Look for cracks, and at the rubber seals of the bulb sockets.",
+   "Seal the seam all round once it is fully dry, and put dielectric grease on the plugs.",
+   "If warnings stay, have the codes read. A wet radar usually has to be replaced."
+  ],
+  "fixed_by": [
+   "tail-light-replacement"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11403954",
+   "https://www.nhtsa.gov/?nhtsaId=11306230",
+   "https://www.thedrive.com/news/how-this-2018-ford-f-150s-faulty-taillight-turned-into-a-5600-repair",
+   "https://www.f150forum.com/f118/corroded-tail-lights-causing-multiple-issues-571490/"
+  ]
+ },
+ "tail-light-replacement": {
+  "label": "New tail light",
+  "type": "fix",
+  "system": "lighting",
+  "also": "tail light assembly, BLIS tail light, LED tail light, tail light cost, blind spot radar module, halogen tail light, tail lamp",
+  "summary": "Two 8 mm bolts hold it. Halogen and LED lamps do not interchange without new wiring. On a 2018 XLT or Lariat the blind spot radar sits in an LED lamp, and LED lamps also exist without radar: order by VIN. An online Ford parts store asked $301 for a plain lamp in December 2026, and $404 to $1,013 for the other kinds. If only the housing leaks, the old radar can move over. Ask first whether another radar must be programmed.",
+  "sources": [
+   "https://www.thedrive.com/news/how-this-2018-ford-f-150s-faulty-taillight-turned-into-a-5600-repair",
+   "https://www.fordpartsgiant.com/parts-list/2018-ford-f_150/electrical/rear_lamps.html",
+   "https://fordraptorforum.com/threads/new-tail-lights-blis.79796/post-1555566",
+   "https://www.f150forum.com/f118/how-swap-oem-led-taillights-318189/",
+   "https://www.f150forum.com/attachments/2015-2020-ford-f150-118/2019-f-150-order-guide-revised-12-1-18-433130/2018-f150-order-guide-050218-551220d1543778068dl"
+  ]
+ },
+ "exterior-bulbs": {
+  "label": "Exterior bulbs",
+  "type": "part",
+  "system": "lighting",
+  "also": "bulb types, bulb size, H11, 9005, 9140, 7444NA, 3157, 3156K, 168, 921, W5W, fog light bulb, license plate bulb, brake light bulb, turn signal bulb",
+  "summary": "From the 2018 manual, for lamps with bulbs:\n- low beam H11, high beam 9005, front fog 9140\n- front turn and parking 7444NA, front side marker W5W\n- tail, brake, rear turn and rear side marker 3157, reverse 3156K\n- license plate 168, third brake light 921\nLED lamps are sold only complete. Never fit stronger bulbs, because they can melt plug and lamp. Let the old bulb cool, and do not touch halogen glass bare-handed.",
+  "related": [
+   "wet-tail-light",
+   "jobs-at-home",
+   "filters-belts-wipers"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=370"
+  ]
+ },
+ "wiper-motor-replacement": {
+  "label": "New wiper motor or linkage",
+  "type": "fix",
+  "system": "electrical",
+  "also": "wiper motor replacement, wiper transmission, wiper linkage, wiper arm nut, cowl cover removal",
+  "summary": "Take off both wiper arms and the plastic cover below the windshield, then move the rods by hand. Stiff rods mean a worn linkage. If they swing freely and the motor gets power but stays silent, it is the motor. Switch the ignition off and take the key out first: the rods can crush a finger.",
+  "sources": []
+ },
+ "no-key-detected": {
+  "label": "Key not detected",
+  "type": "symptom",
+  "system": "electrical",
+  "also": "no key detected, push button start won't work, start button dead, key fob not recognized, intelligent access key, backup slot, dead key fob battery, CR2450",
+  "summary": "Only trucks with a start button, so no XLT. Usually the fob's battery is flat, or a phone or metal object beside it blocks its signal. The manual's way out: put the fob into the backup slot, press the brake, then the start button. Once you switch the engine off, you have 20 seconds to restart it without a fob.",
+  "how": [
+   "Move the fob away from phones, chargers, coins and other keys and try again.",
+   "Press the brake pedal firmly. Without it the button only switches the ignition on.",
+   "Put the fob into the backup slot and start from there.",
+   "Install a new fob battery, plus side as before. The truck does not forget the key.",
+   "Try the second fob. If it works, have the first one tested or replaced.",
+   "If neither works in the slot, test the truck's battery, then have the codes read."
+  ],
+  "caused_by": [
+   "weak-battery"
+  ],
+  "related": [
+   "key-fob-tricks",
+   "no-start",
+   "key-trouble"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=171",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=172",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=173",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=174",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=61"
+  ]
+ },
+ "ignition-lock-cleaning": {
+  "label": "Ignition lock cleaning",
+  "type": "fix",
+  "system": "electrical",
+  "also": "vacuum ignition, ignition lock cylinder, sticky key, debris in ignition, SSM 51122, ignition switch replacement, FL3Z-11582-B, DG9Z-11572-A",
+  "summary": "For trucks with a key: pocket dirt makes it hard to insert or turn. Ford's own first step: key out, hold a shop vacuum over the lock for 30 seconds, try again. If you lubricate it, use a lock lubricant (Ford lists Motorcraft XL-1); ordinary oil binds dirt (rule of thumb). If that fails, a shop fits a new lock; with keys it cost $59 at an online Ford parts store in December 2026.",
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-51122.shtml",
+   "https://www.fordpartsgiant.com/parts-list/2018-ford-f_150/chassis/steering_column.html",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=440"
+  ]
+ },
+ "tailgate-step-adjustment": {
+  "label": "Tailgate step adjustment",
+  "type": "fix",
+  "system": "bed-towing",
+  "also": "adjust tailgate step, man step repair, new tailgate step price, SSM 50590, FL3Z-99402A48-AB",
+  "summary": "When the step binds, will not open or pops up on the road, dealers are told to adjust it by the repair manual before they replace anything. Show them Ford's service message 50590 (2018-2022). It can save a lot: a new step costs about $1,330 at an online shop and a bare tailgate shell for it about $1,375. Ford's list prices, which a dealer may charge, are about $2,040 and $2,070, before paint and labor.",
+  "related": [
+   "panel-replacement"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-50590.shtml",
+   "https://www.fordpartsgiant.com/parts-list/2018-ford-f_150/body_and_paint/pick_up_box_tailgate_and_tonneau.html"
+  ]
+ },
+ "blend-door-cam": {
+  "label": "New blend door cam",
+  "type": "fix",
+  "system": "hvac",
+  "also": "blend door actuator replacement, temperature door cam, FL3Z-19788-A, FL3Z-19788-B, TSB 23-2115, clicking dash repair",
+  "summary": "The half-hour repair for a temperature that no longer changes. The shop cleans the actuator, turns the flap by hand and fits a new cam (FL3Z-19788-A; with two-zone automatic climate also the upper one, FL3Z-19788-B). The old actuator goes back, with tape around it against dirt. Ford allows 0.5 hour. It is enough only if the flap moves without binding and the test afterward passes; otherwise the heater housing has to come out.",
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2023/MC-10234593-0002.pdf"
+  ]
+ },
+ "rust-treatment": {
+  "label": "Rust treatment for frame",
+  "type": "fix",
+  "system": "body",
+  "also": "POR-15, rust converter, undercoating, frame paint, cavity wax, rust proofing, bedliner coating",
+  "summary": "On a dry day: wire-brush the loose rust, wash off salt and grease, let it dry, then apply rust converter or rust paint. Owners report about three years without new rust after POR-15 in heavy salt. Never coat over loose or wet rust. Keep it off brake hoses, rubber, plugs and the exhaust, and wear goggles and gloves.",
+  "sources": [
+   "https://www.f150forum.com/f118/frame-rust-460552/index2/"
+  ],
+  "related": [
+   "winter-care"
+  ]
+ },
+ "driver-airbag-replacement": {
+  "label": "New driver airbag",
+  "type": "fix",
+  "system": "interior",
+  "also": "updated airbag, steering wheel airbag replacement, horn pad replacement, airbag cover replacement, SSM 50786",
+  "summary": "Cover and airbag are one part, so a cracked cover means a new airbag. Ask for the updated one (Ford's service message 50786), and ask Ford to share the cost. An online Ford parts store asked $277 in December 2026, before labor. Only a trained shop may fit this explosive part. Never buy a used one or a cover alone.",
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2022/MC-10212120-0001.pdf",
+   "https://www.fordpartsgiant.com/parts-list/2018-ford-f_150/body_and_paint/airbag_system.html"
+  ],
+  "related": [
+   "dealer-or-independent"
+  ]
+ },
+ "seat-clamp-repair": {
+  "label": "Seat clunk repair",
+  "type": "fix",
+  "system": "interior",
+  "also": "seat reinforcement, seat track repair, heater hose clamp seat, TSB 22-2104, seat pan fix",
+  "summary": "Show the dealer Ford's repair bulletin 22-2104 (2015-2022 trucks). Two short pieces of heater hose are clamped onto the front tube under the seat, against the brackets, so that it cannot slide sideways. Ford allows 0.4 hour for one seat, 0.7 for both. The parts cost next to nothing. Airbag wiring runs under the seat, so leave its plugs alone.",
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2022/MC-10209209-0001.pdf"
+  ]
+ },
+ "cloudy-headlights": {
+  "label": "Cloudy headlight lenses",
+  "type": "cause",
+  "system": "lighting",
+  "also": "yellow headlights, foggy lens, hazy headlights, oxidized headlights, dull headlight plastic",
+  "summary": "Ordinary wear, not a known fault of this truck. Sun, sand and brush washes wear off the clear layer on the plastic. The lens turns dull, then yellow, and the light no longer reaches as far, above all on a wet road. New bulbs change little then. Haze you can feel on the outside can be polished off; haze or cracks inside need a new lamp.",
+  "how": [
+   "Wash the lamp and look at it from the side in daylight. Rough, yellow plastic is worn; a smooth lens with mist behind it is moisture.",
+   "Compare it with the lower edge of the lens, which sees less sun.",
+   "Have dull lenses polished and sealed.",
+   "Check the aim afterward.",
+   "If the haze is inside, or the lens is cracked, plan for a new lamp."
+  ],
+  "fixed_by": [
+   "headlight-polishing",
+   "headlight-replacement"
+  ],
+  "related": [
+   "led-headlight-swap"
+  ],
+  "sources": []
+ },
+ "headlight-polishing": {
+  "label": "Headlight polishing",
+  "type": "fix",
+  "system": "lighting",
+  "also": "headlight restoration, headlight restore kit, lens polish, UV sealer",
+  "summary": "Home kits do it: tape off the paint, sand the lens wet from coarse to fine, polish it, then put on the clear UV protection. Without that last step the haze soon comes back. Keep the pad moving, because heat marks the plastic. It helps only against wear on the outside, not against mist or cracks.",
+  "sources": [],
+  "related": [
+   "jobs-at-home"
+  ]
+ },
+ "headlight-replacement": {
+  "label": "New headlight",
+  "type": "fix",
+  "system": "lighting",
+  "also": "headlight assembly, headlamp replacement, headlight cost, LED headlight price, KL3Z-13008-L, KL3Z-13008-N, JL3Z-13008",
+  "summary": "For a lamp that is cracked, full of water or dead inside. An online Ford parts store asked $717 to $761 for a halogen lamp in December 2026, and $1,098 to $1,661 for an LED lamp, sold without some of its parts. Order by VIN: halogen and LED lamps do not simply swap. Have the aim checked afterward.",
+  "sources": [
+   "https://www.fordpartsgiant.com/parts-list/2018-ford-f_150/electrical/headlamps_and_front_flasher_lamps.html",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=364"
+  ],
+  "related": [
+   "led-headlight-swap"
+  ]
+ },
+ "window-stuck": {
+  "label": "Power window stuck",
+  "type": "symptom",
+  "system": "electrical",
+  "also": "window won't go up, window won't go down, window off track, window fell into door, slow window, window switch dead, one-touch gone, window bounces back, rear windows won't go up",
+  "summary": "After a lot of up and down the truck switches a window off for up to five minutes, to protect its motor. So wait first.\n- Only one-touch closing is gone: a low battery erased it. You can teach it again at home.\n- One window slow, crooked or dead: its motor and mechanism, its switch, or the wires between door and pillar.\n- Windows, locks and keypad together: look for water in the body control module.\nKeep fingers out of the gap: the glass can drop or pinch.",
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=99",
+   "https://www.nhtsa.gov/?nhtsaId=11784573",
+   "https://www.f150forum.com/f118/2016-power-windows-480554/"
+  ],
+  "how": [
+   "Wait five minutes without touching the switch, then try once.",
+   "Try the switch in that door and the one on the driver's door. If one works, the other switch is bad. If both rear windows fail, suspect the driver's switch first: an owner says that their power runs through it.",
+   "Listen at the door: a motor that runs without moving the glass points to the mechanism, silence to fuse, switch, wires or motor.",
+   "Open the door and look at the rubber sleeve with the wires between door and pillar.",
+   "If the glass hangs crooked, stop using the switch and hold it up with tape until the repair."
+  ],
+  "caused_by": [
+   "worn-window-motor",
+   "wet-control-module"
+  ],
+  "related": [
+   "window-reset",
+   "fuse-boxes"
+  ]
+ },
+ "worn-window-motor": {
+  "label": "Worn window motor",
+  "type": "cause",
+  "system": "electrical",
+  "also": "window regulator, window mechanism, window cable broken, window grinds, window slow",
+  "summary": "Ordinary wear, not a known fault of this truck. A motor and a cable mechanism (regulator) lift the glass. A pop, then grinding, and a window that no longer moves mean a broken cable. A window that only gets slow has a tired motor or a dry, dirty rubber channel, so clean that first. Loose glass can drop into the door.",
+  "sources": [
+   "https://www.1aauto.com/how-to-replace-front-window-regulator-15-19-ford-f-150/video/43485"
+  ],
+  "how": [
+   "Free the glass from ice before you use the switch.",
+   "Clean the rubber channels and spray them with silicone.",
+   "Run the window with the engine on. If it stays slow, the motor or the mechanism is worn.",
+   "Have the mechanism replaced before the glass drops into the door."
+  ],
+  "fixed_by": [
+   "window-motor-replacement"
+  ]
+ },
+ "window-motor-replacement": {
+  "label": "New window mechanism",
+  "type": "fix",
+  "system": "electrical",
+  "also": "window regulator replacement, window motor replacement, FL3Z-1523200-H, FL3Z-1523201-J, power window repair cost",
+  "summary": "The door panel comes off, the glass is unclipped and lifted out, and the mechanism is replaced. Ford's part for power windows comes with its motor, so do not buy one separately; have the seller confirm it for your VIN. An online Ford parts store asked $151 (passenger) and $177 (driver) for a front mechanism in December 2026. Run the glass to the height where its clips can be reached, then disconnect the battery. Never reach under loose glass. Afterward teach one-touch closing again.",
+  "sources": [
+   "https://www.fordpartsgiant.com/parts-list/2018-ford-f_150/body_and_paint/front_door_glass_window_controls.html",
+   "https://www.1aauto.com/how-to-replace-front-window-regulator-15-19-ford-f-150/video/43485",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=99",
+   "https://www.fordpartsdeal.com/parts-select/ford-f-150-window-motor"
+  ],
+  "related": [
+   "window-reset"
+  ]
+ },
+ "cabin-fan-fault": {
+  "label": "Cabin fan weak or dead",
+  "type": "symptom",
+  "system": "hvac",
+  "also": "blower not working, no air from vents, blower motor, fan squeals, fan only works on high, HVAC fan noise, weak airflow",
+  "summary": "Without a fan the windshield fogs up, so do not put this off.\n- Little air although the fan is loud: a clogged cabin filter. Only with the A/C on: ice on the evaporator.\n- No air with the A/C on, truck built up to December 1, 2017: perhaps a stuck A/C clutch.\n- Dead at every speed: fuse, plug or motor.\n- Some speeds missing: its speed control or a loose plug.\n- Squeals or ticks: a worn bearing, or leaves in the fan wheel.",
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=150",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-47012.shtml"
+  ],
+  "how": [
+   "Run the fan through all speeds and listen from the passenger seat.",
+   "Take out the cabin filter behind the glove box and try again. Replace it if it is gray.",
+   "Switch the A/C off and leave the fan on. If strong air returns after a while, it was ice.",
+   "Check the fuse. If it blows again, stop: have the motor and its wiring tested.",
+   "Have voltage measured at the motor's plug, then replace the motor or its speed control."
+  ],
+  "caused_by": [
+   "worn-blower-motor",
+   "iced-evaporator",
+   "bad-ac-compressor"
+  ],
+  "parts": [
+   "filters-belts-wipers"
+  ]
+ },
+ "worn-blower-motor": {
+  "label": "Worn blower motor",
+  "type": "cause",
+  "system": "hvac",
+  "also": "cabin fan motor, blower squeal, blower bearing, fan chirps when cold",
+  "summary": "Ordinary wear, not a known fault of this truck. The bearing of the fan motor dries out: first it chirps when cold, later it starts only now and then, or not at all. A motor that drags draws more current and can overheat its plug. Dirt from a missing or clogged cabin filter speeds this up.",
+  "sources": [],
+  "how": [
+   "Listen whether the chirp follows the fan speed.",
+   "Clear leaves out of the air intake below the windshield and fit a new cabin filter.",
+   "With the ignition off, turn the fan wheel by hand. It must spin freely.",
+   "Look at its plug for brown or melted plastic.",
+   "Replace the motor before it blows fuses."
+  ],
+  "fixed_by": [
+   "blower-motor-replacement"
+  ]
+ },
+ "blower-motor-replacement": {
+  "label": "New blower motor",
+  "type": "fix",
+  "system": "hvac",
+  "also": "fan motor replacement, FL3Z-19805-F, FL3Z-19805-D, FL3Z-19805-E, blower motor cost",
+  "summary": "An online Ford parts store asked $208 for the motor with its fan wheel in December 2026 (today's number is FL3Z-19805-F). Install a new cabin filter at the same time, clear leaves out of the housing and check the plug for melted plastic. Pull the fuse before you reach in: with remote start the fan can start by itself.",
+  "sources": [
+   "https://www.fordpartsgiant.com/parts-list/2018-ford-f_150/electrical/heater_air_cond_internal_components.html"
+  ],
+  "related": [
+   "filters-belts-wipers"
+  ]
+ },
+ "speaker-fault": {
+  "label": "Dead or buzzing speaker",
+  "type": "symptom",
+  "system": "infotainment",
+  "also": "speaker crackles, blown speaker, no sound on one side, sound distorted, speaker rattle, tweeter dead, radio no sound",
+  "summary": "One silent or crackling speaker is usually the speaker itself, its plug, or the wires between door and pillar: ordinary wear, not a known fault of this truck. If all are silent, look at the radio or the SYNC module. SYNC 3 has a hidden test that sends a tone through each speaker; a 2017 owner describes it.",
+  "sources": [
+   "https://www.f150forum.com/f118/hints-tips-tricks-285634/index180/"
+  ],
+  "how": [
+   "Set balance and fade to the middle and turn the bass down. If the buzz stops, it is the speaker or a loose panel.",
+   "Send the sound to one corner after the other, or use the SYNC 3 test menu.",
+   "Try the radio and a phone. If only one of them buzzes, the speaker is fine.",
+   "Push on the door panel while it plays. A loose clip buzzes just like a torn speaker, so check this before you buy one.",
+   "Take off the panel, check the plug, then replace the speaker."
+  ],
+  "caused_by": [
+   "failed-sync-module"
+  ],
+  "fixed_by": [
+   "speaker-replacement"
+  ],
+  "related": [
+   "sync3-test-menu"
+  ]
+ },
+ "speaker-replacement": {
+  "label": "New speaker",
+  "type": "fix",
+  "system": "infotainment",
+  "also": "door speaker replacement, FL3Z-18808-M, FL3Z-18808-L, DS7Z-18808-H, tweeter replacement, speaker size",
+  "summary": "An online Ford parts store asked $59 for a front door speaker (FL3Z-18808-M), $56 for a rear one (FL3Z-18808-L), $17 for the one in the dash and $34 for a tweeter in December 2026. They fit the systems with four to seven speakers; the ten-speaker B&O takes others. Disconnect the battery before the door panel comes off.",
+  "sources": [
+   "https://www.fordpartsgiant.com/parts-list/2018-ford-f_150/electrical/speakers.html"
+  ]
+ },
+ "worn-clock-spring": {
+  "label": "Worn clock spring",
+  "type": "cause",
+  "system": "electrical",
+  "also": "spiral cable, steering wheel contact, wheel buttons not working, steering wheel controls dead, horn and airbag light",
+  "summary": "The clock spring is the coiled flat cable behind the steering wheel that feeds horn, wheel buttons and driver airbag. It breaks with age or after careless steering work: ordinary wear, not a known fault of this truck. Horn, buttons and airbag light then fail together, or come and go as you turn the wheel.",
+  "sources": [],
+  "how": [
+   "Parked, press horn and wheel buttons while you turn the wheel slowly from stop to stop. Drop-outs point to this cable.",
+   "If only the horn is dead, check its fuse first.",
+   "Have the airbag codes read. They name the circuit.",
+   "Do not pull off the airbag or unplug anything behind it.",
+   "Have a trained shop replace the cable soon: until then the driver airbag may stay shut in a crash."
+  ],
+  "leads_to": [
+   "airbag-light",
+   "horn-fault",
+   "airbag-b-codes"
+  ],
+  "fixed_by": [
+   "clock-spring-replacement"
+  ]
+ },
+ "clock-spring-replacement": {
+  "label": "New clock spring",
+  "type": "fix",
+  "system": "electrical",
+  "also": "spiral cable replacement, steering wheel contact replacement",
+  "summary": "Shop work: the battery is disconnected, then the driver airbag and the steering wheel come off. The new cable must be centered, or it tears at the first full turn. The steering wheel bolt must be tightened to Ford's figure, because a loose one can let the wheel come off. Try horn, buttons and airbag light before you leave.",
+  "sources": [],
+  "related": [
+   "loose-steering-wheel-bolt"
+  ]
+ },
+ "horn-fault": {
+  "label": "Horn weak or dead",
+  "type": "symptom",
+  "system": "electrical",
+  "also": "horn not working, horn sounds weak, horn high pitched, no power to horn fuse",
+  "summary": "The horn has two tones, so a thin sound means that half of it is dead. Three owners report faults: one horn squeaked like a scooter, one main horn failed, and on one truck no power reached the fuse at 40,000 miles. If wheel buttons and airbag light fail too, suspect the coiled cable in the steering wheel.",
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11353535",
+   "https://www.nhtsa.gov/?nhtsaId=11655265",
+   "https://www.nhtsa.gov/?nhtsaId=11570439",
+   "https://www.fordpartsgiant.com/parts-list/2018-ford-f_150/electrical/battery_cables_and_horn.html"
+  ],
+  "how": [
+   "Lock the truck twice with the fob. If the horn sounds then, horn and fuse are fine and the fault sits in the steering wheel.",
+   "Check fuse and relay with the ignition off.",
+   "Look at the horn behind the grille for mud and corrosion at its plug.",
+   "Have the voltage at the plug measured while someone presses the button. Voltage without sound means a dead horn.",
+   "Leave everything under the steering wheel pad to a shop: the airbag sits there."
+  ],
+  "fixed_by": [
+   "horn-replacement"
+  ]
+ },
+ "horn-replacement": {
+  "label": "New horn",
+  "type": "fix",
+  "system": "electrical",
+  "also": "horn assembly, FL3Z-13832-C, FL3Z-13832-B, two-tone horn",
+  "summary": "An online Ford parts store asked $39 or $75 for the two-tone horn in December 2026; which of the two fits depends on the truck, so order by VIN. As a rule of thumb, clean the plug and its ground before you buy: corrosion there can silence a good horn. Disconnect the battery while you work at the front of the truck.",
+  "sources": [
+   "https://www.fordpartsgiant.com/parts-list/2018-ford-f_150/electrical/battery_cables_and_horn.html"
+  ]
+ },
+ "starter-replacement": {
+  "label": "New starter",
+  "type": "fix",
+  "system": "electrical",
+  "also": "starter motor replacement, JL3Z-11002-E, JL3Z-11002-A, FL3Z-11002-B, starter cost",
+  "summary": "Prove it first: charged battery, clean terminals and still only one click. An online Ford parts store asked $210 (2.7 EcoBoost), $245 (3.3 V6 and 3.5 EcoBoost) and $283 (5.0 V8) in December 2026. If the starter of a 3.3 or 3.5 freezes, insist on the revised JL3Z-11002-E. Disconnect the battery before anyone touches it: the cable is always live.",
+  "sources": [
+   "https://www.fordpartsgiant.com/parts-list/2018-ford-f_150/engine/starter_motor.html",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-47503.shtml"
+  ]
+ },
+ "alternator-replacement": {
+  "label": "New alternator",
+  "type": "fix",
+  "system": "electrical",
+  "also": "alternator cost, generator replacement, HL3Z-10346, 200 amp alternator, 240 amp alternator",
+  "summary": "First check belt, plug and control wire. An online Ford parts store asked $436 to $683 for the 3.5 EcoBoost and $410 to $505 for the 5.0 V8 in December 2026. Order by VIN: a truck with a 110-volt outlet may need another one. If oil killed the old one, cure the leak first. Disconnect the battery before the work.",
+  "sources": [
+   "https://www.fordpartsgiant.com/parts-list/2018-ford-f_150/electrical/alternator_and_mountings.html",
+   "https://www.nhtsa.gov/?nhtsaId=11596574"
+  ]
+ },
+ "power-seat-dead": {
+  "label": "Power seat dead or noisy",
+  "type": "symptom",
+  "system": "interior",
+  "also": "power seat not working, seat won't move, seat motor grinding, seat stuck, SSM 50502",
+  "summary": "If nothing moves, look for a bottle or the like that jams the rails, then check fuse and switch. If only one direction grinds or is dead, its motor is worn. Ford knows that from 2017-2022 trucks and sells the motor without the seat track: show the dealer service message 50502. Do not drive if the seat will not stay in place.",
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-50502.shtml",
+   "https://static.nhtsa.gov/odi/tsbs/2022/MC-10208146-0001.pdf"
+  ],
+  "how": [
+   "Look under the seat with a flashlight and remove what blocks the rails. Do not pull on wires: airbag wiring runs there.",
+   "Try every direction and note which one is dead.",
+   "Check the fuse and charge a weak battery.",
+   "Listen: a motor that hums without moving the seat is worn or jammed.",
+   "Have the shop replace that motor alone, if it can be bought alone."
+  ],
+  "fixed_by": [
+   "seat-motor-replacement"
+  ],
+  "related": [
+   "seat-moves",
+   "fuse-boxes"
+  ]
+ },
+ "seat-motor-replacement": {
+  "label": "New seat motor",
+  "type": "fix",
+  "system": "interior",
+  "also": "seat track motor, seat adjuster motor, FL3Z-14547-F, FL3Z-14547-G, FL3Z-14547-E, SSM 50502",
+  "summary": "Ask for the motor alone. An online Ford parts store asked $187 to $223 for a seat motor in December 2026, but $890 to $960 for a complete power track. A side airbag and its wiring sit in the seat, so leave the work to a shop. Afterward the seat bolts must be tightened to Ford's figure.",
+  "sources": [
+   "https://www.fordpartsgiant.com/parts-list/2018-ford-f_150/body_and_paint/front_seat_base.html",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=54"
+  ]
+ },
+ "worn-seat": {
+  "label": "Worn or sagging seat",
+  "type": "symptom",
+  "system": "interior",
+  "also": "seat foam collapsed, seat bolster worn, torn seat, cracked leather, seat cushion sagging, seat covers",
+  "summary": "Ordinary wear, not a known fault of this truck. The outer edge of the driver's seat goes first, because you slide over it. Foam and cover can be renewed. Not so in the front passenger seat: sensors in its cushion switch the passenger airbag on and off, so any change is dangerous. Ford also advises against extra seat covers: they can block the side airbags in the front seatbacks.",
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=52",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=54",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=379",
+   "https://www.fordpartsgiant.com/parts-list/2018-ford-f_150/body_and_paint/front_seat_pads_valances_heating.html"
+  ],
+  "how": [
+   "Vacuum the seat and clean it with a cleaner made for its cloth or leather. Much of what looks like wear is dirt.",
+   "Treat leather regularly, but not with products that contain oil or silicone.",
+   "Press on the outer edge. If you feel the frame, the foam is gone.",
+   "Have an upholstery shop that knows side airbags renew foam or cover.",
+   "Leave the front passenger cushion as it is, or have a dealer replace it."
+  ],
+  "fixed_by": [
+   "seat-wheel-repair"
+  ]
+ },
+ "worn-steering-wheel": {
+  "label": "Worn steering wheel",
+  "type": "symptom",
+  "system": "interior",
+  "also": "steering wheel peeling, leather flaking, sticky steering wheel, steering wheel cover, white residue",
+  "summary": "Ordinary wear, not a known fault of this truck. Leather gets shiny and flakes; the plastic wheel of the XLT 300A gets smooth or sticky, faster with hand cream and disinfectant. Clean it only with a damp cloth and mild soap: Ford warns that solvents and strong detergents can contaminate the airbag. A loose slip-on cover can turn in your hands.",
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=378",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=379",
+   "https://www.f150forum.com/attachments/f118/476108-2018-f150-order-guide-2018-f150-order-guide.pdf"
+  ],
+  "how": [
+   "Clean the rim with a damp cloth and mild soap, then dry it.",
+   "If it stays sticky, repeat it. Do not use solvents.",
+   "If the leather flakes, have the rim covered anew.",
+   "Keep covers and glue off the middle pad: the airbag opens there."
+  ],
+  "fixed_by": [
+   "seat-wheel-repair"
+  ],
+  "related": [
+   "cracked-airbag-cover"
+  ]
+ },
+ "seat-wheel-repair": {
+  "label": "Seat and wheel re-cover",
+  "type": "fix",
+  "system": "interior",
+  "also": "seat reupholstery, seat foam replacement, steering wheel re-wrap, FL3Z-18632A22-A, JL3Z-15632A23-A",
+  "summary": "An upholstery shop can renew foam and cover of a seat or sew new leather onto the wheel. Tell it about the side airbags in the front seatbacks. An online Ford parts store asked $74 to $136 for plain cushion foam in December 2026, but over $1,500 for a passenger cushion with its airbag sensors. Never cover the airbag pad.",
+  "sources": [
+   "https://www.fordpartsgiant.com/parts-list/2018-ford-f_150/body_and_paint/front_seat_pads_valances_heating.html",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=54"
+  ]
+ },
+ "seat-belt-fault": {
+  "label": "Seat belt will not latch",
+  "type": "symptom",
+  "system": "interior",
+  "also": "seat belt buckle won't click, seat belt stuck, seat belt won't retract, belt slow to return, belt light stays on",
+  "summary": "One 3.5 EcoBoost owner's driver buckle no longer takes the belt. Crumbs, a coin or a broken spring inside are the usual reasons. A belt that comes back slowly is mostly dirty. Do not drive in a seat whose belt does not hold, and never oil a buckle. After a crash Ford recommends new belts for every seat that was in use, unless the crash was minor and a dealer finds them undamaged.",
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11535255",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=47"
+  ],
+  "how": [
+   "Look into the buckle with a flashlight and vacuum it.",
+   "Push the tongue in, pull hard, and press the button. It must click, hold and let go every time.",
+   "Pull the belt out completely. Look for cuts, melted spots and twists.",
+   "Wash a slow belt with mild soap and water, and let it dry while pulled out.",
+   "If it still fails, use another seat until belt or buckle is replaced."
+  ],
+  "fixed_by": [
+   "seat-belt-replacement"
+  ]
+ },
+ "seat-belt-replacement": {
+  "label": "New seat belt or buckle",
+  "type": "fix",
+  "system": "interior",
+  "also": "seat belt buckle replacement, seat belt retractor, belt tensioner replacement",
+  "summary": "Only new, complete parts by VIN: never sew, repair or oil a belt or buckle, and buy none from a wreck. An online Ford parts store asked $308 to $347 for a front belt in December 2026. Shop work: a small explosive charge tightens it in a crash. Have the free recall 18V-568 for the belt tensioners checked at the same visit.",
+  "sources": [
+   "https://www.fordpartsgiant.com/parts-list/2018-ford-f_150/body_and_paint/front_seat_belts.html",
+   "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=f-150&modelYear=2018"
+  ],
+  "related": [
+   "belt-fire-risk"
+  ]
+ },
+ "cracked-windshield": {
+  "label": "Cracked windshield",
+  "type": "symptom",
+  "system": "body",
+  "also": "windshield chip, stone chip, rock chip, stress crack, windshield crack spreading, chip repair",
+  "summary": "A fresh stone chip can often be filled. Have it done before heat, frost or a pothole turns it into a crack. A crack that reaches the edge or lies in your line of sight needs a new windshield. One windshield cracked down the middle while parked. Ford's warranty covered such stress cracks for only 12 months or 12,000 miles, whichever came first, and stone chips never.",
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11437950",
+   "https://static.nhtsa.gov/odi/inv/2024/INRD-PE24030-27773.pdf"
+  ],
+  "how": [
+   "Cover a fresh chip with clear tape, so that dirt and water stay out until it is filled.",
+   "Look for the point of impact, also under the wipers. A crack without one is a stress crack.",
+   "Never pour hot water on icy glass, and warm it slowly with the defroster.",
+   "Ask your insurance before you pay: many policies cover a chip repair.",
+   "Do not put off a new windshield. In a crash it also supports the roof and the passenger airbag."
+  ],
+  "fixed_by": [
+   "windshield-replacement"
+  ]
+ },
+ "windshield-replacement": {
+  "label": "New windshield",
+  "type": "fix",
+  "system": "body",
+  "also": "windshield replacement cost, auto glass, JL3Z-1503100-C, JL3Z-1503100-G, camera calibration, ADAS calibration",
+  "summary": "An online Ford parts store asked $368 to $449 for the glass alone in December 2026. Order by VIN: some trucks have a heated wiper area, a rain sensor or a camera window. With lane keeping (from Lariat 502A) the camera must be aligned afterward. Have the glass tested for leaks: water from there has ruined one truck's control module.",
+  "sources": [
+   "https://www.fordpartsgiant.com/parts-list/2018-ford-f_150/body_and_paint/windshield_inside_rear_view_mirror.html",
+   "https://www.f150forum.com/f118/re-calibrate-adas-439597/",
+   "https://www.nhtsa.gov/?nhtsaId=11784573"
+  ],
+  "related": [
+   "driver-aids-drop-out"
+  ]
+ },
+ "worn-door-seal": {
+  "label": "Worn door seal",
+  "type": "cause",
+  "system": "body",
+  "also": "weatherstrip, door gasket, door rubber torn, seal hanging down, door seal replacement",
+  "summary": "Ordinary wear, not a known fault of this truck. The rubber seals around the doors flatten, tear or slip off their edge, soonest where you climb in, and let in wind noise, dust and rain. Find the gap before you buy one: on a 2015 truck neither a new seal nor door adjustments ended the noise.",
+  "sources": [
+   "https://www.f150forum.com/f118/wind-noise-568040/",
+   "https://www.f150forum.com/f118/wind-noise-driver-side-window-door-296554/"
+  ],
+  "how": [
+   "Close the door on a dollar bill and pull, all the way around. Where it slides out easily, the seal is weak.",
+   "Look for tears and for places where the seal has slipped off. Push them back on by hand.",
+   "Clean the seal and wipe it with silicone grease. That also keeps it from freezing to the door.",
+   "Check that the door sits flush. If it stands out at the top, have the door adjusted first.",
+   "Replace a seal that stays flat or torn."
+  ],
+  "leads_to": [
+   "wind-noise",
+   "water-leak"
+  ],
+  "fixed_by": [
+   "door-seal-replacement"
+  ]
+ },
+ "door-seal-replacement": {
+  "label": "New door seal",
+  "type": "fix",
+  "system": "body",
+  "also": "weatherstrip replacement, KL3Z-1620708-A, KL3Z-1620709-A, FL3Z-1820708-A, FL3Z-1820709-A, FL3Z-1620758-B",
+  "summary": "An online Ford parts store asked $129 to $153 in December 2026 for the seal of one door opening on a SuperCrew or Regular Cab, $182 to $191 on a SuperCab, $44 to $56 for the strip below the doors. A job for home: pull off the old one, clean the edge, press the new one on without stretching it.",
+  "sources": [
+   "https://www.fordpartsgiant.com/parts-list/2018-ford-f_150/body_and_paint/front_doors_hinges_weatherstrips.html"
+  ],
+  "related": [
+   "jobs-at-home"
+  ]
+ },
+ "etched-glass": {
+  "label": "Streaks etched in glass",
+  "type": "symptom",
+  "system": "body",
+  "also": "orange peel glass, cloudy side window, car wash acid, water spots won't come off, SSM 48130",
+  "summary": "Fine streaks or an orange-peel look on the side or rear glass that no cleaner removes are etched in. Ford blames an acid in some car wash liquids (hydrofluoric acid), so the warranty never covered it. To make sure, look at the strip of glass under the trim, which the wash does not reach: there it is clear.",
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-48130.shtml"
+  ],
+  "how": [
+   "Clean one spot with glass cleaner, then with a little vinegar. Mineral spots come off, etching does not.",
+   "Compare it with the glass under the edge trim.",
+   "Change to a car wash that uses no such acid, or wash by hand.",
+   "If it blinds you at night, have that pane replaced."
+  ],
+  "fixed_by": [
+   "rear-window-replacement"
+  ]
+ },
+ "fuel-door-loose": {
+  "label": "Fuel door will not close",
+  "type": "symptom",
+  "system": "body",
+  "also": "gas door loose, fuel filler door broken, gas cap door, fuel door hinge, fuel door spring",
+  "summary": "The truck has no gas cap, so the small door is what keeps rain, salt and dust away from the filler. On one 5.0 V8 the hinge pin had worked itself out, and the door no longer closed fully. The cure is a new door, painted to match. Until then tape it shut and keep the opening clean.",
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11594769"
+  ],
+  "how": [
+   "Look at the hinge and push a pin that has crept out back in.",
+   "Clean and grease the hinge and the catch.",
+   "Wipe around the opening before you refuel, so that no dirt falls in.",
+   "If the door still does not close, replace it."
+  ],
+  "fixed_by": [
+   "panel-replacement"
+  ]
+ },
+ "glove-box-adjustment": {
+  "label": "Glove box adjustment",
+  "type": "fix",
+  "system": "interior",
+  "also": "glove box repair, glove box bumpers, TSB 19-2341, TSB 18-2364, console bin repair",
+  "summary": "A dealer needs about 20 minutes. Show them Ford's repair bulletin 19-2341 for the glove box. Afterward shut it hard once, so that both sides latch, and leave it shut: the rubber bumpers settle within 2 to 24 hours, faster in warm weather. Freeing the stuck bin in the console also takes about 20 minutes.",
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2019/MC-10168756-0001.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2019/MC-10153915-9999.pdf"
+  ]
+ },
+ "dead-usb-outlet": {
+  "label": "USB port or outlet dead",
+  "type": "symptom",
+  "system": "electrical",
+  "also": "USB not charging, USB port loose, cigarette lighter dead, 12 volt socket, power point, 110 volt outlet not working, inverter, outlet light flashing",
+  "summary": "- USB: two 3.5 EcoBoost owners report ports that drop out again and again, which stops Android Auto too.\n- 12-volt sockets work only with the ignition on and up to 75 minutes after. Above 240 watts the fuse can blow.\n- 110-volt outlet, an option: only while the engine runs, up to 400 watts in Park and 300 in Drive. When its lamp flashes, it has switched itself off.",
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11365134",
+   "https://www.nhtsa.gov/?nhtsaId=11495359",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=167",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=168"
+  ],
+  "how": [
+   "USB: try a short cable from the phone's maker and a second phone.",
+   "With the ignition off, clean the USB port with a wooden pick or compressed air, never with metal.",
+   "12 volts: the socket stays live for 75 minutes, so pull its fuse first, then look for a coin in it.",
+   "110 volts with a flashing lamp: unplug everything and switch the ignition off. Switch it on, let the outlet cool, then off and on again. Now the lamp should stay on.",
+   "If a USB port fails with every cable and phone, have it replaced."
+  ],
+  "leads_to": [
+   "phone-connection-drops"
+  ],
+  "fixed_by": [
+   "usb-hub-replacement"
+  ],
+  "related": [
+   "fuse-boxes"
+  ]
+ },
+ "usb-hub-replacement": {
+  "label": "New USB ports",
+  "type": "fix",
+  "system": "infotainment",
+  "also": "USB hub replacement, media hub, HC3Z-19A387-H, HC3Z-19A387-C, USB port repair",
+  "summary": "Test with two cables and two phones first: only a port that fails with all of them is worn. An online Ford parts store asked $68 in December 2026 for the two-port unit of SYNC 3 (HC3Z-19A387-H) and $53 to $151 for the cable behind it. Order by VIN: trucks with the 4.2-inch screen have only one port.",
+  "sources": [
+   "https://www.fordpartsgiant.com/parts-list/2018-ford-f_150/electrical/audio_equipment_original_fit.html",
+   "https://www.f150forum.com/attachments/f118/476108-2018-f150-order-guide-2018-f150-order-guide.pdf"
+  ]
+ },
+ "parking-sensor-fault": {
+  "label": "Parking sensor fault",
+  "type": "symptom",
+  "system": "infotainment",
+  "also": "backup sensor beeps for no reason, reverse sensing fault, park aid fault, parking aid not available, sensor beeps in cold",
+  "summary": "For trucks with reverse sensing (XLT 302A, Lariat 501A and up, an option below). Mostly dirt, ice, a hitch, a bike rack, a trailer or a bent bumper fools the sensors. One owner got false alarms only in the cold; the dealer suspected moisture in the sensor. Always look back yourself: small and low objects can be missed.",
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11400118",
+   "https://www.nhtsa.gov/?nhtsaId=11171435",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=235",
+   "https://www.f150forum.com/attachments/f118/476108-2018-f150-order-guide-2018-f150-order-guide.pdf"
+  ],
+  "how": [
+   "Clean the sensors in the rear bumper with water and a soft cloth. Do not scrape ice off them.",
+   "Take off hitch, bike rack or license plate frame and try again.",
+   "With a trailer, switch the system off in the message that appears when you select reverse.",
+   "Parking brake set, engine off, ignition on, shifter in reverse: hold your ear to each sensor. A good one ticks softly.",
+   "Have the codes read. They name the sensor that has failed."
+  ],
+  "fixed_by": [
+   "parking-sensor-replacement"
+  ],
+  "related": [
+   "rear-camera-blank"
+  ]
+ },
+ "parking-sensor-replacement": {
+  "label": "New parking sensor",
+  "type": "fix",
+  "system": "infotainment",
+  "also": "backup sensor replacement, HC3Z-15K859-A, parking aid sensor cost",
+  "summary": "Replace only the dead one: a scan tool names it. An online Ford parts store asked $46 for a rear sensor (HC3Z-15K859-A) in December 2026; there are four in the bumper. Check the plug for water first. After a bumper repair every sensor must sit straight in its holder, and thick paint on a sensor makes it blind.",
+  "sources": [
+   "https://www.fordpartsgiant.com/parts-list/2018-ford-f_150/electrical/parking_distance_control.html"
+  ],
+  "related": [
+   "scan-tool"
+  ]
+ },
+ "hood-latch-fault": {
+  "label": "Faulty hood switch",
+  "type": "cause",
+  "system": "electrical",
+  "also": "hood ajar, hood open message, hood latch sensor, hood ajar switch, false hood warning",
+  "summary": "The switch that tells the truck whether the hood is shut is part of the hood latch, up front where salt and dirt reach it. When it sticks, the dash says that the hood is open, the alarm goes off and remote start refuses. Two 2.7 EcoBoost owners report it. Cleaning cured some latches; on others the fault came back.",
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11470081",
+   "https://www.nhtsa.gov/?nhtsaId=11570439",
+   "https://www.f150forum.com/f118/problems-alarm-system-525892/",
+   "https://www.f150forum.com/f118/hood-open-message-504022/",
+   "https://www.f150forum.com/f118/hood-issues-502922/"
+  ],
+  "how": [
+   "Pull up on the closed hood. If it moves, it is not latched: shut it before you drive, because it can fly up.",
+   "Engine off and fob away from others, because remote start can turn the fan. Clean the latch and work a lubricant into it.",
+   "Turn up the two rubber stops under the front corners of the hood a little, so that it sits firmly.",
+   "If the message comes back, have the latch replaced.",
+   "Do not bridge the switch: remote start would then work while someone has their hands under the open hood."
+  ],
+  "leads_to": [
+   "remote-start-fails",
+   "alarm-by-itself"
+  ],
+  "fixed_by": [
+   "hood-latch-replacement"
+  ]
+ },
+ "hood-latch-replacement": {
+  "label": "New hood latch",
+  "type": "fix",
+  "system": "body",
+  "also": "hood latch cost, FL3Z-16700-B, FL3Z-16700-A, hood ajar switch replacement",
+  "summary": "The switch is sold only with the latch. An online Ford parts store asked $99 for both (FL3Z-16700-B) in December 2026. The $46 latch for trucks with manual locks has no switch. Mark where the old latch sits before you loosen it. Then shut the hood, pull up on it and test the release before you drive.",
+  "sources": [
+   "https://www.fordpartsgiant.com/parts-list/2018-ford-f_150/body_and_paint/hood_and_related_parts.html",
+   "https://www.f150forum.com/f118/problems-alarm-system-525892/"
+  ]
+ },
+ "alarm-by-itself": {
+  "label": "Alarm goes off by itself",
+  "type": "symptom",
+  "system": "electrical",
+  "also": "alarm goes off randomly, car alarm at night, horn and lights for no reason, false alarm, theft alarm, two honks when locking",
+  "summary": "The alarm watches doors, hood and tailgate, on some trucks also movement in the cab and tilting. Usually one of them is not seen as closed: owners traced false alarms to the hood switch, a frozen door latch and the tailgate. If hazard lights, locks or horn also act on their own, suspect the body control module and water in it.",
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=83",
+   "https://www.nhtsa.gov/?nhtsaId=11434266",
+   "https://www.nhtsa.gov/?nhtsaId=11498617",
+   "https://www.nhtsa.gov/?nhtsaId=11448809",
+   "https://www.nhtsa.gov/?nhtsaId=11600501",
+   "https://www.f150forum.com/f118/problems-alarm-system-525892/",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=70"
+  ],
+  "how": [
+   "Unlock with the fob or start the engine to end the alarm.",
+   "Read the message in the gauge cluster, then lock the truck twice and listen. Two honks mean that a door, or the hood on trucks with an alarm, is not seen as closed.",
+   "Open and shut doors, hood and tailgate one after the other, then lock again.",
+   "If your truck has the inside sensor, shut all windows and leave no animal in the cab.",
+   "Have the alarm's memory read: the body control module keeps the last four causes.",
+   "If other things switch on by themselves too, disconnect the battery and look for water."
+  ],
+  "caused_by": [
+   "frozen-latch-cable",
+   "wet-tailgate-wiring",
+   "wet-control-module"
+  ],
+  "related": [
+   "door-ajar-warning"
+  ]
+ },
+ "gauges-dead": {
+  "label": "Gauges dead or stuck",
+  "type": "symptom",
+  "system": "electrical",
+  "also": "instrument cluster blank, speedometer stuck, speedometer not working, dash dead, cluster dark, no gauges",
+  "summary": "Three owners report it. On a 2.7 EcoBoost gauges, gear display and turn signals were dead after a rest stop; they came back the next day, after the battery had been disconnected. On a 5.0 V8 the cluster went black on the road, again and again. On a 3.3 V6 the speedometer needle hangs at 60 to 100 mph while the truck stands. Without speed and warning lights drive only as far as a safe place.",
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11474204",
+   "https://www.nhtsa.gov/?nhtsaId=11585017",
+   "https://www.nhtsa.gov/?nhtsaId=11388548"
+  ],
+  "how": [
+   "Stop, switch off, open the driver's door, wait a few minutes and start again.",
+   "Check the battery, its terminals and the fuse of the cluster.",
+   "Run the cluster's hidden test. It moves the needles and lights the lamps.",
+   "Have the codes read. If other computers have lost contact too, look at the wiring first.",
+   "If the cluster itself is dead, have it repaired, because then the mileage stays correct."
+  ],
+  "caused_by": [
+   "weak-battery"
+  ],
+  "fixed_by": [
+   "cluster-repair"
+  ],
+  "related": [
+   "cluster-test-mode",
+   "screen-cluster-upgrade"
+  ]
+ },
+ "cluster-repair": {
+  "label": "Gauge cluster repair",
+  "type": "fix",
+  "system": "electrical",
+  "also": "instrument cluster replacement, instrument cluster repair, speedometer repair, cluster programming, odometer correction",
+  "summary": "An online Ford parts store asked $370 to $801 for a new cluster in December 2026, depending on trim and screen. It has to be programmed to the truck with its true mileage: a wrong reading is odometer fraud when you sell. A cluster repair shop can often mend your own and keep the reading. Keep the invoice either way.",
+  "sources": [
+   "https://www.fordpartsgiant.com/parts-list/2018-ford-f_150/electrical/instrument_cluster.html"
+  ],
+  "related": [
+   "buying-checklist"
+  ]
+ },
+ "airbag-b-codes": {
+  "label": "B-codes: airbag fault",
+  "type": "code",
+  "system": "interior",
+  "also": "B0001, B0028, SRS codes, restraint control module code, RCM code, airbag code, airbag fault code",
+  "summary": "B-codes come from body and airbag computers; a cheap engine code reader does not show them. Behind the airbag light they name the circuit: an airbag, a belt tensioner, the passenger seat's weight sensor or a crash sensor. Everyday causes are loose plugs under a seat and the coiled cable in the steering wheel. Never measure there yourself.",
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=56",
+   "https://www.nhtsa.gov/?nhtsaId=11785535"
+  ],
+  "how": [
+   "Have the codes read with a tool that reaches the airbag computer, and write each one down completely.",
+   "Think back: work on a seat, the steering wheel or a door, a crash, a spilled drink, mice?",
+   "Do not unplug or measure anything. The current of a tester can fire an airbag.",
+   "Let a trained shop disconnect the battery and check the plugs.",
+   "Clear the codes only after the repair. Then the light must go out shortly after you switch on."
+  ],
+  "caused_by": [
+   "rodent-wiring-damage"
+  ],
+  "leads_to": [
+   "airbag-light"
+  ],
+  "related": [
+   "scan-tool"
+  ]
+ },
+ "p0562-u3003": {
+  "label": "P0562, U3003: low voltage",
+  "type": "code",
+  "system": "electrical",
+  "also": "P0562, U3003, U3003:16, system voltage low, battery voltage code, low voltage code",
+  "summary": "The truck's computers got too little voltage. Usually the battery is weak, sometimes the alternator does not charge. One low moment can set many false codes and switch features off. So charge and test the battery first, clear everything and see what comes back. Heavy steering with U3003:68 after an automatic engine stop also points to a weak battery (message 49662). After U3003:16 power running boards stay off until you set them to Auto again.",
+  "sources": [
+   "https://www.obd-codes.com/p0562",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-50154.shtml",
+   "https://static.nhtsa.gov/odi/tsbs/2021/MC-10189562-0001.pdf"
+  ],
+  "how": [
+   "Charge the battery fully and have it tested under load.",
+   "Clean and tighten both terminals and the ground cable.",
+   "Measure at the battery with the engine running, hands and clothes away from the belt. Hardly more than at rest means no charge.",
+   "Clear all codes, drive a few days and read them again.",
+   "If the battery lamp comes on while you drive, switch off what you do not need and go straight to a shop."
+  ],
+  "caused_by": [
+   "weak-battery",
+   "charging-fault"
+  ],
+  "leads_to": [
+   "warning-lights-random"
+  ],
+  "related": [
+   "running-boards-off"
+  ]
+ },
+ "p0626-p065b": {
+  "label": "P0626, P065B: alternator",
+  "type": "code",
+  "system": "electrical",
+  "also": "P0626, P065B, P0625, P0620, generator control circuit, alternator code, charging system code",
+  "summary": "The engine computer has lost control of the alternator. The alternator itself may be fine: the owner of a 2015-2020 truck found the control wire broken on the frame, below the battery box, about a foot from an earlier break. Have wire, plug and fuse tested first. Until the repair the battery can run empty and the engine can stop.",
+  "sources": [
+   "https://www.f150forum.com/f118/charging-system-troubleshooting-555113/",
+   "https://www.obd-codes.com/p0626",
+   "https://www.obd-codes.com/p065b"
+  ],
+  "how": [
+   "Note both codes and check whether the battery still gets charged.",
+   "With the engine off and cool, follow the harness from the alternator down to the frame and tug gently at each wire.",
+   "Look into the alternator's small plug for green or loose contacts.",
+   "Have a broken wire joined, sealed, wrapped and fastened so that it cannot rub again.",
+   "Replace the alternator only if the wiring is sound."
+  ],
+  "leads_to": [
+   "charging-fault"
+  ],
+  "fixed_by": [
+   "wiring-repair",
+   "alternator-replacement"
+  ]
+ },
+ "p0615": {
+  "label": "P0615: starter circuit",
+  "type": "code",
+  "system": "electrical",
+  "also": "P0615, starter relay code, starter relay circuit, no crank code",
+  "summary": "The engine computer sees a fault in the circuit that switches the starter. The code itself is not known on this truck. But if a 3.3 or 3.5 EcoBoost fails to turn over only in freezing weather, the starter may be frozen: show the dealer Ford's service message 47503. The engine does not turn, or only now and then. Look for a weak battery, a blown fuse, a bad relay and corroded plugs before you buy a starter.",
+  "sources": [
+   "https://www.obd-codes.com/p0615",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-47503.shtml"
+  ],
+  "how": [
+   "Test the battery and clean its terminals.",
+   "With the ignition off, check the starter fuse and swap its relay for an identical one from the same box.",
+   "Disconnect the battery, then look at the cables on the starter for corrosion.",
+   "Have the voltage at the starter measured while someone turns the key. Voltage without cranking means a dead starter."
+  ],
+  "leads_to": [
+   "no-start"
+  ],
+  "fixed_by": [
+   "starter-replacement",
+   "wiring-repair"
+  ],
+  "related": [
+   "fuse-boxes"
+  ]
+ },
+ "p0532-p06a0": {
+  "label": "P0532, P0645, P06A0: A/C",
+  "type": "code",
+  "system": "hvac",
+  "also": "P0532, P0533, P0645, P06A0, AC pressure sensor code, AC clutch relay code, AC compressor control code",
+  "summary": "Three codes that can stop the A/C. P0532: the pressure sensor reads too low, often because refrigerant has leaked out. P0645: the circuit of the compressor clutch. P06A0: the valve that sets the compressor's output. None of them proves that the compressor is dead. Every Ford dealer got a tester for that valve: show them Ford's service message 48135.",
+  "sources": [
+   "https://www.obd-codes.com/p0532",
+   "https://www.obd-codes.com/p0645",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-48135.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-47967.shtml"
+  ],
+  "how": [
+   "Write the code down and note whether the A/C still cools at all.",
+   "Check the A/C clutch fuse.",
+   "Have a shop weigh the refrigerant. If some is missing, the leak comes first.",
+   "Have the plug and wiring checked of the part that the code names.",
+   "Have the valve measured with Ford's tester before you pay for a compressor."
+  ],
+  "caused_by": [
+   "leaking-ac-condenser",
+   "bad-ac-compressor"
+  ],
+  "leads_to": [
+   "weak-ac"
+  ],
+  "fixed_by": [
+   "ac-repair"
+  ]
+ },
+ "mirror-replacement": {
+  "label": "New door mirror or glass",
+  "type": "fix",
+  "system": "body",
+  "also": "mirror glass replacement, side mirror replacement cost, FL3Z-17K707-L, JL3Z-17683-DA, broken mirror",
+  "summary": "If only the glass is broken, replace only the glass. An online Ford parts store asked $44 to $157 for the glass of a common mirror in December 2026, $131 to about $1,060 for a complete standard mirror, and up to $1,624 for a tow mirror that extends. Order by VIN: heating, turn signal and blind spot lamp must match. Wear gloves and safety glasses.",
+  "sources": [
+   "https://www.fordpartsgiant.com/parts-list/2018-ford-f_150/body_and_paint/exterior_rear_view_mirror.html"
+  ]
+ },
+ "tailgate-latch-parts": {
+  "label": "New tailgate hardware",
+  "type": "fix",
+  "system": "bed-towing",
+  "also": "tailgate latch replacement, tailgate release mechanism, tailgate actuator, tailgate support cable, 5L3Z-9943150-A, HC3Z-9943170-C, HC3Z-9943170-B, FL3Z-9943052-B",
+  "summary": "Clean and grease the latches first. An online Ford parts store asked $35 for a latch in December 2026 (two per tailgate), $55 to $90 for the unit behind the handle, and $10 to $109 for a support cable, depending on the version: order by VIN and replace both. Have someone hold the tailgate while you work. Afterward pull hard on both upper corners before you load anything.",
+  "sources": [
+   "https://www.fordpartsgiant.com/parts-list/2018-ford-f_150/body_and_paint/luggage_compt_tailgate_lock_controls.html",
+   "https://www.fordpartsgiant.com/parts-list/2018-ford-f_150/body_and_paint/pick_up_box_tailgate_and_tonneau.html"
+  ],
+  "related": [
+   "faulty-tailgate-latch"
+  ]
+ },
+ "dented-panel": {
+  "label": "Dent in the body",
+  "type": "symptom",
+  "system": "body",
+  "also": "dent, hail damage, paintless dent repair, PDR, aluminum dent, bed dent, dent removal, door ding",
+  "summary": "Body and bed are aluminum. Dents can be straightened, but not every shop has the tools, and one test reckoned with twice the hours of steel. A dealer asked $4,138 for two deep dents in a 2015 bed side, with paint and a tail light. A shallow dent without broken paint can often be pushed out from behind. A 40-pound dumbbell dented one 2018 bed: use a bed mat.",
+  "sources": [
+   "https://jalopnik.com/heres-how-much-it-costs-to-fix-dents-on-the-aluminum-20-1682062676",
+   "https://www.iihs.org/news/detail/pricier-repairs-for-aluminum-f-150-than-steel-model-in-fender-benders",
+   "https://www.nhtsa.gov/?nhtsaId=11421770"
+  ],
+  "how": [
+   "Look at the paint in the dent. If it is not cracked, ask a dent shop before a body shop.",
+   "Ask whether the shop works on aluminum with its own tools in a separate place. Steel dust starts corrosion.",
+   "Cover bare metal with clear tape until it is painted.",
+   "Get two quotes, and ask your insurance after hail.",
+   "With a deep crease, compare the repair with a new panel."
+  ],
+  "fixed_by": [
+   "panel-replacement"
+  ],
+  "related": [
+   "paint-bubbles"
+  ]
+ },
+ "washer-dead": {
+  "label": "Washer does not spray",
+  "type": "symptom",
+  "system": "electrical",
+  "also": "windshield washer not working, washer pump, washer nozzle clogged, washer jets, no washer fluid",
+  "summary": "Ordinary wear, not a known fault of this truck. Listen while you work the lever: a hum without water means an empty tank, frozen fluid, a clogged jet or a loose hose; silence means fuse, plug or pump. A puddle under the front points to hose or tank. In deep frost the lines can freeze even when the tank does not.",
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11397365"
+  ],
+  "how": [
+   "Fill the tank and try again. Do not let the pump run dry.",
+   "In frost, warm the truck up first and use winter fluid.",
+   "Free the jets with a fine needle and wipe wax off them.",
+   "Pump hums: pull the hose off at a jet and see whether water comes.",
+   "Pump silent: check the fuse, then the plug at the tank, then replace the pump."
+  ],
+  "fixed_by": [
+   "washer-pump-replacement"
+  ],
+  "related": [
+   "wipers-dead",
+   "winter-care",
+   "fuse-boxes"
+  ]
+ },
+ "washer-pump-replacement": {
+  "label": "New washer pump",
+  "type": "fix",
+  "system": "electrical",
+  "also": "washer pump replacement, JL3Z-17664-A, washer reservoir, washer nozzle replacement",
+  "summary": "An online Ford parts store asked $49 for the pump (JL3Z-17664-A), $10 to $38 for jets and $129 for the tank in December 2026. The pump sits at the tank, so have a bucket ready. Rinse the tank before the new pump goes in, because dirt from its bottom clogs pump and jets. Never fill in plain water before winter.",
+  "sources": [
+   "https://www.fordpartsgiant.com/parts-list/2018-ford-f_150/body_and_paint/windshield_washer.html"
+  ],
+  "related": [
+   "jobs-at-home"
+  ]
+ },
+ "worn-tailgate-cable": {
+  "label": "Frayed tailgate cable",
+  "type": "symptom",
+  "system": "bed-towing",
+  "also": "tailgate cable broken, tailgate strap, tailgate support cable rusted, tailgate drops, tailgate sags",
+  "summary": "Ordinary wear, not a known fault of this truck. Two steel cables hold the open tailgate. With age they rust and fray where they bend. When one snaps, the tailgate drops, together with whoever sits on it or with the load. Replace both together, and keep people and heavy things off the tailgate until then.",
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=76"
+  ],
+  "how": [
+   "Open the tailgate and run a gloved hand along both cables. Broken wires prick.",
+   "Look at both ends for rust and for a loose screw.",
+   "Check that the spring clip at each end sits firmly over the head of its screw.",
+   "If a single wire is broken, replace both cables. Have someone hold the tailgate meanwhile."
+  ],
+  "fixed_by": [
+   "tailgate-latch-parts"
+  ],
+  "related": [
+   "tailgate-tricks"
+  ]
+ },
+ "rusty-bumper": {
+  "label": "Rust spots on bumper",
+  "type": "symptom",
+  "system": "body",
+  "also": "chrome bumper rust, pitted chrome, peeling chrome, chrome bubbles, bumper brackets rusted, step bumper",
+  "summary": "Ordinary wear, not a known fault of this truck. The body is aluminum, but the usual bumpers are steel, so stone chips and salt make the chrome pit and rust. Brown dots on smooth chrome come off with chrome cleaner. Blisters and flakes mean rust under the chrome; that cannot be cleaned away.",
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=375",
+   "https://www.fordpartsgiant.com/parts-list/2018-ford-f_150/body_and_paint/rear_bumper.html"
+  ],
+  "how": [
+   "Wash the bumper, let it cool and rub one spot with chrome cleaner. Ford warns against steel wool and plastic pads, because they scratch.",
+   "Keep chrome cleaner off the wheels.",
+   "Rinse and wax it. Repeat that before every winter.",
+   "Look behind it. If brackets or bolts flake, have them checked before you tow from the bumper.",
+   "With blisters or holes compare a new, a used and a rechromed bumper."
+  ],
+  "fixed_by": [
+   "bumper-replacement"
+  ],
+  "related": [
+   "frame-rust",
+   "corroded-trailer-socket"
+  ]
+ },
+ "bumper-replacement": {
+  "label": "New bumper",
+  "type": "fix",
+  "system": "body",
+  "also": "bumper replacement, rear step bumper, chrome bumper price, front bumper, FL3Z-17906-ACP, FL3Z-17906-BCP, JL3Z-17757-A",
+  "summary": "An online Ford parts store asked $671 to $998 for a chrome rear bumper in December 2026, $564 to $972 for one to be painted, and $710 to $1,110 for a front one. Order by VIN: parking sensors and fog lamps need their own holes. It is heavy, so work with a helper. Afterward test sensors, lamps and trailer sockets.",
+  "sources": [
+   "https://www.fordpartsgiant.com/parts-list/2018-ford-f_150/body_and_paint/rear_bumper.html",
+   "https://www.fordpartsgiant.com/parts-list/2018-ford-f_150/body_and_paint/radiator_grille_and_front_bumper.html"
+  ],
+  "related": [
+   "parking-sensor-replacement"
+  ]
+ }
+}

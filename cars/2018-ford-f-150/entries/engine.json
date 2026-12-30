@@ -1,0 +1,2746 @@
+{
+ "noise-cold-start": {
+  "label": "Rattle at cold start",
+  "type": "symptom",
+  "system": "engine",
+  "also": "cold start rattle, startup rattle, start-up noise, cam phaser rattle, rattles when first started, ticking at cold start, clatter, sounds like a diesel at start, rattle for a few seconds, VCT noise, morning rattle, timing chain noise at start",
+  "summary": "On the 3.5 EcoBoost a rattle of 2 to 5 seconds at the top front of the engine, at the first start after 6 hours or more, usually means worn cam phasers, the units that adjust the camshafts.\n- Chatter low at a turbo: the wastegate.\n- Sharp tick that fades within minutes: an exhaust leak.\n- Light, even tick on the passenger side: the fuel pump, normal.\nFord says the phaser rattle affects neither safety nor performance. But owners report stretched timing chains from 62,000 miles, so do not wait for years.",
+  "how": [
+   "Check the oil level today and top it up if it is low.",
+   "Let the truck stand outdoors overnight. In the morning open the hood, start a video and have a helper start the engine in P. Keep hands, hair and clothes away from belts and fan.",
+   "Time the noise and place it by ear: top front of the engine, low at a turbo, or at the exhaust.",
+   "Shut the engine off and start it again at once. If the noise is gone now, that fits cam phasers. A noise at every start points to something else.",
+   "If it fits, have the codes read and leave the truck at the shop overnight, so that they hear the first start.",
+   "Until the repair you may drive with a few seconds of noise, no warning light and normal power. Stop driving if the engine stalls, misfires or the noise stays."
+  ],
+  "caused_by": [
+   "worn-cam-phasers",
+   "stretched-timing-chain",
+   "wastegate-rattle",
+   "exhaust-manifold-leak"
+  ],
+  "fixed_by": [
+   "phaser-replacement"
+  ],
+  "related": [
+   "fuel-pump-tick",
+   "phaser-programs"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2023/MC-10236037-0001.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2022/MC-10209366-0001.pdf",
+   "https://www.nhtsa.gov/?nhtsaId=11374186",
+   "https://www.fordraptorforum.com/threads/video-wastegate-or-cam-phaser-rattle-on-cold-startup.94496/page-2",
+   "https://www.f150forum.com/f118/slight-ticking-cold-start-acceleration-ecoboost-529686/",
+   "https://us.bddiesel.com/blogs/r-d-blog/f-150-3-5l-ecoboost-exhaust-leaks-bd-manifold-fix"
+  ]
+ },
+ "noise-warm-tick": {
+  "label": "Tick or knock when warm",
+  "type": "symptom",
+  "system": "engine",
+  "also": "engine tick, ticking at idle, knocking at idle, hot idle knock, lifter tick, engine knock, tapping noise, sounds like a diesel when warm, pinging, spark knock, detonation",
+  "summary": "On the 3.5 EcoBoost a noise that stays when warm is not the usual cold-start rattle. The place tells you most.\n- Passenger side valve cover, light and even: the fuel pump, normal.\n- Knock at hot idle: a second sign of worn cam phasers.\n- Engine block, in time with one cylinder, above 20,000 miles: perhaps a cracked piston skirt. If a shop confirms it, the bottom half of the engine (short block) is replaced.\n- Light knock now and then: the fuel, normal says the manual. Heavy knocking belongs in a shop.",
+  "how": [
+   "Check the oil level first: an engine low on oil ticks.",
+   "Let the engine warm up, then listen at idle with the hood open, away from belts and fan.",
+   "Find the place with a length of hose or a mechanic's stethoscope: valve cover, front cover or block. Do not touch turbos or exhaust: they are hot.",
+   "Read the codes and record the sound for the shop.",
+   "If it knocks in time with the engine or gets louder, stop driving and have the engine checked before any parts are replaced."
+  ],
+  "caused_by": [
+   "worn-cam-phasers",
+   "cracked-piston-skirt",
+   "fuel-pump-tick"
+  ],
+  "related": [
+   "noise-cold-start",
+   "fuel-grade"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2022/MC-10209366-0001.pdf",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-47394.shtml",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=189",
+   "https://www.f150forum.com/f118/slight-ticking-cold-start-acceleration-ecoboost-529686/"
+  ]
+ },
+ "check-engine-light": {
+  "label": "Check engine light",
+  "type": "symptom",
+  "system": "engine",
+  "also": "CEL, MIL, malfunction indicator, service engine soon, engine warning light, amber engine symbol, fault code, trouble code, light flashing",
+  "summary": "The engine computer has stored a fault code; it tells you where to look.\n- Steady: drive normally and have it read soon.\n- Flashing: the engine misfires. Drive gently and have it repaired at once, or the catalytic converter can be ruined.\nOn the 3.5 EcoBoost some codes end with a hose, a plug or a software update: P04DB, P144C, P025A, P27B6. Take P0016 to P0019 most seriously: they can mean worn cam phasers or a stretched timing chain.\nWith the light on, the truck can fail an emission test.",
+  "how": [
+   "See whether the light is steady or flashing. If it flashes, ease off the gas and go straight to a shop; stop if the engine shakes hard.",
+   "Read all stored codes before anyone disconnects the battery, and write them down.",
+   "Check the simple things the code names first: oil cap, dipstick, hoses, electrical plugs, fluid levels.",
+   "Clear the codes and drive for a few days. A code that comes back is a real fault.",
+   "Go to a shop at once if the light comes with a rattle, loss of power, overheating or an oil pressure warning."
+  ],
+  "caused_by": [
+   "worn-cam-phasers",
+   "misfire"
+  ],
+  "related": [
+   "scan-tool",
+   "warning-lights-random"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=112",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=197",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-48439.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-tsb-21-2280.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-52483.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-50067.shtml",
+   "https://static.nhtsa.gov/odi/tsbs/2018/MC-10144192-9999.pdf"
+  ]
+ },
+ "rough-idle": {
+  "label": "Rough idle",
+  "type": "symptom",
+  "system": "engine",
+  "also": "shaky idle, shakes at stop lights, lumpy idle, engine vibrates when stopped, idle goes up and down, runs rough, idle shudder",
+  "summary": "Shaking or uneven revs at a stop. On the 2018 3.5 EcoBoost it is seldom reported, then mostly with worn cam phasers, from about 58,000 miles.\n- Rattle at the first start, or cam timing codes: phasers, or a sticking cam solenoid.\n- P04DB: air leaking in at dipstick, oil cap or a vent hose.\n- Wrench light: the throttle or its wiring.\n- Flashing light: a misfire. Drive gently and have it repaired at once, or the catalytic converter can be ruined.\nOn a 2019 one dealer called a light shake that comes and goes normal.",
+  "how": [
+   "Read the fault codes, even if no light is on.",
+   "Check that dipstick and oil cap sit tight and that no hose on top of the engine has come off.",
+   "Listen to the first start of the day for a rattle at the front of the engine.",
+   "If one cylinder misfires, swap its coil with a neighbor, engine off and cool, and see whether the fault moves.",
+   "With cam timing codes, have a shop check the cam timing before you buy parts."
+  ],
+  "caused_by": [
+   "worn-cam-phasers",
+   "sticking-cam-solenoid",
+   "misfire",
+   "throttle-body-fault",
+   "intake-air-leak"
+  ],
+  "related": [
+   "vibration"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11561203",
+   "https://www.nhtsa.gov/?nhtsaId=11553385",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-48439.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-50067.shtml",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=112",
+   "https://www.f150forum.com/f118/2018-3-5-eb-throttle-body-problems-585302/index3/",
+   "https://www.f150forum.com/f118/2019-3-5eb-idle-shutter-intermittent-571873/"
+  ]
+ },
+ "misfire": {
+  "label": "Misfire",
+  "type": "symptom",
+  "system": "engine",
+  "also": "P0300, P0301, P0302, P0303, P0304, P0305, P0306, cylinder misfire, stumbles under load, jerks when towing, bucking, flashing check engine light, P0316",
+  "summary": "A cylinder fails to fire: the truck jerks on a hill, with a trailer or in a high gear, often with a flashing engine light. P0301 to P0306 name the cylinder; P0300 means it moves around.\n- First suspects: old spark plugs, then a coil.\n- New coils keep failing on one cylinder: check connector and wiring.\n- Rattle and cam codes as well: worn phasers.\n- Shudder without a misfire code: perhaps the 10-speed.\n- 2.7 built before July 12, 2018: perhaps leaking injectors (bulletin 20-2324). 5.0 built up to January 3, 2018 that runs well: new software (18-2058).\nWith a flashing light drive gently and have it repaired at once, or the catalytic converter can be ruined.",
+  "how": [
+   "Ease off the gas as soon as the light flashes: unburned fuel ruins the catalytic converters.",
+   "Read the codes and note the cylinder number.",
+   "With the engine off and cool, swap the coil of that cylinder with a neighbor. If the code moves, the coil is bad.",
+   "If it does not move, install a full set of new spark plugs with the right gap.",
+   "Still there? Have a shop check the coil's wiring, the fuel injector and the compression."
+  ],
+  "caused_by": [
+   "worn-spark-plugs",
+   "bad-ignition-coil",
+   "worn-cam-phasers",
+   "bad-fuel-injector",
+   "intercooler-water"
+  ],
+  "leads_to": [
+   "worn-catalyst"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=112",
+   "https://www.f150forum.com/f102/2018-3-5-ecoboost-misfire-3-coilpak-failure-543059/",
+   "https://www.f150forum.com/f12/2019-3-5l-ecoboost-intermittent-loss-power-powertrain-shudder-554808/",
+   "https://www.nhtsa.gov/?nhtsaId=11615397",
+   "https://www.nhtsa.gov/?nhtsaId=11510513",
+   "https://static.nhtsa.gov/odi/tsbs/2020/MC-10180534-0001.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2018/MC-10136581-9999.pdf"
+  ]
+ },
+ "loss-of-power": {
+  "label": "Loss of power",
+  "type": "symptom",
+  "system": "engine",
+  "also": "reduced power, limp mode, wrench light, powertrain malfunction, no acceleration, will not accelerate, feels weak, no throttle response, P0068",
+  "summary": "The truck suddenly pulls weakly, sometimes with the wrench light and the message Powertrain Malfunction/Reduced Power. On the 3.5 EcoBoost most owners who saw that had trouble with the 10-speed, not with the engine.\n- Gear display jumps, or revs rise without pull: transmission.\n- P0299: too little turbo pressure.\n- P0087, P008A or P025A: fuel supply.\n- P2112 or P2119: the throttle or its wiring.\n- Rattle at cold start: phasers. Two owners who drove on with them lost power on the freeway.",
+  "how": [
+   "Switch on the hazard lights and get off the road before you shut the engine off: without the engine, brakes and steering need far more force.",
+   "Check the oil level. Check the coolant only when the engine is cold: a hot system sprays and scalds.",
+   "Read the codes of the engine and the transmission; both can cut the power.",
+   "Let the engine cool, then look for a hose that has come off between air filter, turbos, intercooler and engine.",
+   "If it returns, do not tow with the truck. Have it diagnosed with the codes in hand."
+  ],
+  "caused_by": [
+   "slipping-transmission",
+   "transmission-limp-mode",
+   "worn-cam-phasers",
+   "boost-leak"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11668708",
+   "https://www.nhtsa.gov/?nhtsaId=11485997",
+   "https://www.nhtsa.gov/?nhtsaId=11510513",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-52483.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-50089.shtml",
+   "https://www.f150forum.com/f118/2018-3-5-eb-throttle-body-problems-585302/index3/",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=175",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=F-150%20SUPER%20CREW&modelYear=2018"
+  ]
+ },
+ "hesitation": {
+  "label": "Hesitates on the gas",
+  "type": "symptom",
+  "system": "engine",
+  "also": "stumbles when accelerating, dead pedal, delay when pressing the gas, lag, turbo lag, flat spot, bogs down, slow to respond, P0068, no throttle response at speed",
+  "summary": "A pause between the pedal and the pull. As a rule of thumb a short one is normal with two turbos and a 10-speed.\n- Long pause and a hard gear change: transmission.\n- With P0018 or other cam codes: worn phasers, reported at 70,000 miles.\n- A hiss when accelerating: a loose turbo hose.\n- Random stumble, no code: record live values with a scan tool.\nIf the truck stops answering the pedal at speed, pull over and do not drive on until it is checked. One owner had that four times (P0068).",
+  "how": [
+   "Note when it happens: cold or warm, light or full gas, and what the gear display does.",
+   "Read the codes of engine and transmission.",
+   "With the engine off and cool, check the air filter, the intake hoses and their clamps.",
+   "Record fuel pressure, turbo pressure and gear with a scan tool while a helper drives.",
+   "Do not pull out into traffic with an engine that hesitates; have it checked first."
+  ],
+  "caused_by": [
+   "worn-cam-phasers",
+   "boost-leak",
+   "worn-spark-plugs",
+   "throttle-body-fault",
+   "bad-air-sensor"
+  ],
+  "related": [
+   "harsh-shifting",
+   "loss-of-power"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11769152",
+   "https://www.nhtsa.gov/?nhtsaId=11180824",
+   "https://www.nhtsa.gov/?nhtsaId=11559506"
+  ]
+ },
+ "stalling": {
+  "label": "Stalling",
+  "type": "symptom",
+  "system": "engine",
+  "also": "engine dies, shuts off while driving, cuts out, dies at a light, stalls at idle, engine quits, died on the highway, died while driving, engine died, shut off by itself",
+  "summary": "The engine dies at a light or on the move. Brakes and steering still work but need much more force: press and steer harder, and coast off the road.\nOn the 3.5 EcoBoost owners blame a failing 10-speed about as often as worn cam phasers (52,000 to 120,000 miles, own count). Some mean lost drive, not a dead engine.\n- Only at a stop, with the message to shift to P: a failed auto restart.\n- Soon after engine or injector work, with P0087 or P008A: a fuel line put in backward.",
+  "how": [
+   "Hold the wheel, press the brake hard and keep it pressed, and coast to a safe spot with the hazard lights on. Shift to P.",
+   "Do not restart if the oil light was on or the dipstick is dry. Otherwise try one restart.",
+   "Read the codes of the engine, the transmission and the fuel pump module.",
+   "Think back: was there any work on the fuel system or engine in the last weeks?",
+   "If it happens twice, have the truck towed or diagnosed before you drive in traffic again."
+  ],
+  "caused_by": [
+   "worn-cam-phasers",
+   "slipping-transmission",
+   "stretched-timing-chain",
+   "backward-fuel-line",
+   "loose-fuel-pump-plug"
+  ],
+  "related": [
+   "auto-stop-no-restart",
+   "no-start"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=175",
+   "https://www.nhtsa.gov/?nhtsaId=11652279",
+   "https://www.nhtsa.gov/?nhtsaId=11612647",
+   "https://www.nhtsa.gov/?nhtsaId=11613717",
+   "https://www.nhtsa.gov/?nhtsaId=11607629",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-50089.shtml",
+   "https://static.nhtsa.gov/odi/tsbs/2023/MC-10236037-0001.pdf",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=F-150%20SUPER%20CREW&modelYear=2018"
+  ]
+ },
+ "poor-fuel-economy": {
+  "label": "Poor fuel economy",
+  "type": "symptom",
+  "system": "engine",
+  "also": "bad gas mileage, low mpg, uses too much gas, high fuel consumption, range dropped, EPA rating",
+  "summary": "Compare with the right EPA figure first. For the 2018 3.5 EcoBoost, in mpg city, highway, combined:\n- 4x4: 17, 22 or 23 (reports differ), 19.\n- 4x2: 18, 25, 21.\n- Raptor: 15, 18, 16.\nTowing, speed, short winter trips, a lift and bigger tires cost a lot on a healthy truck.\nAs a rule of thumb a sudden drop points to a fault: a clogged air filter (FA-1883), worn spark plugs, dragging brakes, a thermostat stuck open or a failing oxygen sensor.",
+  "how": [
+   "Work out the real figure over three full tanks; the display is only an estimate.",
+   "Set the tire pressures to the door label. After a drive hold your hand near each wheel, without touching the brake: a hot one means a dragging brake.",
+   "Read the codes, even with no light on.",
+   "Look at the engine air filter and replace it if it is dirty.",
+   "If nothing shows up, have a shop check spark plugs, thermostat and fuel mixture."
+  ],
+  "caused_by": [
+   "worn-spark-plugs",
+   "grille-shutter-fault",
+   "boost-leak",
+   "stuck-thermostat",
+   "bad-oxygen-sensor"
+  ],
+  "related": [
+   "auto-stop-inactive"
+  ],
+  "sources": [
+   "https://xr793.com/wp-content/uploads/2018/12/2018-Ford-F150-V2.pdf",
+   "https://speedlux.com/2018-ford-f-150-fuel-details-revealed/",
+   "https://www.thedrive.com/news/13364/ford-announces-gas-mileage-ratings-for-2018-ford-f-150",
+   "https://www.f150hub.com/maintenance/3.5l-ecoboost-f-150-maintenance-schedule.html",
+   "https://www.obd-codes.com/p0135"
+  ]
+ },
+ "oil-leak": {
+  "label": "Oil leak",
+  "type": "symptom",
+  "system": "engine",
+  "also": "oil on driveway, oil drips, oil spots, oil under truck, oil on skid plate, wet engine, oil on alternator",
+  "summary": "On the 3.5 EcoBoost the place tells you the cause. Owners report leaks from 20,000 to 145,000 miles.\n- Along the oil pan: its sealant, a known fault of trucks built up to late February 2018.\n- At a valve cover, with a burning smell: a cracked cover.\n- At the drain plug: its gasket.\n- Under a turbo: an oil tube, seldom the turbo.\nA skid plate catches oil, so a dry driveway proves nothing. Oil on the hot exhaust can catch fire: have that fixed before you drive on.",
+  "how": [
+   "Check the oil level now, and again every few hundred miles until the leak is fixed.",
+   "Look above the skid plate with a flashlight. Never crawl under a truck held only by a jack.",
+   "Clean the engine when it is cool, drive a day, let it cool again, then look for the highest wet spot: oil runs down and back.",
+   "If you cannot find it, have a shop add dye and use a UV lamp.",
+   "Stop driving if oil drips on the exhaust or smokes."
+  ],
+  "caused_by": [
+   "oil-pan-leak",
+   "cracked-valve-cover",
+   "leaking-drain-plug",
+   "turbo-oil-line-leak",
+   "cracked-fuel-pump-weld",
+   "leaking-crank-seal"
+  ],
+  "leads_to": [
+   "low-oil-pressure"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2020/MC-10171915-0001.pdf",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-52335.shtml",
+   "https://www.nhtsa.gov/?nhtsaId=11608370",
+   "https://www.nhtsa.gov/?nhtsaId=11578900",
+   "https://www.nhtsa.gov/?nhtsaId=11648337",
+   "https://www.nhtsa.gov/?nhtsaId=11581739"
+  ]
+ },
+ "oil-consumption": {
+  "label": "High oil consumption",
+  "type": "symptom",
+  "system": "engine",
+  "also": "burning oil, uses oil, losing oil without a leak, oil level drops, adding oil between changes, oil usage",
+  "summary": "Ford's limit for the 3.5 EcoBoost is 1 quart in 3,000 miles with no leak in sight. From there on it is a fault; less counts as normal.\nOn trucks built up to April 1, 2019 Ford blames the crankcase venting, which is built into the valve covers: show the dealer its repair bulletin 20-2132, which replaces both covers. It does not cover the 2018 Raptor.\nMeasure before you pay: a reading taken too soon after shutting off looks like lost oil.",
+  "how": [
+   "Rule out leaks first, above the skid plate and around both valve covers.",
+   "Read the dipstick on level ground, 15 minutes after shutting off, always the same way.",
+   "Write down mileage and level every week, and top up before it reaches the low mark.",
+   "Do a proper oil use test over one oil change.",
+   "If it fails, have the crankcase venting repaired before anyone opens the engine."
+  ],
+  "caused_by": [
+   "crankcase-vent-fault",
+   "worn-turbo"
+  ],
+  "leads_to": [
+   "low-oil-pressure",
+   "worn-catalyst"
+  ],
+  "fixed_by": [
+   "valve-cover-replacement"
+  ],
+  "related": [
+   "oil-use-test",
+   "oil-leak"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2020/MC-10175884-0001.pdf",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-tsb-20-2132.shtml"
+  ]
+ },
+ "low-oil-pressure": {
+  "label": "Low oil pressure warning",
+  "type": "symptom",
+  "system": "engine",
+  "also": "oil light, oil pressure light, red oil can, low engine oil level message, P0521, SSM 47072, oil pump, P0524",
+  "summary": "Stop as soon as it is safe, shut the engine off and leave it off. Without oil pressure it is soon ruined.\nOn 2018 trucks with the 3.5 EcoBoost owners traced the warning to:\n- a drain plug that came out at 64,000 miles and let all the oil go,\n- a low level nobody had noticed: the warning came at about 65 mph, the engine ticked, and once switched off it would not turn again,\n- a failed oil pump, once, at 1,519 miles.\nCode P0521 after a failed start is different: Ford told its dealers to repair nothing until a cause is proven.",
+  "how": [
+   "Pull over, shut the engine off and leave it off.",
+   "Look from beside the truck for a stream of oil or a missing drain plug. Do not crawl under it: oil and exhaust are hot.",
+   "Wait 15 minutes and read the dipstick. If it is low and nothing pours out, top up, start the engine and see whether the warning goes out at once.",
+   "If the level was fine, or the warning stays or returns, shut the engine off and have the truck towed.",
+   "Ask the shop to measure the oil pressure with a gauge before it replaces parts."
+  ],
+  "caused_by": [
+   "leaking-drain-plug"
+  ],
+  "leads_to": [
+   "engine-failure"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=112",
+   "https://www.nhtsa.gov/?nhtsaId=11555122",
+   "https://www.nhtsa.gov/?nhtsaId=11676809",
+   "https://www.nhtsa.gov/?nhtsaId=11079620",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-47072.shtml"
+  ]
+ },
+ "engine-failure": {
+  "label": "Engine failure",
+  "type": "symptom",
+  "system": "engine",
+  "also": "blown engine, seized engine, threw a rod, rod knock, engine locked up, dead engine, 17V-672, 17S37, cylinder head recall, oil holes",
+  "summary": "Rare, but costly. Owners of the 3.5 EcoBoost report a broken connecting rod at 41,000 miles, a seized engine at only 772, another after a low oil message, and engines lost to cam and chain faults at 98,000 and 112,000.\n- Keep every oil receipt. A dealer blamed the oil changes and refused the broken rod under warranty; Ford had the $15,000 refunded after four months.\n- Recall 17V-672 (Ford 17S37, October 2017) replaces 3.5 engines with missing oil holes in the cylinder heads. Ford knew of none already sold to an owner; the VIN check settles it.",
+  "how": [
+   "Do not crank it again. Each try can turn a repairable engine into scrap.",
+   "Have it towed, and ask for a look into the cylinders and for metal in the oil and filter.",
+   "Check the VIN for open recalls.",
+   "Collect all oil change receipts and ask the maker's customer care for help, even out of warranty.",
+   "Compare a new long block, a rebuilt engine and a used one with proven mileage before you agree."
+  ],
+  "caused_by": [
+   "stretched-timing-chain",
+   "cracked-piston-skirt"
+  ],
+  "related": [
+   "recall-check",
+   "no-start"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11400118",
+   "https://www.nhtsa.gov/?nhtsaId=11163574",
+   "https://www.nhtsa.gov/?nhtsaId=11676809",
+   "https://www.nhtsa.gov/?nhtsaId=11612647",
+   "https://www.nhtsa.gov/?nhtsaId=11624794",
+   "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=f-150&modelYear=2018"
+  ]
+ },
+ "coolant-leak": {
+  "label": "Coolant leak",
+  "type": "symptom",
+  "system": "engine",
+  "also": "losing coolant, antifreeze leak, low coolant, coolant disappearing, sweet smell, empty coolant reservoir, topping up coolant",
+  "summary": "The level drops, often without a puddle, because small leaks dry on hot parts. On the 3.5 EcoBoost look here:\n- Front of the engine: the water pump.\n- At the thermostat: its housing and seals.\n- Back of the engine, at the wall to the cab (firewall): a heater hose or its connector.\n- Near a turbo: a turbo coolant line. A 2017 lost 2 to 3 gallons in nine months before a dealer found that one.\nIf the level keeps falling and no leak shows, have the head gaskets tested.",
+  "how": [
+   "Check the level only when the engine is cold. Never open a hot cooling system: it sprays and scalds.",
+   "On a cold engine, look for dried crust at the water pump, the thermostat housing, the hoses at the firewall and the belly pan. Never crawl under a truck held only by a jack.",
+   "Have the system pressure tested, and left under pressure for an hour.",
+   "If nothing shows, ask for dye with a UV lamp and a test of the coolant for exhaust gas.",
+   "Stop at once if the temperature warning comes on."
+  ],
+  "caused_by": [
+   "water-pump-leak",
+   "thermostat-housing-leak",
+   "coolant-hose-leak",
+   "turbo-coolant-line-leak",
+   "leaking-radiator",
+   "leaking-head-gasket"
+  ],
+  "leads_to": [
+   "overheating"
+  ],
+  "related": [
+   "coolant-type"
+  ],
+  "sources": [
+   "https://www.f150forum.com/f118/2017-3-5-eb-mystery-coolant-leak-566447/",
+   "https://www.f150forum.com/f2/2018-ford-f150-3-5eb-coolant-leak-515268/",
+   "https://www.nhtsa.gov/?nhtsaId=11639673",
+   "https://www.nhtsa.gov/?nhtsaId=11641930",
+   "https://www.nhtsa.gov/?nhtsaId=11596127"
+  ]
+ },
+ "overheating": {
+  "label": "Engine overheating",
+  "type": "symptom",
+  "system": "engine",
+  "also": "runs hot, high engine temperature, temperature warning, temp gauge high, boiling over, cooling fan roaring, fan always on, 230 degrees, P0217, P1285, P1299",
+  "summary": "With the temperature warning on, pull over when it is safe and shut the engine off: driving on can ruin it. Look for lost coolant first, then a bad thermostat.\n- Normal is about 190 to 210°F. Owners of this 3.5 EcoBoost saw 220 to 235 without a warning; a new Motorcraft thermostat cured it, once together with a new temperature sensor.\n- Hot only in slow traffic: a dead fan or stuck grille shutters.\n- On the 2.7 EcoBoost a faulty sensor can raise a false warning (bulletin 21-2168).\nOn a hot grade with a trailer the truck may cut its own power to stay cool; the manual lets you drive on then.",
+  "how": [
+   "Turn the heater to full hot, pull over at the first safe spot and shut the engine off.",
+   "Wait until the engine is cold before you open the reservoir. Hot coolant sprays and scalds.",
+   "Top up with the right coolant and look for the leak. Drive only if the level holds.",
+   "Check that the electric fan runs and that the shutters behind the grille move. Keep your hands out: the fan can start by itself.",
+   "If the warning returns, have the truck towed and the cooling system tested: pressure, thermostat, fan, head gaskets."
+  ],
+  "caused_by": [
+   "stuck-thermostat",
+   "water-pump-leak",
+   "dead-cooling-fan",
+   "grille-shutter-fault"
+  ],
+  "leads_to": [
+   "engine-failure",
+   "leaking-head-gasket"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=357",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=358",
+   "https://www.f150forum.com/f118/psa-3-5eb-2nd-gen-check-engine-temp-547722/",
+   "https://www.f150forum.com/f118/2018-3-5l-eco-hot-545868/",
+   "https://www.nhtsa.gov/?nhtsaId=11641930",
+   "https://www.nhtsa.gov/?nhtsaId=11600902",
+   "https://static.nhtsa.gov/odi/tsbs/2021/MC-10198582-0001.pdf"
+  ]
+ },
+ "burning-smell": {
+  "label": "Burning smell",
+  "type": "symptom",
+  "system": "engine",
+  "also": "smells like burning oil, burnt smell, oil smell through vents, smell at red lights, hot smell, sweet smell",
+  "summary": "Usually oil on the hot exhaust, noticed through the vents at a red light. It can catch fire, so look for the source the same day.\n- Oil smell from the driver side: a cracked valve cover above the exhaust manifold.\n- Oil smell from below: the oil pan or a turbo oil line.\n- Sweet smell: coolant, for example from a turbo line.\n- Hot electrical smell while plugged in: the block heater cord. Unplug it.\n- Not the engine: a hot transmission, a dragging brake or the rear defroster.",
+  "how": [
+   "If you see smoke, pull over, shut the engine off and get everyone out. Do not open the hood if you see flames.",
+   "Once the engine is cool, look for wet, shiny oil on the valve covers and on the exhaust below them.",
+   "Look underneath from the side for drips on the exhaust and oil caught on the skid plate. Never crawl under a truck held only by a jack.",
+   "Check the oil level, and the coolant level once the engine is cold.",
+   "Do not keep driving with oil on the exhaust; have the leak fixed first."
+  ],
+  "caused_by": [
+   "cracked-valve-cover",
+   "oil-pan-leak",
+   "turbo-oil-line-leak",
+   "turbo-coolant-line-leak",
+   "block-heater-cord"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11562323",
+   "https://www.nhtsa.gov/?nhtsaId=11581739",
+   "https://www.nhtsa.gov/?nhtsaId=11662839",
+   "https://www.nhtsa.gov/?nhtsaId=11608370",
+   "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=f-150&modelYear=2018"
+  ]
+ },
+ "exhaust-smoke": {
+  "label": "Smoke from the exhaust",
+  "type": "symptom",
+  "system": "turbo",
+  "also": "white smoke, blue smoke, black smoke, smoking tailpipe, smokes at start up, steam from exhaust, oil in exhaust",
+  "summary": "Thin white vapor on a cold morning is water and soon goes away. Smoke that stays is not normal, but seldom reported on the 2018 3.5 EcoBoost.\n- Blue, with an oil smell: oil from a turbo or from the crankcase venting.\n- White, with a sweet smell and falling coolant: coolant in the engine. Stop driving.\n- White, with a soft brake pedal: the engine sucks in brake fluid. Do not drive, the brakes can fail.\n- Black: too much fuel.",
+  "how": [
+   "Watch the color and how long it lasts, cold and warm.",
+   "With the engine cold, check the oil, coolant and brake fluid levels every week and write them down.",
+   "Read the codes.",
+   "Have a shop look into the intake hoses and at the turbos for oil.",
+   "With white smoke and a falling level of coolant or brake fluid, stop driving. Have the cooling system and cylinders, or the brakes, tested."
+  ],
+  "caused_by": [
+   "worn-turbo",
+   "crankcase-vent-fault",
+   "leaking-head-gasket",
+   "bad-fuel-injector"
+  ],
+  "related": [
+   "coolant-leak"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11641320",
+   "https://www.nhtsa.gov/?nhtsaId=11256631",
+   "https://www.nhtsa.gov/?nhtsaId=11589872",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=F-150%20SUPER%20CREW&modelYear=2018"
+  ]
+ },
+ "exhaust-smell": {
+  "label": "Exhaust smell in the cab",
+  "type": "symptom",
+  "system": "turbo",
+  "also": "exhaust fumes in cabin, smells like exhaust, carbon monoxide, CO, rotten egg smell, sulfur smell, headache while driving",
+  "summary": "Do not drive with it and have the truck inspected at once, says Ford's manual: exhaust gas can kill. Its carbon monoxide has no smell of its own.\nThe usual source is a leak at an exhaust manifold or a pipe joint; one owner of a 2018 3.5 EcoBoost could smell the warped manifolds. An open rear window can pull fumes in as well. Rotten eggs point to the catalytic converter.",
+  "how": [
+   "Open the windows, pull over and shut the engine off. Get out if anyone feels dizzy or has a headache.",
+   "Outdoors, listen for a sharp tick or hiss at a cold start. Never run the engine in a garage.",
+   "On a cold exhaust, look for black soot at the manifolds and the pipe joints.",
+   "Check that the rear window closes fully and its seal is whole, and keep it shut until the leak is fixed.",
+   "Have a shop feed smoke into the exhaust to find the leak before you use the truck again."
+  ],
+  "caused_by": [
+   "exhaust-manifold-leak",
+   "worn-catalyst"
+  ],
+  "related": [
+   "burning-smell"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=176",
+   "https://www.nhtsa.gov/?nhtsaId=11635103",
+   "https://www.yourmechanic.com/article/symptoms-of-a-bad-or-failing-catalytic-converter"
+  ]
+ },
+ "fuel-smell": {
+  "label": "Gasoline smell",
+  "type": "symptom",
+  "system": "engine",
+  "also": "smells like gas, fuel leak, raw fuel smell, gas odor, puddle of gas, fuel under truck",
+  "summary": "Treat it as a fire risk: engine off, no flames, and no restart if you see a drip.\nCauses on 2018 trucks with the 3.5 EcoBoost:\n- a crack in the high-pressure line at the engine, at 38,000 miles,\n- a line chewed through by a squirrel,\n- the high-pressure pump: its weld can crack. Recall 18V-392 replaces the pump free at a dealer.\nA smell with no drip, together with P144C or P04F0, points to a loose vapor hose instead.",
+  "how": [
+   "Shut the engine off, keep flames and cigarettes away, and look under the truck for a puddle.",
+   "If fuel drips, do not start the engine. Leave the truck outdoors and have it towed.",
+   "Check the VIN for an open fuel pump recall; that repair is free.",
+   "With no leak in sight, read the codes: vapor codes point to a loose hose.",
+   "Leave the fuel lines to a shop. They hold pressure even with the engine off."
+  ],
+  "caused_by": [
+   "cracked-fuel-pump-weld",
+   "damaged-fuel-line",
+   "loose-vapor-lines"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11434872",
+   "https://www.nhtsa.gov/?nhtsaId=11665894",
+   "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-tsb-21-2280.shtml"
+  ]
+ },
+ "hard-start-after-refueling": {
+  "label": "Hard start after fueling",
+  "type": "symptom",
+  "system": "engine",
+  "also": "won't start after filling up, cranks long after gas station, runs rough after fill up, stalls after refueling, topping off, capless fuel filler",
+  "summary": "The engine cranks long, runs rough or dies right after a fill-up, then is fine. The usual suspect is a purge valve that sticks and lets in fuel vapor; topping off after the pump clicks makes it worse.\nOn the 2018 3.5 EcoBoost no owner complaint mentions it. The reports come from other years and engines, such as a 2015 with the 2.7.",
+  "how": [
+   "Stop fueling at the first click of the pump.",
+   "If it will not start, stay in P, hold the gas pedal to the floor while cranking, and lift off as soon as it fires. That clears extra fuel.",
+   "Check that the filler flap is clean and springs shut.",
+   "Read the codes and have the purge valve tested.",
+   "Go to a shop if the smell of gasoline stays or the light comes back."
+  ],
+  "caused_by": [
+   "sticking-purge-valve"
+  ],
+  "related": [
+   "no-start",
+   "fuel-smell"
+  ],
+  "sources": [
+   "https://www.f150forum.com/f118/hard-start-after-fueling-513337/",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=F-150%20SUPER%20CREW&modelYear=2018"
+  ]
+ },
+ "auto-stop-no-restart": {
+  "label": "No restart at a stop",
+  "type": "symptom",
+  "system": "electrical",
+  "also": "P164C, auto start stop won't restart, shift to P restart engine, start-stop failed restart, engine does not restart at light, dead at traffic light",
+  "summary": "At a light the engine shuts off as planned, but does not start again when you release the brake. The dash asks you to shift to P and restart. Owners of the 3.5 EcoBoost report it from twice a month to one stop in 20.\n- Worn cam phasers can cause it, with or without code P164C. Show the dealer Ford's repair bulletin 23-2143, but it applies only if the engine also rattles after a cold start.\n- A weak battery is the other suspect, but on one truck a new battery and a new starter changed nothing.",
+  "how": [
+   "Until it is fixed, switch auto stop-start off with its button after every start.",
+   "If it happens: hazard lights on, foot on the brake, shift to P, then start the engine again.",
+   "Have the battery tested under load before anything else is blamed.",
+   "Read the codes, and listen for a rattle at the first start of the day.",
+   "Show the shop the codes and a photo of the message, and ask what points to the phasers before you agree to that repair."
+  ],
+  "caused_by": [
+   "worn-cam-phasers",
+   "weak-battery"
+  ],
+  "fixed_by": [
+   "phaser-replacement"
+  ],
+  "related": [
+   "auto-stop-inactive"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2023/MC-10236037-0001.pdf",
+   "https://www.nhtsa.gov/?nhtsaId=11483043",
+   "https://www.nhtsa.gov/?nhtsaId=11418446"
+  ]
+ },
+ "auto-stop-inactive": {
+  "label": "Auto stop-start inactive",
+  "type": "symptom",
+  "system": "electrical",
+  "also": "start-stop not working, auto stop doesn't work, engine no longer shuts off at lights, crossed out A symbol, stop start unavailable, TSB 21-2065",
+  "summary": "The engine simply keeps running at stops. Often that is by design: the system waits until engine, cabin and battery are ready, and a tired battery can keep it off for good.\nOn F-150s built up to February 25, 2018 it can also die after a software update. Then the engine computer needs programming once more: show the dealer Ford's repair bulletin 21-2065.",
+  "how": [
+   "Drive for 20 minutes, set the climate control mild, then stop fully with your foot firmly on the brake.",
+   "Check that the button is not switched off, that no trailer is connected and that the truck is not in Sport or Tow/Haul mode.",
+   "Have the battery tested, above all if the truck makes short trips.",
+   "If the function died right after a software update, ask the dealer to program the engine computer again."
+  ],
+  "caused_by": [
+   "weak-battery"
+  ],
+  "fixed_by": [
+   "engine-software-update"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2021/MC-10189782-0001.pdf",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-tsb-21-2065.shtml"
+  ]
+ },
+ "noise-after-shutoff": {
+  "label": "Squeal after shutoff",
+  "type": "symptom",
+  "system": "engine",
+  "also": "whistle after turning off engine, high-pitched noise after shut down, squealing when parked, hiss after engine off, air conditioning noise, SSM 50445, SSM 51469",
+  "summary": "A squeal or whistle from the engine bay after you switch off is usually harmless. On the 2017-2020 3.5 EcoBoost the pressures in the air conditioning even out through the compressor. If it bothers you, show the dealer Ford's message 51469: an updated compressor exists.\nA squeal while the engine runs is something else, for example a belt.",
+  "how": [
+   "Drive with the A/C and the defroster off, then shut down. No squeal means it is the A/C.",
+   "Time it. Pressure that evens out fades by itself.",
+   "Check that the A/C still cools well. Weak cooling plus noise needs a shop.",
+   "Never open an A/C line yourself: it holds refrigerant under pressure."
+  ],
+  "related": [
+   "weak-ac",
+   "noise-whine",
+   "worn-drive-belt"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-51469.shtml"
+  ]
+ },
+ "worn-cam-phasers": {
+  "label": "Worn cam phasers",
+  "type": "cause",
+  "system": "engine",
+  "also": "cam phaser, VCT unit, variable cam timing, variable valve timing, VVT, camshaft adjuster, phaser lock pin, TSB 23-2143",
+  "summary": "The weak point of the 2017-2020 3.5 EcoBoost. A phaser on each of the four camshafts adjusts the valve timing; a worn one rattles after a cold start until oil pressure holds it.\n- 205 of 815 owner complaints name them. Half of those with a mileage: 56,000 to 88,000 (own count).\n- Show the dealer Ford's repair bulletin 23-2143: it covers every 2018 with this rattle and replaces all four.\n- New ones can wear too: replaced at 29,000 miles, bad again at 78,000.\nOne owner's hard shifts ended with new phasers and a transmission reset.",
+  "how": [
+   "Confirm the pattern: first start after a night, a few seconds, top front of the engine.",
+   "Check the oil level and change oil that is overdue.",
+   "Read the codes for cam timing.",
+   "Look through old invoices: were phasers replaced before, when, and which ones?",
+   "Have all four replaced together, and ask for new chains, guides and tensioners while the front cover is off.",
+   "Stop driving if the engine stalls, misfires or the noise no longer goes away."
+  ],
+  "leads_to": [
+   "stretched-timing-chain",
+   "p0011-p0025",
+   "p0016-p0019",
+   "p0365-p0369"
+  ],
+  "fixed_by": [
+   "phaser-replacement"
+  ],
+  "related": [
+   "engine-by-mileage"
+  ],
+  "sources": [
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=F-150%20SUPER%20CREW&modelYear=2018",
+   "https://static.nhtsa.gov/odi/tsbs/2023/MC-10236037-0001.pdf",
+   "https://www.nhtsa.gov/?nhtsaId=11616390",
+   "https://www.nhtsa.gov/?nhtsaId=11676758",
+   "https://www.nhtsa.gov/?nhtsaId=11761411",
+   "https://www.nhtsa.gov/?nhtsaId=11546351"
+  ]
+ },
+ "stretched-timing-chain": {
+  "label": "Stretched timing chain",
+  "type": "cause",
+  "system": "engine",
+  "also": "timing chain wear, chain rattle, chain skipped, jumped timing, timing chain tensioner, chain guides, loose timing chain",
+  "summary": "The two timing chains of the 2017-2020 3.5 EcoBoost keep crankshaft and camshafts in step. A worn one gets longer, rattles and can skip a tooth. 19 of 815 owner complaints name the chain, mostly together with worn phasers: stretched at 62,000 miles, skipping at about 120,000, and at 112,000 a cam and chain failure that cost the engine.\nFord's phaser bulletin leaves the chains in. With many miles, a long rattle or codes P0016 to P0019 ask for new ones: the front cover is off anyway.",
+  "how": [
+   "Read the codes. A mismatch between crankshaft and camshaft is the typical sign.",
+   "Take a rattle that lasts minutes, or comes back when warm, more seriously than one of a few seconds.",
+   "Have a shop compare cam and crank timing with a scan tool or scope before the engine is opened.",
+   "When the front cover is off, have chains, guides and tensioners measured and replaced if worn.",
+   "Do not drive on with such a code and a loud rattle: a chain that jumps can bend the valves."
+  ],
+  "leads_to": [
+   "p0016-p0019"
+  ],
+  "fixed_by": [
+   "timing-chain-replacement"
+  ],
+  "sources": [
+   "https://ffperformance.co/product/ford-oem-2017-2020-f-150-3-5l-ecoboost-cam-actuator-timing-chain-replacement-kit/",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=F-150%20SUPER%20CREW&modelYear=2018",
+   "https://www.nhtsa.gov/?nhtsaId=11374186",
+   "https://www.nhtsa.gov/?nhtsaId=11614130",
+   "https://www.nhtsa.gov/?nhtsaId=11624794",
+   "https://static.nhtsa.gov/odi/tsbs/2023/MC-10236037-0001.pdf"
+  ]
+ },
+ "wastegate-rattle": {
+  "label": "Rattling wastegate",
+  "type": "cause",
+  "system": "turbo",
+  "also": "wastegate rattle, turbo rattle, actuator rattle, wastegate actuator, wastegate chatter, rattle when slowing down, rattle on deceleration, loose wastegate arm, wastegate spring",
+  "summary": "Metallic chatter low at the turbos of the 3.5 EcoBoost, at a cold start or when you lift off the gas. The wastegates, flaps that let exhaust bypass the turbos, need play for heat, and that play rattles.\nOwners disagree: some call it harmless, others fear wear. One was asked $3,000 for a turbo with rattling arms.",
+  "how": [
+   "With the engine in P and the parking brake on, listen at the front wheel wells, not from above. Each turbo sits low on its side of the engine.",
+   "Note when it comes: at the start, when you lift off the gas, or only until the exhaust is warm.",
+   "Have a shop steady the linkage during a stone-cold start. Do not try it yourself: the turbo heats up fast, and belts and fan are close.",
+   "If the noise changes, show that to the shop before you pay for phasers.",
+   "Have it repaired if a turbo pressure code or weak pull comes with it."
+  ],
+  "leads_to": [
+   "p0299"
+  ],
+  "fixed_by": [
+   "turbo-replacement"
+  ],
+  "related": [
+   "worn-cam-phasers"
+  ],
+  "sources": [
+   "https://www.fordraptorforum.com/threads/video-wastegate-or-cam-phaser-rattle-on-cold-startup.94496/page-2",
+   "https://www.f150forum.com/f118/wastegate-turbo-rattle-2018-3-5-ecoboost-519512/",
+   "https://www.f150forum.com/f118/2018-3-5-ecoboost-deceleration-rattle-469440/index3/",
+   "https://www.nhtsa.gov/?nhtsaId=11551303"
+  ]
+ },
+ "fuel-pump-tick": {
+  "label": "Normal fuel pump tick",
+  "type": "cause",
+  "system": "engine",
+  "also": "high pressure fuel pump noise, HPFP tick, injector tick, ticking on passenger side, direct injection noise, normal engine noise",
+  "summary": "A light, quick, even tick is normal on the 3.5 EcoBoost: the high-pressure fuel pump on the passenger side valve cover makes it. It gets quieter as the engine warms up, but a faint tick stays.\nNot normal: a rattle at the front, a sharp tick at the exhaust, or one from a single cylinder in the block.",
+  "how": [
+   "Listen with the hood open, hands and clothes away from belts and fan: first at the passenger side valve cover, then at the front cover.",
+   "Compare cold and warm: this tick gets quieter but follows the engine speed all the time.",
+   "Listen to another truck with the same engine, for example at a dealer.",
+   "Record it now, so that you can compare later.",
+   "Have it checked if a code, a rattle or a loss of power joins in, or if you smell gasoline."
+  ],
+  "related": [
+   "cracked-fuel-pump-weld"
+  ],
+  "sources": [
+   "https://www.f150forum.com/f118/slight-ticking-cold-start-acceleration-ecoboost-529686/"
+  ]
+ },
+ "cracked-piston-skirt": {
+  "label": "Cracked piston skirt",
+  "type": "cause",
+  "system": "engine",
+  "also": "piston slap, tick from block, short block, engine knock one cylinder, SSM 47376, SSM 47394",
+  "summary": "A tick from the engine block in time with one cylinder, on a 3.5 EcoBoost above 20,000 miles: the lower wall of a piston may have cracked. New cam phasers do not help. Once a shop has traced the tick to one cylinder, Ford recommends a new short block, the engine's bottom half: show the dealer its message 47394.\nIt seems rare. On one 2018, bought at 54,000 miles, three rounds of phaser work did not stop the knock; then pieces of the skirt turned up in the oil pan. Ford paid, under warranty.",
+  "how": [
+   "Find out whether the tick comes from the block or from the top of the engine.",
+   "Have a shop switch off one cylinder at a time; the tick gets quieter on the bad one.",
+   "Ask for a look into the cylinders with a camera.",
+   "Have the old oil and filter checked for metal. Finding none does not rule this out.",
+   "Once it is confirmed, stop driving. A broken piston can ruin the whole engine."
+  ],
+  "fixed_by": [
+   "engine-replacement"
+  ],
+  "related": [
+   "worn-cam-phasers"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-47394.shtml",
+   "https://www.f150forum.com/f118/wastegate-turbo-rattle-2018-3-5-ecoboost-519512/"
+  ]
+ },
+ "oil-pan-leak": {
+  "label": "Leaking oil pan",
+  "type": "cause",
+  "system": "engine",
+  "also": "oil pan gasket, oil pan seal, RTV leak, plastic oil pan, two-piece oil pan, TSB 20-2051, TSB 20-2015, SSM 47377",
+  "summary": "On 3.5 EcoBoost trucks built up to February 23, 2018 (Kansas City, 11th VIN character K) or February 26, 2018 (Dearborn, F) the sealant of the oil pan may not have bonded. Show the dealer Ford's repair bulletin 20-2051.\nOwners report leaks from 20,000 to 145,000 miles. Often the only sign is a burning smell at red lights, because a skid plate catches the oil. The leak can return: one pan sealed at 34,000 miles was wet again at 63,000.",
+  "how": [
+   "With the truck on a lift or on stands, never on a jack alone, take off the skid plate and look for oil along the joint of the pan.",
+   "Rule out leaks from above: valve covers, turbo lines, drain plug.",
+   "Check the oil level often while it only seeps.",
+   "When it drips or nears the exhaust, have the pan replaced, not just smeared with sealant.",
+   "Ask the shop to drain it overnight and clean the engine side with a plastic scraper, no metal scraper, wire brush or power tool. The seal depends on it."
+  ],
+  "fixed_by": [
+   "oil-pan-replacement"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2020/MC-10171915-0001.pdf",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-tsb-20-2051.shtml",
+   "https://www.nhtsa.gov/?nhtsaId=11662839",
+   "https://www.nhtsa.gov/?nhtsaId=11608370",
+   "https://www.nhtsa.gov/?nhtsaId=11578900",
+   "https://www.nhtsa.gov/?nhtsaId=11648337",
+   "https://www.f150forum.com/f118/3-5-ecoboost-redesigned-oil-pan-552561/"
+  ]
+ },
+ "cracked-valve-cover": {
+  "label": "Cracked valve cover",
+  "type": "cause",
+  "system": "engine",
+  "also": "valve cover leak, valve cover gasket, driver side valve cover, cam cover, rocker cover, oil on exhaust manifold",
+  "summary": "On the 3.5 EcoBoost the driver side valve cover, the lid on top of the engine, can crack. Oil then runs onto the exhaust manifold below, which is a fire risk. Owners noticed a burning smell at a stop light or oil beside the cover.\nLeaks were reported at 35,000 and 75,000 miles. One pinhole crack only showed with dye.",
+  "how": [
+   "With the engine cold, look for wet oil around both valve covers, above all at the rear on the driver side.",
+   "Clean the area, drive a day and look again, with dye and a UV lamp if needed.",
+   "Check the oil level every week until it is fixed.",
+   "Replace the cover together with its gasket. A new gasket alone does not cure a crack.",
+   "If oil reaches the exhaust or you see smoke, park the truck."
+  ],
+  "fixed_by": [
+   "valve-cover-replacement"
+  ],
+  "related": [
+   "crankcase-vent-fault"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11581739",
+   "https://www.nhtsa.gov/?nhtsaId=11562323",
+   "https://www.nhtsa.gov/?nhtsaId=11644572",
+   "https://www.nhtsa.gov/?nhtsaId=11512940",
+   "https://www.f150forum.com/f2/2018-ford-f150-3-5eb-coolant-leak-515268/"
+  ]
+ },
+ "crankcase-vent-fault": {
+  "label": "Crankcase vent fault",
+  "type": "cause",
+  "system": "engine",
+  "also": "PCV, PCV valve, positive crankcase ventilation, breather, oil separator, crankcase breather, vent hose, TSB 20-2132, TSB 19-2232, SSM 47365, SSM 47406, SSM 47532, SSM 47623, SSM 47961, SSM 47983",
+  "summary": "The crankcase venting leads engine fumes back to the intake. On the 3.5 EcoBoost it fails in two ways.\n- High oil use, on trucks built up to April 1, 2019: the venting is part of the valve covers, so both are replaced. A Raptor gets new engine software first, and new covers only below 4,000 miles (bulletin 20-2423).\n- Air leak with code P04DB: a loose dipstick, worn dipstick or oil cap rings, or a loose hose.",
+  "how": [
+   "Push the dipstick fully home and check the rings on dipstick and oil cap.",
+   "With the engine off, look at every hose on top of it for one that is cracked or has come off.",
+   "Read the codes, clear them and see if they return.",
+   "With no leak but a falling oil level, measure the oil use over a full test.",
+   "If the test fails, have both valve covers replaced; on a Raptor the software comes first."
+  ],
+  "leads_to": [
+   "p04db",
+   "p0365-p0369"
+  ],
+  "fixed_by": [
+   "valve-cover-replacement"
+  ],
+  "related": [
+   "oil-use-test",
+   "catch-can-debate"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2020/MC-10175884-0001.pdf",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-48439.shtml",
+   "https://static.nhtsa.gov/odi/tsbs/2020/MC-10184643-0001.pdf"
+  ]
+ },
+ "leaking-drain-plug": {
+  "label": "Leaking drain plug",
+  "type": "cause",
+  "system": "maintenance",
+  "also": "oil drain plug, drain bolt, drain plug gasket, plastic drain plug, oil leak after oil change",
+  "summary": "Look here first when oil appears after an oil change. On one 2018 with the plastic oil pan the plug leaked at its gasket at 57,000 miles.\nThe bad case: at 64,000 miles a plug came out on the road and all the oil ran out. Replace one with a flat gasket or loose fit. Order it by VIN.",
+  "how": [
+   "Look for drips at the plug the day after every oil change.",
+   "With the truck on stands, never on a jack alone, check that the plug sits fully home. Do not force it in a plastic pan.",
+   "Install a new plug or gasket at the next change if it seeps.",
+   "Read the dipstick 15 minutes after the change and again after about 100 miles.",
+   "If the oil light comes on, stop at the next safe spot and shut the engine off there."
+  ],
+  "related": [
+   "oil-interval",
+   "oil-pan-replacement"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11614153",
+   "https://www.nhtsa.gov/?nhtsaId=11555122"
+  ]
+ },
+ "leaking-crank-seal": {
+  "label": "Leaking crankshaft seal",
+  "type": "cause",
+  "system": "engine",
+  "also": "rear main seal, front main seal, crank seal, oil between engine and transmission, oil at crank pulley, bell housing oil",
+  "summary": "Rubber seals close the engine where the crankshaft comes out, at the belts and at the transmission. With age they seep: ordinary wear, not a known fault of this truck.\nOil behind the big front pulley means the front seal, oil at the transmission the rear one. Ford's parts list for a cam phaser job includes a new front seal.",
+  "how": [
+   "Check the oil level and keep an eye on it.",
+   "Rule out leaks from above first: valve covers, turbo lines, oil pan.",
+   "On a cold engine clean the area, drive a day and look again, with dye and a UV lamp if needed.",
+   "If it only seeps, watch it. If it drips, have the seal replaced.",
+   "For the rear seal the transmission has to come out, so be sure that the oil really comes from there."
+  ],
+  "related": [
+   "phaser-replacement",
+   "gearbox-fluid-leak"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2023/MC-10236037-0001.pdf",
+   "https://www.yourmechanic.com/article/symptoms-of-a-bad-or-failing-crankshaft-seal"
+  ]
+ },
+ "turbo-oil-line-leak": {
+  "label": "Turbo oil line leak",
+  "type": "cause",
+  "system": "turbo",
+  "also": "turbo oil feed, turbo oil return, turbo oil drain tube, turbo leaking oil, oil on turbo, SSM 49210, SSM 52335",
+  "summary": "Oil around a turbo rarely comes from the turbo itself. Have the oil supply tube, the return tube and their O-rings checked before anyone sells you a turbo: show the dealer Ford's message 52335.\nOn the 2018 3.5 EcoBoost it is seldom reported. One owner had oily turbos and warped exhaust manifolds repaired within a month of the cam phasers.",
+  "how": [
+   "Clean the area on a cold engine, drive, let everything cool down, then find the highest wet point with a flashlight or dye.",
+   "Look above it first: a leaking valve cover drips onto the turbo below.",
+   "Have the tubes resealed with new O-rings before anyone blames the turbo.",
+   "Only then check the turbo's shaft for play and the intake hose for a pool of oil.",
+   "Do not drive on if oil smokes on the hot turbo: it is a fire risk."
+  ],
+  "fixed_by": [
+   "turbo-line-replacement"
+  ],
+  "related": [
+   "cracked-valve-cover"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-52335.shtml",
+   "https://www.nhtsa.gov/?nhtsaId=11635103"
+  ]
+ },
+ "turbo-coolant-line-leak": {
+  "label": "Turbo coolant line leak",
+  "type": "cause",
+  "system": "turbo",
+  "also": "turbo coolant fitting, quick connect coolant fitting, coolant on turbo, coolant leak at turbo, turbo O-ring",
+  "summary": "Small lines carry coolant to each turbo. A leak at their fittings dries on the hot turbo: a sweet smell, often no puddle.\nA 2017 with the current 3.5 EcoBoost lost 2 to 3 gallons in nine months. Two pressure tests did not show the leak; coolant on the belly pan led to the right turbo's line. The owner was asked $607 for parts plus up to $1,500 for labor.",
+  "how": [
+   "Check the coolant level cold, once a week, and write it down.",
+   "On a cold engine, look for crust near the turbos and on the belly pan.",
+   "Ask the shop to check the belly pan and the lines of both turbos before it takes the intake off.",
+   "Have both coolant lines of that turbo replaced together, and its small oil filter: the turbo has to come out, and that disturbs the other line.",
+   "Top up only with the right coolant, and stop if the temperature climbs."
+  ],
+  "fixed_by": [
+   "turbo-line-replacement"
+  ],
+  "sources": [
+   "https://www.f150forum.com/f118/2017-3-5-eb-mystery-coolant-leak-566447/"
+  ]
+ },
+ "worn-turbo": {
+  "label": "Worn turbocharger",
+  "type": "cause",
+  "system": "turbo",
+  "also": "turbo failure, blown turbo, turbo bearing, turbo whine, siren noise, turbo shaft play, bad turbo",
+  "summary": "Rare on the 2018 3.5 EcoBoost: 10 of 815 owner complaints mention the turbos at all, among them rattling actuator arms and oil leaks. As a rule of thumb, a siren-like whine, weak pull and blue smoke point to a worn one. Rule out hoses, oil lines and wastegate linkage first.\nAfter a low oil warning have both turbos checked: they run on engine oil.",
+  "how": [
+   "Read the codes, and check all turbo hoses and clamps with the engine off and cool.",
+   "Check the oil level, and whether oil changes were skipped.",
+   "On a cold engine have the intake hose taken off and the shaft turned by hand: it must spin freely, and the wheel must not touch its housing.",
+   "Look for a pool of oil in the hoses to the intercooler.",
+   "Stop driving if it grinds or smokes: broken pieces can reach the engine."
+  ],
+  "leads_to": [
+   "p0299",
+   "noise-whine"
+  ],
+  "fixed_by": [
+   "turbo-replacement"
+  ],
+  "sources": [
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=F-150%20SUPER%20CREW&modelYear=2018",
+   "https://www.nhtsa.gov/?nhtsaId=11676809",
+   "https://www.nhtsa.gov/?nhtsaId=11551303",
+   "https://www.nhtsa.gov/?nhtsaId=11635103"
+  ]
+ },
+ "exhaust-manifold-leak": {
+  "label": "Exhaust manifold leak",
+  "type": "cause",
+  "system": "turbo",
+  "also": "broken exhaust stud, manifold stud, warped manifold, exhaust tick, tick when cold, exhaust smell, exhaust leak, sooty manifold",
+  "summary": "A leak where the exhaust manifold bolts to the engine gives a sharp tick at a cold start that fades as the metal expands.\nWarped manifolds and broken studs plague the 2011-2016 engine; on the 2018 3.5 EcoBoost one of 815 owner complaints describes them. For the older engine owners were quoted $900 for one side to $6,000 for both.",
+  "how": [
+   "Outdoors, listen at the first cold start: the tick is sharp, follows the engine speed and fades within minutes.",
+   "On a cold engine, use a mirror to look for black soot and a missing stud, first at the rear.",
+   "Have a shop feed smoke into the exhaust to show the leak.",
+   "Do not let it run in a garage: exhaust gas is poisonous.",
+   "Have both sides checked for warping, and leave seized studs to a shop that does them often."
+  ],
+  "leads_to": [
+   "p0420-p0430"
+  ],
+  "related": [
+   "engine-generation"
+  ],
+  "sources": [
+   "https://us.bddiesel.com/blogs/r-d-blog/f-150-3-5l-ecoboost-exhaust-leaks-bd-manifold-fix",
+   "https://www.nhtsa.gov/?nhtsaId=11635103",
+   "https://www.expeditionforum.com/threads/broken-exhaust-studs-3-5-eb.54163/",
+   "https://www.f150forum.com/f118/exhaust-manifold-survey-500648/index3/",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=F-150%20SUPER%20CREW&modelYear=2018"
+  ]
+ },
+ "loose-heat-shield": {
+  "label": "Loose heat shield",
+  "type": "cause",
+  "system": "engine",
+  "also": "heat shield rattle, buzzing under truck, tinny rattle, exhaust shield, buzzes at certain rpm, vibrating metal plate",
+  "summary": "Thin metal plates keep the heat of turbos and exhaust off hoses, cables and floor. When a bolt loosens or a weld rusts through, the plate buzzes at certain revs or rattles at a start. Ordinary wear, not a known fault of this truck.\nHave it fastened again, never removed: without it, heat can melt lines and start a fire.",
+  "how": [
+   "With the exhaust stone cold, tap the plates along exhaust and turbos by hand and listen for a buzz.",
+   "Work only on a truck that stands on ramps or stands, never on a jack alone.",
+   "Tighten or replace the loose bolt; a large washer helps where the metal has rusted.",
+   "If the noise stays, look further: wastegate linkage, cam phasers, exhaust leak."
+  ],
+  "leads_to": [
+   "noise-cold-start"
+  ],
+  "related": [
+   "wastegate-rattle",
+   "noise-rattle"
+  ],
+  "sources": [
+   "https://www.yourmechanic.com/article/how-long-does-a-heat-shield-last"
+  ]
+ },
+ "rusted-exhaust": {
+  "label": "Rusted exhaust",
+  "type": "cause",
+  "system": "engine",
+  "also": "loud exhaust, muffler, hole in the exhaust, exhaust pipe, broken exhaust hanger, muffler rattle, sounds like a race car",
+  "summary": "Road salt and moisture rust pipes, clamps, hangers and the muffler: the truck gets louder, rattles underneath or smells of exhaust. Ordinary wear, not a known fault of this truck.\nExhaust gas in the cab can kill, so do not drive with a smell inside. Replace the rusted piece, but never cut out a catalytic converter: that is illegal.",
+  "how": [
+   "Listen outdoors at a cold start: a hole puffs in time with the engine and leaves black soot.",
+   "On a cold exhaust look along pipes, clamps and hangers for holes, flaking rust and torn rubber. Never crawl under a truck held only by a jack.",
+   "Push the cold muffler by hand: it may swing a little, but it must not hit the frame.",
+   "Have the rusted pipe, clamp or hanger replaced. Tape and paste hold only for a short time.",
+   "With an exhaust smell in the cab open the windows, stop and have the truck towed."
+  ],
+  "leads_to": [
+   "exhaust-smell"
+  ],
+  "related": [
+   "loose-heat-shield",
+   "worn-catalyst",
+   "frame-rust"
+  ],
+  "sources": [
+   "https://www.yourmechanic.com/article/symptoms-of-a-bad-or-failing-muffler"
+  ]
+ },
+ "boost-leak": {
+  "label": "Boost leak",
+  "type": "cause",
+  "system": "turbo",
+  "also": "charge pipe, intercooler hose, blown off hose, turbo hose, intercooler boot, hissing under boost, whoosh, clamp, underboost",
+  "summary": "A hose or clamp between turbos, intercooler (it cools the turbo air) and engine lets pressure escape: a hiss when you accelerate, a lazy engine, perhaps code P0299. As a rule of thumb look at the intercooler joints first, above all after work at the front of the truck.\nNo owner complaint about the 2018 3.5 EcoBoost describes one.",
+  "how": [
+   "With the engine off and cool, check every boot and clamp from the turbos through the intercooler to the throttle.",
+   "Look for an oily film: a leaking joint blows it outward.",
+   "Reseat the boot and tighten the clamp, then test with a firm pull on a safe road.",
+   "If nothing shows, have a shop fill the intake with smoke or low pressure.",
+   "Avoid hard acceleration and towing until it is fixed."
+  ],
+  "leads_to": [
+   "p0299"
+  ],
+  "sources": [
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=F-150%20SUPER%20CREW&modelYear=2018"
+  ]
+ },
+ "intercooler-water": {
+  "label": "Water in the intercooler",
+  "type": "cause",
+  "system": "turbo",
+  "also": "intercooler condensation, moisture in intercooler, weep hole, drain hole, shudder in rain, misfire in humid weather, CAC",
+  "summary": "The intercooler cools the turbo air, and in damp weather water can collect in it. A hard pull then sucks it into the engine: shudder, misfire, flashing light. Known from the older 3.5 EcoBoost, not confirmed on the 2018 3.5.\nSome drill a drain hole. A 2018 with the 2.7 ran better with one, but misfires came back.",
+  "how": [
+   "Note when it happens: a hard pull in humid weather after a long, steady drive is typical.",
+   "Ease off the gas if the engine light flashes, and read the codes.",
+   "Check spark plugs and coils first; they are the more likely cause.",
+   "With the engine off and cool, have the lower intercooler hose taken off and look for water or oil."
+  ],
+  "related": [
+   "engine-generation",
+   "catch-can-debate",
+   "intercooler-intake"
+  ],
+  "sources": [
+   "https://www.f150forum.com/f102/ecoboost-intercooler-condensation-issue-verifiable-facts-236234/",
+   "https://www.f150forum.com/f118/intercooler-weep-hole-works-2-7l-solve-misfire-2018-2nd-gen-545190/",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=F-150%20SUPER%20CREW&modelYear=2018"
+  ]
+ },
+ "water-pump-leak": {
+  "label": "Leaking water pump",
+  "type": "cause",
+  "system": "engine",
+  "also": "coolant pump, water pump failure, weep hole, coolant behind pulley, water pump noise, water pump bearing",
+  "summary": "On the 3.5 EcoBoost of the F-150 the water pump sits outside, behind the big black pulley, not hidden inside the engine as on other Fords.\nOnly 5 of 815 owner complaints name it, one at 72,000 miles. The leak can spray off the pulley as mist, without a drip: watch for a falling level or a loud fan.",
+  "how": [
+   "On a cold engine, look behind the pulley with a flashlight or small camera for wet or crusty spots.",
+   "With the engine off and the belt removed, turn the pulley: it must run smoothly without play.",
+   "Have the cooling system pressure tested if you are not sure.",
+   "On a cold engine, replace the pump with new seals and refill with the right coolant. Hot coolant scalds.",
+   "Do not drive with the temperature warning on."
+  ],
+  "fixed_by": [
+   "water-pump-replacement"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11786819",
+   "https://www.nhtsa.gov/?nhtsaId=11639673",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=F-150%20SUPER%20CREW&modelYear=2018",
+   "https://www.f150forum.com/f118/water-pump-replacement-537216/",
+   "https://www.f150forum.com/f118/2017-3-5-eb-mystery-coolant-leak-566447/"
+  ]
+ },
+ "thermostat-housing-leak": {
+  "label": "Leaking thermostat housing",
+  "type": "cause",
+  "system": "engine",
+  "also": "coolant housing, water outlet, thermostat housing gasket, thermostat seal, coolant leak at thermostat",
+  "summary": "On one 2018 3.5 EcoBoost the housing at the thermostat let the coolant out on the road. The high temperature message was the only warning, and the engine was already too hot. So repair a wet or crusty housing at once.\nIts seals (HL3Z-8507-D, HL3Z-8527-B) are on Ford's list for a cam phaser job, a cheap moment to renew them.",
+  "how": [
+   "Check the level cold, and look for crust where the big hose meets the engine.",
+   "Have the system pressure tested on a cold engine.",
+   "Replace the housing or its seals, and the thermostat along with them.",
+   "Refill with the right coolant, bleed the air and check the level again after a few drives.",
+   "Never loosen a hose or cap while the engine is hot: coolant sprays and scalds."
+  ],
+  "related": [
+   "phaser-replacement",
+   "thermostat-replacement"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11641930",
+   "https://static.nhtsa.gov/odi/tsbs/2023/MC-10236037-0001.pdf"
+  ]
+ },
+ "stuck-thermostat": {
+  "label": "Stuck thermostat",
+  "type": "cause",
+  "system": "engine",
+  "also": "thermostat, thermostat failure, bad thermostat, slow warm up, engine runs hot, 220 degrees, 230 degrees, fan at full speed, HL3Z-8575-B",
+  "summary": "The thermostat can fail in two ways.\n- It opens too little: owners of the 3.5 EcoBoost built since 2017 saw 220 to 235°F in daily driving, where 190 to 210 is normal. A new Motorcraft thermostat cured it, once together with a new temperature sensor.\n- It sticks open: the engine warms up slowly, the heat stays weak, code P0128.\nThe hidden dash menu shows the real temperature.",
+  "how": [
+   "Check the coolant level on a cold engine. Hot coolant sprays and scalds.",
+   "Read the coolant temperature with a scan tool or in a dash test menu: during warm-up, on a flat road, on a hill.",
+   "Much too hot with a full system, or never up to normal: both point to the thermostat.",
+   "On a cold engine replace the thermostat and its seal, refill with the right coolant and bleed the air.",
+   "If it still runs hot, have the temperature sensor, the fan and the radiator checked. Stop driving if the warning comes on."
+  ],
+  "leads_to": [
+   "p0128",
+   "no-heat"
+  ],
+  "fixed_by": [
+   "thermostat-replacement"
+  ],
+  "related": [
+   "cluster-test-mode"
+  ],
+  "sources": [
+   "https://www.f150forum.com/f118/psa-3-5eb-2nd-gen-check-engine-temp-547722/",
+   "https://www.f150forum.com/f118/2018-3-5l-eco-hot-545868/",
+   "https://www.obd-codes.com/p0128",
+   "https://www.yourmechanic.com/article/symptoms-of-a-bad-or-failing-thermostat"
+  ]
+ },
+ "coolant-hose-leak": {
+  "label": "Chafed coolant hose",
+  "type": "cause",
+  "system": "engine",
+  "also": "heater hose leak, radiator hose, coolant T fitting, quick connect, hose rubbing firewall, transmission cooler coolant line",
+  "summary": "On one 2018 3.5 EcoBoost a heater hose had rubbed through close to the firewall, the wall to the cab, at about 97,000 miles. The repair cost about $600, but a week later the leak was back; the dealer then repaired a coolant line at the transmission cooler, free. Another owner found the leak at a T-piece.\nSo include the hoses at the transmission cooler in the search.",
+  "how": [
+   "With the engine cold, follow every hose by hand and feel for wet, soft or flattened spots.",
+   "Look where hoses touch metal: firewall, brackets, edges.",
+   "Check plastic quick connectors and T-pieces for cracks and crust.",
+   "Replace the hose and cure the reason: add a clip or sleeve so that it cannot rub again.",
+   "Refill with the right coolant on a cold engine, bleed the air and check the level again after a few drives."
+  ],
+  "parts": [
+   "coolant-type"
+  ],
+  "related": [
+   "turbo-coolant-line-leak"
+  ],
+  "sources": [
+   "https://www.f150forum.com/f2/2018-ford-f150-3-5eb-coolant-leak-515268/",
+   "https://www.nhtsa.gov/?nhtsaId=11565457"
+  ]
+ },
+ "leaking-radiator": {
+  "label": "Leaking radiator",
+  "type": "cause",
+  "system": "engine",
+  "also": "radiator leak, cracked radiator, plastic side tank, stone damage, coolant at front bumper, clogged radiator",
+  "summary": "Stones and age make a radiator leak, often where the core meets its plastic side tanks. Signs are a wet or crusty spot behind the grille, a sweet smell and a falling coolant level. Ordinary wear, not a known fault of this truck.\nDo not pour in a leak sealer: it can clog the heater core and the thermostat.",
+  "how": [
+   "On a cold engine look through the grille with a flashlight for wet or crusty spots.",
+   "Check the level cold. Never open a hot cooling system: it sprays and scalds.",
+   "Have the system pressure tested to find the exact spot.",
+   "Have the radiator replaced, look at its hoses at the same time, and refill with the right coolant.",
+   "Stop at once if the temperature warning comes on."
+  ],
+  "leads_to": [
+   "overheating"
+  ],
+  "related": [
+   "coolant-type"
+  ],
+  "sources": [
+   "https://www.yourmechanic.com/article/symptoms-of-a-bad-or-failing-radiator"
+  ]
+ },
+ "dead-cooling-fan": {
+  "label": "Dead cooling fan",
+  "type": "cause",
+  "system": "engine",
+  "also": "cooling fan not working, radiator fan, fan motor, fan relay, hot in traffic, electric fan, P0480, P0481",
+  "summary": "The electric fan behind the radiator cools the truck when it stands still. If it dies, the engine runs hot in traffic but not on the highway, and the A/C gets weak at a stop. Ordinary wear, not a known fault of this truck.\nOne 2018 3.5 EcoBoost was said to need a new fan at 48,000 miles.",
+  "how": [
+   "With the engine warm and the A/C on, look and listen whether the fan runs. Keep your hands away: it can start by itself.",
+   "Read the codes, and check the fan's fuse.",
+   "With the battery disconnected, look at the fan's plug for corrosion or melted spots.",
+   "Have a shop switch the fan on with a scan tool. If it stays still with power at the plug, the motor is dead.",
+   "Until it is fixed avoid traffic jams and towing, and watch the temperature."
+  ],
+  "leads_to": [
+   "weak-ac"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11580399"
+  ]
+ },
+ "leaking-head-gasket": {
+  "label": "Leaking head gasket",
+  "type": "cause",
+  "system": "engine",
+  "also": "blown head gasket, milky oil, coolant in oil, oil in coolant, white sweet smoke, warped cylinder head, bubbles in coolant",
+  "summary": "The gaskets between engine block and cylinder heads keep oil, coolant and combustion apart. Signs: coolant that vanishes, white smoke with a sweet smell, milky oil, overheating. Do not drive on with it.\nOnly one of 815 owner complaints about the 2018 3.5 EcoBoost names it: at 113,000 miles, found at an oil change without a warning light.",
+  "how": [
+   "On a cold engine check the coolant level, and look for milky oil at the dipstick and under the oil cap.",
+   "Watch for white smoke with a sweet smell once the engine is warm.",
+   "Have a shop pressure test the cooling system and test the coolant for exhaust gas.",
+   "Have the compression of all cylinders measured before the engine is opened.",
+   "Stop driving if the oil is milky or the engine overheats, and have the truck towed."
+  ],
+  "leads_to": [
+   "engine-failure"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11596127",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=F-150%20SUPER%20CREW&modelYear=2018"
+  ]
+ },
+ "worn-drive-belt": {
+  "label": "Worn drive belt",
+  "type": "cause",
+  "system": "engine",
+  "also": "serpentine belt, fan belt, accessory belt, A/C belt, belt squeal, squeals when cold, belt tensioner, idler pulley, broken belt, JK6505, JK4377B, BT-135",
+  "summary": "On the 3.5 EcoBoost one belt drives the alternator and the water pump, a second one the A/C compressor. A worn belt squeals, cracks or frays. If the main one breaks, the battery no longer charges and the engine overheats.\nOrdinary wear, not a known fault of this truck. Ford has belts checked from 100,000 miles and replaced at 150,000.",
+  "how": [
+   "With the engine off and the key out, look for cracks, frayed edges, missing ribs and a shiny surface.",
+   "Look for oil or coolant on the belts, and cure that leak first, or the new belt will not last.",
+   "With the belt off, turn each pulley by hand: a rough or wobbly one needs a new bearing.",
+   "Replace a worn belt, and the tensioner if it is weak or noisy.",
+   "If the battery light or the temperature warning comes on while you drive, pull over and shut the engine off: the belt may be gone."
+  ],
+  "leads_to": [
+   "charging-fault",
+   "overheating",
+   "weak-ac"
+  ],
+  "fixed_by": [
+   "filters-belts-wipers"
+  ],
+  "related": [
+   "water-pump-leak"
+  ],
+  "sources": [
+   "https://www.f150hub.com/maintenance/3.5l-ecoboost-f-150-maintenance-schedule.html",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=566",
+   "https://www.1aauto.com/how-to-replace-serpentine-belt-2015-2020-ford-f-150-35l-v6/video/67335",
+   "https://www.yourmechanic.com/article/symptoms-of-a-bad-or-failing-serpentine-drive-belt"
+  ]
+ },
+ "worn-engine-mounts": {
+  "label": "Worn engine mounts",
+  "type": "cause",
+  "system": "engine",
+  "also": "motor mounts, broken engine mount, clunk when shifting into gear, engine rocks, vibration at idle",
+  "summary": "Rubber mounts hold the engine and swallow its shake. When they harden or tear, you feel a vibration at a stop and a thump when you shift into gear or lift off the gas. Ordinary wear, not a known fault of this truck.\nCheck everything cheaper first: the owner of a 3.5 EcoBoost was quoted about 11 hours of labor.",
+  "how": [
+   "Read the codes and rule out a misfire first: it shakes the truck in the same way.",
+   "With the engine off, look at the mounts for torn, sunken or oil-soaked rubber.",
+   "Have a shop load the engine in R and D and watch how far it tilts. Never stand in front of or behind a truck that is in gear.",
+   "Check that no pipe or shield touches the frame: that feels the same.",
+   "Have worn mounts replaced in a shop, because the engine must be held up for it."
+  ],
+  "leads_to": [
+   "vibration",
+   "noise-clunk",
+   "rough-idle"
+  ],
+  "related": [
+   "harsh-engagement"
+  ],
+  "sources": [
+   "https://www.f150forum.com/f118/engine-mount-replacement-question-3-5-ecoboost-586555/"
+  ]
+ },
+ "bad-ignition-coil": {
+  "label": "Weak ignition coil",
+  "type": "cause",
+  "system": "engine",
+  "also": "coil pack, coil on plug, COP, ignition coil failure, coil boot, DG-560, coil connector, P0351, P0352, P0353, P0354, P0355, P0356",
+  "summary": "Each spark plug has its own coil, so a weak one makes a single cylinder misfire under load. It is seldom reported on the 2018 3.5 EcoBoost.\nOne 2018 went through three coils on cylinder 3 within a year. New plugs, all new coils and a wiring check did not cure it, and no cause was reported. So do not keep buying coils. A service guide lists Motorcraft DG-560.",
+  "how": [
+   "Read the codes: P0301 to P0306 name the cylinder, P0351 to P0356 a coil or its circuit.",
+   "With the engine off and cool, swap its coil with the neighbor and drive again.",
+   "If the misfire moves with the coil, replace that coil.",
+   "If it stays, check the pins of the connector, then the spark plug and its well for oil or water.",
+   "If coils keep failing on the same cylinder, have the wiring measured before you buy another."
+  ],
+  "related": [
+   "spark-plug-change",
+   "wiring-repair"
+  ],
+  "sources": [
+   "https://www.f150forum.com/f102/2018-3-5-ecoboost-misfire-3-coilpak-failure-543059/",
+   "https://www.f150hub.com/maintenance/3.5l-ecoboost-f-150-maintenance-schedule.html",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=F-150%20SUPER%20CREW&modelYear=2018",
+   "https://www.obd-codes.com/p0351",
+   "https://www.yourmechanic.com/article/symptoms-of-a-bad-or-failing-ignition-coil"
+  ]
+ },
+ "worn-spark-plugs": {
+  "label": "Worn spark plugs",
+  "type": "cause",
+  "system": "maintenance",
+  "also": "old spark plugs, plug gap too wide, spark blowout, cracked plug insulator, plugs worn out, tune-up",
+  "summary": "Turbo pressure makes it harder for a spark to jump, so a worn, wide gap shows first when towing or pulling hard.\nFord's interval for the 3.5 EcoBoost is 100,000 miles, or 60,000 with towing and other severe use. Some owners change earlier: one set from a tuned 2015 truck with the older engine already showed clear wear at about 34,000 miles.",
+  "how": [
+   "Look up when the plugs were last changed. If nobody knows, assume they are the first set.",
+   "Read the codes for a misfire and its cylinder.",
+   "With the engine cold, take out one plug and compare its gap with the manual.",
+   "Replace the full set, gapped to the manual. Keep the old ones in order: they show how each cylinder runs.",
+   "If a new set does not cure the stumble, go on to coils and boost leaks."
+  ],
+  "fixed_by": [
+   "spark-plug-change"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=566",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=567",
+   "https://www.f150forum.com/f118/correct-spark-plug-gap-3-5-eb-462323/index2/"
+  ]
+ },
+ "bad-fuel-injector": {
+  "label": "Faulty fuel injector",
+  "type": "cause",
+  "system": "engine",
+  "also": "clogged injector, leaking injector, injector failure, direct injector, port injector, fuel injector cleaning, black smoke, P0201, P0202, P0203, P0204, P0205, P0206",
+  "summary": "The 3.5 EcoBoost built since 2017 has two injectors per cylinder, one of them in the intake. A clogged one makes a single cylinder misfire; a leaking one gives a rough start, black smoke or a smell of gasoline. Ordinary wear on the 3.5; on a 2.7 built before July 12, 2018 a known fault, for which Ford replaces all six (bulletin 20-2324).\nRule out plugs and coils first, because they cost far less.",
+  "how": [
+   "Read the codes: P0301 to P0306 name the cylinder, P0201 to P0206 an injector or its circuit.",
+   "With the engine off and cool, swap coil and spark plug with a neighbor first.",
+   "Have a shop compare the injectors with a scan tool and measure the fuel pressure.",
+   "Have a bad one replaced with new seals. Do not open these fuel lines yourself: the pressure is very high even with the engine off.",
+   "Afterward watch for a smell of fuel, and stop driving if you see a drip."
+  ],
+  "leads_to": [
+   "p0171-p0174"
+  ],
+  "related": [
+   "backward-fuel-line"
+  ],
+  "sources": [
+   "https://www.enginelabs.com/news/fords-gen-ii-3-5l-ecoboost-set-for-2017-f-150/",
+   "https://www.obd-codes.com/p0201",
+   "https://www.yourmechanic.com/article/symptoms-of-a-bad-or-failing-fuel-injector",
+   "https://static.nhtsa.gov/odi/tsbs/2020/MC-10180534-0001.pdf"
+  ]
+ },
+ "sticking-cam-solenoid": {
+  "label": "Sticking cam solenoid",
+  "type": "cause",
+  "system": "engine",
+  "also": "VCT solenoid, VVT solenoid, oil control valve, OCV, cam timing solenoid, SSM 50067, SSM 49821, SSM 47170, SSM 48423",
+  "summary": "This small electric valve feeds oil to a cam phaser. When dirt makes it stick, it sets codes between P0011 and P0025. So a code alone is no reason to buy phasers: Ford's shops first switch the solenoid on and off ten times. Show the dealer Ford's message 50067.\nBut one owner changed it for P0018 and found worn phasers.",
+  "how": [
+   "Check the oil level, and change oil that is old.",
+   "Note the codes, then have the solenoids switched on and off several times with a scan tool that can do it.",
+   "Clear the codes and drive. If they stay away, you are done.",
+   "If they return, have the solenoid tested and replaced before anyone opens the front of the engine.",
+   "A rattle at a cold start together with these codes points to the phasers instead."
+  ],
+  "leads_to": [
+   "p0011-p0025",
+   "p0016-p0019"
+  ],
+  "related": [
+   "scan-tool",
+   "worn-cam-phasers"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-50067.shtml",
+   "https://www.nhtsa.gov/?nhtsaId=11769152"
+  ]
+ },
+ "throttle-body-fault": {
+  "label": "Faulty throttle body",
+  "type": "cause",
+  "system": "engine",
+  "also": "throttle body, electronic throttle, ETC, throttle position sensor, dirty throttle body, throttle relearn, wrench light at start",
+  "summary": "An electric flap lets air into the engine. If it sticks or loses its signal, the truck goes into limp mode: wrench light, very rough idle, codes such as P2112 or P2119.\nCheck the wiring before you buy one: a 2018 3.5 EcoBoost kept its codes after a new throttle body, because a rodent had chewed two wires.",
+  "how": [
+   "Write down all codes, then clear them once.",
+   "Follow the wiring from the throttle body along the engine, also from below, and look for chewed or rubbed spots.",
+   "With the ignition off, take off the intake hose and look for thick dirt; wipe it out with throttle cleaner on a cloth. Never put fingers in with the ignition on: the flap closes hard by itself.",
+   "Have a shop test the motor and both position sensors with a scan tool.",
+   "Only then replace it. If the truck stops answering the pedal, do not drive it; have it towed."
+  ],
+  "leads_to": [
+   "p2111-p2135"
+  ],
+  "related": [
+   "rodent-wiring-damage"
+  ],
+  "sources": [
+   "https://www.f150forum.com/f118/2018-3-5-eb-throttle-body-problems-585302/index3/",
+   "https://www.f150forum.com/f118/2018-3-5-eb-throttle-body-problems-585302/",
+   "https://www.obd-codes.com/p2112"
+  ]
+ },
+ "intake-air-leak": {
+  "label": "Air leak at the intake",
+  "type": "cause",
+  "system": "engine",
+  "also": "vacuum leak, intake leak, unmetered air, cracked intake hose, whistle at idle, intake gasket",
+  "summary": "Air that slips in through a cracked hose or a worn seal upsets the fuel mixture: rough idle, a whistle, sometimes codes P0171 and P0174. Ordinary wear, not a known fault of this truck: hoses harden with age or come loose after repairs.\nLook at dipstick and oil cap too: on the 3.5 EcoBoost Ford names both as leaks behind code P04DB. On a 2.7 built before July 12, 2018, leaking fuel injectors can set P0171 and P0174 as well (bulletin 20-2324).",
+  "how": [
+   "With the engine off and cool, press every hose on top of the engine onto its fitting and look for cracks.",
+   "Check that dipstick and oil cap seal.",
+   "Listen at idle for a hiss, with hands and clothes away from belts and fan.",
+   "Have a shop fill the intake with smoke; it shows the leak at once.",
+   "Do not spray cleaner around a running or hot engine to find it: it can catch fire."
+  ],
+  "leads_to": [
+   "p0171-p0174"
+  ],
+  "related": [
+   "crankcase-vent-fault",
+   "boost-leak"
+  ],
+  "sources": [
+   "https://www.obd-codes.com/p0171",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-48439.shtml",
+   "https://static.nhtsa.gov/odi/tsbs/2020/MC-10180534-0001.pdf"
+  ]
+ },
+ "bad-air-sensor": {
+  "label": "Bad air or boost sensor",
+  "type": "cause",
+  "system": "engine",
+  "also": "MAP sensor, TMAP, MAF sensor, boost pressure sensor, intake air temperature sensor, IAT, dirty sensor",
+  "summary": "Small sensors measure pressure and temperature of the air on its way into the engine. An oily film, a loose plug or age makes them read wrong: the engine hesitates, pulls weakly or sets a code for turbo pressure or a lean mixture.\nOrdinary wear, not a known fault of this truck. Try cleaning before you buy parts.",
+  "how": [
+   "With the ignition off, check that the sensor's plug is clean and clicked home.",
+   "Check the air filter and the intake hoses: an air leak looks the same.",
+   "Clean the sensor with a spray made for it, engine off and cool, and let it dry.",
+   "Compare the live values with a scan tool: with the engine off, all pressure sensors should read about the same.",
+   "Replace a sensor only if its reading stays wrong."
+  ],
+  "leads_to": [
+   "p0299",
+   "p0171-p0174"
+  ],
+  "sources": [
+   "https://www.obd-codes.com/p0068",
+   "https://www.obd-codes.com/p0171"
+  ]
+ },
+ "bad-oxygen-sensor": {
+  "label": "Bad oxygen sensor",
+  "type": "cause",
+  "system": "engine",
+  "also": "O2 sensor, lambda sensor, HO2S, upstream sensor, downstream sensor, sensor heater, exhaust sensor",
+  "summary": "Sensors in the exhaust, before and behind each catalytic converter, tell the computer how clean the engine burns. A failing one turns on the engine light and can cost fuel; the truck usually drives normally.\nOrdinary wear, not a known fault of this truck. Look at plug and cable first: heat and rodents damage them too.",
+  "how": [
+   "Read the code: it names the side of the engine and the sensor.",
+   "On a cold exhaust, look at the sensor's cable and plug for melted, chewed or oily spots.",
+   "Check for an exhaust leak ahead of the sensor, and compare the live values with a scan tool.",
+   "Replace the sensor on a cold exhaust, keep grease off its tip, and clear the code.",
+   "If a rear sensor only reports a weak converter, the sensor is not the fault."
+  ],
+  "leads_to": [
+   "p0131-p0161",
+   "p0420-p0430",
+   "p0171-p0174"
+  ],
+  "related": [
+   "rodent-wiring-damage"
+  ],
+  "sources": [
+   "https://www.obd-codes.com/p0135",
+   "https://www.yourmechanic.com/article/symptoms-of-a-bad-or-failing-oxygen-sensor"
+  ]
+ },
+ "worn-catalyst": {
+  "label": "Worn catalytic converter",
+  "type": "cause",
+  "system": "engine",
+  "also": "catalytic converter, clogged cat, cat replacement, catalyst failure, rotten egg smell, converter theft",
+  "summary": "The converters clean the exhaust. Misfires, burned oil or age wear them out: P0420 or P0430, or weak pull when one clogs. Three owners of a 2018 3.5 EcoBoost were told they needed one, once at 48,000 miles.\nCure the misfire or oil use first, or the new one dies too. Driving without a converter is illegal.",
+  "how": [
+   "Read the codes. If there is a misfire code, cure that before anything else.",
+   "Check for an exhaust leak and test the oxygen sensors: either can fake a bad converter.",
+   "Have a shop measure the back pressure if the truck pulls weakly.",
+   "Ask a dealer whether the emission warranty still runs.",
+   "Install a legal new converter; some states want a California-approved one. Until then do not park on dry grass: a failing converter gets very hot."
+  ],
+  "leads_to": [
+   "p0420-p0430",
+   "loss-of-power"
+  ],
+  "related": [
+   "warranty-left"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11631821",
+   "https://www.nhtsa.gov/?nhtsaId=11580399",
+   "https://www.nhtsa.gov/?nhtsaId=11774150",
+   "https://mde.maryland.gov/programs/air/MobileSources/Pages/Anti-Tampering.aspx",
+   "https://www.yourmechanic.com/article/symptoms-of-a-bad-or-failing-catalytic-converter"
+  ]
+ },
+ "sticking-purge-valve": {
+  "label": "Faulty purge valve",
+  "type": "cause",
+  "system": "engine",
+  "also": "EVAP purge valve, canister purge valve, purge solenoid, vapor canister valve, P1450, stuck open purge valve, P0441, P0443, P0496",
+  "summary": "The purge valve lets stored fuel vapor into the engine. Stuck open, it floods the engine with vapor right after a fill-up; a faulty one can also set P1450.\nNo owner complaint about the 2018 3.5 EcoBoost names it; with code P04F0 or P144C Ford blames loose vapor hoses first. It sits on top of the engine. A valve that passes the test can still be the cause: two owners had that.",
+  "how": [
+   "Read the codes and look for loose vapor hoses first.",
+   "With the engine idling and the valve unplugged, feel at its tank-side hose: there should be no suction. Stay clear of belts and fan, and keep flames away: gasoline vapor burns.",
+   "Take the valve off a cold engine and test it with a hand vacuum pump, not with your mouth. Without power it must be closed.",
+   "Replace it if it leaks, and clear the codes.",
+   "Stop topping off the tank: a soaked vapor canister causes the same trouble."
+  ],
+  "leads_to": [
+   "p0442-p0456",
+   "p144c-p2450",
+   "rough-idle"
+  ],
+  "sources": [
+   "https://www.f150forum.com/f118/hard-start-after-fueling-513337/",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-tsb-21-2280.shtml",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=F-150%20SUPER%20CREW&modelYear=2018"
+  ]
+ },
+ "loose-vapor-lines": {
+  "label": "Loose vapor hose",
+  "type": "cause",
+  "system": "engine",
+  "also": "EVAP leak, vapor line, evaporative leak, charcoal canister hose, fuel vapor smell, gas cap, TSB 21-2280, TSB 19-2132",
+  "summary": "A fuel vapor hose that is loose or not clicked home sets P04F0 or P144C and can smell of gasoline. On the 3.5 EcoBoost have every connection checked before anyone sells you a purge valve: show the dealer Ford's repair bulletin 21-2280.\nThe filler has no cap, so the usual advice to tighten the gas cap does not help.",
+  "how": [
+   "Read the codes and note whether you smell gasoline.",
+   "With the engine off and cool and no flame near, push every vapor hose at the engine home until it clicks, then pull to test it.",
+   "Check the filler flap for dirt.",
+   "Clear the codes and drive for a week: the self-test needs several trips.",
+   "If they return, have a shop fill the system with smoke to show the leak."
+  ],
+  "leads_to": [
+   "p0442-p0456",
+   "p144c-p2450"
+  ],
+  "related": [
+   "sticking-purge-valve"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-tsb-21-2280.shtml",
+   "https://static.nhtsa.gov/odi/tsbs/2021/MC-10200829-0001.pdf",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=197"
+  ]
+ },
+ "cracked-fuel-pump-weld": {
+  "label": "Cracked fuel pump weld",
+  "type": "cause",
+  "system": "engine",
+  "also": "high pressure fuel pump, HPFP, recall 18V-392, 18S17, fuel pump recall, mechanical fuel pump, fuel pump leaking",
+  "summary": "On certain 2018 trucks with the 3.5 EcoBoost a weld of the high-pressure fuel pump can crack and leak oil or fuel, a fire risk. Recall 18V-392 (Ford 18S17, June 2018) replaces the pump free at a dealer.\nReports are rare: of 815 owners of this engine one describes a cracked pump with a sheared bolt and no power, another a mechanical fuel pump that burst. Neither says whether the truck was part of the recall.",
+  "how": [
+   "Check the VIN for this recall, online or at a dealer.",
+   "If it is open, book the free new pump. That is a shop visit, not a software update.",
+   "If you smell fuel or see a drip, park outside, do not restart, and have the truck towed.",
+   "Without an open recall, have the pump, its bolts and the pipe to the rail inspected.",
+   "Do not loosen this pump yourself: the fuel is under very high pressure."
+  ],
+  "fixed_by": [
+   "recall-check"
+  ],
+  "sources": [
+   "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://www.nhtsa.gov/?nhtsaId=11194219",
+   "https://www.nhtsa.gov/?nhtsaId=11526754"
+  ]
+ },
+ "damaged-fuel-line": {
+  "label": "Damaged fuel line",
+  "type": "cause",
+  "system": "engine",
+  "also": "cracked fuel line, chewed fuel line, squirrel, mice, rodent damage, fuel leak under truck, high pressure fuel line, soy",
+  "summary": "Leaking fuel can catch fire. Two cases on 2018 trucks with the 3.5 EcoBoost:\n- The high-pressure line cracked near the engine at 38,000 miles: first a smell, the next day a large leak.\n- A squirrel chewed a line. The first repair did not hold; the owner spent over $3,000.\nOnly comprehensive insurance covers rodent damage, less your deductible: ask before you pay.",
+  "how": [
+   "Do not start the engine if fuel drips. Keep flames away and people at a distance.",
+   "Once the engine is cold and nothing drips, look for chewed plastic, droppings or nests under the hood and along the frame.",
+   "Do not touch the line: it holds pressure even with the engine off. Have the truck towed and the whole line inspected, not only the hole you see.",
+   "Have the damaged piece replaced, never patched with a hose and clamps.",
+   "Keep rodents away: no food or seed near the truck, and traps where it is parked."
+  ],
+  "related": [
+   "cracked-fuel-pump-weld"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11434872",
+   "https://www.nhtsa.gov/?nhtsaId=11665894",
+   "https://www.plymouthrock.com/resources/does-car-insurance-cover-rodent-damage"
+  ]
+ },
+ "worn-fuel-pump": {
+  "label": "Failing fuel pump",
+  "type": "cause",
+  "system": "engine",
+  "also": "fuel pump failure, in-tank fuel pump, low pressure fuel pump, fuel pump relay, cranks but won't start, fuel pump cost, P00C6",
+  "summary": "The pump in the tank feeds the one at the engine. When it dies, the engine loses power or cranks without starting, perhaps with P00C6 or P0087. Ordinary wear, rare on the 2018 3.5 EcoBoost: check its plugs and ground first.\nOwners of 2016 trucks name about $950 for pump and relay, at 68,000 miles, and a quote of $1,700.",
+  "how": [
+   "Switch the ignition on and listen for a short hum from the tank.",
+   "Check the pump's fuse and relay, then its plugs and ground.",
+   "Read the codes.",
+   "Have a shop measure the fuel pressure on the low and the high side. Do not open a line yourself: it is under pressure even with the engine off.",
+   "Replace the pump only if the pressure is low while power and ground are good."
+  ],
+  "leads_to": [
+   "p0087-p025a",
+   "no-start"
+  ],
+  "sources": [
+   "https://www.f150forum.com/f118/2016-ecoboost-wont-start-think-its-fuel-issue-429043/",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-52483.shtml",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=F-150%20SUPER%20CREW&modelYear=2018",
+   "https://www.yourmechanic.com/article/symptoms-of-a-bad-or-failing-fuel-pump"
+  ]
+ },
+ "loose-fuel-pump-plug": {
+  "label": "Bad fuel pump plug",
+  "type": "cause",
+  "system": "electrical",
+  "also": "fuel pump control module, fuel pump driver module, FPCM, connector C460, connector C4336, ground G401, U0109, SSM 52483, SSM 51306, SSM 50841, SSM 50661, SSM 49618, SSM 47926, SSM 47257",
+  "summary": "Do not buy a fuel pump yet. Codes P0627, P025A, P025B, P00C6, P008A or U0109 look like a dead pump, but Ford has its shops check the wiring first: the plug of the fuel pump module (C460/C4336) and the ground point G401. Show the dealer Ford's message 52483.\nA worn-out pump is rare on the 2018 3.5 EcoBoost.",
+  "how": [
+   "Read the codes and note whether the engine dies, cranks without starting or only stumbles.",
+   "Disconnect the negative battery cable, then look at the module's plugs for corrosion, bent pins or water.",
+   "Clean the ground point to bare metal and tighten it.",
+   "Reconnect, clear the codes and drive.",
+   "If they return, have a shop measure power and ground at the module under load before a pump is bought."
+  ],
+  "leads_to": [
+   "p0087-p025a",
+   "no-start"
+  ],
+  "related": [
+   "worn-fuel-pump"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-52483.shtml",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=F-150%20SUPER%20CREW&modelYear=2018"
+  ]
+ },
+ "backward-fuel-line": {
+  "label": "Fuel line put in backward",
+  "type": "cause",
+  "system": "engine",
+  "also": "check valve, one way valve, stalls after injector replacement, fuel starvation after repair, SSM 50089, SSM 48807, fuel line fitted backward, fuel line installed backward",
+  "summary": "The truck stalls or pulls weakly soon after engine or injector work, with P0087 or P008A. If the line between high-pressure pump and intake injection rail was taken off, it may sit the wrong way around: its one-way valve then chokes the fuel. Show the shop Ford's message 50089.\nNothing is worn out, so buy no parts.",
+  "how": [
+   "Think back: was the engine repaired or an injector replaced shortly before?",
+   "Read the codes and show them to the shop that did the work.",
+   "Have the direction of that line checked: its steel band clamp belongs at the end toward the injection rail in the intake.",
+   "Have the line turned and the fuel pressure measured under load.",
+   "Do not open a fuel line yourself: it is under pressure even with the engine off."
+  ],
+  "leads_to": [
+   "p0087-p025a"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2021/MC-10201579-0001.pdf",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-50089.shtml"
+  ]
+ },
+ "block-heater-cord": {
+  "label": "Damaged block heater cord",
+  "type": "cause",
+  "system": "electrical",
+  "also": "engine block heater, block heater recall, 18V-894, 19V-278, 18S45, 19S11, 19G01A, heater cable, plug-in heater, option 41H",
+  "summary": "Only trucks with the engine block heater: standard in AK, MN, ND, SD, MT, WI and WY, elsewhere an accessory or a fleet option. Water gets into the splice of its cord; plugged in, it can overheat and start a fire.\n- Recall 18V-894 (December 2018): dealers disabled the cord and later replaced it.\n- Recall 19V-278 (April 2019): that first repair could damage the cord, so those trucks came back.\nBoth are free. Do not plug it in until a dealer confirms both are closed.",
+  "how": [
+   "Look for a cord with a plug at the front of the truck. Without one there is nothing to plug in and no risk.",
+   "Unplug it, and leave it unplugged until you know the recall status.",
+   "Check the VIN for both recalls, online or at a dealer.",
+   "Have a dealer install the new cord. It is a free shop visit.",
+   "Afterward use a grounded outdoor extension cord, and stop at the first sign of melting."
+  ],
+  "fixed_by": [
+   "recall-check"
+  ],
+  "sources": [
+   "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://www.f150forum.com/attachments/2015-2020-ford-f150-118/2019-f-150-order-guide-revised-12-1-18-433130/2018-f150-order-guide-050218-551220d1543778068dl"
+  ]
+ },
+ "grille-shutter-fault": {
+  "label": "Stuck grille shutters",
+  "type": "cause",
+  "system": "engine",
+  "also": "active grille shutters, AGS, P059F, U0284, radiator shutter, grill shutter, clicking behind grille, shutter motor",
+  "summary": "Motor-driven vanes behind the grille close to save fuel and open when the engine needs air. Ice, stones or a dead motor make them stick.\n- Open: slower warm-up, a little more fuel.\n- Closed: the engine can run hot in traffic or with a trailer.\nSeldom reported: one dealer wanted to replace the shutter at 60,200 miles.",
+  "how": [
+   "Switch the ignition on and listen: one short, smooth sweep is normal, repeated clicking or grinding is not.",
+   "With the ignition off, shine a light through the grille and remove ice, leaves and stones by hand. No pressure washer.",
+   "Read the codes and check the plug and cable of the shutter motor.",
+   "If the vanes are stuck closed, free them before you drive, and watch the temperature.",
+   "Have the assembly replaced if a vane or the motor is broken."
+  ],
+  "leads_to": [
+   "check-engine-light",
+   "p0128"
+  ],
+  "sources": [
+   "https://xr793.com/wp-content/uploads/2018/12/2018-Ford-F150-V2.pdf",
+   "https://www.nhtsa.gov/?nhtsaId=11628919"
+  ]
+ },
+ "p0011-p0025": {
+  "label": "P0011-P0025 cam timing",
+  "type": "code",
+  "system": "engine",
+  "also": "P0010, P0011, P0012, P0013, P0014, P0015, P0020, P0021, P0022, P0023, P0024, P0025, camshaft timing over-advanced, over-retarded, VCT code, VVT code, cam solenoid circuit",
+  "summary": "A camshaft did not move where the computer wanted it: P0011 to P0015 on bank 1, P0021 to P0025 on bank 2, the two sides of the engine. P0010, P0013, P0020 and P0023 mean a solenoid or its wiring.\nOn the 3.5 EcoBoost check oil level, cam solenoid and phasers in this order, above all with a cold-start rattle. A 5.0 built up to January 3, 2018 that runs well needs only new software (bulletin 18-2058).",
+  "how": [
+   "Check the oil level, and change oil that is overdue.",
+   "Read all codes and note the bank.",
+   "With the engine off and cool, look at the plugs and wires of the cam solenoids for oil and chewed spots.",
+   "Have the cam solenoids switched on and off several times with a scan tool, then clear the codes.",
+   "Listen to a cold start for a rattle at the front of the engine.",
+   "If the code returns, have the solenoid and then the phasers of that bank tested."
+  ],
+  "leads_to": [
+   "check-engine-light"
+  ],
+  "related": [
+   "rodent-wiring-damage"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-50067.shtml",
+   "https://www.nhtsa.gov/?nhtsaId=11640408",
+   "https://www.nhtsa.gov/?nhtsaId=11652279",
+   "https://www.obd-codes.com/p0011",
+   "https://www.obd-codes.com/p0010",
+   "https://www.obd-codes.com/p0013",
+   "https://www.obd-codes.com/p0020",
+   "https://www.obd-codes.com/p0023",
+   "https://static.nhtsa.gov/odi/tsbs/2018/MC-10136581-9999.pdf"
+  ]
+ },
+ "p0016-p0019": {
+  "label": "P0016-P0019 cam vs crank",
+  "type": "code",
+  "system": "engine",
+  "also": "P0016, P0017, P0018, P0019, crankshaft camshaft correlation, cam crank sync, timing off, timing chain code",
+  "summary": "The computer sees crankshaft and camshaft out of step. On the 3.5 EcoBoost take these codes most seriously. Ford first has the cam solenoids switched ten times, because debris can make one stick; if the code returns, suspect worn cam phasers or a stretched chain. Do not rev the engine or tow. The exception is a 5.0 built up to January 3, 2018 that runs well: new software (bulletin 18-2058).\nOne owner had P0018 at 70,000 miles, four years after new phasers; another P0019 at 52,000, with a stall.",
+  "how": [
+   "Check the oil level. Do not rev the engine or tow with this code.",
+   "Have the cam solenoids switched on and off several times with a scan tool, and the code cleared once.",
+   "If it returns, have a shop compare cam and crank timing, or open the front cover.",
+   "Have worn phasers, chains, guides and tensioners replaced in one job.",
+   "With a loud rattle or stalling, stop driving and have the truck towed."
+  ],
+  "leads_to": [
+   "check-engine-light"
+  ],
+  "fixed_by": [
+   "phaser-replacement",
+   "timing-chain-replacement"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-50067.shtml",
+   "https://www.nhtsa.gov/?nhtsaId=11769152",
+   "https://www.nhtsa.gov/?nhtsaId=11652279",
+   "https://www.autosofchicago.com/blog/how-much-does-it-cost-to-fix-cam-phasers-ford-f150-3-5-ecoboost",
+   "https://static.nhtsa.gov/odi/tsbs/2021/MC-10201050-0001.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2018/MC-10136581-9999.pdf"
+  ]
+ },
+ "p0365-p0369": {
+  "label": "P0365 P0369 cam sensor",
+  "type": "code",
+  "system": "engine",
+  "also": "P0365, P0369, camshaft position sensor B bank 1, cam sensor code, intermittent cam sensor",
+  "summary": "These codes name a camshaft sensor, but the fault can sit elsewhere. Check two things before you buy one:\n- High oil use without a leak, on a 3.5 EcoBoost built up to April 1, 2019: the crankcase venting in the valve covers. On a Raptor new software comes first (bulletin 20-2423).\n- A rattle at the start: worn cam phasers. One owner with P0369 at 132,000 miles needed them again.",
+  "how": [
+   "Check the oil level and note how much was added since the last change.",
+   "Listen to a cold start for a rattle at the front of the engine.",
+   "Look at the sensor's plug for oil and a loose fit.",
+   "With no visible leak, do an oil use test.",
+   "Only then replace the sensor, or the valve covers if the test fails."
+  ],
+  "leads_to": [
+   "check-engine-light"
+  ],
+  "fixed_by": [
+   "valve-cover-replacement"
+  ],
+  "related": [
+   "oil-use-test"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2020/MC-10175884-0001.pdf",
+   "https://www.nhtsa.gov/?nhtsaId=11568033",
+   "https://static.nhtsa.gov/odi/tsbs/2020/MC-10184643-0001.pdf"
+  ]
+ },
+ "p0335-p0340": {
+  "label": "P0335 P0340 timing sensor",
+  "type": "code",
+  "system": "engine",
+  "also": "P0335, P0336, P0340, P0344, P0345, crankshaft position sensor, camshaft position sensor, CKP, CMP, cranks but won't start",
+  "summary": "The signal of the crankshaft sensor (P0335) or of a camshaft sensor (P0340) is missing. The engine can run rough, crank for long or not start at all.\nAn everyday code, not a known fault of this truck. Damage at the plug or the cable sets the same codes, so look there before you buy a sensor.",
+  "how": [
+   "Note whether the engine cranks long, runs rough or will not start.",
+   "With the engine off and cool, look at the sensor's plug and cable for oil, chewed or rubbed spots.",
+   "Listen to a cold start. With a rattle at the front of the engine have the cam timing checked first.",
+   "Have a shop look at the signal of the sensor, and replace it if it is dead.",
+   "If the engine dies while you drive, keep out of traffic until it is fixed."
+  ],
+  "leads_to": [
+   "check-engine-light",
+   "no-start"
+  ],
+  "related": [
+   "wiring-repair",
+   "p0365-p0369"
+  ],
+  "sources": [
+   "https://www.obd-codes.com/p0335",
+   "https://www.obd-codes.com/p0340"
+  ]
+ },
+ "p0325-p0330": {
+  "label": "P0325 P0330 knock sensor",
+  "type": "code",
+  "system": "engine",
+  "also": "P0325, P0326, P0327, P0328, P0330, P0332, knock sensor circuit, pinging, detonation, spark knock",
+  "summary": "Knock sensors hear when fuel burns at the wrong moment; the computer then changes the spark to protect the engine. P0325 (one side of the engine) and P0330 (the other) mean that a sensor or its cable has failed: less power, hesitation, more fuel.\nP0330 on the 2.7 EcoBoost can come from the coolant temperature sensor, which hangs on the same cable: show the shop Ford's bulletin 21-2168 (2018 to 2020). Do not tow until it is fixed.",
+  "how": [
+   "Read all codes and write them down.",
+   "Check the oil level, and fill up with gas of the right octane: real knocking needs its own cure.",
+   "With the engine off and cool, look at the cable for oil, melted or chewed spots.",
+   "Have a shop measure the sensor and its cable before a part is bought.",
+   "Until it is fixed avoid full throttle and towing: long knocking can damage the engine. With heavy knocking go to a shop at once."
+  ],
+  "leads_to": [
+   "check-engine-light",
+   "hesitation"
+  ],
+  "related": [
+   "fuel-grade",
+   "noise-warm-tick",
+   "wiring-repair",
+   "p0116-p0118"
+  ],
+  "sources": [
+   "https://www.obd-codes.com/p0325",
+   "https://www.obd-codes.com/p0330",
+   "https://static.nhtsa.gov/odi/tsbs/2021/MC-10198582-0001.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2020/MC-10177705-0001.pdf"
+  ]
+ },
+ "p0299": {
+  "label": "P0299 P0234 turbo boost",
+  "type": "code",
+  "system": "turbo",
+  "also": "P0299, P0234, underboost, turbo underboost, low boost pressure, overboost, turbocharger underboost, wastegate motor",
+  "summary": "P0299 means too little turbo pressure, P0234 too much, often from a sticking wastegate. The truck pulls weakly, perhaps with the wrench light. Ease off the gas until it is fixed.\nCheck hoses and clamps first, then the wastegates, which electric motors move on the 2017-2020 3.5 EcoBoost, then the sensors. It is no known weak point of the gasoline engines. On a 3.0 diesel built up to January 25, 2019, Ford cures P0234 with new software (bulletin 19-2018).",
+  "how": [
+   "With the engine off and cool, check the air filter, and every hose and clamp from the turbos to the throttle.",
+   "Start the cold engine and listen for a rattle or a sticking arm at the wastegates.",
+   "Clear the code and repeat a pull under load on a safe road, while a helper records wanted and actual turbo pressure with a scan tool.",
+   "Have the intake tested with smoke or low pressure.",
+   "Only then have the wastegate motors, the sensors and the turbos checked."
+  ],
+  "leads_to": [
+   "check-engine-light",
+   "loss-of-power"
+  ],
+  "sources": [
+   "https://www.obd-codes.com/p0299",
+   "https://www.obd-codes.com/p0234",
+   "https://www.enginelabs.com/news/fords-gen-ii-3-5l-ecoboost-set-for-2017-f-150/",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=F-150%20SUPER%20CREW&modelYear=2018",
+   "https://static.nhtsa.gov/odi/tsbs/2019/MC-10156861-9999.pdf"
+  ]
+ },
+ "p0106-p0236": {
+  "label": "P0106-P0236 air sensors",
+  "type": "code",
+  "system": "engine",
+  "also": "P0106, P0107, P0108, P0111, P0112, P0113, P0236, P0237, P0238, MAP sensor code, manifold pressure, boost sensor code, intake air temperature, IAT code",
+  "summary": "Codes for the sensors in the intake: P0106 to P0108 air pressure, P0112 and P0113 air temperature, P0236 turbo pressure. The truck can run rough, smoke black or pull weakly; a temperature code often shows nothing but the light.\nCheck plug, cable and hoses before you buy a sensor. Two engines have a known story: on a 3.0 diesel built up to October 10, 2018, Ford cures P0106 with new software (bulletin 18-2326); for P0111 on the 3.3 it told dealers in 2018 to repair nothing unless a cause is proven.",
+  "how": [
+   "Read all codes and write them down.",
+   "With the engine off and cool, check the sensor's plug and cable for dirt, water and a loose fit.",
+   "Check the intake hoses and their clamps for a crack or a loose fit.",
+   "Compare the live values with a scan tool. Ignition on, engine off: the pressure sensors should read about the same. Engine cold: the air temperature should be close to that outside.",
+   "Replace a sensor only if its reading stays wrong, then clear the code."
+  ],
+  "caused_by": [
+   "bad-air-sensor"
+  ],
+  "leads_to": [
+   "check-engine-light",
+   "loss-of-power",
+   "rough-idle"
+  ],
+  "related": [
+   "wiring-repair"
+  ],
+  "sources": [
+   "https://www.obd-codes.com/p0106",
+   "https://www.obd-codes.com/p0107",
+   "https://www.obd-codes.com/p0108",
+   "https://www.obd-codes.com/p0112",
+   "https://www.obd-codes.com/p0113",
+   "https://www.obd-codes.com/p0236",
+   "https://static.nhtsa.gov/odi/tsbs/2018/MC-10148715-9999.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2018/MC-10136585-9999.pdf"
+  ]
+ },
+ "p0171-p0174": {
+  "label": "P0171 P0174 lean mixture",
+  "type": "code",
+  "system": "engine",
+  "also": "P0171, P0174, system too lean, lean code, running lean, too much air, not enough fuel, fuel trim",
+  "summary": "Too much air or too little fuel: P0171 on bank 1, P0174 on bank 2, the two sides of the engine.\n- 2.7 built before July 12, 2018: perhaps leaking fuel injectors. Ford's bulletin 20-2324 has the test and replaces all six.\n- 5.0: the truck may have learned the ethanol share of the fuel wrongly, often after adding only small amounts of fuel (message 49050).\nOtherwise both together point to something shared: an air leak, a dirty air sensor, low fuel pressure. One alone points to that side, such as an exhaust leak.",
+  "how": [
+   "Read all codes. A misfire or sensor code stored along with it comes first.",
+   "With the engine off and cool, check the intake hoses, the vent hoses, the dipstick and the oil cap for a leak.",
+   "Check the air filter and the plugs of the air sensors.",
+   "Have a shop fill the intake with smoke and measure the fuel pressure. Do not open a fuel line yourself: it is under pressure.",
+   "Clear the code and drive for a few days. Do not tow until it stays away: a lean engine runs hot."
+  ],
+  "leads_to": [
+   "check-engine-light"
+  ],
+  "sources": [
+   "https://www.obd-codes.com/p0171",
+   "https://www.obd-codes.com/p0174",
+   "https://static.nhtsa.gov/odi/tsbs/2020/MC-10180534-0001.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2020/MC-10179316-0001.pdf"
+  ],
+  "caused_by": [
+   "bad-fuel-injector"
+  ]
+ },
+ "p0131-p0161": {
+  "label": "P0131-P0161 oxygen sensor",
+  "type": "code",
+  "system": "engine",
+  "also": "P0131, P0132, P0133, P0135, P0137, P0138, P0141, P0151, P0153, P0155, P0157, P0158, P0161, O2 sensor code, HO2S heater, slow response",
+  "summary": "Codes from P0131 to P0161 name an oxygen sensor in the exhaust, its heater or its cable. Bank 1 and 2 are the two sides of the engine; sensor 1 sits before the catalytic converter, sensor 2 behind it.\nOften the light is the only sign. Everyday codes, not a known fault of this truck. Check the cable first.",
+  "how": [
+   "Write down the exact code: it names the side of the engine and the sensor.",
+   "On a cold exhaust, look at that sensor's plug and cable for melted, chewed or oily spots.",
+   "Look for an exhaust leak ahead of the sensor: soot, or a tick at a cold start.",
+   "Compare the live values of both sides with a scan tool.",
+   "Only then replace the sensor, on a cold exhaust, and clear the code."
+  ],
+  "leads_to": [
+   "check-engine-light"
+  ],
+  "related": [
+   "rodent-wiring-damage"
+  ],
+  "sources": [
+   "https://www.obd-codes.com/p0131",
+   "https://www.obd-codes.com/p0135",
+   "https://www.obd-codes.com/p0161"
+  ]
+ },
+ "p0420-p0430": {
+  "label": "P0420 P0430 catalyst",
+  "type": "code",
+  "system": "engine",
+  "also": "P0420, P0421, P0430, catalytic converter, catalyst efficiency below threshold, worn catalyst, cat replacement, TSB 24-2115, 24E12",
+  "summary": "The catalytic converter of bank 1 (P0420) or bank 2 (P0430), one side of the engine each, no longer cleans well enough. Cure a misfire, oil use or exhaust leak first: each can set the code.\nFord's fix for false codes covers the 2.7 only (bulletin 24-2184): one special test drive, and new converters if the values stay bad. The federal warranty runs 8 years or 80,000 miles from the first sale, so for most 2018 trucks it is over.",
+  "how": [
+   "Cure any misfire, oil use or exhaust leak first. Each can set this code and ruin a new converter.",
+   "Compare the oxygen sensors before and after the converter with a scan tool.",
+   "Check the rear sensor and its plug: a bad one looks like a bad converter.",
+   "Ask a dealer for the warranty start date and the emission warranty.",
+   "Replace the converter with a legal one; some states want a California-approved part. Driving without one is illegal."
+  ],
+  "leads_to": [
+   "check-engine-light"
+  ],
+  "related": [
+   "warranty-left"
+  ],
+  "sources": [
+   "https://www.obd-codes.com/p0420",
+   "https://static.nhtsa.gov/odi/inv/2024/INRD-PE24030-27773.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2024/MC-11001582-0001.pdf"
+  ]
+ },
+ "p0128": {
+  "label": "P0128 slow warm-up",
+  "type": "code",
+  "system": "engine",
+  "also": "P0128, P0125, coolant thermostat below regulating temperature, thermostat code, engine runs cold, takes long to warm up",
+  "summary": "The engine warms up too slowly or cools down on the highway. The usual cause is a thermostat that sticks open or a low coolant level, less often the temperature sensor or a fan that runs too much.\nOn the 2.7 EcoBoost suspect the sensor first: Ford's bulletin 21-2168 (2018 to 2020) moves it to a new heater hose. You can drive on as long as the coolant level holds.",
+  "how": [
+   "Check the coolant level on a cold engine and look for a leak. Never open a hot system: it sprays and scalds.",
+   "Watch the temperature with a scan tool on a normal drive: it should climb steadily and then stay put.",
+   "If it climbs slowly or drops on the highway, replace the thermostat.",
+   "If the reading jumps, check the temperature sensor and its plug.",
+   "Clear the code and drive for a few days."
+  ],
+  "caused_by": [
+   "coolant-leak"
+  ],
+  "leads_to": [
+   "check-engine-light"
+  ],
+  "sources": [
+   "https://www.obd-codes.com/p0128",
+   "https://static.nhtsa.gov/odi/tsbs/2021/MC-10198582-0001.pdf"
+  ]
+ },
+ "p0116-p0118": {
+  "label": "P0116-P0118 temp sensor",
+  "type": "code",
+  "system": "engine",
+  "also": "P0116, P0117, P0118, P0119, coolant temperature sensor, ECT sensor, engine temperature sensor, temp gauge wrong, gauge jumps",
+  "summary": "The signal of the engine temperature sensor makes no sense: P0117 means that it reads far too hot, P0118 far too cold. The engine can start badly, run rough, smoke black and use much more gas.\nOn the 2.7 EcoBoost this is a known fault: Ford's bulletin 21-2168 (2018 to 2020) fits a new heater hose with a relocated sensor and an extra cable, 1.3 hours. Show it to the shop before you buy a sensor. For the other engines no such bulletin was found: rule out real overheating, then check the plug.",
+  "how": [
+   "Rule out real overheating: check the coolant level on a cold engine. Never open a hot system: it sprays and scalds.",
+   "On a cold engine read the coolant temperature with a scan tool: it should be close to that of the outside air.",
+   "With the engine off and cool, look at the sensor's plug and cable for oil, corrosion or a loose fit.",
+   "If the reading stays wrong or jumps with a good plug, have the sensor replaced on a cold engine.",
+   "Until then do not trust the gauge: do not tow, and stop if you see steam or smell coolant."
+  ],
+  "caused_by": [
+   "stuck-thermostat"
+  ],
+  "leads_to": [
+   "check-engine-light",
+   "poor-fuel-economy",
+   "rough-idle"
+  ],
+  "related": [
+   "p0128",
+   "overheating"
+  ],
+  "sources": [
+   "https://www.obd-codes.com/p0116",
+   "https://www.obd-codes.com/p0117",
+   "https://www.obd-codes.com/p0118",
+   "https://static.nhtsa.gov/odi/tsbs/2021/MC-10198582-0001.pdf"
+  ]
+ },
+ "p2111-p2135": {
+  "label": "P2111-P2135 throttle",
+  "type": "code",
+  "system": "engine",
+  "also": "P2110, P2111, P2112, P2118, P2119, P2135, P0068, P0121, P0221, electronic throttle control, throttle stuck, forced idle, limp mode",
+  "summary": "The electric throttle does not obey: P2111 stuck open, P2112 stuck closed, P2119 out of range, P2135 two sensors that disagree. The truck goes into limp mode. If it stops answering the pedal, pull over and have it towed.\nCheck the wiring first: on one 2018 3.5 EcoBoost a rodent had chewed two wires; a new throttle body changed nothing.",
+  "how": [
+   "If the truck stops answering the pedal, switch on the hazard lights, pull over and have it towed.",
+   "Read and write down all codes.",
+   "With the ignition off, look at the plug of the throttle body and the wiring along the engine, also from below, for chewed or rubbed spots.",
+   "Have a shop clean the throttle and test its motor, its sensors and the pedal sensor.",
+   "Replace the throttle body only if the wiring is good."
+  ],
+  "caused_by": [
+   "rodent-wiring-damage"
+  ],
+  "leads_to": [
+   "check-engine-light",
+   "loss-of-power"
+  ],
+  "sources": [
+   "https://www.obd-codes.com/p2111",
+   "https://www.obd-codes.com/p2112",
+   "https://www.obd-codes.com/p2119",
+   "https://www.obd-codes.com/p2135",
+   "https://www.f150forum.com/f118/2018-3-5-eb-throttle-body-problems-585302/index3/"
+  ]
+ },
+ "p0506-p0507": {
+  "label": "P0506 P0507 idle speed",
+  "type": "code",
+  "system": "engine",
+  "also": "P0505, P0506, P0507, idle too high, idle too low, high idle, low idle, races at a stop",
+  "summary": "The engine idles slower (P0506) or faster (P0507) than the computer wants. Possible reasons: a dirty throttle body, an air leak at the intake, a fault in the crankcase venting.\nAn everyday code, not a known fault of this truck. Cure other codes first. If this is the only one and the engine runs well, clear it and drive on.",
+  "how": [
+   "Read all codes, and cure the others first.",
+   "With the engine off and cool, press every hose at the intake and on top of the engine onto its fitting, and check dipstick and oil cap.",
+   "With the ignition off, take off the intake hose and look for thick dirt in the throttle; wipe it out with throttle cleaner on a cloth. Never put fingers in with the ignition on: the flap closes hard by itself.",
+   "Clear the code and drive for a few days.",
+   "If it returns, have a shop fill the intake with smoke and test the throttle."
+  ],
+  "caused_by": [
+   "intake-air-leak",
+   "throttle-body-fault",
+   "crankcase-vent-fault"
+  ],
+  "leads_to": [
+   "check-engine-light",
+   "rough-idle"
+  ],
+  "sources": [
+   "https://www.obd-codes.com/p0506",
+   "https://www.obd-codes.com/p0507"
+  ]
+ },
+ "p04db": {
+  "label": "P04DB crankcase leak",
+  "type": "code",
+  "system": "engine",
+  "also": "crankcase ventilation system disconnected, PCV hose off, dipstick not seated, oil cap seal, SSM 48439, SSM 48322",
+  "summary": "The crankcase venting, which leads engine fumes back to be burned, is open somewhere. On the 3.5 EcoBoost check four things before you pay for a diagnosis, above all after an oil change:\n- dipstick not pushed fully home,\n- its O-ring damaged,\n- O-rings of the oil cap worn,\n- a crankcase or vacuum hose off.\nFord's dealer message 48439 lists them. On a 2.7 built from September 23, 2018, a gray vent valve is the wrong one and has to be replaced (message 48029).",
+  "how": [
+   "Push the dipstick in until it seats, and turn the oil cap fully shut.",
+   "Look at the rings on both for cuts or flat spots, and replace a bad one.",
+   "With the engine off and cool, press every hose on top of the engine onto its fitting.",
+   "Clear the code and drive for a few days.",
+   "If it returns, have a shop find the air leak with smoke."
+  ],
+  "leads_to": [
+   "check-engine-light",
+   "rough-idle"
+  ],
+  "related": [
+   "oil-change"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-48439.shtml",
+   "https://static.nhtsa.gov/odi/tsbs/2020/MC-10170920-0001.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2019/MC-10162078-0001.pdf"
+  ]
+ },
+ "p0442-p0456": {
+  "label": "P0442-P0456 vapor leak",
+  "type": "code",
+  "system": "engine",
+  "also": "P0440, P0442, P0455, P0456, P0457, EVAP leak, small leak, large leak, gas cap code, evaporative system, capless filler, P0446",
+  "summary": "The fuel vapor system leaks: P0455 is a large leak, P0442 a small one, P0456 a tiny one. The truck drives normally and there is no hurry, unless you smell gasoline.\nThe F-150 has no gas cap: look for dirt at the filler flap, then for a loose hose. The light goes out after three fault-free drives from cold.",
+  "how": [
+   "Check the filler flap for dirt and make sure that it springs shut.",
+   "With the engine off and cool and no flame near, push every vapor hose you can reach at the engine home until it clicks.",
+   "Have the purge valve tested: without power it must be closed.",
+   "Clear the code and drive for a week; the self-test runs only on some trips.",
+   "If it returns, have a shop fill the system with smoke. Go at once if you smell gasoline."
+  ],
+  "leads_to": [
+   "check-engine-light"
+  ],
+  "related": [
+   "fuel-smell"
+  ],
+  "sources": [
+   "https://www.obd-codes.com/p0455",
+   "https://www.obd-codes.com/p0442",
+   "https://www.obd-codes.com/p0456",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=197"
+  ]
+ },
+ "p144c-p2450": {
+  "label": "P144C P2450 P04F0 vapor",
+  "type": "code",
+  "system": "engine",
+  "also": "P144C, P2450, P04F0, EVAP code, evaporative emission, vapor leak, purge flow, TSB 18-2252, TSB 21-2280",
+  "summary": "Two answers from Ford for the 2018 3.5 EcoBoost:\n- P2450 or P144C, truck built up to July 23, 2018 (Dearborn, 11th VIN character F) or July 31, 2018 (Kansas City, K): new engine software, Ford's repair bulletin 18-2252.\n- P04F0 or P144C: a loose vapor hose, bulletin 21-2280.\nWith the light on, the truck can fail an emission test.",
+  "how": [
+   "Look up the build date on the door label.",
+   "With the engine off and cool, press every vapor hose at the engine home until it clicks.",
+   "Ask a dealer whether the engine computer has the newest software.",
+   "Clear the codes and drive for a week.",
+   "If they return, have the system tested with smoke before parts are replaced."
+  ],
+  "leads_to": [
+   "check-engine-light"
+  ],
+  "fixed_by": [
+   "engine-software-update"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2018/MC-10144917-9999.pdf",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-tsb-18-2252.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-tsb-21-2280.shtml",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=197"
+  ]
+ },
+ "p0087-p025a": {
+  "label": "P0087 P025A fuel supply",
+  "type": "code",
+  "system": "engine",
+  "also": "P0087, P008A, P0627, P025A, P025B, P00C6, U0109, fuel rail pressure too low, fuel pump control, lost communication with fuel pump module",
+  "summary": "Fuel supply codes. On the 3.5 EcoBoost do not buy a pump yet.\n- P0627, P025A, P025B, P00C6, P008A or U0109: check plugs and ground of the fuel pump module.\n- P0087 or P008A soon after engine or injector work: a fuel line put in backward.\nOtherwise have the pressure measured. If the engine cuts out in traffic, do not drive on.",
+  "how": [
+   "Note what happened just before: fuel system work, a dead battery, deep water.",
+   "Read all codes and sort them: electrical codes first.",
+   "Check the plugs and the ground of the fuel pump module, with the battery disconnected.",
+   "Have a shop measure the fuel pressure at the low and the high side. Do not open a line yourself: fuel is under pressure even with the engine off.",
+   "Replace a pump only after these tests. If the engine cuts out in traffic, have the truck towed."
+  ],
+  "leads_to": [
+   "check-engine-light",
+   "loss-of-power",
+   "stalling"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-52483.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-50089.shtml"
+  ]
+ },
+ "p0181": {
+  "label": "P0181 fuel temperature",
+  "type": "code",
+  "system": "engine",
+  "also": "P0181, P0180, fuel temperature sensor, code after self-test, SSM 47172, SSM 47099",
+  "summary": "The reading of the fuel temperature sensor looks wrong to the computer. On the 2018 F-150 the test itself can cause that, when a shop runs its self-tests with fuel colder than 50°F. So have the code cleared first.\nIf it returns, Ford has an updated diagnosis: show the dealer Ford's message 47172 before a sensor is bought.",
+  "how": [
+   "Note when it came: right after a shop visit in cold weather, or by itself.",
+   "Have the code cleared and drive for a week.",
+   "If it returns, have a shop compare the fuel temperature with the outside temperature after a night in the yard.",
+   "Have the sensor's plug and cable checked before it is replaced. Leave the fuel lines closed: they are under pressure."
+  ],
+  "leads_to": [
+   "check-engine-light"
+  ],
+  "related": [
+   "p0087-p025a"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-47172.shtml"
+  ]
+ },
+ "p27b6": {
+  "label": "P27B6 software code",
+  "type": "code",
+  "system": "engine",
+  "also": "P27B6, TSB 18-2211, PCM software update, engine light early 2018 truck",
+  "summary": "On 2018 F-150s with the 2.7, 3.5 or 5.0 built up to May 4, 2018 the cure is new software for the engine computer, not a part. It takes 0.3 hour: show the dealer Ford's repair bulletin 18-2211. Shifts can be firmer for several days afterward.\nOn a truck built later the code needs a normal diagnosis.",
+  "how": [
+   "Look up the build date on the driver's door label.",
+   "Ask the dealer whether the newest engine software is installed.",
+   "If the truck falls under the bulletin, have the software updated and the code cleared.",
+   "If it returns, or on a later truck, ask for a diagnosis before parts are bought."
+  ],
+  "leads_to": [
+   "check-engine-light"
+  ],
+  "fixed_by": [
+   "engine-software-update"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2018/MC-10144192-9999.pdf"
+  ]
+ },
+ "phaser-replacement": {
+  "label": "Cam phaser replacement",
+  "type": "fix",
+  "system": "engine",
+  "also": "cam phaser job, VCT unit replacement, phaser cost, how much do cam phasers cost, phaser repair price, TSB 23-2143",
+  "summary": "All four cam phasers of the 3.5 EcoBoost are replaced at once, 9.6 hours by Ford's book. Owners name $2,000 to $8,000, the middle about $4,400 (own count). One Chicago shop asks $2,400 to $2,750, with new chains up to $3,200.\nHave part numbers and the matching engine software written on the invoice. Check for leaks and milky oil afterward. Firmer shifts for a few days are normal.",
+  "fixes": [
+   "p0011-p0025"
+  ],
+  "parts": [
+   "cam-phaser-parts"
+  ],
+  "related": [
+   "timing-chain-replacement",
+   "engine-software-update",
+   "phaser-programs"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2023/MC-10236037-0001.pdf",
+   "https://www.autosofchicago.com/blog/how-much-does-it-cost-to-fix-cam-phasers-ford-f150-3-5-ecoboost",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=F-150%20SUPER%20CREW&modelYear=2018",
+   "https://static.nhtsa.gov/odi/tsbs/2022/MC-10209366-0001.pdf",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-48055.shtml",
+   "https://www.nhtsa.gov/?nhtsaId=11339863"
+  ]
+ },
+ "timing-chain-replacement": {
+  "label": "New timing chains",
+  "type": "fix",
+  "system": "engine",
+  "also": "timing chain job, chain and tensioner kit, timing set, timing chain cost, guides, tensioners, HL3Z-6268-A",
+  "summary": "The chains of the 3.5 EcoBoost sit behind the same front cover as the cam phasers. Done together, one Chicago shop adds $350 to $450 in parts and no labor. Ford's phaser bulletin leaves them in, so ask.\nOne seller's set of Ford parts with phasers, both chains (HL3Z-6268-A), guides and tensioners costs $1,600. Owners name $3,800 to $5,000 for the full job, some with a new water pump.",
+  "sources": [
+   "https://www.autosofchicago.com/blog/how-much-does-it-cost-to-fix-cam-phasers-ford-f150-3-5-ecoboost",
+   "https://ffperformance.co/product/ford-oem-2017-2020-f-150-3-5l-ecoboost-cam-actuator-timing-chain-replacement-kit/",
+   "https://www.f150forum.com/f118/timing-chain-replacement-cost-563111/index2/",
+   "https://www.f150forum.com/f118/2018-f150-3-5l-cam-phasers-vs-higher-viscosity-oil-567791/index2/",
+   "https://static.nhtsa.gov/odi/tsbs/2023/MC-10236037-0001.pdf"
+  ]
+ },
+ "spark-plug-change": {
+  "label": "Spark plug change",
+  "type": "fix",
+  "system": "maintenance",
+  "also": "new spark plugs, spark plug gap, spark plug part number, SP-534, SP-550, SP-578, plug torque, which spark plug, tune-up",
+  "summary": "Six plugs, engine cold. Ford's interval for the 3.5 EcoBoost is 100,000 miles, or 60,000 with towing or long idling.\n- Gap 0.030 inch fits the 2018 and the 2020 manual.\n- Torque 11 lb-ft, given for the 2018 Expedition with this engine.\n- SP-534 in the 2018 manual, SP-578 in the 2020 one: order by VIN.\nWear safety glasses and blow the wells clean first.",
+  "fixes": [
+   "misfire"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=566",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=567",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=417",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=420",
+   "https://www.manualslib.com/manual/4007144/Ford-F-150-2020.html?page=530",
+   "https://www.manualslib.com/manual/4007144/Ford-F-150-2020.html?page=536",
+   "https://paulstravelpictures.com/2018-Ford-Expedition-EcoBoost-V6-Engine-Spark-Plugs-Replacement-Guide/index.html"
+  ]
+ },
+ "valve-cover-replacement": {
+  "label": "New valve covers",
+  "type": "fix",
+  "system": "engine",
+  "also": "valve cover replacement, PCV repair, left valve cover, right valve cover, HL3Z-6582-E, HL3Z-6582-C, HL3Z-9J323-C, oil consumption repair, TSB 20-2132",
+  "summary": "Ford's cure for high oil use on the 3.5 EcoBoost built up to April 1, 2019, except the 2018 Raptor: both covers (left HL3Z-6582-E, right HL3Z-6582-C), because the crankcase venting is part of them. 4.2 hours, plus 0.8 for the test.\nShop work: a fuel pipe under very high pressure comes off. For a crack, one cover may do (our own conclusion; Ford's bulletin deals only with oil use).",
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2020/MC-10175884-0001.pdf",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-tsb-20-2132.shtml"
+  ]
+ },
+ "oil-pan-replacement": {
+  "label": "New oil pan",
+  "type": "fix",
+  "system": "engine",
+  "also": "oil pan replacement, reseal oil pan, aluminum oil pan, metal oil pan, one-piece oil pan, oil pan upgrade, oil pan cost, HL3Z-6675-A, ML3Z-6675-D, LK4Z-6622-B",
+  "summary": "Ford's way is a complete new pan (HL3Z-6675-A): 2.9 hours on a 2018 4x4 with the 3.5 EcoBoost, 2.3 on a 4x2. A dealer asked $1,200. Leave it to a shop: if the engine side is not spotless, it leaks again.\nOwners also fit the later aluminum pan ML3Z-6675-D with oil pickup LK4Z-6622-B, on a 2017 about $175 in parts. The brace under the block comes out and some bolts are too long. A 2018 with the plastic pan also needs two new transmission cooler hoses and a rerouted ground cable (Ford's bulletin 20-2306).",
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2020/MC-10171915-0001.pdf",
+   "https://www.nhtsa.gov/?nhtsaId=11662839",
+   "https://www.f150forum.com/f118/2017-3-5-ecoboost-oil-pan-conversion-parts-list-544705/",
+   "https://www.f150forum.com/f118/3-5-ecoboost-redesigned-oil-pan-552561/",
+   "https://www.f150forum.com/f118/2017-3-5-ecoboost-oil-pan-conversion-parts-list-544705/index2/",
+   "https://static.nhtsa.gov/odi/tsbs/2020/MC-10181916-0001.pdf"
+  ]
+ },
+ "water-pump-replacement": {
+  "label": "New water pump",
+  "type": "fix",
+  "system": "engine",
+  "also": "water pump replacement, coolant pump replacement, water pump cost, water pump labor, HL3Z-8507-A, BR3Z-8527-A",
+  "summary": "On the 3.5 EcoBoost the pump is bolted to the front of the engine. Dealers put the job at 3.5 hours. One owner paid a small shop $650 including a tow, plus about $180 for the pump. A dealer asked $995.\nUse new seals and work only on a cold engine: hot coolant scalds. If cam phasers are due, combine the jobs: the pump comes off anyway.",
+  "parts": [
+   "coolant-type"
+  ],
+  "related": [
+   "phaser-replacement"
+  ],
+  "sources": [
+   "https://www.f150forum.com/f118/water-pump-replacement-537216/",
+   "https://www.nhtsa.gov/?nhtsaId=11639673",
+   "https://static.nhtsa.gov/odi/tsbs/2023/MC-10236037-0001.pdf",
+   "https://www.f150forum.com/f118/water-pump-replacement-537216/index2/"
+  ]
+ },
+ "thermostat-replacement": {
+  "label": "New thermostat",
+  "type": "fix",
+  "system": "engine",
+  "also": "thermostat replacement, thermostat part number, HL3Z-8575-B, HL3Z-8255-A, bleed cooling system, vacuum fill",
+  "summary": "A small job on the 3.5 EcoBoost built since 2017: thermostat HL3Z-8575-B with seal HL3Z-8255-A, about $21 online in 2023. One owner needed 15 minutes, then refilled the coolant and bled the air. Work only on a cold engine: hot coolant sprays and scalds.\nAsk for the Motorcraft part. On one 2018 a first thermostat of unknown make changed nothing; a Motorcraft one, installed together with a new cylinder head temperature sensor, cured it. The owner does not know which of the two did it.",
+  "fixes": [
+   "p0128"
+  ],
+  "parts": [
+   "coolant-type"
+  ],
+  "sources": [
+   "https://www.f150forum.com/f118/psa-3-5eb-2nd-gen-check-engine-temp-547722/",
+   "https://www.f150forum.com/f118/2018-3-5l-eco-hot-545868/"
+  ]
+ },
+ "engine-replacement": {
+  "label": "New short or long block",
+  "type": "fix",
+  "system": "engine",
+  "also": "engine swap, new engine, long block, short block, crate engine, used engine, rebuilt engine, JL3Z-7A031-D, JL3Z-7890-C, TSB 20-2306, SSM 48055, SSM 51296, SSM 51392",
+  "summary": "A short block is the bottom half, a long block includes the cylinder heads. One owner paid $15,000 and got it back through Ford, because the truck was still under warranty; another was quoted over $20,000 with both turbos and a water pump.\nOn a 3.5 EcoBoost built up to late February 2018 a long block has another oil pan and needs other coolant hoses and a wiring change: show the shop Ford's repair bulletin 20-2306. Every long block needs matching engine software.",
+  "fixes": [
+   "engine-failure"
+  ],
+  "related": [
+   "engine-software-update",
+   "oil-pan-replacement"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2020/MC-10181916-0001.pdf",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-48055.shtml",
+   "https://www.nhtsa.gov/?nhtsaId=11400118",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-47394.shtml",
+   "https://www.nhtsa.gov/?nhtsaId=11676809"
+  ]
+ },
+ "turbo-line-replacement": {
+  "label": "New turbo lines",
+  "type": "fix",
+  "system": "turbo",
+  "also": "turbo oil line replacement, turbo coolant line replacement, turbo O-rings, turbo line cost, turbo oil supply filter, SSM 47948, SSM 47662",
+  "summary": "New oil and coolant tubes with O-rings for the turbos. Labor costs most: for one side of a 2017 3.5 EcoBoost a dealer asked $607 in parts and up to $1,500 in labor. Some years earlier another owner was quoted $1,600 for one side, $2,200 to $2,300 for both with the cab lifted.\nReplace all lines of a turbo together. A new oil tube needs a new supply filter, or the bearings can run dry.",
+  "related": [
+   "turbo-replacement"
+  ],
+  "sources": [
+   "https://www.f150forum.com/f118/2017-3-5-eb-mystery-coolant-leak-566447/",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-47948.shtml"
+  ]
+ },
+ "turbo-replacement": {
+  "label": "Turbo replacement",
+  "type": "fix",
+  "system": "turbo",
+  "also": "new turbo, turbocharger replacement, turbo failure, turbo cost, turbo oil supply filter, SSM 47948",
+  "summary": "Seldom needed on the 2018 3.5 EcoBoost. One owner was asked $3,000 for a turbo with rattling arms. First have hoses, oil lines and wastegate linkage ruled out: an oil leak there, says Ford, hardly ever comes from the turbo itself.\nInsist on a new oil supply filter, or the new bearings can run dry (Ford's dealer message 47948).",
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11551303",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-52335.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-47948.shtml",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=F-150%20SUPER%20CREW&modelYear=2018"
+  ]
+ },
+ "engine-software-update": {
+  "label": "Engine software update",
+  "type": "fix",
+  "system": "electrical",
+  "also": "PCM reprogram, PCM flash, ECU update, calibration update, module programming, KAM reset, dealer update, SSM 48055",
+  "summary": "New engine software really repairs some faults of the 2018 3.5 EcoBoost:\n- P27B6, built up to May 4, 2018; P2450 or P144C, up to July 2018,\n- auto stop-start that died after an update, up to February 25, 2018,\n- after new cam phasers or a long block.\nIt does not cure worn phasers. Firmer shifts for days are normal.",
+  "related": [
+   "harsh-shifting"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2018/MC-10144192-9999.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2018/MC-10144917-9999.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2021/MC-10189782-0001.pdf",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-48055.shtml",
+   "https://www.nhtsa.gov/?nhtsaId=11553385",
+   "https://www.nhtsa.gov/?nhtsaId=11485997",
+   "https://static.nhtsa.gov/odi/tsbs/2022/MC-10209366-0001.pdf"
+  ]
+ },
+ "cam-phaser-parts": {
+  "label": "Cam phaser part numbers",
+  "type": "part",
+  "system": "engine",
+  "also": "HL3Z-6256-CD, HL3Z-6C525-CD, ML3Z-6256-A, ML3Z-6C525-A, VCT unit part number, updated cam phasers, new design phasers, revision",
+  "summary": "For the 2017-2020 3.5 EcoBoost, from Ford's repair bulletin 23-2143:\n- 2 intake units HL3Z-6256-CD, 2 exhaust units HL3Z-6C525-CD, 4 bolts HL3Z-6279-A\n- valve cover gaskets ML3Z-6584-G (left), HL3Z-6584-A (right)\n- pulley bolt HL3Z-6A340-A, front seal XW4Z-6700-AA\nFord's 2022 program preferred ML3Z-6256-A and ML3Z-6C525-A. Question other numbers: one owner's old-design units failed after four years.",
+  "related": [
+   "phaser-programs"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2023/MC-10236037-0001.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2022/MC-10209366-0001.pdf",
+   "https://www.nhtsa.gov/?nhtsaId=11769152"
+  ]
+ },
+ "coolant-type": {
+  "label": "Engine coolant type",
+  "type": "part",
+  "system": "maintenance",
+  "also": "antifreeze type, orange or yellow coolant, VC-3DIL-B, VC-13-G, coolant color, coolant change, coolant flush, coolant capacity",
+  "summary": "Do not go by color. The 2018 manual names Motorcraft Orange, ready mixed (VC-3DIL-B). Ford's 2023 bulletin for the same 3.5 EcoBoost uses Yellow (VC-13-G), a concentrate to mix with distilled water. Ask a dealer by VIN, and do not mix colors on a guess.\nThe system holds 15.2 quarts. Open it only cold: hot coolant sprays and scalds.",
+  "related": [
+   "overheating",
+   "service-schedule"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=439",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=438",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=355",
+   "https://static.nhtsa.gov/odi/tsbs/2023/MC-10236037-0001.pdf"
+  ]
+ },
+ "oil-use-test": {
+  "label": "Oil use test",
+  "type": "topic",
+  "system": "maintenance",
+  "also": "oil consumption test, how to check the oil level, dipstick reading, 1 quart in 3000 miles, measure oil use, TSB 20-2132",
+  "summary": "Ford's proof of high oil use on the 3.5 EcoBoost, except the 2018 Raptor. At home: outdoors, truck on stands, never on a jack alone.\n- Rule out leaks. Change oil and filter, but fill 5 quarts instead of 6.\n- Run the engine 3 minutes if hot, 10 if cold. Wait 15 minutes on level ground and mark the level on the back of the dipstick.\n- Add the sixth quart, idle for 2 minutes, wait 15 minutes, mark again.\n- Read it every 200 miles or every week, on level ground after 15 minutes, with the dipstick pushed home.\nIf the level drops from the upper to the lower mark within 3,000 miles, the engine needs the repair. If not, it is normal. Ignore the factory marks here.",
+  "related": [
+   "oil-interval"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2020/MC-10175884-0001.pdf"
+  ]
+ },
+ "phaser-bulletins": {
+  "label": "Phaser bulletin history",
+  "also": "SSM 48168, SSM 48272, SSM 48445, TSB 20-2191, TSB 20-2315, TSB 21-2119, TSB 22-2200, TSB 23-2143, newest phaser bulletin, build date",
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-tsb-20-2191.shtml",
+   "https://www.fordservicecontent.com/Ford_Content/vdirsnet/TSB/EU/~WTSB23-2143/US/EN/~UEmployee/default.aspx"
+  ],
+  "same_as": "phaser-programs"
+ },
+ "phaser-programs": {
+  "label": "Ford's phaser programs",
+  "type": "topic",
+  "system": "engine",
+  "also": "21B10, 21N03, 21N08, customer satisfaction program, free phaser repair, warranty extension, reimbursement, shudder after 21B10, phaser recall",
+  "summary": "Ford's programs for 3.5 EcoBoost cam phasers have ended; in September 2026 it turned an owner down. A dealer sees by VIN which one a truck had:\n- 21B10: free software against the rattle, until July 31, 2022.\n- 21N03: four new phasers once, until January 1, 2023, only if 21B10 was done by February 28, 2022. Ford paid all up to 69,999 miles, 66 percent to 79,999, 33 percent to 89,999.\n- 21N08: the old software back if the engine shuddered after 21B10, until January 1, 2023.\nRepair bulletin 23-2143 covers every 2018 3.5 that rattles after a cold start; Ford marks it superseded or deactivated, so ask for a newer one. A dealer who calls a late 2018 unaffected may be reading 20-2191, which stopped at July 10, 2018.",
+  "related": [
+   "worn-cam-phasers",
+   "engine-software-update"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2021/MC-10201643-0001.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2022/MC-10209366-0001.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2021/MC-10202720-0001.pdf",
+   "https://www.nhtsa.gov/?nhtsaId=11766591",
+   "https://static.nhtsa.gov/odi/tsbs/2023/MC-10236037-0001.pdf",
+   "https://www.fordservicecontent.com/Ford_Content/vdirsnet/TSB/EU/~WTSB23-2143/US/EN/~UEmployee/default.aspx",
+   "https://static.nhtsa.gov/odi/tsbs/2020/MC-10176838-0001.pdf"
+  ]
+ },
+ "engine-by-mileage": {
+  "label": "Engine trouble by mileage",
+  "type": "topic",
+  "system": "engine",
+  "also": "what fails when, known problems, reliability, common problems, failure mileage, high mileage, how long does it last, life expectancy",
+  "summary": "What owners of the 2018 3.5 EcoBoost report; complaints are not failure rates.\n- Up to 60,000 miles: first phaser rattles, first oil leaks at pan and valve covers.\n- 60,000 to 90,000: the peak, with about half of the phaser complaints (own count), stretched chains from 62,000, a water pump at 72,000.\n- Above 90,000: more phasers, some for a second time, and one leaking head gasket at 113,000.\nCoils, plugs and fuel pumps appear too seldom to name a mileage. Spark plugs are due at 100,000, or 60,000 with towing or long idling.",
+  "related": [
+   "stretched-timing-chain",
+   "oil-leak",
+   "water-pump-leak",
+   "worn-spark-plugs"
+  ],
+  "sources": [
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=F-150%20SUPER%20CREW&modelYear=2018",
+   "https://www.nhtsa.gov/?nhtsaId=11374186",
+   "https://www.nhtsa.gov/?nhtsaId=11786819",
+   "https://www.nhtsa.gov/?nhtsaId=11616390",
+   "https://www.nhtsa.gov/?nhtsaId=11596127",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=566",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=567"
+  ]
+ },
+ "engine-generation": {
+  "label": "Which 3.5 EcoBoost is it",
+  "type": "topic",
+  "system": "engine",
+  "also": "second generation, gen 2, gen 1, engine code G, port injection, old EcoBoost problems, High Output, Raptor engine",
+  "summary": "Much advice about the 3.5 EcoBoost means the older engine of 2011-2016. The one in the 2018 (eighth VIN character G) was new for 2017:\n- fuel sprayed into the intake as well as into the cylinders,\n- electric wastegates, two timing chains, four cam phasers,\n- no valve clearance to adjust, regular gas allowed.\nThe 2018-2020 Expedition and Navigator share it, so what their owners write counts here too. The Raptor has the High Output version: some of Ford's bulletins, such as the one on oil use, leave it out.",
+  "related": [
+   "carbon-cleaning",
+   "wastegate-rattle",
+   "other-engine-bulletins"
+  ],
+  "sources": [
+   "https://xr793.com/wp-content/uploads/2018/12/2018-Ford-F150-V2.pdf",
+   "https://www.enginelabs.com/news/fords-gen-ii-3-5l-ecoboost-set-for-2017-f-150/",
+   "https://ffperformance.co/product/ford-oem-2017-2020-f-150-3-5l-ecoboost-cam-actuator-timing-chain-replacement-kit/",
+   "https://static.nhtsa.gov/odi/tsbs/2023/MC-10236037-0001.pdf",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=189",
+   "https://static.nhtsa.gov/odi/tsbs/2020/MC-10175884-0001.pdf",
+   "https://vpic.nhtsa.dot.gov/api/vehicles/DecodeVinValues/1FTEW1EG*JF?format=json&modelyear=2018"
+  ]
+ },
+ "other-engine-bulletins": {
+  "label": "Faults of other engines",
+  "type": "topic",
+  "system": "engine",
+  "also": "5.0 V8 problems, 2.7 EcoBoost problems, 3.3 V6 problems, 3.0 diesel problems, Coyote oil consumption, wrong bulletin, not my engine, TSB 19-2365, SSM 52334, SSM 49761, TSB 19-2358, 18B35, TSB 19-2189, TSB 20-2207, TSB 20-2264, TSB 21-2168, TSB 24-2115, SSM 47337, TSB 22-2386, TSB 23-2161",
+  "summary": "Known faults of the other 2018 F-150 engines, which do not concern the 3.5 EcoBoost. The eighth VIN character shows the engine.\n- 5.0 V8 (5): uses oil, cured by software and a new dipstick; ticks after an oil change; rattles where engine and transmission meet.\n- 2.7 EcoBoost (P): leaking oil pan, smoke after a cold night, false overheating warning, false P0420 or P0430.\n- 3.3 V6 (B): runs rough from chafed wiring.\n- 3.0 diesel (1): low oil pressure after an oil change, exhaust fluid codes from wet wiring.",
+  "related": [
+   "oil-consumption",
+   "p0420-p0430",
+   "exhaust-smoke"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-tsb-19-2365.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-tsb-19-2358.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-tsb-20-2207.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-tsb-21-2168.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-tsb-24-2115.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-47337.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-tsb-23-2161.shtml"
+  ]
+ },
+ "oil-grade": {
+  "label": "Which engine oil",
+  "type": "topic",
+  "system": "maintenance",
+  "also": "oil grade, 5W-30, 5W-40, 0W-40, 0W-30, oil viscosity, oil specification, WSS-M2C946-A, Motorcraft oil, synthetic oil, oil additive, FL-500-S, oil capacity",
+  "summary": "For the 3.5 EcoBoost Ford wants 5W-30 that meets WSS-M2C946-A: 6.0 quarts with a new filter (FL-500-S). Where it gets to -22°F or below the manual recommends 0W-30. It advises against oil additives.\nSome owners hope that thicker oil saves the cam phasers. It is outside Ford's specification, most owners advise against it, and nobody reports that it stopped the rattle.",
+  "related": [
+   "oil-interval",
+   "worn-cam-phasers"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=438",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=441",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=420",
+   "https://static.nhtsa.gov/odi/tsbs/2023/MC-10236037-0001.pdf",
+   "https://www.f150forum.com/f118/2018-f150-3-5l-cam-phasers-vs-higher-viscosity-oil-567791/",
+   "https://www.f150forum.com/f118/2018-f150-3-5l-cam-phasers-vs-higher-viscosity-oil-567791/index2/"
+  ]
+ },
+ "oil-interval": {
+  "label": "Oil change interval",
+  "type": "topic",
+  "system": "maintenance",
+  "also": "how often to change oil, oil life monitor, 5000 miles, 7500 miles, 10000 miles, fuel dilution, severe duty, oil change message",
+  "summary": "Change the oil when the oil life monitor asks, and never later than 10,000 miles or one year. On the 3.5 EcoBoost Ford expects that after 7,500 to 10,000 miles in normal use, 5,000 to 7,500 with towing or long idling, 3,000 to 5,000 in extreme use.\nA common rule of thumb is 5,000 miles. Whether that saves the cam phasers is not confirmed: a truck with changes every 3,000 miles needed them twice.\nKeep dated receipts. A dealer blamed one owner's oil changes and refused a warranty engine at 41,000 miles; Ford had the $15,000 refunded after four months.",
+  "related": [
+   "engine-failure",
+   "worn-cam-phasers"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=564",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=565",
+   "https://www.nhtsa.gov/?nhtsaId=11676758",
+   "https://www.nhtsa.gov/?nhtsaId=11400118"
+  ]
+ },
+ "catch-can-debate": {
+  "label": "Catch can debate",
+  "type": "topic",
+  "system": "turbo",
+  "also": "oil catch can, oil separator, catch can worth it, oil in intake, oil in intercooler, PCV oil, JLT, UPR",
+  "summary": "A catch can traps oil and water from the crankcase venting before they reach the intake. Owners of the 3.5 EcoBoost are split.\n- For: less oily water in intake and intercooler.\n- Against: since 2017 this engine also sprays fuel onto the intake valves, so a daily driver gains little. A can of about 10 ounces wants emptying every couple of thousand miles.\nBuy only a closed system that leads the vapors back to the intake. Venting them into the air disables an emission control, which the law forbids.",
+  "related": [
+   "carbon-cleaning",
+   "engine-generation"
+  ],
+  "sources": [
+   "https://www.f150forum.com/f118/2018-ecoboost-catch-can-403520/index7/",
+   "https://www.f150forum.com/f118/should-i-install-catch-can-572895/index5/",
+   "https://www.enginelabs.com/news/fords-gen-ii-3-5l-ecoboost-set-for-2017-f-150/",
+   "https://mde.maryland.gov/programs/air/MobileSources/Pages/Anti-Tampering.aspx"
+  ]
+ },
+ "carbon-cleaning": {
+  "label": "Carbon cleaning debate",
+  "type": "topic",
+  "system": "engine",
+  "also": "carbon buildup, intake valve deposits, walnut blasting, intake valve cleaning, induction service, direct injection deposits, decarbonizing, fuel system cleaning at dealer",
+  "summary": "Carbon on the intake valves is a problem of engines with direct injection only. Since 2017 the 3.5 EcoBoost also sprays fuel into the intake, which washes the valves, and none of 815 owner complaints about the 2018 mentions deposits. So routine cleaning is money wasted.\nBe careful with spray cleaners: a Ford spokesman said in 2019 that they are not part of the maintenance of EcoBoost engines, and a Ford technician warned that the fluid can ruin the turbos.",
+  "related": [
+   "rough-idle"
+  ],
+  "sources": [
+   "https://www.enginelabs.com/news/fords-gen-ii-3-5l-ecoboost-set-for-2017-f-150/",
+   "https://www.f150forum.com/f118/should-i-install-catch-can-572895/index5/",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=F-150%20SUPER%20CREW&modelYear=2018",
+   "https://www.cars.com/articles/induction-service-cleaners-can-damage-ford-ecoboost-engines-454751"
+  ]
+ }
+}

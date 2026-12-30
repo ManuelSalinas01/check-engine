@@ -1,0 +1,1691 @@
+{
+ "weak-battery": {
+  "label": "Weak 12V battery",
+  "type": "cause",
+  "system": "electrical",
+  "summary": "A weak 12V battery can cause a string of odd faults: a dead start button, a key that is not detected, a blank screen, or roof messages on the convertible in cold weather. It is cheap to test, so do that before anyone replaces a computer.\nA good test does not clear everything. On one 2007 IS250 the battery tested fine and the dealer searched for hours. The cause was a dirty ground connection, and cleaning it cured the car.",
+  "how": [
+   "Wear eye protection and keep flames away. Clean and tighten both battery terminals and the ground cable.",
+   "Have the battery load-tested and the charging checked. Many parts stores do this free.",
+   "Replace the battery if it fails, matching the original size and type. Keep the key outside the car while you do it.",
+   "If a good battery keeps going flat, look for something draining it or a failing alternator.",
+   "After reconnecting, reset the clock and, if needed, the one-touch windows."
+  ],
+  "also": "Weak / failing 12V battery",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/721821-2007-is-250-wont-start.html",
+   "https://www.clublexus.com/forums/is-c/994101-is250c-350c-convertable-top-info-problems-fixes-2.html",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf"
+  ],
+  "caused_by": [
+   "alternator-failure",
+   "parasitic-draw"
+  ]
+ },
+ "warning-lights-random": {
+  "label": "Random warning lights",
+  "type": "symptom",
+  "system": "electrical",
+  "summary": "Several unrelated lights at once usually point to low voltage or one shared sensor, not to several failures.\nOn one 2008 IS250 the flashing AFS OFF light came from a bad right-front wheel speed sensor, not from the headlight system. The dealer bill was $679.\nStart by testing the battery and reading the codes.",
+  "how": [
+   "Check that the battery terminals are clean and tight, then have the battery and charging system tested.",
+   "Have the codes read with a scan tool that covers ABS and body systems, not just the engine.",
+   "Fix the battery or the one sensor the codes point to, clear the codes, and see what comes back.",
+   "If the battery light or the red brake light is on, or the pedal feels wrong, stop in a safe place and have the car towed. With ABS or VSC lights alone, drive gently and get it checked soon."
+  ],
+  "also": "Random warning lights / messages on dash",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/847621-afs-off-light-blinking-2008-is-250-a.html",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf"
+  ],
+  "caused_by": [
+   "alternator-failure",
+   "brake-light-switch",
+   "weak-battery",
+   "wheel-speed-sensor-fault"
+  ]
+ },
+ "no-start": {
+  "label": "Car won't start",
+  "type": "symptom",
+  "system": "electrical",
+  "summary": "Look at the START button first:\n- Flashing green: the steering lock is jammed. Turn the wheel gently left and right while you press the button.\n- Not lit with your foot on the brake: the car does not see the brake pedal or the key.\n- Lit, but only a click: weak battery, loose cable or the starter.\nIf the key is not detected, press the brake, touch the Lexus emblem on the fob to the button, and press START within 10 seconds of the beep.",
+  "how": [
+   "Put it in Park and press the brake firmly. If START flashes green, turn the wheel left and right while pressing the button.",
+   "Touch the Lexus emblem on the fob to the START button, then press START within 10 seconds of the beep. If it starts, replace the fob battery.",
+   "If the dash is dim or you hear rapid clicking, clean the terminals and test or jump-start the 12V battery.",
+   "If the brake lights do not work, check the brake light and tail light fuses before you buy a brake light switch.",
+   "A single click points to the starter or a bad cable or ground. Test the cables first.",
+   "If it cranks but will not fire, read the codes. If you smell fuel, stop and have it towed."
+  ],
+  "also": "Car won't start (push-button), flashing green START button, steering lock jammed, L-TT-0114-13",
+  "sources": [
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2013/MC-10133865-9999.pdf",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/721821-2007-is-250-wont-start.html"
+  ],
+  "caused_by": [
+   "alternator-failure",
+   "push-start-no-response",
+   "parasitic-draw",
+   "smart-key-not-detected",
+   "starter-failure",
+   "weak-battery"
+  ],
+  "fixed_by": [
+   "fob-on-start-button"
+  ]
+ },
+ "water-leak": {
+  "label": "Water inside the car",
+  "type": "symptom",
+  "system": "body",
+  "summary": "Two sources to check first: the moonroof drains, and the A/C drain under the car. The IS 250C has no moonroof, so look at its roof seals.\nLexus lists the 2013 among the cars whose A/C drain tube can clog. One 2006 owner faced about $4,000 for the drain and new carpet, and Lexus offered to pay half. The improved drain part was for 2006-2007 cars.\nWater under the floor can reach the audio system and airbag wiring, so do not leave it.",
+  "how": [
+   "Work out when it gets wet. After rain or a wash, suspect the moonroof drains or seals. After running the A/C on a dry day, suspect the A/C drain.",
+   "Pour a little water into the open moonroof tray and check that it drains out under the car. With the A/C running, check for a steady drip underneath.",
+   "Clear the blocked drain, or replace the leaking seal or hose.",
+   "Lift the carpet and dry the padding fully, or it will smell and corrode the wiring.",
+   "Go to a shop if water has reached wiring, the amplifier or anything under the seats. Do not unplug the yellow airbag plugs. If the airbag light comes on, keep passengers out of that seat."
+  ],
+  "also": "Water inside car (footwell / trunk / headliner)",
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2018/MC-10152565-9999.pdf",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/453724-my-lexus-nightmare.html",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf"
+  ],
+  "caused_by": [
+   "ac-drain-hose-clogged",
+   "hardtop-leak",
+   "moonroof-drain-clogged",
+   "windshield-side-molding-crack"
+  ]
+ },
+ "noise-rattle": {
+  "label": "Interior rattles",
+  "type": "symptom",
+  "system": "interior",
+  "summary": "Three noises on this car have a Lexus repair bulletin. The warranty has run out, so you pay, but the bulletin saves the shop time:\n- Creak, tick or rattle at the windshield: two small stoppers at the top edge are removed (L-SB-0090-08).\n- IS 250C front seatback groans while it moves: a revised seat adjuster (L-SB-0044-11).\n- IS 250C roof panels stick: see the stopper cushion entry.\nRattles behind the rear headrests and at the B-pillars are common on the IS 250C. Clicking behind the dash when the temperature changes points to an air-door motor.",
+  "how": [
+   "Empty the glovebox, console, door pockets and trunk, then drive the same road again.",
+   "Have a passenger press on trim panels while you drive to find the spot that changes the noise.",
+   "Turn the audio off, then change the temperature setting. Buzzing that stops points to the audio system, and clicking points to an air-door motor.",
+   "Refit loose clips and put felt or foam tape where panels touch.",
+   "Leave the steering wheel, dash airbag area, seats and pillar trim to a shop, because airbags sit there."
+  ],
+  "also": "Interior rattles / squeaks, L-SB-0090-08, L-SB-0044-11, windshield creak, seat groan",
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2013/MC-10132302-9999.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2014/MC-10109500-9999.pdf",
+   "https://www.clublexus.com/forums/is-c/596380-is350-c-is250-c-top-info.html"
+  ],
+  "caused_by": [
+   "blend-door-actuator-failure",
+   "mark-levinson-amp-failure",
+   "windshield-side-molding-crack"
+  ]
+ },
+ "sticky-melting-dashboard": {
+  "label": "Sticky dashboard",
+  "type": "symptom",
+  "system": "interior",
+  "summary": "The best-known interior defect of this generation, 2013 included. The dash turns soft, tacky and shiny, marks easily and may crack. Heat and sun make it worse.\nLexus replaced the dash and door panels free under program ZLZ, but it has ended: sedans on 31 July 2021, IS 250C on 31 March 2021, or 10 years from first use if later. Now you pay.\nOwners paid about $620 for the part alone, or $850 fitted. Ask for the updated part, bulletin L-SB-0041-15, or the new one may do the same.",
+  "how": [
+   "Ask a Lexus dealer to check your VIN for program ZLZ, but expect it to have ended.",
+   "Clean the dash gently with a damp cloth and mild soap. Never use polish or wax, because the shine reflects in the windshield.",
+   "Fit a matte dash cover or have the dash refinished. Never cover the passenger airbag panel with something not made for it.",
+   "Use a sunshade and park out of the sun to slow it down.",
+   "Leave a full dash replacement to a shop, because the passenger airbag is in it."
+  ],
+  "also": "Sticky / melting / shiny dashboard, ZLZ, L-SB-0041-15, 55400-53906, 55400-53100",
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2019/MC-10155234-9999.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2019/MC-10153249-9999.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2018/MC-10145760-9999.pdf",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/999849-sticky-cracking-dash-is250.html"
+  ],
+  "fixed_by": [
+   "dash-cover-diy",
+   "zlz-zld-program"
+  ],
+  "caused_by": [
+   "uv-heat-exposure"
+  ]
+ },
+ "dash-cracking": {
+  "label": "Cracked dashboard",
+  "type": "symptom",
+  "system": "interior",
+  "summary": "The same material fault as the sticky dash. Lexus's repair bulletin L-SB-0041-15 covers dashboards and door panels of 2006-2013 IS 250 cars that turn sticky or crack.\nThe free replacement under program ZLZ has ended, so you pay. The dash part is 55400-53906 on the sedan and 55400-53100 on the IS 250C.\nSome owners fill the cracks with epoxy and a textured spray paint. A cover hides them, but can trap heat on a dash that is already melting.",
+  "how": [
+   "Ask a Lexus dealer to check your VIN for coverage, but expect it to have ended.",
+   "Keep the car out of the sun and use a sunshade, so the cracks do not spread.",
+   "Fit a molded cover or have the dash wrapped or refinished. Never cover the passenger airbag panel with something not made for it.",
+   "Leave a full dash replacement to a shop, because the passenger airbag is in it."
+  ],
+  "also": "Cracked / peeling dashboard, L-SB-0041-15, ZLZ, 55400-53906, 55400-53100",
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2018/MC-10145760-9999.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2019/MC-10155234-9999.pdf",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/999849-sticky-cracking-dash-is250.html"
+  ],
+  "fixed_by": [
+   "dash-cover-diy",
+   "zlz-zld-program"
+  ],
+  "caused_by": [
+   "sticky-melting-dashboard"
+  ]
+ },
+ "door-panel-sticky-peeling": {
+  "label": "Sticky door panels",
+  "type": "symptom",
+  "system": "interior",
+  "summary": "The door panels suffer from the same material fault as the dash. One 2012 owner found the surface so soft that it came off under a fingernail.\nProgram ZLZ replaced the front and rear door trim on sedans, and only the front doors on the IS 250C. It has ended, so you pay.",
+  "how": [
+   "Ask a Lexus dealer to check your VIN for coverage, but expect it to have ended.",
+   "Clean the panel with mild soap and water, and let it dry. Avoid solvents.",
+   "Have an upholstery shop re-cover it, or fit a good used panel.",
+   "If you remove a panel yourself, leave any airbag sensor or its wiring alone.",
+   "Use a sunshade to protect the other panels."
+  ],
+  "also": "Door panel trim sticky / peeling",
+  "sources": [
+   "https://www.carcomplaints.com/Lexus/IS_250/2012/accessories-interior/sticky_dash_sticky_and_soft_door_panels.shtml",
+   "https://static.nhtsa.gov/odi/tsbs/2019/MC-10155234-9999.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2018/MC-10145760-9999.pdf"
+  ],
+  "related": [
+   "sticky-melting-dashboard"
+  ],
+  "caused_by": [
+   "uv-heat-exposure"
+  ],
+  "fixed_by": [
+   "zlz-zld-program"
+  ]
+ },
+ "zlz-zld-program": {
+  "label": "Expired Lexus dash program",
+  "type": "fix",
+  "system": "interior",
+  "summary": "Lexus replaced sticky or cracked dashboards and door panels free at the dealer. ZLD was for 2006-2008 cars. ZLZ covered 2008-2013 IS 250 sedans and the 2010-2015 IS 250C.\n- First end date: 31 July 2021 for sedans, 31 March 2021 for the IS 250C, any mileage\n- After that: up to 10 years from the car's first use\nFor a 2013 both are over. Salvage-title cars were never covered.\nYou can still ask Lexus customer care for goodwill help. If you paid a dealer while it ran, ask about that too.",
+  "also": "Lexus ZLD / ZLZ dashboard customer-support programs (expired), POL18-01",
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2019/MC-10155234-9999.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2019/MC-10153249-9999.pdf",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/846938-sticky-dashboard-recall-questions.html"
+  ]
+ },
+ "dash-cover-diy": {
+  "label": "Dash cover or wrap",
+  "type": "fix",
+  "system": "interior",
+  "summary": "Owners fit molded covers, or fill the cracks with epoxy and finish the dash with a textured spray paint. One sprayed it with flat black paint, which hid most of the stickiness but not all. All of it costs far less than a new dash.\nTwo warnings:\n- A cover can make a melting dash worse, because it traps the heat.\n- Never cover or paint shut the passenger airbag panel. It must be free to open.\nChoose a flat finish, so the dash does not shine in the windshield.",
+  "also": "DIY dash cover / wrap / refinish",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/999849-sticky-cracking-dash-is250.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/941817-sticky-dash-issues.html"
+  ]
+ },
+ "windshield-glare-dash": {
+  "label": "Glare from shiny dash",
+  "type": "symptom",
+  "system": "interior",
+  "summary": "As the dash melts it turns shiny and mirrors itself in the windshield. This is a real danger: two 2013 IS 250 owners reported it to NHTSA, and one slid into a ditch while the glare hid the road.\nA matte cover or a flat finish cuts it. Never use polish or wax, which Lexus warns can cause an accident.\nYou can add your own report at nhtsa.gov. Enough of them can lead to an investigation.",
+  "how": [
+   "Clean off any shiny dressing with mild soap and water.",
+   "Fit a matte dash cover made for this car that leaves the airbag panel free.",
+   "Until then, polarized sunglasses can cut some of the reflection by day. Do not wear them at night.",
+   "Slow down and pull over safely if the glare hides the road. Do not drive into low sun like that."
+  ],
+  "also": "Windshield glare from shiny dash",
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11610108",
+   "https://www.nhtsa.gov/?nhtsaId=11578247",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf"
+  ],
+  "fixed_by": [
+   "dash-cover-diy"
+  ],
+  "caused_by": [
+   "sticky-melting-dashboard"
+  ]
+ },
+ "uv-heat-exposure": {
+  "label": "Sun and heat damage",
+  "type": "cause",
+  "system": "interior",
+  "summary": "Heat and sun make the sticky dash worse, and they age door trim, leather, paint and headlight lenses. Lexus itself advises parking in the shade, above all in summer.\nSunshades and covers slow it down. They do not repair what has already melted.",
+  "how": [
+   "Park in a garage or shade when you can.",
+   "Use a windshield sunshade every time the car sits in the sun.",
+   "Wipe the dash with a damp microfiber cloth and avoid greasy, shiny dressings.",
+   "If the dash is still firm, fit a matte cover. If it is already sticky, clean and stabilize it first."
+  ],
+  "also": "Heat / UV exposure",
+  "sources": [
+   "https://www.motorbiscuit.com/the-2007-lexus-is-250-has-a-melting-dashboard-problem",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf"
+  ],
+  "fixed_by": [
+   "dash-cover-diy"
+  ]
+ },
+ "steering-wheel-leather-wear": {
+  "label": "Worn steering wheel",
+  "type": "symptom",
+  "system": "interior",
+  "summary": "Shiny or worn leather on the wheel is ordinary wear, not a known fault of this car. Shine is often just skin oil.\nClean it with a cloth and well-thinned mild detergent, then dry it. Lexus gives about 5% neutral wool detergent in water.\nA re-wrap usually means removing the driver airbag, so leave that to a trained shop.",
+  "how": [
+   "Clean the wheel with a leather cleaner first. Shine is often built-up skin oil and dirt.",
+   "If the color is worn but the leather is sound, use a leather recolor kit made for steering wheels.",
+   "If the leather is torn or loose, have it re-wrapped or fit a snug cover that cannot slip.",
+   "Do not remove the airbag yourself. It can go off and cause serious injury, so leave that step to a trained shop."
+  ],
+  "also": "Steering wheel leather wear / shine",
+  "sources": [
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2018/MC-10131724-9999.pdf"
+  ],
+  "caused_by": [
+   "uv-heat-exposure"
+  ]
+ },
+ "seat-bolster-wear": {
+  "label": "Worn seat bolster",
+  "type": "symptom",
+  "system": "interior",
+  "summary": "The outer edge of the driver's seat wears and cracks from sliding in and out. Ordinary wear, not a known fault of this car.\nLight wear can be filled and recolored. For more, ask for an original Lexus cover: the side airbag opens through the seat, and Lexus warns against changing the front seat upholstery and against covers it did not make.",
+  "how": [
+   "Clean the leather with thinned mild detergent and see whether the damage is only in the color or goes through the hide.",
+   "For light wear and fine cracks, use a leather filler and matching recolor kit.",
+   "For splits or flattened foam, ask a dealer for an original cover. An upholsterer must know that a side airbag opens through this seat.",
+   "Do not fit a slip-on seat cover or cushion. It can block the side airbag or upset the passenger seat sensor.",
+   "Have the work done by someone trained on airbags. If the airbag light is on afterward, have it checked right away."
+  ],
+  "also": "Driver seat outer bolster wear / cracking, seat covers, L-SB-0143-11",
+  "sources": [
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2013/MC-10132074-9999.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2018/MC-10131724-9999.pdf"
+  ],
+  "related": [
+   "seat-occupant-sensor"
+  ]
+ },
+ "seat-heater-failure": {
+  "label": "Seat heater not working",
+  "type": "symptom",
+  "system": "interior",
+  "summary": "Usual causes are a broken heating element, a bad switch, a loose plug or a blown fuse. Ordinary wear, not a known fault of this car.\nOn a 2006 IS350 the seat plug under the center console was simply not connected, possibly after earlier work there.\nRepairing the element means taking the seat cover off, close to airbag parts and, on the passenger side, the seat sensor. Leave it to a shop.",
+  "how": [
+   "Check the seat heater fuse using the diagram in the owner's manual.",
+   "Try the other seat. If both are dead, suspect the fuse or power supply. If only one is dead, suspect its switch, wiring or heating element.",
+   "Have a shop test the switch and element before buying parts.",
+   "Leave seat-cover removal to a shop. Airbag wiring and the passenger seat sensor are in the way, and disturbing them can disable the airbag.",
+   "Stop using the heater if you notice a hot spot, burning smell or scorch mark."
+  ],
+  "also": "Heated / ventilated seat not working",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/867702-2006-is350-issues-with-cooled-heated-seats.html",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf"
+  ],
+  "caused_by": [
+   "seat-bolster-wear"
+  ],
+  "related": [
+   "seat-occupant-sensor",
+   "srs-airbag-light"
+  ]
+ },
+ "headliner-sagging": {
+  "label": "Sagging headliner",
+  "type": "symptom",
+  "system": "interior",
+  "summary": "The roof lining comes loose as its glue ages in the heat. Damp from a leaking moonroof drain makes it worse. Ordinary wear, not a known fault of this car.\nThe lasting cure is to have the board taken out and covered again. Curtain airbags sit behind the roof edges, so this is a job for a shop.",
+  "how": [
+   "Look for water stains or damp spots. If you find any, fix the moonroof drain leak first.",
+   "For a small loose edge, use headliner adhesive made for cars.",
+   "For a large sag, have an upholstery shop remove the board and recover it. Pins and spray through the fabric rarely last.",
+   "Do not pull down pillar trim or the roof edges yourself, because curtain airbags sit behind them.",
+   "Do not drive if the fabric hangs low enough to block your view."
+  ],
+  "also": "Headliner sagging",
+  "sources": [],
+  "caused_by": [
+   "moonroof-drain-clogged",
+   "water-leak"
+  ]
+ },
+ "mold-musty-smell": {
+  "label": "Musty smell",
+  "type": "symptom",
+  "system": "hvac",
+  "summary": "First tell the two kinds apart:\n- Wet carpet: water got in. Fix the leak, dry the carpet and padding, and clean out the mold. Lexus's bulletin for this (L-SB-0030-24) covers the 2013, but is not meant for flood cars.\n- Smell only from the vents: damp grows on the A/C core. Lexus says this can be reduced, not cured. It offers a cleaning and a charcoal cabin filter, and no warranty pays for it.",
+  "how": [
+   "Feel the carpet in all the footwells. If it is damp, find and fix the leak before anything else.",
+   "Dry the carpet and the padding under it completely. You may have to lift it.",
+   "Replace the cabin air filter.",
+   "If the smell comes from the vents, use an A/C cleaner made for cars or have a shop clean the system.",
+   "Set the air to fresh, not recirculate, before you switch the car off. Lexus recommends this."
+  ],
+  "also": "Musty smell / wet carpet odor, L-SB-0030-24, L-SB-0003-20, mold, A/C smell",
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2024/MC-11006162-0001.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2020/MC-10172825-9999.pdf",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf"
+  ],
+  "caused_by": [
+   "ac-drain-hose-clogged",
+   "moonroof-drain-clogged",
+   "water-leak"
+  ],
+  "fixed_by": [
+   "cabin-filter"
+  ]
+ },
+ "nav-screen-black": {
+  "label": "Nav screen goes black",
+  "type": "symptom",
+  "system": "infotainment",
+  "summary": "Mostly reported on early cars of this generation. The picture is gone while the radio and A/C still work. Owners blame the display's own circuit board, but no repair was confirmed on the pages found.\nDealers quoted about $2,500 for a replacement unit on 2006 and 2007 cars, and one owner expected $4,000. Specialist shops that repair the unit charge far less.\nCheck the fuses and any recent battery trouble before you buy anything.",
+  "how": [
+   "Check the audio and navigation fuses, and test the 12V battery, especially after a recent jump-start.",
+   "Reboot the nav, then try the battery disconnect reset.",
+   "Look for water around the amplifier, the wiring and the unit itself.",
+   "If the picture comes and goes, have the ribbon cable behind the screen checked.",
+   "Get a repair specialist's price before paying for a new unit from a dealer."
+  ],
+  "also": "Nav / multi-display screen goes black",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/757202-is250-navigation-repair.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/711263-navigation-screen-black-help-2.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/831791-2008-is-250-navigation-screen-completely-black-calgary-canada.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/567039-2007-is250-navi-system-touch-screen-failure-please-help.html"
+  ],
+  "caused_by": [
+   "avc-lan-fault",
+   "water-leak",
+   "weak-battery"
+  ],
+  "related": [
+   "nav-screen-white-frozen"
+  ],
+  "fixed_by": [
+   "nav-unit-replacement"
+  ]
+ },
+ "nav-screen-white-frozen": {
+  "label": "Nav screen white or frozen",
+  "type": "symptom",
+  "system": "infotainment",
+  "summary": "Check the ribbon cable behind the screen before replacing anything. A 2012 IS250 owner cured a white screen by repairing a slightly torn one. The radio had kept working all along.\nFor a frozen picture, reboot the nav first. It is free and takes seconds.",
+  "how": [
+   "Reboot the nav by holding DISPLAY and switching the parking lights on and off.",
+   "If it is still frozen, try the battery disconnect reset.",
+   "If the screen stays white, have the ribbon cable behind it reseated or repaired.",
+   "If that does not help, compare a specialist repair with a used unit."
+  ],
+  "also": "Nav screen frozen / white",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/919448-navigation-screen-frozen-white.html"
+  ],
+  "fixed_by": [
+   "battery-disconnect-reset",
+   "nav-screen-reboot-trick"
+  ],
+  "caused_by": [
+   "nav-ribbon-cable"
+  ]
+ },
+ "nav-touch-not-working": {
+  "label": "Touchscreen won't respond",
+  "type": "symptom",
+  "system": "infotainment",
+  "summary": "The picture is fine, but the screen ignores your touch or registers every touch in the same spot, such as \"language\".\nThe usual cause is the touch layer over the screen (the digitizer). On a 2008 IS250 a stereo shop fitted a new one for $250 and everything worked again. Another owner paid $30 for the part and about two hours of work.\nA dealer quoted $2,500 for a whole unit, so do not start there. Disconnecting the battery did not help.",
+  "how": [
+   "Take off any screen protector and clean the screen with a dry soft cloth, never with a dashboard cleaner.",
+   "Reboot the nav, then try touch calibration in the hidden service menu while parked.",
+   "Have the ribbon cable behind the screen checked and reseated.",
+   "If touch still fails, have a stereo shop replace the touch layer. It is far cheaper than a whole unit.",
+   "Replace the unit only if that fails."
+  ],
+  "also": "Touchscreen not responding / ghost touches",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/1003192-navi-touch-function-not-working.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/513523-navi-issues-touch-screen-not-working-6.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/696790-strange-nav-touchscreen-issue.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/567039-2007-is250-navi-system-touch-screen-failure-please-help.html"
+  ],
+  "caused_by": [
+   "nav-ribbon-cable",
+   "touch-digitizer-failure"
+  ],
+  "fixed_by": [
+   "nav-unit-replacement"
+  ]
+ },
+ "touch-digitizer-failure": {
+  "label": "Failed touch layer",
+  "type": "cause",
+  "system": "infotainment",
+  "summary": "The digitizer is the clear layer over the screen that senses your finger. It is the likely cause when the picture is good but touch is dead or lands in the wrong place.\nOwners paid $195 and $250 at local shops, or $30 for the part alone. Ask for a warranty of at least a year, because cheap layers fail early.\nMatch the part number to your own unit.",
+  "how": [
+   "Confirm that the picture is good and that calibration does not help.",
+   "Read the part number off your own unit before ordering anything.",
+   "Fit a replacement touch panel, or send the unit to a repair specialist.",
+   "Compare the price with a used unit."
+  ],
+  "also": "Touch panel (digitizer) failure",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/1003192-navi-touch-function-not-working.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/513523-navi-issues-touch-screen-not-working-6.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/696790-strange-nav-touchscreen-issue.html"
+  ],
+  "fixed_by": [
+   "nav-unit-replacement"
+  ]
+ },
+ "nav-ribbon-cable": {
+  "label": "Nav screen ribbon cable",
+  "type": "part",
+  "system": "infotainment",
+  "summary": "This flat cable connects the navigation display and can tear or come loose. Repairing a slightly torn one cured a white screen on a 2012 IS250.\nGetting to it means taking out the dash trim and the unit. A stereo shop can do it if you would rather not.",
+  "also": "Navigation display ribbon cable",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/919448-navigation-screen-frozen-white.html"
+  ]
+ },
+ "nav-unit-replacement": {
+  "label": "Replace the nav screen",
+  "type": "fix",
+  "system": "infotainment",
+  "summary": "The last resort. Lexus quoted owners about $2,500 for an exchange unit, on 2006 and 2007 cars. One owner put in a used screen bought for under $300.\nRule out the battery, the fuses, the ribbon cable and the touch layer first. If only touch is dead, the touch layer is enough. Match the part number to your own unit.",
+  "also": "Replace / repair nav display unit",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/757202-is250-navigation-repair.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/567039-2007-is250-navi-system-touch-screen-failure-please-help.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/513523-navi-issues-touch-screen-not-working-6.html"
+  ]
+ },
+ "avc-lan-fault": {
+  "label": "Audio network fault",
+  "type": "cause",
+  "system": "infotainment",
+  "summary": "AVC-LAN is the network that links the radio, screen, amplifier and Bluetooth. A failed amplifier or a wet module on it can take down the sound or the display with it.\nIt is not a known weak spot of this car. Suspect it when several of these devices fail together.",
+  "how": [
+   "Check the audio and navigation fuses, and have the 12V battery tested.",
+   "Look for water in the trunk and around the amplifier and its plugs.",
+   "Have a car-audio or Lexus shop read the audio system codes, which name the missing device.",
+   "If no code helps, have them unplug the devices one at a time to find the one pulling the network down.",
+   "Repair or replace only the device that proves faulty."
+  ],
+  "also": "AVC-LAN communication fault",
+  "sources": [],
+  "related": [
+   "mark-levinson-amp-failure",
+   "nav-diagnostic-mode"
+  ]
+ },
+ "bluetooth-drops": {
+  "label": "Bluetooth keeps dropping",
+  "type": "symptom",
+  "system": "infotainment",
+  "summary": "Lexus's own test is simple: try another phone. If that one works, the car is fine and a repair will not help.\n- Delete the pairing on the car and on the phone, then pair again.\n- Android phones since version 4.4 may drop the call link or lose texts. Pair again and refuse access to messages.\n- On cars with navigation, \"Delete all personal data\" clears the car's side. It wipes your saved addresses too.\nIf every phone drops, an aftermarket Bluetooth adapter costs less than a new unit.",
+  "how": [
+   "Delete the phone from the car and the car from the phone, then pair them again. Refuse access to messages.",
+   "Restart the phone and install its updates.",
+   "Try a different phone. If that one works, the car is fine.",
+   "Reboot the nav.",
+   "If every phone drops, have the hands-free unit checked, or fit an aftermarket adapter."
+  ],
+  "also": "Bluetooth pairing drops / won't connect, L-TT-0281-20, L-TT-0162-14, Android",
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2021/MC-10190455-9999.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2016/MC-10132894-9999.pdf"
+  ],
+  "caused_by": [
+   "avc-lan-fault"
+  ],
+  "fixed_by": [
+   "battery-disconnect-reset"
+  ],
+  "related": [
+   "hidden-features"
+  ]
+ },
+ "clock-climate-lcd-pixels": {
+  "label": "Missing display segments",
+  "type": "symptom",
+  "system": "infotainment",
+  "summary": "Parts of the numbers vanish or flicker on the small clock or climate displays. On a 2006 IS350 the advice was simply to replace the unit, and no repair proven on this car was found.\nOn the related SC430 owners soldered in a used display, or fitted a used climate unit for about $300.\nA Lexus bulletin on damaged display coating is for the 2014-2015 sedan, not for a 2013.",
+  "how": [
+   "Check that the 12V battery and the fuses are good, because low voltage also dims displays.",
+   "Price a used climate unit with the same part number as yours.",
+   "If you are good with a soldering iron, resolder the display pins. Disconnect the battery first.",
+   "Otherwise, send the display to a repair specialist."
+  ],
+  "also": "Clock / climate LCD missing segments or pixels",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/843639-climate-control-screen.html",
+   "https://clublexus.com/forums/sc430-2nd-gen-2001-2010/787284-climate-control-dead-pixels-on-display.html",
+   "https://clublexus.com/forums/sc430-2nd-gen-2001-2010/793800-2002-430-climate-control-lcd-losing-segments.html",
+   "https://static.nhtsa.gov/odi/tsbs/2016/SB-10096088-5448.pdf"
+  ],
+  "fixed_by": [
+   "climate-control-unit",
+   "lcd-resolder-diy"
+  ]
+ },
+ "lcd-resolder-diy": {
+  "label": "Resolder the display",
+  "type": "fix",
+  "system": "infotainment",
+  "summary": "Take the unit out and reheat the solder on the display pins, or solder in a used display. An SC430 owner did the swap and it worked.\nOthers warn that these units are not made to be repaired. Nobody was found who did it on this car, so treat it as a gamble before you buy a used unit.",
+  "also": "Resolder / re-bond LCD connector",
+  "sources": [
+   "https://clublexus.com/forums/sc430-2nd-gen-2001-2010/793800-2002-430-climate-control-lcd-losing-segments.html",
+   "https://www.clublexus.com/forums/ls-3rd-gen-2001-2006/540079-2006-ls430-temperature-led-display-fail.html"
+  ]
+ },
+ "climate-control-unit": {
+  "label": "Climate control unit",
+  "type": "part",
+  "system": "hvac",
+  "summary": "This is the panel with the temperature display and climate controls. It is replaced as a whole.\nUsed units are the cheap way. For the related SC430 an owner put them at about $300 online. Match the part number to yours.",
+  "also": "Climate control / display unit",
+  "sources": [
+   "https://clublexus.com/forums/sc430-2nd-gen-2001-2010/787284-climate-control-dead-pixels-on-display.html"
+  ]
+ },
+ "mark-levinson-amp-failure": {
+  "label": "No sound or buzzing amp",
+  "type": "symptom",
+  "system": "infotainment",
+  "summary": "A failing amplifier gives no sound, loud distortion or a dead volume knob.\n- A 2007 IS250 (standard audio, not Mark Levinson): $975 dealer quote. United Radio repaired it for $225 plus $65 shipping.\n- A 2011 IS350: failed at 5 months. A service advisor put it at around $2,000 without warranty.\nPart 86180-53110 is cited for the 2007 repair and 86280-53110 for a Pioneer unit. Match the number on your own amp.\nIt sits in the trunk, so look for water. On 2014 cars a repairer blames moisture there.",
+  "how": [
+   "Check the audio fuses and test the 12V battery.",
+   "Look for water around the amplifier and its plugs.",
+   "With the battery disconnected, unplug and reseat the connectors.",
+   "Get a repair quote for your own amp before buying a new one. One owner paid $225 plus shipping.",
+   "If you replace it, match the part number on your unit exactly."
+  ],
+  "also": "Amplifier failure — no sound / buzzing (Mark Levinson or Pioneer)",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/849125-amplifier-is250-2007-86180-53110-a.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/601503-complete-audio-system-failure.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/711561-blown-amplifier-fixed.html",
+   "https://clublexus.com/forums/is-3rd-gen-2014-present/950239-all-about-lexus-is-no-sound-volume-amplifier-failure.html"
+  ],
+  "fixed_by": [
+   "amp-specialist-repair"
+  ],
+  "caused_by": [
+   "hardtop-leak",
+   "water-leak"
+  ],
+  "related": [
+   "parasitic-draw"
+  ]
+ },
+ "amp-specialist-repair": {
+  "label": "Send the amp for repair",
+  "type": "fix",
+  "system": "infotainment",
+  "summary": "United Radio in Syracuse, NY repaired a 2007 IS250 amp for $225 plus $65 round-trip shipping, in five days. The dealer had asked $975. The owner of a 2015 car paid $425.\nIt does not always work: another owner still had no sound afterward and got no proof that the repair was tested. Ask for a test report and a warranty.",
+  "also": "Send amp to specialist (e.g., United Radio)",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/849125-amplifier-is250-2007-86180-53110-a.html",
+   "https://clublexus.com/forums/is-3rd-gen-2014-present/950239-all-about-lexus-is-no-sound-volume-amplifier-failure.html"
+  ]
+ },
+ "parasitic-draw": {
+  "label": "Battery drains when parked",
+  "type": "cause",
+  "system": "electrical",
+  "summary": "Something keeps drawing power after the car is off. As a rule of thumb, more than about 50 mA is too much once the car is asleep. That can take 10 minutes or longer: one 2009 IS250 showed 850 mA at first and 30 mA later.\nThe MPX-B fuse is worth trying first. Pulling it stopped a 120-150 mA drain on a 2007 IS250, and it carried 140 mA on a 2011 IS350. It feeds many modules, so the fuse is only the start of the search.\nLook for simple causes too: a key left near the car, a plugged-in gadget, a trunk light that stays on.",
+  "how": [
+   "Unplug dash cams, chargers and trackers, keep the key well away, and check that the trunk and glovebox lights go out.",
+   "Charge the battery fully and have it tested, so you know it is not simply worn out.",
+   "Connect a multimeter in line with the negative cable, close the car and wait at least 10 minutes. Never start the car with the meter connected.",
+   "If it stays above 50 mA, pull one fuse at a time until it drops. Try MPX-B first.",
+   "Repair what that fuse feeds. If you are not sure, take the reading to an auto electrician."
+  ],
+  "also": "Parasitic battery drain",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/801116-battery-parasitic-drain-mpx-b.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/918481-how-many-ma-during-parasitic-drain-test-on-2009-is250.html",
+   "https://static.nhtsa.gov/odi/tsbs/2016/SB-10086305-5448.pdf"
+  ],
+  "caused_by": [
+   "body-ecu"
+  ],
+  "fixed_by": [
+   "mpx-b-fuse-test"
+  ]
+ },
+ "mpx-b-fuse-test": {
+  "label": "Fuse-pull drain test",
+  "type": "fix",
+  "system": "electrical",
+  "summary": "This test finds which circuit is draining the battery.\nConnect an ammeter between the negative battery post and its cable. Wait at least 10 minutes for the car's computers to go to sleep, then pull fuses one at a time until the draw falls below about 50 mA.\nOn a 2007 IS250 pulling MPX-B (10 A) cut the draw to under 20 mA. That fuse feeds lights, power windows, power seats and more, so the faulty part still has to be found.",
+  "also": "Fuse-pull parasitic draw test (MPX-B circuit)",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/801116-battery-parasitic-drain-mpx-b.html",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf"
+  ]
+ },
+ "body-ecu": {
+  "label": "Body control computer",
+  "type": "part",
+  "system": "electrical",
+  "summary": "This computer and its linked modules run the car's lights, locks and other body electrics.\nOwners name it as a possible cause of a battery drain, but no case was found where replacing it was the proven cure. Test everything it feeds before you pay for one.",
+  "also": "Main body ECU / multiplex modules",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/801116-battery-parasitic-drain-mpx-b.html"
+  ],
+  "related": [
+   "mpx-b-fuse-test"
+  ]
+ },
+ "battery-disconnect-reset": {
+  "label": "Battery disconnect reset",
+  "type": "fix",
+  "system": "electrical",
+  "summary": "Disconnecting the 12V battery for 15-20 minutes restarts the car's computers. It cured a roof message on one IS 250C and did nothing on another, and it did not revive a dead touchscreen.\nIt also wipes stored fault codes, so have them read first.\nBefore you start:\n- IS 250C: never do it with the roof partly open.\n- Keep the key outside the car, or it can get locked in.\n- Take the negative cable off first and put it on last.\nAfterward expect to reset the clock, radio presets, seat memory and perhaps the one-touch windows.",
+  "also": "Battery disconnect reset (15–20 min)",
+  "sources": [
+   "https://www.clublexus.com/forums/is-c/994101-is250c-350c-convertable-top-info-problems-fixes-2.html",
+   "https://www.clublexus.com/forums/is-c/994101-is250c-350c-convertable-top-info-problems-fixes-3.html",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B70U/pdf/OM53B70U.pdf",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/696790-strange-nav-touchscreen-issue.html"
+  ]
+ },
+ "alternator-failure": {
+  "label": "Failing alternator",
+  "type": "cause",
+  "system": "electrical",
+  "summary": "The alternator charges the battery while you drive. Signs are the battery light, heavy steering with the power steering light on, a radio that cuts out and a battery that keeps going flat. One 2011 IS250 owner had all of these.\nIf the battery light comes on while driving, Lexus says to stop in a safe place at once and call for help. The car can stall, and the electric power steering can go with it.\nOrdinary wear, not a known fault of this car.",
+  "how": [
+   "If the battery light is on, do not drive on. Stop in a safe place and have the car towed.",
+   "Check that the battery terminals are clean and tight, and that the drive belt is in place.",
+   "Have a parts store or shop test the battery and the charging under load to see which one is bad.",
+   "Check the cables and grounds too. On one car a new alternator did not turn the light off.",
+   "Replace the alternator if it fails the test, then charge the battery fully."
+  ],
+  "also": "Alternator / charging failure",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/1042888-bad-alternator.html",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf"
+  ]
+ },
+ "starter-failure": {
+  "label": "Failing starter motor",
+  "type": "cause",
+  "system": "electrical",
+  "summary": "Suspect the starter when you hear a single click, or nothing, while the dash is bright and the key is detected.\nTest before buying. On a 2008 IS250 and a 2011 IS250 a new starter did not cure the fault, and on the 2011 touching a battery terminal made it start. Loose cables, bad grounds and the main fuse block give the same signs.",
+  "how": [
+   "Check for bright dash lights and no key warning, then try the fob against the START button.",
+   "Clean and tighten the battery terminals and grounds, and have the battery tested.",
+   "If it still only clicks, have a shop test for power at the starter and check the main fuses and relay.",
+   "Replace the starter only if it has power but does not turn. Disconnect the battery before anyone works on it.",
+   "If it starts only sometimes, get it fixed soon, because it can leave you stranded."
+  ],
+  "also": "Starter motor failure",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/1038058-2011-is250-won-t-start.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/1035503-no-start-no-crank.html"
+  ]
+ },
+ "smart-key-not-detected": {
+  "label": "Key not detected",
+  "type": "symptom",
+  "system": "electrical",
+  "summary": "The car does not see the key, or the dash says the key battery is low. Many owners of this generation report it.\nLikely causes are a weak fob battery or radio interference. One owner's fobs worked again as soon as the car left his home. A fob left next to a phone, or signals from a tower or gas station, can do the same.\nIn several cases a new fob battery changed nothing and no cause was found, so try the spare fob before you pay for repairs.\nTo get going, touch the fob to the START button.",
+  "how": [
+   "Touch the Lexus emblem on the fob to the START button, then press START within 10 seconds of the beep.",
+   "Replace the fob battery (CR1632), plus side up.",
+   "Keep the fob away from your phone and other keys, and try another parking spot.",
+   "Try the spare fob. If only one fails, that fob is the problem.",
+   "Test the 12V battery. If both fobs still fail everywhere, have a shop scan the smart key system."
+  ],
+  "also": "\"Key not detected\" / smart key not recognized",
+  "sources": [
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/607313-is-250-key-fob-problem.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/507365-desperate-please-help-car-does-not-detect-fob-s.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/903265-key-not-detected-engine-wont-start-security.html"
+  ],
+  "caused_by": [
+   "fob-battery",
+   "weak-battery"
+  ],
+  "fixed_by": [
+   "fob-on-start-button"
+  ]
+ },
+ "fob-battery": {
+  "label": "Key fob battery",
+  "type": "part",
+  "system": "electrical",
+  "summary": "The fob takes one CR1632 lithium battery, sold in many stores. Take out the metal key, lift the cover with a flat screwdriver, and fit the new battery with the plus side up. Work with dry hands and do not bend the contacts.\nA weak battery shortens the range first. The flat card key, if you have one, takes a special battery that only the dealer sells.\nKeep the old and new battery away from children.",
+  "also": "Smart key fob battery, CR1632, key battery size, card key",
+  "sources": [
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf"
+  ],
+  "related": [
+   "fob-on-start-button"
+  ]
+ },
+ "fob-on-start-button": {
+  "label": "Start with a dead fob",
+  "type": "fix",
+  "system": "electrical",
+  "summary": "Shift to Park and press the brake. Touch the Lexus emblem side of the fob to the START button until you hear a beep, then press START within 10 seconds, still holding the brake. It works with a dead fob battery.\nTo get in, use the metal key hidden in the fob: the keyhole is behind a cover on the driver's door handle.\nIf this fails too, suspect the 12V battery or the steering lock.",
+  "also": "Emergency start: fob against START button",
+  "sources": [
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf"
+  ]
+ },
+ "push-start-no-response": {
+  "label": "Start button does nothing",
+  "type": "symptom",
+  "system": "electrical",
+  "summary": "The car has power, but pressing the button does nothing. Check these in order:\n- The button light. Flashing green means a jammed steering lock, which you free by moving the wheel.\n- The brake lights. The car must sense the pedal, and a blown fuse stops that signal.\n- The fob, held to the button\n- Battery terminals and grounds. On one 2011 the car started when a battery terminal was touched, even after a new starter.\nOwners have replaced brake light switches for nothing when a fuse was the cause.",
+  "how": [
+   "Press the brake and watch the button. If it flashes green, turn the wheel gently left and right while pressing START.",
+   "Touch the Lexus emblem on the fob to the button and try again.",
+   "Have someone check the brake lights. If they are dead, check the brake light and tail light fuses first, then the switch.",
+   "Clean and tighten the battery terminals, and test the battery even if it is new.",
+   "If it is still dead, have a shop scan the start and immobilizer systems. Do not drive a car whose brake lights are out."
+  ],
+  "also": "Push-start button does nothing, START button flashes green, steering lock jammed, L-TT-0114-13",
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2013/MC-10133865-9999.pdf",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/1038058-2011-is250-won-t-start.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/922313-p0504-after-brake-switch-replacement.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/933281-lexus-is250-wont-start-no-brake-lights-2.html"
+  ],
+  "caused_by": [
+   "brake-light-switch",
+   "weak-battery"
+  ],
+  "fixed_by": [
+   "fob-on-start-button"
+  ],
+  "related": [
+   "smart-key-not-detected",
+   "starter-failure"
+  ]
+ },
+ "window-regulator-motor": {
+  "label": "Slow or stuck window",
+  "type": "symptom",
+  "system": "body",
+  "summary": "The usual causes are a worn regulator (the mechanism that moves the glass), a tired motor or lost one-touch memory. One dealer called a clicking, buzzing window normal for this car. A regulator was quoted at nearly $600.\nTry the reset first, because it is free.\nOn the IS 250C the windows must be able to drop before the roof moves.",
+  "how": [
+   "Do the window reset with the switch on that door.",
+   "Try it from both the driver's switch and that door's own switch.",
+   "Listen. A motor that runs while the glass stays put points to the regulator. Silence points to the fuse, switch or motor.",
+   "Replace the failed part. Hold the glass up securely, and keep your fingers clear of it.",
+   "If the window will not close, park under cover and do not leave the car open."
+  ],
+  "also": "Power window slow / stuck / regulator failure",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/652001-power-window-passenger-side-sound-weird.html",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf"
+  ],
+  "caused_by": [
+   "battery-disconnect-reset"
+  ],
+  "fixed_by": [
+   "window-auto-up-reset"
+  ]
+ },
+ "window-auto-up-reset": {
+  "label": "Reset auto windows",
+  "type": "fix",
+  "system": "body",
+  "summary": "If a window will not close by itself, or closes and opens again a little, reset it. Ignition on, use the switch on that door, and keep fingers and children clear:\n- Hold it in the one-touch close position, and keep holding 6 seconds after the window has closed.\n- Hold it in the one-touch open position, and keep holding 2 seconds after it is fully open.\n- Hold it in the close position again, and keep holding 2 seconds after it has closed.\nIf you let go while the glass is moving, start again. The steps are the same for the sedan and the IS 250C.",
+  "also": "Re-initialize window auto up/down, window reset after battery change",
+  "sources": [
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B70U/pdf/OM53B70U.pdf"
+  ]
+ },
+ "door-lock-actuator": {
+  "label": "Door lock not working",
+  "type": "symptom",
+  "system": "body",
+  "summary": "The actuator is the small motor unit that locks each door. When it fails, one door will not lock or unlock, or it buzzes. Owners of this generation call it a weak spot and blame the tiny motor inside.\nThe whole unit cost one owner $325. Handy owners replace only the motor for a few dollars, which means opening the unit.",
+  "how": [
+   "Try the fob, the inside switch and the metal key. If every door fails, check the fob battery, the car battery and the fuses first.",
+   "If only one door fails, listen at that door. A weak buzz or click points to its actuator.",
+   "Have the latch assembly replaced, or do it yourself if you are comfortable removing a door panel.",
+   "Leave any side-impact airbag sensor or wiring in the door alone, and ask a shop if you are unsure.",
+   "Get it fixed right away if the door will not latch shut or will not open from inside."
+  ],
+  "also": "Door lock actuator failure",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/725657-diy-2is-door-lock-actuator-repair.html"
+  ],
+  "related": [
+   "smart-key-not-detected",
+   "trunk-release-fault"
+  ]
+ },
+ "trunk-release-fault": {
+  "label": "Trunk won't open",
+  "type": "symptom",
+  "system": "body",
+  "summary": "Check three things first: the trunk opener switch in the glovebox (off disables the button and the fob), the fob battery, and the metal key, which opens the trunk without any power.\nOn the IS 250C the trunk will not open while the roof is moving, and the keyhole is between the rear headrests.\nSedans only: the glow-in-the-dark escape handle inside the lid can break if it is pulled the wrong way, and some 2013 cars were listed. Lexus replaced it free until February 2016. Now you pay, so check that yours is whole.",
+  "how": [
+   "Make sure the trunk opener switch in the glovebox is on.",
+   "Try the button on the trunk, the one inside the car and the fob. If only the fob fails, replace its battery.",
+   "Open the trunk with the metal key, then clean the latch.",
+   "If the latch is silent when you press the button, check the fuse, then have a shop test the switch, wiring and latch.",
+   "Do not drive until the trunk latches shut. On the IS 250C, never force the trunk or roof."
+  ],
+  "also": "Trunk won't open via button / fob, trunk escape handle, internal release lever, DLB",
+  "sources": [
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B70U/pdf/OM53B70U.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2016/MC-10134334-9999.pdf"
+  ],
+  "caused_by": [
+   "fob-battery",
+   "valet-switch"
+  ]
+ },
+ "ac-not-cold": {
+  "label": "A/C blows warm",
+  "type": "symptom",
+  "system": "hvac",
+  "summary": "Most likely causes:\n- Refrigerant is low because of a leak. A refill that lasts minutes or weeks proves the leak.\n- The compressor does not run. On a 2007 IS250 it had seized. The engine also surged and stalled at idle with the A/C on, and a new compressor and clutch cured both.\n- An air-door motor is stuck, so the air comes out at the wrong temperature.\nDo not bypass the A/C relay with a wire: one owner did, saw sparks in the fuse box, and the A/C then stopped entirely.",
+  "how": [
+   "Check the A/C fuse and relay, and clear leaves from the front of the condenser.",
+   "With the engine running and the A/C on, see from a distance whether the center of the compressor pulley turns. Keep hands, hair and clothing well clear.",
+   "Have an A/C shop measure the pressure and find any leak before recharging.",
+   "If the pressure is right, have the air-door motors checked for codes.",
+   "If the engine stumbles or the belt squeals with the A/C on, switch the A/C off until it is fixed."
+  ],
+  "also": "A/C blowing warm / not cold enough",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/828546-turning-on-ac-at-idle-causes-rpms-to-jump-around-eventually-stalling-the-car.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/859339-is250-a-c-issues.html",
+   "https://www.clublexus.com/forums/maintenance/755023-a-c-check-vsc.html"
+  ],
+  "related": [
+   "cabin-filter"
+  ],
+  "caused_by": [
+   "blend-door-actuator-failure",
+   "compressor-clutch-failure",
+   "low-refrigerant-condenser"
+  ],
+  "fixed_by": [
+   "hvac-self-diagnostic"
+  ]
+ },
+ "compressor-clutch-failure": {
+  "label": "Bad A/C compressor",
+  "type": "cause",
+  "system": "hvac",
+  "summary": "The compressor pumps the refrigerant, and its clutch connects it to the engine. On a 2007 IS250 it had seized. The engine speed jumped and the car stalled at idle with the A/C on, and the screen said \"check air conditioner\". A new compressor and clutch cured it.\nCheck the fuse, the relay and the refrigerant pressure first, because a low charge also keeps the compressor off.",
+  "how": [
+   "Check the A/C fuse and relay first.",
+   "With the engine running and the A/C on, look at the front of the compressor pulley from a safe distance. Keep hands, hair and clothing away from the belt.",
+   "Have an A/C shop measure the refrigerant pressure, because a low charge can also stop the compressor.",
+   "If the compressor is bad, have a licensed shop recover the refrigerant, replace the part and recharge the system. Never open the lines yourself. Refrigerant is under pressure and can cause frostbite.",
+   "Turn the A/C off and stop driving if the compressor grinds, smokes or squeals. A seized one can throw the drive belt."
+  ],
+  "also": "A/C compressor / clutch failure",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/828546-turning-on-ac-at-idle-causes-rpms-to-jump-around-eventually-stalling-the-car.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/859339-is250-a-c-issues.html"
+  ]
+ },
+ "blend-door-actuator-failure": {
+  "label": "Bad A/C air-door motor",
+  "type": "cause",
+  "system": "hvac",
+  "summary": "Small motors (servos) move the doors that mix hot and cold air. A failing one can click behind the dash, or leave the air too hot or too cold.\nOn a 2007 IS250 that blew only cold air, the stored code named one of these motors. So read the code first, because there are several of them.\nA Lexus tech tip on noisy air doors covers the 2014 and later sedan, not a 2013.",
+  "how": [
+   "Change the temperature from full cold to full hot and listen for where the clicking comes from.",
+   "Run the climate self-test, or have a shop read the climate codes, to find which motor is failing.",
+   "Replace the faulty motor and let the system relearn its positions.",
+   "Go to a shop if the motor is deep in the dash or near airbag parts. Do not work around airbags yourself."
+  ],
+  "also": "Blend door servo/actuator failure (clicking)",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/833431-ac-servo-problem.html",
+   "https://static.nhtsa.gov/odi/tsbs/2016/MC-10132645-9999.pdf"
+  ],
+  "related": [
+   "hvac-self-diagnostic"
+  ]
+ },
+ "hvac-self-diagnostic": {
+  "label": "Climate self-test",
+  "type": "fix",
+  "system": "hvac",
+  "summary": "The climate computer stores codes for its sensors and air-door motors. One 2007 IS250 owner read his and found which motor was at fault, before buying a part.\nThe way to call the test up from the buttons on a 2013 is not confirmed. A shop, or an owner with Techstream, can read the same codes.",
+  "also": "Climate control self-diagnostic (servo / actuator test)",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/833431-ac-servo-problem.html"
+  ],
+  "related": [
+   "nav-diagnostic-mode"
+  ]
+ },
+ "low-refrigerant-condenser": {
+  "label": "A/C refrigerant leak",
+  "type": "cause",
+  "system": "hvac",
+  "summary": "Low refrigerant means a leak, because it is not used up. A common leak point is the condenser at the front of the car, where stones can hit it. The seals at the pipe joints are another.\nLexus shops find leaks with a dye (bulletin L-SB-0043-23). No warranty is left for it. Ordinary wear, not a known fault of this car.",
+  "how": [
+   "Look through the front grille for stone damage or oily, dirty patches on the condenser.",
+   "Have an A/C shop check the pressures and find the leak with dye or a leak detector.",
+   "Repair the leak before recharging. Topping up alone will leak out again.",
+   "Leave refrigerant work to a licensed shop. It is under pressure, can cause frostbite, and must not be vented into the air.",
+   "You can usually keep driving with the A/C off, but fix it soon if you need it to clear the windshield."
+  ],
+  "also": "Low refrigerant / condenser leak, L-SB-0043-23, A/C dye",
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2025/MC-11020656-0001.pdf"
+  ]
+ },
+ "ac-drain-hose-clogged": {
+  "label": "Clogged A/C drain hose",
+  "type": "cause",
+  "system": "hvac",
+  "summary": "The A/C makes water as it runs, and a small tube drains it under the car. When it blocks, the water ends up on the carpet. Lexus tech tip L-TT-0235-17 lists the 2013 IS 250 and IS 250C.\nThe drain sits above the transmission, so the job is done from below on a lift. Lexus has shops look inside with a camera before clearing it.\nA bulletin with a changed drain covers 2006-2007 cars only. No warranty is left, so you pay.",
+  "how": [
+   "Run the A/C for a while on a warm day and look for water dripping under the car. No drip and a wet footwell point to a blocked drain.",
+   "Have a shop clear it on a lift. They should look inside first, since blind poking can push the plug deeper.",
+   "Do not crawl under a car that stands only on a jack.",
+   "Dry the carpet and padding completely.",
+   "You can drive meanwhile with the A/C off, unless water has reached wiring or an airbag light is on."
+  ],
+  "also": "Clogged A/C evaporator drain hose, L-TT-0235-17, L-SB-0016-10, AC003-07",
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2018/MC-10152565-9999.pdf",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/581556-ac-evap-blockage-and-diy-kinda.html",
+   "https://australiancar.reviews/_pdfs/Lexus_GS-IS_S190-XE20_TSIB-AC003-07.pdf"
+  ]
+ },
+ "heater-blower-noise": {
+  "label": "Noisy blower fan",
+  "type": "symptom",
+  "system": "hvac",
+  "summary": "Noise that rises with the fan speed comes from the blower: a leaf in the fan, or a worn motor.\nOne owner heard something like a leaf, found none, and saw the motor rocking in its housing. A parts-store motor cost $118, against $215 for the original. But the different shape left no room for the USB/iPod box under it, so compare the parts first.",
+  "how": [
+   "Change the fan speed. If the noise follows it, the blower is the source.",
+   "Check the cabin air filter and clear leaves from it and from the air intake below the windshield.",
+   "With the car off, remove the blower and clean out any debris.",
+   "If it still whines or squeals, replace the blower motor.",
+   "Turn the fan off and go to a shop if you smell burning or the fan stops working."
+  ],
+  "also": "Blower motor noise / whine",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/887579-is250-blower-motor-replacement.html"
+  ],
+  "related": [
+   "noise-rattle"
+  ]
+ },
+ "cabin-filter": {
+  "label": "Cabin air filter",
+  "type": "part",
+  "system": "hvac",
+  "summary": "This filter cleans the air coming through the vents. A clogged one causes weak airflow and bad smells. Lexus replaces it every 30,000 miles or 36 months, sooner in dusty places.\nTo change it: set the air to recirculate, or the filter case will not come out. Switch the car off, open the glovebox, take out the partition, then the cover and the case. The \"UP\" marks point up.\nLexus also lists a charcoal version against smells, 87139-50100, for this generation.",
+  "also": "Cabin air filter, air conditioning filter, 87139-50100, charcoal filter, change cabin filter",
+  "sources": [
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2020/MC-10172825-9999.pdf"
+  ],
+  "related": [
+   "heater-blower-noise"
+  ]
+ },
+ "moonroof-drain-clogged": {
+  "label": "Clogged moonroof drains",
+  "type": "cause",
+  "system": "body",
+  "summary": "The moonroof sits in a tray that catches rain and drains it through tubes in the pillars. If a drain clogs or a tube comes loose, water ends up in the headliner, pillars or footwells instead.\nIt is not a known fault of this car, but it is a common one on any car with a moonroof. Clean the tray regularly. The IS 250C has no moonroof.",
+  "how": [
+   "Open the moonroof and clean leaves and dirt out of the tray.",
+   "Pour a little water into each corner. It should drain quickly and come out under the car.",
+   "Feed soft trimmer line gently down any slow drain. Do not use air pressure, because it can knock the tube off inside the pillar.",
+   "Test again with water, then dry the carpet and padding.",
+   "Go to a shop if water still comes in. A tube may be loose behind trim that also hides curtain airbags."
+  ],
+  "also": "Clogged moonroof drains / Moonroof drain leak",
+  "sources": [],
+  "related": [
+   "tall-driver-rear-seat"
+  ]
+ },
+ "paint-clear-coat-peeling": {
+  "label": "Peeling paint",
+  "type": "symptom",
+  "system": "body",
+  "summary": "A few owners report peeling paint. On a 2010 IS 250 it came off the driver's door and rear quarter in flexible ribbons, down to primer and with no rust. Lexus Canada declined to pay, at about 111,850 miles.\nIt is rare: one site lists a single complaint each for the 2009 and the 2010. No free Lexus paint program for this car was found, so expect to pay yourself.",
+  "how": [
+   "Take dated photos and ask a dealer and Lexus customer care for goodwill help. Expect that they may say no.",
+   "Do not pick at loose edges or aim a pressure washer at them.",
+   "Seal small chips and exposed spots with touch-up paint so rust cannot start.",
+   "For larger areas, get quotes from body shops to strip and repaint the panel. New clear coat over peeling paint will not last."
+  ],
+  "also": "Paint / clear coat peeling",
+  "sources": [
+   "https://carcomplaints.com/Lexus/IS_250/2010/body_paint/paint_peeling.shtml",
+   "https://www.carcomplaints.com/Lexus/IS_250/body_paint/"
+  ],
+  "related": [
+   "rust-spots",
+   "window-trim-peeling"
+  ],
+  "caused_by": [
+   "uv-heat-exposure"
+  ]
+ },
+ "window-trim-peeling": {
+  "label": "Peeling window trim",
+  "type": "symptom",
+  "system": "body",
+  "summary": "The black trim around the windows can peel. Owners report it on a 2006 IS350 and, worse, on a 2008 IS250. It only looks bad.\nOwners wrapped it in gloss black vinyl, sprayed it with a rubber coating, or fitted used trim. Slide old trim off rather than prying, or the clips break.",
+  "how": [
+   "Wash the trim and check whether only the surface film is peeling or the piece itself is cracked or loose.",
+   "If the piece is solid, remove the loose film, smooth the surface and cover it with outdoor vinyl wrap.",
+   "If it is cracked, warped or loose, replace the piece.",
+   "Have a body or glass shop do it if the trim also holds a window seal, or if you notice water or wind noise."
+  ],
+  "also": "Peeling window / pillar trim",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/745119-peeling-window-trim.html"
+  ],
+  "related": [
+   "windshield-side-molding-crack"
+  ]
+ },
+ "windshield-side-molding-crack": {
+  "label": "Cracked windshield trim",
+  "type": "symptom",
+  "system": "body",
+  "summary": "One owner's list of common problems of this generation, from 2013, names cracked windshield side moldings.\nA cracked molding can cause wind noise, rattles or water leaks.",
+  "how": [
+   "Look along both sides of the windshield for cracks, gaps or lifted ends.",
+   "Run water over the area and check inside for leaks.",
+   "Replace the cracked molding. Tape is only a short-term fix.",
+   "Use a glass shop if water gets in or the glass seal looks damaged, because the seal helps hold the windshield in place."
+  ],
+  "also": "Windshield side moldings cracking",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/688680-common-2is-problems.html"
+  ]
+ },
+ "rust-spots": {
+  "label": "Rust spots",
+  "type": "symptom",
+  "system": "body",
+  "summary": "Rust is not a known fault of this car. One complaint site lists a single rust report, on a 2012.\nRust usually starts where paint is chipped or where road salt and moisture collect. Small spots are easy to treat, so catch them early.",
+  "how": [
+   "Wash the car, including underneath, and look at chips, wheel arches, door bottoms and the underside.",
+   "For small surface spots, sand to clean metal, then prime, paint and seal.",
+   "Take bubbling paint or holes to a body shop, because the rust is deeper than it looks.",
+   "Have a shop inspect rust on the frame, suspension mounts or brake lines right away. Do not drive if a brake line is leaking or a mount is rusted through."
+  ],
+  "also": "Rust spots / body corrosion",
+  "sources": [
+   "https://www.carcomplaints.com/Lexus/IS_250/body_paint/"
+  ]
+ },
+ "afs-off-flashing": {
+  "label": "AFS OFF light flashing",
+  "type": "symptom",
+  "system": "lighting",
+  "summary": "The system that swivels and levels the headlights has a fault, or has shut down because of another one. Causes owners found:\n- A bad right-front wheel speed sensor (2008 IS250, $679 at a dealer)\n- A broken arm on the level sensor in the left wheel well\n- A sensor moved out of place by lowering springs\n- Aftermarket headlights that have no swivel motor\n- Front-end damage\nPulling the AFS fuse stops the flashing, but it is not a repair: it switches off the leveling, so your lights may dazzle others.",
+  "how": [
+   "Note any other lights. ABS or VSC on at the same time points to a wheel speed sensor.",
+   "Look at the height sensors and their small arms near the wheels. Reattach or replace any that are loose or broken. Use proper stands and never rely on a jack alone.",
+   "If they look fine, have the codes read to find the faulty sensor before buying parts.",
+   "After the repair, have the headlight leveling reset and the aim checked.",
+   "Until then, take care at night, since the lights may aim too low or dazzle other drivers."
+  ],
+  "also": "\"AFS OFF\" light flashing",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/847621-afs-off-light-blinking-2008-is-250-a.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/956973-fooling-the-headlight-leveling-system.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/691210-lowered-2011-is250-check-headlight-system-error-now.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/804027-afs-off-blinking-light.html",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/681080-2009-is250awd-afs-off-light-help-plese.html"
+  ],
+  "related": [
+   "hid-flicker",
+   "warning-lights-random"
+  ],
+  "caused_by": [
+   "headlight-level-sensor",
+   "lowered-suspension",
+   "wheel-speed-sensor-fault"
+  ]
+ },
+ "headlight-level-sensor": {
+  "label": "Headlight level sensor",
+  "type": "part",
+  "system": "lighting",
+  "summary": "This sensor uses a small arm at the suspension to measure how high the car sits, so the headlights aim correctly.\nThe arm can break or be knocked out of place, which sets off the AFS OFF light. One owner recalls a sensor costing about $400, so check the arm first.\nIts position matters: the marked center of the arm should match the car at normal height. A used one from a wrecked car is a cheaper fix.",
+  "also": "Headlight leveling (height control) sensor & linkage",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/956973-fooling-the-headlight-leveling-system.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/691210-lowered-2011-is250-check-headlight-system-error-now.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/847621-afs-off-light-blinking-2008-is-250-a.html"
+  ]
+ },
+ "lowered-suspension": {
+  "label": "Lowered suspension",
+  "type": "cause",
+  "system": "lighting",
+  "summary": "Lowering the car moves the headlight level sensor away from its normal position. That can bring up a headlight system message or the AFS OFF light.\nThe usual slip is in the fitting: the installer unhooks the sensor arm and leaves it out of place. Setting the arm back to its center mark is the advice, though on one 2009 with a moved sensor the lights stayed off.",
+  "how": [
+   "Check that the level-sensor arms were not bent or left unplugged when the springs were fitted.",
+   "Fit adjustable sensor links and set them so the sensor sits near its normal position.",
+   "Have the headlight leveling reset and the headlight aim checked.",
+   "Get a wheel alignment if you have not had one since lowering the car.",
+   "Go to a suspension shop if the tires rub, the car clunks or it handles oddly."
+  ],
+  "also": "Lowered suspension (springs / coilovers)",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/691210-lowered-2011-is250-check-headlight-system-error-now.html",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/662696-auto-leveling-headlights-not-calibrating-at-start-up.html"
+  ],
+  "fixed_by": [
+   "headlight-level-sensor"
+  ]
+ },
+ "hid-flicker": {
+  "label": "Headlight flickers",
+  "type": "symptom",
+  "system": "lighting",
+  "summary": "A flickering xenon (HID) headlight usually means an old bulb, then the ballast, which is its high-voltage power unit. A weak battery can also make it go out for a moment.\nTake care: these lights carry about 20,000 volts, which can kill. Lexus tells owners not to take apart or repair the xenon bulb, its plug or its wiring.\nThe bulb type is D4S. Water in the housing ruins the ballast.",
+  "how": [
+   "Look for large drops or pooled water inside the lens, and check the headlight fuse.",
+   "Have the 12V battery and charging tested.",
+   "Do not touch the bulb, plug or ballast yourself. Have a shop swap the bulbs side to side: if the flicker moves it is the bulb, if it stays it is the ballast or wiring.",
+   "If there is water inside, have the seal fixed too, or the new part will fail.",
+   "Do not drive at night or in rain with a headlight out."
+  ],
+  "also": "HID headlight flicker / won't light (ballast or bulb)",
+  "sources": [
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf"
+  ],
+  "caused_by": [
+   "headlight-condensation"
+  ]
+ },
+ "headlight-condensation": {
+  "label": "Water inside headlight",
+  "type": "cause",
+  "system": "lighting",
+  "summary": "A light mist inside the lens that clears again is normal, says the owner's manual. Large drops or standing water are not: they can ruin the bulb and the ballast (the high-voltage unit of a xenon light).\nA bulb or cover that is not fully seated also lets water in.\nThe fix is to reseal the housing, clear its vent, or replace it.",
+  "how": [
+   "Watch it for a day or two. Mist that clears by itself is normal, but drops or pooled water are not.",
+   "With the lights off, check that the rear covers are fully closed and the vents are not blocked.",
+   "Have the housing removed, dried and resealed, or replaced if it is cracked.",
+   "Leave the xenon bulb and ballast to a shop. They carry dangerous high voltage.",
+   "Do not drive at night with a headlight out."
+  ],
+  "also": "Moisture / condensation in headlight or tail light housing",
+  "sources": [
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf"
+  ],
+  "related": [
+   "tail-light-condensation",
+   "water-leak"
+  ]
+ },
+ "tail-light-condensation": {
+  "label": "Water in tail light",
+  "type": "symptom",
+  "system": "lighting",
+  "summary": "Water gets into the tail light when a seal or vent fails. Not a known fault of this car.\nThe tail, brake and side marker lights are LEDs, with no bulb to change. If some go out, Lexus replaces the light as a unit. A specialist may be able to repair yours for less.",
+  "how": [
+   "Check that all the tail, brake and turn lights work, and look for drops inside the lens.",
+   "Look for cracks in the lens and a loose or flattened gasket behind the light.",
+   "Remove the light, dry it fully, then fit a new gasket or reseal it.",
+   "If an LED section stays dark, replace the light unit or have a specialist repair it.",
+   "Check the trunk for water too. Do not drive with the brake lights out."
+  ],
+  "also": "Tail light condensation / LED section out",
+  "sources": [
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf"
+  ]
+ },
+ "headlight-lens-hazing": {
+  "label": "Cloudy headlights",
+  "type": "symptom",
+  "system": "lighting",
+  "summary": "Sunlight breaks down the plastic lens over time, leaving it yellow or cloudy. That is normal on a car this age.\nYou can fix it yourself by sanding and polishing the lens, then applying a UV-blocking clear coat.",
+  "how": [
+   "Wash the lens and check that the haze is on the outside. Fog on the inside is a seal problem.",
+   "Mask the paint, then wet-sand with a headlight restoration kit, working from coarse to fine.",
+   "Polish until clear, then apply the UV coating. Without it, the haze soon returns.",
+   "Replace the headlight if the lens is cracked or cloudy on the inside.",
+   "Limit night driving until your headlights are bright enough to see well."
+  ],
+  "also": "Headlight lens hazing / yellowing",
+  "sources": [],
+  "related": [
+   "hid-flicker"
+  ],
+  "caused_by": [
+   "uv-heat-exposure"
+  ]
+ },
+ "led-drl-failure": {
+  "label": "LED running light out",
+  "type": "symptom",
+  "system": "lighting",
+  "summary": "2011-2013 cars with xenon headlights have an LED strip as parking and daytime running light. On a 2012 IS250 the LEDs went out one by one.\nThe strip is not sold separately, so a dealer replaces the whole headlight. A headlight specialist can fit new LEDs, but the color may not match the other side. A used headlight is a third way.\nCheck for bubbling paint too, which has its own Lexus bulletin.",
+  "how": [
+   "Check the fuse, and see whether the whole strip is out or only part of it.",
+   "Look for water in the housing.",
+   "If only part is out, ask a headlight repair specialist about the strip before buying a whole headlight.",
+   "Have a shop do the work, because the xenon parts inside carry dangerous high voltage.",
+   "You can keep driving if the low beams work. Switch them on by day until the strip is fixed."
+  ],
+  "also": "LED DRL / accent strip failure",
+  "sources": [
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/772315-2012-is250-headlight-led-strip-went-out.html",
+   "https://static.nhtsa.gov/odi/tsbs/2013/MC-10131997-9999.pdf",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf"
+  ],
+  "caused_by": [
+   "headlight-condensation"
+  ],
+  "related": [
+   "tail-light-condensation"
+  ]
+ },
+ "takata-recall": {
+  "label": "Takata airbag recall",
+  "type": "fix",
+  "system": "interior",
+  "summary": "The front passenger airbag inflator can explode in a crash and throw metal fragments at people. The repair is free. Two recalls split the 2013 sedan and IS 250C by state:\n- 18V024 (Lexus code GLG): ever sold or registered in AL, CA, FL, GA, HI, LA, MS, SC, TX or a US territory.\n- 19V005 (GLH, HLA): all other states.\nA third recall, 19V741, is for some IS 250C cars whose inflator was already replaced once.\nEnter your VIN at nhtsa.gov/recalls. If anything is open, book a Lexus dealer now. Until it is done, Lexus advises that nobody sits in the front passenger seat. Lexus says there is no warning sign, and a dealer can arrange pickup if you do not want to drive the car.",
+  "also": "Takata passenger airbag inflator recall, 18V024, 18V-024, 19V005, 19V-005, 19V741, 19V-741, GLG, GLH, HLA, JLI, JLJ, JLK, airbag can explode, metal fragments",
+  "sources": [
+   "https://static.nhtsa.gov/odi/rcl/2018/RCLRPT-18V024-4786.PDF",
+   "https://static.nhtsa.gov/odi/rcl/2018/RCMN-18V024-4508.pdf",
+   "https://static.nhtsa.gov/odi/rcl/2019/RCLRPT-19V005-9407.PDF",
+   "https://static.nhtsa.gov/odi/rcl/2019/RCMN-19V005-2554.pdf",
+   "https://static.nhtsa.gov/odi/rcl/2019/RCONL-19V005-3012.pdf"
+  ],
+  "related": [
+   "airbag-recall-again"
+  ]
+ },
+ "srs-airbag-light": {
+  "label": "Airbag light on",
+  "type": "symptom",
+  "system": "interior",
+  "summary": "The light means a fault in the airbags or seat-belt tensioners. They may not work in a crash, or may go off when they should not. Lexus says to have it inspected immediately.\nPossible causes: the passenger seat sensor, the clockspring in the steering column, a loose plug, a wet connector or a failing inflator.\nIf your Takata recall was done and the new inflator itself fails, Lexus program 22LE02 can pay: 10 years from that repair, up to 150,000 miles on the car. Branded titles are excluded. Ask the dealer.\nA knee-airbag plug fault is known on 2006-2008 cars only.",
+  "how": [
+   "Check your VIN for the Takata airbag recall, which is repaired free.",
+   "Think about recent changes: a kicked or moved seat, a wet carpet, work near the dash. Look, but do not unplug anything.",
+   "Have a shop read the airbag codes with a tool that covers the airbag system.",
+   "Leave the repair to a trained shop. Airbags and seat-belt tensioners can go off and injure you, even with the car switched off.",
+   "You can drive to the shop, but do it right away and keep passengers out of the front seat."
+  ],
+  "also": "SRS / airbag warning light on, 22LE02, B1650, B1801, B1861, L-SB-0167-08, ZLJ",
+  "sources": [
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2022/MC-10217805-9999.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2019/MC-10155245-9999.pdf",
+   "https://static.nhtsa.gov/odi/rcl/2018/RCMN-18V024-4508.pdf"
+  ],
+  "caused_by": [
+   "clockspring",
+   "seat-occupant-sensor",
+   "weak-battery"
+  ],
+  "related": [
+   "steering-wheel-leather-wear",
+   "takata-recall",
+   "techstream-diagnosis",
+   "warning-lights-random"
+  ]
+ },
+ "seat-occupant-sensor": {
+  "label": "Passenger seat sensor",
+  "type": "part",
+  "system": "interior",
+  "summary": "A sensor in the front passenger seat decides whether that seat's airbags are switched on. With an adult in the seat, \"AIR BAG ON\" should light. With nobody in it, neither light is on.\nIf \"AIR BAG OFF\" stays on with an adult seated, sit upright and well back. If it does not change, use the rear seat and have the car checked.\nA blow to the seat can set off the airbag light. Do not fit a cushion or cover over the seat, or change its upholstery.\nOne 2009 owner with code B1650 was quoted about $5,000 for a whole seat. Ask whether the seat cushion alone will do.",
+  "also": "Passenger occupant classification sensor, B1650, AIR BAG OFF light",
+  "sources": [
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf",
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/911580-b1650-passenger-airbag-sensor.html"
+  ],
+  "related": [
+   "takata-recall"
+  ]
+ },
+ "clockspring": {
+  "label": "Clockspring",
+  "type": "part",
+  "system": "interior",
+  "summary": "The clockspring is a coiled cable behind the steering wheel. It keeps the airbag, horn and wheel buttons connected as you turn.\nWhen it fails you may get an airbag light and dead steering-wheel buttons at the same time. One IS250 owner had exactly that with an aftermarket part.\nA new one from Lexus comes without the steering sensor, which is moved over from the old one. Replacing it means removing the driver airbag, so leave it to a trained shop.",
+  "also": "Clockspring (spiral cable)",
+  "sources": [
+   "https://www.clublexus.com/forums/is-2nd-gen-2006-2013/922246-clock-spring-part-number.html"
+  ],
+  "related": [
+   "steering-wheel-leather-wear"
+  ]
+ },
+ "hardtop-wont-open": {
+  "label": "Roof won't open or close",
+  "type": "symptom",
+  "system": "convertible",
+  "summary": "Check the owner's manual conditions first. They cost nothing:\n- Car stopped and level, engine running, trunk closed\n- Luggage cover hooked into its holders on the trunk sides and floor\n- Trunk switch in the glovebox on\n- Nothing close behind the car (parking sensors stop the roof). Holding the switch 6 seconds bypasses a dirty sensor.\n- Warmer than -4 °F, side windows not frozen shut\nIf it still refuses, suspect a position switch or the roof switch itself, which was the fault on one 2010 car. If it stops partway on warm days, see the stopper cushion entry.\nA small crash can also upset it. Never drive with the roof partly open.",
+  "how": [
+   "Clear the luggage area and hook the luggage cover into all its holders.",
+   "Turn the trunk switch in the glovebox on and close the trunk.",
+   "Try again with the engine running, on level ground, with nobody near the car. Hold the switch all the way until the display says COMPLETE.",
+   "Test the 12V battery.",
+   "If it still refuses, have the roof codes read. Never force the panels.",
+   "If it is stuck partly open, do not drive. Have it closed by a dealer or by the manual procedure."
+  ],
+  "also": "Retractable hardtop won't open, luggage cover, roof stuck, convertible top stuck",
+  "sources": [
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B70U/pdf/OM53B70U.pdf",
+   "https://clublexus.com/forums/is-2nd-gen-2006-2013/987198-is250c-convertible-top-would-not-open.html",
+   "https://clublexus.com/forums/is-c/1023729-new-owner-roof-not-open-new-post.html",
+   "https://clublexus.com/forums/is-c/870608-2010-is250c-top-wont-open-fuse-location-minor-rear-accident.html"
+  ],
+  "fixed_by": [
+   "hardtop-manual-close",
+   "techstream-diagnosis"
+  ],
+  "caused_by": [
+   "hardtop-microswitch",
+   "hardtop-molding-jam",
+   "hardtop-stopper-cushion-tsb",
+   "hydraulic-pump-fault",
+   "trunk-partition-switch",
+   "valet-switch",
+   "weak-battery"
+  ],
+  "related": [
+   "window-regulator-motor"
+  ]
+ },
+ "hardtop-op-suspended": {
+  "label": "\"Op Suspended\" roof alert",
+  "type": "symptom",
+  "system": "convertible",
+  "summary": "The roof stopped before it finished, or a switch says it did. It can appear with \"Check Retractable Hardtop System\" and beeping even when the roof looks closed.\nLetting go of the switch early also causes it, so hold the switch until COMPLETE shows.\nWhat owners found: a bad position switch, a loose plug on the roof switch, a trunk not fully latched. One car did it only below about 60 °F. A battery reset cured some cars and did nothing for others.\nCodes seen: B255E, B2522, B256B, B256C and B2563.\nA buzzer while driving means stop safely, then open or close the roof fully.",
+  "how": [
+   "Stop in a safe place and hold the roof switch until COMPLETE shows.",
+   "Check the luggage cover, the glovebox trunk switch and the 12V battery. Close the trunk firmly.",
+   "If it comes back, do not keep cycling the roof. Have the codes read before any battery reset, which can wipe them.",
+   "Have the switch or motor named by the code tested before buying parts.",
+   "Do not drive with the roof partly open. If the trunk or panels look out of line, go to a dealer or convertible shop."
+  ],
+  "also": "\"Op Suspended\" / \"Check Retractable Hardtop System\" / \"Half roof open\", B255E, B2522, B256B, B256C, B2563",
+  "sources": [
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B70U/pdf/OM53B70U.pdf",
+   "https://www.clublexus.com/forums/is-c/994101-is250c-350c-convertable-top-info-problems-fixes-3.html",
+   "https://www.clublexus.com/forums/is-c/994101-is250c-350c-convertable-top-info-problems-fixes-2.html",
+   "https://clublexus.com/forums/is-c/816789-convertible-top-problem-4.html"
+  ],
+  "fixed_by": [
+   "battery-disconnect-reset",
+   "techstream-diagnosis"
+  ],
+  "caused_by": [
+   "hardtop-microswitch",
+   "package-tray-motor",
+   "weak-battery"
+  ],
+  "related": [
+   "hardtop-wont-open",
+   "noise-rattle",
+   "trunk-release-fault",
+   "warning-lights-random"
+  ]
+ },
+ "trunk-partition-switch": {
+  "label": "Luggage cover (roof)",
+  "type": "part",
+  "system": "convertible",
+  "summary": "The cover in the trunk marks off the space the roof folds into. Unless it is hooked in properly, the roof will not move.\nPull it toward you until the tabs click into the holders on the trunk sides, then fit the lower tabs into the holders on the floor. Put nothing on or under it.\nOne owner says each end holds a magnet that a sensor in the floor reads, so keep the sockets clean.",
+  "also": "Trunk partition, luggage separator, package guard, luggage cover switch",
+  "sources": [
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B70U/pdf/OM53B70U.pdf",
+   "https://www.clublexus.com/forums/is-c/943613-is250c-hardtop-problem.html"
+  ]
+ },
+ "valet-switch": {
+  "label": "Glovebox valet switch",
+  "type": "part",
+  "system": "convertible",
+  "summary": "A main switch in the glovebox turns the trunk opener on and off, so you can hand the car to a parking attendant. When it is off:\n- The trunk button and the fob do not open the trunk. The metal key still does.\n- On the IS 250C the roof will not move, and a message appears.\nTurn it back on before looking for any other fault.",
+  "also": "Glovebox valet switch, trunk opener main switch",
+  "sources": [
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B70U/pdf/OM53B70U.pdf",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B64U/pdf/OM53B64U.pdf"
+  ]
+ },
+ "hardtop-microswitch": {
+  "label": "Roof position switches",
+  "type": "part",
+  "system": "convertible",
+  "summary": "Small position switches tell the roof computer where every panel and lock is. If one reads wrong, the roof stops or will not start.\nLexus sells some of them only inside a large assembly. One 2011 owner with code B255E was quoted $12,243.91 for a hinge assembly. Replacing only the tiny switch cost $30-45 plus labor, and still worked weeks later. Cleaning it had helped for 4-6 weeks.\nRead the codes first: another owner spent $200 on hinges and it changed nothing. A dealer can also simply find a loose plug on the roof switch.\nBypassing a switch is not a repair, because the roof then moves without knowing where its panels are.",
+  "also": "Roof position switch, microswitch, last-close switch, up/down switch, B255E, B2522, 64520-53050, Panasonic ABJ",
+  "sources": [
+   "https://clublexus.com/forums/is-c/816789-convertible-top-problem-4.html",
+   "https://clublexus.com/forums/is-c/816789-convertible-top-problem-2.html",
+   "https://clublexus.com/forums/is-c/816789-convertible-top-problem.html",
+   "https://www.clublexus.com/forums/is-c/994101-is250c-350c-convertable-top-info-problems-fixes-2.html",
+   "https://www.clublexus.com/forums/is-c/994101-is250c-350c-convertable-top-info-problems-fixes.html"
+  ],
+  "fixed_by": [
+   "hardtop-manual-close"
+  ],
+  "related": [
+   "is-c-tsb-roof-cushion",
+   "pre-purchase-checklist",
+   "techstream",
+   "techstream-diagnosis",
+   "weak-battery"
+  ]
+ },
+ "package-tray-motor": {
+  "label": "Package tray lock motor",
+  "type": "part",
+  "system": "convertible",
+  "summary": "The package tray is the panel behind the rear seats. It moves out of the way when the roof folds, using its own motors. Codes:\n- B256C: lock in the left side tray motor\n- B256B: the same on the right side\n- B2563: lock in the center tray motor\nLook for something jammed before buying parts, for example a loose rubber strip between the tray and a roof panel. A dealer price for a whole tray was put at around $10,000 to $12,000 by owners, so ask whether a single motor or piece can be replaced.",
+  "also": "Side package tray lock motor (LH/RH), B256B, B256C, B2563",
+  "sources": [
+   "https://www.clublexus.com/forums/is-c/994101-is250c-350c-convertable-top-info-problems-fixes-3.html",
+   "https://www.clublexus.com/forums/is-c/994101-is250c-350c-convertable-top-info-problems-fixes-4.html",
+   "https://www.clublexus.com/forums/is-c/994101-is250c-350c-convertable-top-info-problems-fixes-2.html",
+   "https://www.clublexus.com/forums/is-c/996871-2011-250c-stuck-open-molding-jam-2.html"
+  ]
+ },
+ "hardtop-molding-jam": {
+  "label": "Loose trim at trunk latch",
+  "type": "cause",
+  "system": "convertible",
+  "summary": "A loose piece of trim or rubber can get in the way of the trunk latch or the package tray and stop the roof partway.\nOne 2011 IS250C stuck open with a trim piece off near the latch, but trim was never shown to be the cause: the car stored code B2563 for the center package tray motor. On another car a slipped rubber strip was wedged at the tray, and removing it did not bring the roof back.\nSo have the codes read as well.",
+  "how": [
+   "Stop pressing the roof switch, and keep hands clear while the car is on.",
+   "With the car off, look at the trunk latch and the package tray for loose trim or rubber.",
+   "Do not reach into the mechanism or pry on it. If the top is partly open, have a dealer or convertible shop free it.",
+   "Have the roof codes read, because a motor or switch may be the real fault.",
+   "Do not drive with the roof partly open."
+  ],
+  "also": "Molding / trim piece jams trunk latch (top stuck partly open)",
+  "sources": [
+   "https://www.clublexus.com/forums/is-c/996871-2011-250c-stuck-open-molding-jam.html",
+   "https://www.clublexus.com/forums/is-c/996871-2011-250c-stuck-open-molding-jam-2.html",
+   "https://www.clublexus.com/forums/is-c/994101-is250c-350c-convertable-top-info-problems-fixes-2.html"
+  ],
+  "related": [
+   "package-tray-motor"
+  ]
+ },
+ "hardtop-stopper-cushion-tsb": {
+  "label": "Roof sticks when hot",
+  "type": "cause",
+  "system": "convertible",
+  "summary": "The roof stops mid-travel, or moves partly and goes back to open, and may close on a second or third try. The folded panels stick to two rubber stopper cushions after hours with the roof down, especially in warm weather.\nLexus knows this fault on 2010-2014 IS convertibles, and every 2013 IS 250C falls in the range. The cure is two new cushions, about half an hour of work. The warranty for it (4 years or 50,000 miles) has run out, so you pay.",
+  "how": [
+   "Rule out the free checks first: luggage cover hooked in, glovebox trunk switch on, trunk closed.",
+   "Note whether it fails after the roof has been down for hours in warm weather.",
+   "Do not pull on the panels to free them. Keep hands clear of the roof while it is powered.",
+   "Show the dealer Lexus's repair bulletin L-SB-0014-14 and ask for a written price for the two cushions.",
+   "Do not drive with the roof partly open. If it will not finish closing, have it closed first."
+  ],
+  "also": "Roof panels stick to stopper cushions, L-SB-0014-14",
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2014/MC-10131926-9999.pdf"
+  ],
+  "fixed_by": [
+   "is-c-tsb-roof-cushion"
+  ]
+ },
+ "hydraulic-pump-fault": {
+  "label": "Roof motor fault",
+  "type": "cause",
+  "system": "convertible",
+  "summary": "This roof is moved by electric motors, not by a hydraulic pump, so there is no roof fluid to check or top up. Be wary of a quote for a pump.\n- Used several times in a row, the roof shuts itself off to protect the motors. Switch the car off, wait a while and try again.\n- Eight fuses feed the roof motors.\n- A position switch that reads wrong stops the roof just as a dead motor does, and is far cheaper to replace.",
+  "how": [
+   "Switch the car off, wait a while, then try once with the engine running.",
+   "Check the luggage cover, the trunk switch in the glovebox and the 12V battery.",
+   "Check the roof fuses with the car off. The owner's manual shows where they are.",
+   "Have a dealer or convertible shop read the roof codes before anyone buys a motor.",
+   "Do not drive with the roof partly open. If it is stuck, have the car towed or the roof closed by hand."
+  ],
+  "also": "Roof motor, motor protection, hydraulic pump, hydraulic fluid, cylinder, ROOF RH fuse, P-TRAY fuse",
+  "sources": [
+   "https://media.lexus.co.uk/wp-content/uploads/sites/3/pdf/IS-250C-launch-pack-2009.pdf",
+   "https://pressroom.lexus.com/2013-lexus-is-convertible-coupe-aug12/",
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B70U/pdf/OM53B70U.pdf"
+  ]
+ },
+ "techstream-diagnosis": {
+  "label": "Techstream roof scan",
+  "type": "fix",
+  "system": "convertible",
+  "summary": "Techstream is the Toyota and Lexus dealer software for a laptop. It reads the roof, airbag and body codes, and shows each roof switch live while you press it. Ordinary code readers could not see one owner's roof codes.\nOne dealer asked at least $500 to diagnose a roof. Owners use cheap clone cables instead, but one warned that the copied software can carry spyware, so keep it off a computer you care about.",
+  "also": "Toyota Techstream diagnosis (OBD-II to USB)",
+  "sources": [
+   "https://www.clublexus.com/forums/is-c/994101-is250c-350c-convertable-top-info-problems-fixes-3.html",
+   "https://clublexus.com/forums/is-c/816789-convertible-top-problem-2.html"
+  ]
+ },
+ "hardtop-manual-close": {
+  "label": "Manual roof close",
+  "type": "fix",
+  "system": "convertible",
+  "summary": "The owner's manual of the IS 250C has the full procedure under \"If the retractable hardtop does not close\": 24 steps with pictures. It is only a temporary measure.\n- It needs two people, gloves, wrenches and flat ground, no wind, nobody in the car.\n- The car can be damaged. If unsure, call the dealer.\n- Keep every part you take off.\n- Afterward drive as slowly as possible straight to a dealer, because the trunk lid may open in the wind.\nThe metal key slot between the rear headrests only opens the trunk. It does not release the roof.\nNever disconnect the battery while the roof is partly open.",
+  "also": "Manual roof close, emergency close, roof stuck open, yellow rings",
+  "sources": [
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B70U/pdf/OM53B70U.pdf",
+   "https://clublexus.com/forums/is-c/816789-convertible-top-problem-4.html"
+  ],
+  "related": [
+   "hardtop-op-suspended",
+   "is-c-ownership"
+  ]
+ },
+ "hardtop-leak": {
+  "label": "Hardtop water leak",
+  "type": "cause",
+  "system": "convertible",
+  "summary": "No leak pattern is known for the IS 250C. The usual causes on folding hardtops are dry or torn seals, roof panels out of line and blocked drains in the trunk well.\nNever open the roof while it is wet. Lexus warns of water damage, stains and mildew inside.\nWater in the trunk can reach the roof switches and other electronics.",
+  "how": [
+   "Dry the car, run water gently over the closed roof, and have someone inside spot where it enters.",
+   "Clear leaves and dirt from the trunk well.",
+   "Clean the rubber seals and wipe on a rubber care product by cloth. Do not spray it, because it harms electrical switches.",
+   "Replace any torn or shrunken seal.",
+   "If the panels sit unevenly or the leak goes on, have a dealer or convertible shop check the roof alignment."
+  ],
+  "also": "IS 250C roof seal / weatherstrip leak",
+  "sources": [
+   "https://assets.sia.toyota.com/publications/en/om-s/OM53B70U/pdf/OM53B70U.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2015/MC-10111205-9999.pdf"
+  ],
+  "related": [
+   "hydraulic-pump-fault"
+  ]
+ },
+ "headlight-housing-tsb": {
+  "label": "Headlight paint bubbling",
+  "type": "topic",
+  "system": "lighting",
+  "summary": "Paint bubbles and peels above the LED strip inside the headlight on 2011-2013 cars with xenon lights. Lexus knows it: bulletin L-SB-0005-12 covers cars built before a certain VIN, so some later 2013 cars are out.\nBoth headlights are replaced as a pair, even if only one is bad, because old and new units do not match. The warranty (4 years or 50,000 miles) has run out, so you pay.\nIt is a looks problem. Look closely at both headlights when buying.",
+  "also": "2011-2013 IS HID headlight housing paint bubbling, L-SB-0005-12, 81145-53544, 81185-53544, 81145-53674, 81185-53674",
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2013/MC-10131997-9999.pdf"
+  ],
+  "related": [
+   "hid-led-headlight-errors",
+   "high-mileage-is250",
+   "pre-purchase-checklist"
+  ]
+ },
+ "is-c-ownership": {
+  "label": "Living with an IS 250C",
+  "type": "topic",
+  "system": "convertible",
+  "summary": "The folding roof is the main risk of owning one. It has more than a dozen motors and over 30 position sensors, and one bad reading stops everything.\nReported by owners:\n- \"Op Suspended\" messages, and dealer quotes up to about $12,000 for a fault in one small switch\n- Paint rubbed through where the trunk lid meets the body. On another car adjusting the trunk cured it.\n- Rattles behind the rear headrests and at the B-pillars\nSeveral others drove for years without any roof trouble. Trunk space shrinks by more than half with the roof down.\nThe 2014 and 2015 IS 250C are the same generation, so their parts and advice often fit.",
+  "also": "IS250C (hardtop convertible) ownership quirks",
+  "sources": [
+   "https://media.lexus.co.uk/wp-content/uploads/sites/3/pdf/IS-250C-launch-pack-2009.pdf",
+   "https://clublexus.com/forums/is-c/816789-convertible-top-problem-4.html",
+   "https://www.clublexus.com/forums/is-c/994101-is250c-350c-convertable-top-info-problems-fixes-2.html",
+   "https://clublexus.com/forums/is-c/596380-is350-c-is250-c-top-info.html",
+   "https://www.clublexus.com/forums/is-c/948556-top-rubbing-has-anyone-had-this-problem.html",
+   "https://www.clublexus.com/forums/is-c/486808-is250c-roof-issues.html"
+  ],
+  "related": [
+   "hardtop-microswitch",
+   "is-c-tsb-roof-cushion",
+   "jdm-body-parts",
+   "noise-rattle",
+   "weak-battery"
+  ]
+ },
+ "is-c-tsb-roof-cushion": {
+  "label": "New roof cushions",
+  "type": "fix",
+  "system": "convertible",
+  "summary": "Two new stopper cushions cure a roof that sticks after hours in the folded position. Lexus gives 0.4 hours of labor for it, so a four-figure quote for this job alone is out of line.\nAsk for bulletin L-SB-0014-14, part 63279-53011 (two needed). It replaces 63279-53010. The warranty has run out, so you pay.",
+  "also": "L-SB-0014-14, 63279-53011, 63279-53010, roof panels sticking to stopper cushions",
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2014/MC-10131926-9999.pdf"
+  ]
+ },
+ "airbag-recall-again": {
+  "label": "Second airbag recall",
+  "type": "fix",
+  "system": "interior",
+  "summary": "Recall 19V741 is for cars whose Takata inflator was already replaced under an earlier recall, but with a new one of the same design. That part can also explode in a crash, so \"already done\" does not always mean finished.\n- IS 250C: 2010-2015 cars are listed, so a 2013 can be affected. The number is tiny.\n- IS 250 sedan: only 2006-2012 is listed, not 2013.\nLexus codes: JLI, JLJ or JLK, depending on the state.\nCheck your VIN at nhtsa.gov/recalls even if you have a receipt for the first repair. The dealer inspects the airbag and replaces it free if needed. Until then, Lexus advises that nobody sits in the front passenger seat.",
+  "also": "19V741, 19V-741, JLI, JLJ, JLK, like for like replacement, airbag recall already done, Takata recall second time",
+  "related": [
+   "srs-airbag-light"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/rcl/2019/RCLRPT-19V741-9093.PDF",
+   "https://static.nhtsa.gov/odi/rcl/2019/RCMN-19V741-4232.pdf",
+   "https://static.nhtsa.gov/odi/rcl/2019/RCMN-19V741-9639.pdf",
+   "https://static.nhtsa.gov/odi/rcl/2019/RCMN-19V741-6265.pdf",
+   "https://static.nhtsa.gov/odi/rcl/2019/RCONL-19V741-2883.pdf"
+  ]
+ }
+}

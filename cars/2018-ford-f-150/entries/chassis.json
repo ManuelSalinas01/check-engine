@@ -1,0 +1,2680 @@
+{
+ "harsh-shifting": {
+  "label": "Harsh shifting",
+  "type": "symptom",
+  "system": "transmission",
+  "also": "hard shift, bangs between gears, jerks while driving, late shift, delayed shift, hesitates between 3rd and 4th, clunky or lazy shifting, rough downshift, hunting for gears, skips gears, lurches, 10R80, 10 speed transmission, 10R80 recall",
+  "summary": "Jerks, late bangs or racing revs between gears of the 10-speed.\n- In many gears, no codes, after a repair, reset or update: the computer is still learning.\n- With a leak, smoke or a burnt smell: fluid.\n- Mostly 3rd to 4th, worst in the day's first minutes, back after a reset: the CDF clutch drum.\nShow the dealer Ford's repair bulletin 25-2475; its one-hour pressure test finds a bad drum. Dealers asked $4,000 to $9,300 for the drum, up to $11,000 for a transmission. No recall covers it.",
+  "how": [
+   "Free: write down each event with gears, speed, cold or warm, and transmission temperature. Let a passenger film the gear display with sound, because dealers often cannot reproduce it.",
+   "Free: drive gently through all gears, with full stops, for several days. After a reset, an update or a repair, firm shifts are normal that long.",
+   "Look for leaks under the transmission and read the codes, even with no warning light.",
+   "Have the shift memory reset and the fluid level checked warm. Change fluid that is dark or old.",
+   "If it comes back, ask a dealer for the clutch pressure test and its printout before you pay for a valve body or a transmission.",
+   "Stop driving and have it towed if it loses drive, drops to a low gear at speed or runs hot. With only the wrench light on, go straight to a shop."
+  ],
+  "caused_by": [
+   "moving-cdf-sleeve",
+   "lost-shift-learning",
+   "low-or-worn-gearbox-fluid",
+   "sticking-valve-body"
+  ],
+  "fixed_by": [
+   "shift-relearn",
+   "cdf-drum-replacement"
+  ],
+  "related": [
+   "gearbox-pressure-test",
+   "worn-cam-phasers"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2025/MC-11024874-0001.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2023/MC-10234596-0002.pdf",
+   "https://www.nhtsa.gov/?nhtsaId=11755664",
+   "https://www.nhtsa.gov/?nhtsaId=11779261",
+   "https://www.nhtsa.gov/?nhtsaId=11766337",
+   "https://www.nhtsa.gov/?nhtsaId=11558947",
+   "https://www.nhtsa.gov/?nhtsaId=11785341",
+   "https://www.nhtsa.gov/?nhtsaId=11762071",
+   "https://www.nhtsa.gov/?nhtsaId=11650592",
+   "https://www.nhtsa.gov/?nhtsaId=11761411",
+   "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://www.nhtsa.gov/?nhtsaId=11639248"
+  ]
+ },
+ "harsh-engagement": {
+  "label": "Bang into Drive or Reverse",
+  "type": "symptom",
+  "system": "transmission",
+  "also": "hard engagement, clunk into gear, thunk into reverse, bang into D, bang into R, delayed engagement, slow to go into gear, lurch when stopping, bang when coming to a stop, feels rear-ended, hit from behind, slams into gear, slams into drive, transmission slams, jumps when put in drive",
+  "summary": "A hard thump when you select Drive or Reverse, or a push from behind just before the truck stops.\n- A light rocking while the engine starts in Park: normal, says Ford.\n- Soon after a start, no codes: the transmission computer's shift memory; a reset can help for a time.\n- A delay before the thump, rough or slipping shifts too: the CDF clutch drum or a worn clutch.\nShow the dealer Ford's repair bulletin 25-2475 with its one-hour pressure test. Dealers asked $4,000 to $9,300 for the drum.",
+  "how": [
+   "Every time: foot on the brake, select the gear, and wait until it has engaged before you press the gas. Let nobody stand in front of or behind the truck.",
+   "Free: write down the gear, the delay in seconds, the time since the start and the transmission temperature. Film the dash with sound.",
+   "Free: on the road, go on and off the gas in one gear. The same thump then points to play in the driveshaft or rear axle instead.",
+   "Read the codes, look for leaks, have the shift memory reset and drive gently for several days.",
+   "If it returns or the delay grows, ask a dealer for the clutch pressure test and its printout.",
+   "Stop driving if it will not engage, slips, or pushes against the brake at a stop. Have it towed."
+  ],
+  "caused_by": [
+   "lost-shift-learning",
+   "moving-cdf-sleeve",
+   "sticking-valve-body"
+  ],
+  "fixed_by": [
+   "shift-relearn",
+   "cdf-drum-replacement"
+  ],
+  "related": [
+   "harsh-shifting",
+   "gearbox-pressure-test",
+   "noise-clunk",
+   "worn-cam-phasers"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2025/MC-11024874-0001.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2023/MC-10234596-0002.pdf",
+   "https://www.nhtsa.gov/?nhtsaId=11373513",
+   "https://www.nhtsa.gov/?nhtsaId=11761611",
+   "https://www.nhtsa.gov/?nhtsaId=11545386",
+   "https://www.nhtsa.gov/?nhtsaId=11482304",
+   "https://www.nhtsa.gov/?nhtsaId=11558947",
+   "https://www.nhtsa.gov/?nhtsaId=11785341",
+   "https://www.nhtsa.gov/?nhtsaId=11220245",
+   "https://www.nhtsa.gov/?nhtsaId=11761411",
+   "https://www.nhtsa.gov/?nhtsaId=11639248"
+  ]
+ },
+ "slipping-transmission": {
+  "label": "Slips or revs flare",
+  "type": "symptom",
+  "system": "transmission",
+  "also": "slipping, engine revs but truck does not move, falls out of gear, neutral at a stop, no drive, loses power between 3rd and 4th, delayed acceleration, shift flare, gearbox lets go",
+  "summary": "The revs climb but the truck does not follow, or it drops into neutral for some seconds, typically when you pull out or between 3rd and 4th.\n- The cheap reason: too little fluid.\n- The costly one: a sleeve in the CDF clutch drum has moved, so oil pressure leaks away.\nHave the clutch pressure tested before you pay: one owner paid $300 for fluid; then the dealer named the drum, $5,000, could not fix it and installed a new transmission for $7,300. Do not wait; slipping burns the clutches.",
+  "how": [
+   "Ease off the gas and leave long gaps when you pull out or change lanes.",
+   "Look under the truck for fresh fluid and read the codes.",
+   "Have the fluid level checked at the right temperature and look at its color.",
+   "If the level is right, go for the clutch pressure test; more fluid will not cure it.",
+   "Stop driving if it loses drive again or runs hot, and have it towed."
+  ],
+  "caused_by": [
+   "moving-cdf-sleeve",
+   "low-or-worn-gearbox-fluid"
+  ],
+  "fixed_by": [
+   "cdf-drum-replacement",
+   "gearbox-replacement"
+  ],
+  "related": [
+   "gearbox-pressure-test"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2025/MC-11024874-0001.pdf",
+   "https://www.nhtsa.gov/?nhtsaId=11762071",
+   "https://www.nhtsa.gov/?nhtsaId=11779261",
+   "https://www.nhtsa.gov/?nhtsaId=11767384",
+   "https://www.nhtsa.gov/?nhtsaId=11782616",
+   "https://www.nhtsa.gov/?nhtsaId=11520190"
+  ]
+ },
+ "sudden-downshift": {
+  "label": "Sudden drop to low gear",
+  "type": "symptom",
+  "system": "transmission",
+  "also": "downshifts to 1st on the highway, 10th to 1st, slams on the brakes by itself, rear wheels lock up, loses drive at speed, unexpected downshift",
+  "summary": "At speed the truck slows hard with a bang, the display jumps from 10th or 9th to 1st, or drive is gone for some seconds. About 30 owners with the 3.5 EcoBoost told NHTSA, the US safety agency, of a jump to 1st; one had the rear wheels lock at 65 mph. Whether 1st really engages is not certain.\nIt happened with a moved CDF drum sleeve, with low fluid, and once 300 miles after a new transmission. No recall covers it. Stay off highways until the cause is found.",
+  "how": [
+   "Hold the wheel firmly, ease off the gas and do not brake hard. Switch on the hazard lights and steer to the shoulder.",
+   "Note the gear shown and the transmission temperature, and look for fluid under the truck.",
+   "Have the codes read before anyone clears them.",
+   "Have the fluid level checked, then the clutch pressure tested.",
+   "Do not take it back on a highway until the cause is found. Have it towed, and report it to NHTSA."
+  ],
+  "caused_by": [
+   "moving-cdf-sleeve",
+   "low-or-worn-gearbox-fluid"
+  ],
+  "related": [
+   "gearbox-shift-codes",
+   "harsh-shifting",
+   "transmission-limp-mode"
+  ],
+  "sources": [
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=F-150%20SUPER%20CREW&modelYear=2018",
+   "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://www.nhtsa.gov/?nhtsaId=11653927",
+   "https://www.nhtsa.gov/?nhtsaId=11776841",
+   "https://www.nhtsa.gov/?nhtsaId=11575220",
+   "https://www.nhtsa.gov/?nhtsaId=11512313",
+   "https://www.nhtsa.gov/?nhtsaId=11550465",
+   "https://www.nhtsa.gov/?nhtsaId=11520190",
+   "https://www.nhtsa.gov/?nhtsaId=11769184"
+  ]
+ },
+ "transmission-shudder": {
+  "label": "Shudder at steady speed",
+  "type": "symptom",
+  "system": "transmission",
+  "also": "torque converter shudder, rumble strip feeling, vibrates at light throttle, shakes at 30 mph, shudder when slowing down, chatter in 4th to 6th gear",
+  "summary": "A shake like driving over rumble strips, at light throttle, while slowing down or when towing, without one hard shift. On a 3.5 EcoBoost first ask a dealer whether program 21B10 was done: that engine software brought a few trucks a shudder at light throttle, 25 to 55 mph, and program 21N08 put the old one back, free until January 1, 2023. Then suspect the clutch in the torque converter between engine and transmission.\n- One truck shook below 30 mph at 1,500 to 2,000 rpm, another at 40,000 miles when towing.\n- One shook near 25 mph and was better in Neutral, Sport and Tow/Haul; a reset changed little.\nTest before you buy parts: a new converter and valve body did not cure one 5.0.",
+  "how": [
+   "Read the codes: a misfire from plugs or coils feels almost the same.",
+   "Note speed, revs and gear. Then select Neutral on an empty, straight road, engine running: a shake that stays comes from wheels or driveshaft.",
+   "Have the fluid level and color checked, and change old fluid.",
+   "Have the shift memory reset and drive gently for several days.",
+   "If it stays, let a transmission shop test the torque converter clutch before you buy a transmission."
+  ],
+  "caused_by": [
+   "torque-converter-fault",
+   "low-or-worn-gearbox-fluid",
+   "misfire"
+  ],
+  "related": [
+   "vibration",
+   "shift-relearn"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11491152",
+   "https://www.nhtsa.gov/?nhtsaId=11756484",
+   "https://www.nhtsa.gov/?nhtsaId=11624458",
+   "https://www.f150forum.com/f118/2018-deceleration-vibration-shudder-449360/",
+   "https://www.nhtsa.gov/?nhtsaId=11234312",
+   "https://static.nhtsa.gov/odi/tsbs/2021/MC-10201668-0001.pdf"
+  ]
+ },
+ "transmission-limp-mode": {
+  "label": "Wrench light and limp mode",
+  "type": "symptom",
+  "system": "transmission",
+  "also": "wrench symbol, powertrain fault, reduced power, stuck in one gear, stuck in 6th gear, limp home, limb mode, transmission warning light, P163E",
+  "summary": "The wrench light means a fault in the engine, the transmission or the four-wheel drive. The computer often limits the truck to protect it: little power, hard shifts or one fixed gear. Trucks got stuck in 6th, 7th or 8th; one left 6th only after a restart.\nMostly a gear or clutch did not do what the computer asked, or the transmission is too hot. Right after a valve body repair, a check engine light with code P163E means that the software does not match the new part (Ford bulletin 22-2339). A dealer's pressure test sets the wrench light too; the shop clears it.",
+  "how": [
+   "Pull over safely, switch off for a few minutes and look for fluid under the truck.",
+   "Check the transmission and coolant temperature before you drive on.",
+   "Read the codes before they are cleared: they tell an engine fault from a transmission fault.",
+   "With normal temperature and no leak, drive gently and straight to a shop.",
+   "Have it towed if it is hot, leaking or stuck in a high gear."
+  ],
+  "caused_by": [
+   "gearbox-shift-codes",
+   "gearbox-overheating",
+   "wrong-solenoid-data",
+   "loose-gearbox-harness",
+   "p0299"
+  ],
+  "related": [
+   "check-engine-light",
+   "scan-tool"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11558947",
+   "https://www.nhtsa.gov/?nhtsaId=11512313",
+   "https://www.nhtsa.gov/?nhtsaId=11545386",
+   "https://www.nhtsa.gov/?nhtsaId=11767228",
+   "https://www.nhtsa.gov/?nhtsaId=11575220",
+   "https://static.nhtsa.gov/odi/tsbs/2025/MC-11024874-0001.pdf",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-tsb-22-2339.shtml",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=112"
+  ]
+ },
+ "gearbox-overheating": {
+  "label": "Transmission overheating",
+  "type": "symptom",
+  "system": "transmission",
+  "also": "transmission overheating, transmission temperature high, hot transmission, transmission fluid venting, smoke under the truck, fluid on exhaust, P0218, transmission over temperature, gearbox overheating",
+  "summary": "Owners in trouble read 240 to 270°F, often with smoke, leaking fluid or a gear that would not change. For comparison: the fluid level is checked at 206 to 215°F. Fluid on a hot exhaust can catch fire.\n- Slipping clutches make the heat.\n- So does a wrong level: one quart too many is enough to overheat and push fluid out. One dealer drained two quarts after fluid had reached the exhaust, so ask who last filled the transmission.",
+  "how": [
+   "Stop in a safe place, select Park, set the parking brake and let it cool.",
+   "Look underneath from the side: with fluid near the exhaust, switch off, keep away and have it towed.",
+   "Have the fluid level checked, above all after a recent fluid change or repair.",
+   "Clean mud and leaves from the radiator and the coolers in front of it. With the engine cold, check the coolant level too.",
+   "Read the codes. If it runs hot again without a load, have the clutches tested and do not drive on."
+  ],
+  "caused_by": [
+   "low-or-worn-gearbox-fluid",
+   "slipping-transmission"
+  ],
+  "leads_to": [
+   "burning-smell"
+  ],
+  "related": [
+   "towing-limits",
+   "overheating",
+   "gearbox-level-check",
+   "cluster-test-mode"
+  ],
+  "sources": [
+   "https://sonnax.com/tech_resources/1255-tips-for-troubleshooting-ford-10-speed-atf-venting-overheating",
+   "https://www.nhtsa.gov/?nhtsaId=11512313",
+   "https://www.nhtsa.gov/?nhtsaId=11653927",
+   "https://www.nhtsa.gov/?nhtsaId=11502713",
+   "https://www.nhtsa.gov/?nhtsaId=11632744",
+   "https://www.nhtsa.gov/?nhtsaId=11650084",
+   "https://www.obd-codes.com/p0218"
+  ]
+ },
+ "rolls-in-park": {
+  "label": "Rolls away in Park",
+  "type": "symptom",
+  "system": "transmission",
+  "also": "rolls in park, park does not hold, truck moved by itself, rollaway, shifter shows park, display shows P but in reverse, 18S09, 18S10",
+  "summary": "The truck moves although lever and display say Park. Two free recalls of April 2018 cover certain trucks with the 10-speed, both a shop visit: 18V-213 (Ford 18S09), a pin that may be missing inside the transmission, and 18V-214 (18S10), a loose clip on the shift cable.\nTrucks outside the recalls rolled too, and three owners were told that nothing was wrong. So set the parking brake first, every time. One 5.0 with a loaded trailer rolled 70 feet with the brake set: chock the wheels on a slope.",
+  "how": [
+   "Every time: foot on the brake, set the parking brake, select Park, then let the pedal go slowly and feel whether the truck holds.",
+   "On a slope turn the front wheels to the curb, and use wheel chocks with a trailer.",
+   "Check your VIN for open recalls and have them done free.",
+   "If it still moves in Park, chock the wheels, do not drive it and have it towed.",
+   "Report it to NHTSA: trucks outside a recall are found through such reports."
+  ],
+  "caused_by": [
+   "missing-park-pin",
+   "loose-shift-cable-clip"
+  ],
+  "fixed_by": [
+   "recall-check"
+  ],
+  "related": [
+   "parking-brake-warning",
+   "flat-tow-neutral",
+   "wrong-gear-column-shift"
+  ],
+  "sources": [
+   "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://www.nhtsa.gov/?nhtsaId=11278179",
+   "https://www.nhtsa.gov/?nhtsaId=11206082",
+   "https://www.nhtsa.gov/?nhtsaId=11256264",
+   "https://www.nhtsa.gov/?nhtsaId=11397708",
+   "https://www.nhtsa.gov/?nhtsaId=11540968",
+   "https://www.nhtsa.gov/?nhtsaId=11773092",
+   "https://www.nhtsa.gov/?nhtsaId=11375652",
+   "https://www.nhtsa.gov/?nhtsaId=11448456",
+   "https://www.nhtsa.gov/?nhtsaId=11320654"
+  ]
+ },
+ "lost-shift-learning": {
+  "label": "Shift memory not learned",
+  "type": "cause",
+  "system": "transmission",
+  "also": "adaptive learning, adaptive tables, KAM, relearn, transmission adaptation, shifts hard after battery or software work, learning cycle not done, TSB 23-2123",
+  "summary": "Hard or late shifts although nothing is broken: the transmission computer has not yet learned how its clutches behave. Normal for several days after a repair, a reset or some engine updates.\nIf it stays without codes, a dealer reloads the software and drives a learning cycle, 0.8 hour of labor. If it returns, suspect a mechanical fault: one relearn lasted 7,000 to 8,000 miles.",
+  "how": [
+   "Read the codes: a stored code means a fault, not missing learning.",
+   "Drive gently for several days through all gears, with full stops, in each drive mode you use.",
+   "If it stays rough, have a dealer load the transmission data again and drive the learning cycle.",
+   "If the roughness comes back within months, have the clutch pressure tested."
+  ],
+  "fixed_by": [
+   "shift-relearn"
+  ],
+  "related": [
+   "engine-software-update",
+   "moving-cdf-sleeve",
+   "worn-cam-phasers"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2023/MC-10234596-0002.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2025/MC-11024874-0001.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2022/MC-10209366-0001.pdf",
+   "https://www.f150forum.com/f129/transmission-relearning-577654/",
+   "https://www.nhtsa.gov/?nhtsaId=11558947"
+  ]
+ },
+ "moving-cdf-sleeve": {
+  "label": "Moving CDF drum sleeve",
+  "type": "cause",
+  "system": "transmission",
+  "also": "CDF drum, CDF cylinder, CDF bushing walking, sleeve migration, drum bushing, 7H351, clutch drum failure, 10R80 failure, superseded bulletin, bulletin history, extended warranty, TSB 18-2274, 21-2315, 21-2357, 22-2139, 22-2428, 23-2123, 23-2152, 23-2176, 23-2250, 23-2350, 24-2046, 24-2101, 25-2018, 25-2126, 25-2301, 26-2226, 26-2241",
+  "summary": "The main mechanical fault of the 10-speed, with every engine. The CDF drum inside carries clutches C, D and F. A sleeve in it creeps out of place, oil pressure leaks past, and shifts turn late, hard or slipping. Fluid and software cannot push it back.\nShow the dealer Ford's repair bulletin 25-2475 of October 2025: a one-hour pressure test, then a new drum cylinder. Newer numbers are for later trucks. Until May 2023 Ford's bulletins blamed only software or the valve body, so a visit that ended with \"normal\" can be worth repeating.\nAfter the powertrain warranty (5 years or 60,000 miles) only an extended service plan covers it; there is no recall. About 60 of 1,967 complaints to NHTSA name this drum, mostly at 53,000 to 100,000 miles.",
+  "how": [
+   "Suspect it when rough shifts start on the first drive of the day, grow over months and return after a reset. It can come without any code.",
+   "Have the clutch pressure test done; its result decides whether this drum is the cause.",
+   "Compare three ways: opening the transmission for the improved parts, a remanufactured transmission, or a new one. Ask for a written warranty.",
+   "Do not cover it up with a tune or additives.",
+   "Stop driving once it loses drive, drops gears at speed or overheats."
+  ],
+  "leads_to": [
+   "gearbox-shift-codes"
+  ],
+  "fixed_by": [
+   "cdf-drum-replacement",
+   "gearbox-replacement"
+  ],
+  "related": [
+   "gearbox-pressure-test",
+   "warranty-left",
+   "sticking-valve-body"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2025/MC-11024874-0001.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2025/MC-11016931-0001.pdf",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=F-150%20SUPER%20CREW&modelYear=2018",
+   "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://www.nhtsa.gov/?nhtsaId=11779261",
+   "https://www.nhtsa.gov/?nhtsaId=11766337",
+   "https://www.nhtsa.gov/?nhtsaId=11558947",
+   "https://static.nhtsa.gov/odi/inv/2024/INRD-PE24030-27773.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2023/MC-10236680-0001.pdf"
+  ]
+ },
+ "sticking-valve-body": {
+  "label": "Sticking valve body",
+  "type": "cause",
+  "system": "transmission",
+  "also": "main control, mechatronic, stuck valves, stuck solenoid, valve body failure, solenoid fault",
+  "summary": "The valve body is the block of valves that sends oil to the clutches. When a valve sticks, shifts come late or hard.\nBuying one is a gamble: one owner reports a cure, others had it replaced once or even twice with no change. Have the clutch pressure tested first, because Ford's newest bulletin blames the clutch drum. One owner was quoted $1,700 in 2021.",
+  "how": [
+   "Read the codes and have the fluid level checked.",
+   "Have the transmission data loaded again and the shifts relearned; that is cheaper than any part.",
+   "Have the clutch pressure tested before you agree to a valve body.",
+   "If the test passes and the trouble stays, have the valve body overhauled, its data loaded and the shifts relearned.",
+   "Stop driving if the transmission slips or runs hot meanwhile."
+  ],
+  "leads_to": [
+   "p0741-p1744",
+   "gearbox-shift-codes",
+   "slipping-transmission"
+  ],
+  "fixed_by": [
+   "valve-body-overhaul"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-tsb-23-2350.shtml",
+   "https://static.nhtsa.gov/odi/tsbs/2023/MC-10234596-0002.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2025/MC-11024874-0001.pdf",
+   "https://www.f150forum.com/f118/cdf-drum-failure-574440/",
+   "https://www.nhtsa.gov/?nhtsaId=11489814",
+   "https://www.nhtsa.gov/?nhtsaId=11378586",
+   "https://www.nhtsa.gov/?nhtsaId=11428597"
+  ]
+ },
+ "low-or-worn-gearbox-fluid": {
+  "label": "Low transmission fluid",
+  "type": "cause",
+  "system": "transmission",
+  "also": "low transmission fluid, burnt fluid, dark fluid, transmission leak, overfilled, wrong ATF, old transmission oil, low gearbox fluid",
+  "summary": "Too little, too much or burnt fluid spoils the shifts and overheats the transmission. There is no dipstick under the hood, so nobody notices. With smoke or a leak, stop: on one 5.0 fluid ran onto the exhaust and the truck dropped a gear at 70 mph.\nThe wrong fluid can damage the 10-speed inside, Ford warns. Fresh fluid does not cure a moved drum sleeve.",
+  "how": [
+   "With the engine off, look from the side for wet spots at the pan, the cooler lines and both ends of the transmission.",
+   "Have the level checked at the fill plug, with warm fluid on level ground.",
+   "Judge the fluid: dark with a burnt smell means the clutches may be worn already.",
+   "Repair the leak first, then change fluid and filter with exactly the right type.",
+   "Do not drive on with a low level; the clutches burn."
+  ],
+  "caused_by": [
+   "gearbox-fluid-leak"
+  ],
+  "fixed_by": [
+   "gearbox-fluid-change"
+  ],
+  "parts": [
+   "mercon-ulv"
+  ],
+  "related": [
+   "gearbox-level-check"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=359",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-47093.shtml",
+   "https://sonnax.com/tech_resources/1255-tips-for-troubleshooting-ford-10-speed-atf-venting-overheating",
+   "https://www.nhtsa.gov/?nhtsaId=11520190",
+   "https://www.nhtsa.gov/?nhtsaId=11613537",
+   "https://www.nhtsa.gov/?nhtsaId=11762071",
+   "https://www.nhtsa.gov/?nhtsaId=11766337"
+  ]
+ },
+ "torque-converter-fault": {
+  "label": "Torque converter fault",
+  "type": "cause",
+  "system": "transmission",
+  "also": "torque converter clutch, TCC, lockup clutch, converter shudder, lock-up, slipping converter, P0740, P0741, P0742",
+  "summary": "The torque converter joins engine and transmission. If the clutch inside it grabs and lets go, the truck shudders at light throttle, mostly at a steady speed.\nPlugs, coils, old fluid and lost shift learning feel the same and cost far less, so check them first. On a truck built up to November 20, 2017, P0741 together with P1744 points to a valve in the valve body, not to the converter (bulletin 20-2117).",
+  "how": [
+   "Read the codes and rule out an engine misfire.",
+   "Check fluid level and color, and change old fluid.",
+   "Have the shifts relearned and test again at the speed where it shuddered.",
+   "Let a passenger or a shop watch engine and transmission speed on a scan tool: a difference that jumps while the converter is locked means it slips.",
+   "Replace the converter only after that proof, because the transmission has to come out."
+  ],
+  "fixed_by": [
+   "torque-converter-replacement"
+  ],
+  "related": [
+   "p0741-p1744",
+   "gearbox-overheating",
+   "gearbox-fluid-change"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-tsb-20-2117.shtml",
+   "https://www.nhtsa.gov/?nhtsaId=11234312",
+   "https://www.nhtsa.gov/?nhtsaId=11756484",
+   "https://static.nhtsa.gov/odi/tsbs/2020/MC-10174402-0001.pdf"
+  ]
+ },
+ "wrong-solenoid-data": {
+  "label": "Wrong solenoid data, P163E",
+  "type": "cause",
+  "system": "transmission",
+  "also": "P163E, solenoid strategy, solenoid characterization, solenoid ID, TCM programming after valve body, TSB 21-2423, TSB 22-2339, SSM 50030, SSM 50058",
+  "summary": "Every valve body has its own numbers for its solenoids, the small electric oil valves. After a new valve body the shop must enter the 13-digit number: the 12-digit one sets P163E and the check engine light. Wrong data can also make shifts harsh or late.\nNo part is bad. Have the shop that did the work load the data again, and show it Ford's repair bulletin 22-2339.",
+  "how": [
+   "Ask yourself whether the trouble began right after work on the transmission.",
+   "Read the codes.",
+   "Go back to the shop that did the work and have the solenoid data loaded again, then the shifts relearned.",
+   "Only if that changes nothing, look for a mechanical fault."
+  ],
+  "leads_to": [
+   "harsh-shifting",
+   "check-engine-light"
+  ],
+  "fixed_by": [
+   "shift-relearn"
+  ],
+  "related": [
+   "valve-body-overhaul"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-tsb-22-2339.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-tsb-24-2101.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-tsb-23-2350.shtml"
+  ]
+ },
+ "loose-shift-cable-clip": {
+  "label": "Loose shift cable clip",
+  "type": "cause",
+  "system": "transmission",
+  "also": "18V-214, 18S10, shifter cable, gear display wrong, lever does not match gear, shift cable recall",
+  "summary": "Only certain 2018 F-150s with the 10-speed, built up to February 16, 2018: a clip on the shift cable may be loose, so the lever says Park while the transmission is in another gear. Under recall 18V-214 (Ford 18S10) of April 2018 a dealer checks and seats the clip, free, in a shop visit.\nIn 2023 one owner's display said Park while the truck was in Reverse; whether the clip was the reason is not known.",
+  "how": [
+   "Always set the parking brake before you let go of the brake pedal.",
+   "With your foot on the brake, move the lever through all positions and see if the display follows.",
+   "Check the VIN for open recalls and have a dealer seat the clip free.",
+   "If the truck moves in Park, do not drive it; chock the wheels and have it towed."
+  ],
+  "fixed_by": [
+   "recall-check"
+  ],
+  "related": [
+   "missing-park-pin",
+   "wrong-gear-column-shift"
+  ],
+  "sources": [
+   "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://www.nhtsa.gov/?nhtsaId=11540968",
+   "https://static.nhtsa.gov/odi/rcl/2018/RCLRPT-18V214-5300.PDF"
+  ]
+ },
+ "missing-park-pin": {
+  "label": "Missing Park roll pin",
+  "type": "cause",
+  "system": "transmission",
+  "also": "18V-213, 18S09, roll pin, park pawl, park function lost",
+  "summary": "Only certain 2017-2018 trucks with the 10-speed, 142 vehicles in the US with three other models included: a roll pin may be missing inside the transmission. Park can then stop holding although lever and display say Park. Under recall 18V-213 (Ford 18S09) of April 2018 the dealer checks for the pin and installs a missing one, free, in a shop visit.\nAsk about it for a transmission replaced later, too: one owner was refused because of the mileage. Ford's recall line is 1-866-436-7332.",
+  "how": [
+   "Set the parking brake before you let go of the brake pedal, every time.",
+   "Check the VIN for open recalls and ask for proof that the inspection was done.",
+   "Have a missing pin installed; that costs you nothing.",
+   "If the truck rolls in Park, chock the wheels, do not drive it and have it towed."
+  ],
+  "fixed_by": [
+   "recall-check"
+  ],
+  "related": [
+   "gearbox-replacement"
+  ],
+  "sources": [
+   "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://www.nhtsa.gov/?nhtsaId=11773092",
+   "https://www.nhtsa.gov/?nhtsaId=11397708",
+   "https://static.nhtsa.gov/odi/rcl/2018/RCLRPT-18V213-7291.PDF"
+  ]
+ },
+ "gearbox-shift-codes": {
+  "label": "P0729-P2708 shift codes",
+  "type": "code",
+  "system": "transmission",
+  "also": "P0729, P0731, P0732, P0733, P0734, P0735, P0736, P0751, P0752, P0756, P0757, P0761, P0762, P0766, P0767, P076F, P0771, P0772, P07D9, P07F6, P07F7, P2700, P2701, P2702, P2703, P2704, P2705, P2707, P2708, incorrect gear ratio, gear ratio error, friction element apply time",
+  "summary": "A gear or clutch of the 10-speed did not do what the computer asked.\n- Wrong ratio: P0732 2nd gear, P0734 4th, P076F 7th, P07F6 9th, P07F7 10th.\n- Oil valves (solenoids): P0751 to P0772.\n- Clutch timing: P2700 to P2708.\nThe code names the gear, not the broken part: often the CDF drum, sometimes low fluid or a sticking valve.",
+  "how": [
+   "Write down all codes and their stored data before anything is cleared.",
+   "Look for leaks and have the fluid level checked.",
+   "Have the transmission data loaded again and the shifts relearned.",
+   "If a code returns, have the clutch pressure tested.",
+   "Do not tow or drive fast while a ratio code keeps coming back."
+  ],
+  "caused_by": [
+   "low-or-worn-gearbox-fluid"
+  ],
+  "leads_to": [
+   "check-engine-light"
+  ],
+  "fixed_by": [
+   "cdf-drum-replacement"
+  ],
+  "related": [
+   "scan-tool"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2025/MC-11024874-0001.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2023/MC-10234596-0002.pdf",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-tsb-23-2350.shtml",
+   "https://www.nhtsa.gov/?nhtsaId=11766549",
+   "https://www.nhtsa.gov/?nhtsaId=11592755",
+   "https://www.nhtsa.gov/?nhtsaId=11766959",
+   "https://www.nhtsa.gov/?nhtsaId=11776841",
+   "https://www.nhtsa.gov/?nhtsaId=11604166",
+   "https://www.nhtsa.gov/?nhtsaId=11564336",
+   "https://www.nhtsa.gov/?nhtsaId=11766337"
+  ]
+ },
+ "p0741-p1744": {
+  "label": "P0741 with P1744",
+  "type": "code",
+  "system": "transmission",
+  "also": "P0741, P1744, torque converter clutch stuck off, TCC, converter clutch performance, TSB 18-2160",
+  "summary": "Only early trucks with the 10-speed, built up to November 20, 2017: the clutch in the torque converter does not lock as it should. The cause is a sticking valve in the valve body, not the converter. Show the dealer Ford's repair bulletin 20-2117, which calls for a new main valve body.",
+  "how": [
+   "Look up the build date on the driver's door label.",
+   "Have the fluid level checked and all codes noted.",
+   "Have the valve body replaced, its data loaded and the shifts relearned.",
+   "If the code returns with a new valve body, have the converter itself tested."
+  ],
+  "leads_to": [
+   "check-engine-light"
+  ],
+  "fixed_by": [
+   "valve-body-overhaul"
+  ],
+  "related": [
+   "gearbox-speed-codes"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-tsb-20-2117.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-tsb18-2160.shtml"
+  ]
+ },
+ "shift-relearn": {
+  "label": "Reset and relearn shifts",
+  "type": "fix",
+  "system": "transmission",
+  "also": "adaptive learning drive cycle, clear adaptive tables, clear KAM, transmission reset, FORScan relearn, reprogram transmission, TCM update, TSB 23-2123",
+  "summary": "The cheapest first try for rough shifts without codes. A dealer reloads the transmission software and drives a learning cycle, 0.8 hour. Owners clear the shift memory with FORScan, then drive gently through all gears in each drive mode.\nExpect firm shifts for several days. It cannot cure a mechanical fault: with codes stored or drive lost, test instead.",
+  "parts": [
+   "scan-tool"
+  ],
+  "related": [
+   "gearbox-fluid-change"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2023/MC-10234596-0002.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2025/MC-11024874-0001.pdf",
+   "https://www.f150forum.com/f129/transmission-relearning-577654/",
+   "https://www.nhtsa.gov/?nhtsaId=11558947",
+   "https://www.nhtsa.gov/?nhtsaId=11782616"
+  ]
+ },
+ "cdf-drum-replacement": {
+  "label": "CDF drum replacement",
+  "type": "fix",
+  "system": "transmission",
+  "also": "CDF cylinder, JL3Z-7H351-B, PC3Z-7B177-A, 10R80 rebuild, transmission overhaul, drum repair cost, TSB 25-2475",
+  "summary": "The transmission must come out. Always new: CDF cylinder JL3Z-7H351-B, clutch and planetary container cylinder PC3Z-7B177-A, bolts, seals. Ford allows 13.1 hours on a 3.5 EcoBoost 4x4, 11.8 on a 4x2.\nDealers asked $4,000 to $9,300, others $4,500 to $7,000. Get both cylinders on the bill and a written warranty: one 5.0 without the second failed again within 25,000 miles, with a sticking valve and burnt clutches too.",
+  "related": [
+   "shift-relearn",
+   "gearbox-replacement",
+   "gearbox-pressure-test"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2025/MC-11024874-0001.pdf",
+   "https://www.nhtsa.gov/?nhtsaId=11785341",
+   "https://www.nhtsa.gov/?nhtsaId=11558947",
+   "https://www.nhtsa.gov/?nhtsaId=11762071",
+   "https://www.nhtsa.gov/?nhtsaId=11763889",
+   "https://www.f150forum.com/f118/cdf-drum-failure-574440/",
+   "https://www.nhtsa.gov/?nhtsaId=11639248",
+   "https://www.nhtsa.gov/?nhtsaId=11638871"
+  ]
+ },
+ "valve-body-overhaul": {
+  "label": "Valve body overhaul",
+  "type": "fix",
+  "system": "transmission",
+  "also": "main control overhaul, solenoids, valve body replacement cost, 7A100, TSB 23-2123",
+  "summary": "Cleaning or replacing the valve body above the transmission pan: 4.5 hours with the 3.5 or 2.7 EcoBoost; one quote was $1,700 in 2021.\nGet the clutch pressure test first: Ford's newest bulletin, 25-2475, blames the drum sleeve, which no valve body cures. A new one needs its solenoid data loaded and a relearn. Hot fluid burns: let it cool.",
+  "related": [
+   "gearbox-fluid-change",
+   "shift-relearn"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2025/MC-11024874-0001.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2023/MC-10234596-0002.pdf",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-tsb-22-2339.shtml",
+   "https://www.nhtsa.gov/?nhtsaId=11428597",
+   "https://www.nhtsa.gov/?nhtsaId=11489814"
+  ]
+ },
+ "gearbox-replacement": {
+  "label": "Replacement transmission",
+  "type": "fix",
+  "system": "transmission",
+  "also": "new transmission, remanufactured 10R80, used transmission, Jasper, transmission replacement cost, transmission swap, replacement gearbox",
+  "summary": "Worth comparing when the clutches are burnt. Owners' prices:\n- New Ford unit: $7,300 to $11,000 installed, $4,999 alone.\n- Remanufactured: $6,600 to $8,500 installed; Jasper gives 3 years or 100,000 miles.\n- Used, from a 2023 or newer truck: from $1,500; fit not confirmed.\nAsk whether the warranty covers labor. The shop must load the solenoid data and relearn the shifts.",
+  "related": [
+   "shift-relearn",
+   "wrong-solenoid-data",
+   "dealer-or-independent",
+   "warranty-left"
+  ],
+  "sources": [
+   "https://www.f150forum.com/f118/cdf-drum-failure-574440/",
+   "https://www.f150forum.com/f118/10r80-replacement-options-571099/",
+   "https://www.nhtsa.gov/?nhtsaId=11762071",
+   "https://www.nhtsa.gov/?nhtsaId=11558947",
+   "https://www.nhtsa.gov/?nhtsaId=11745829",
+   "https://www.nhtsa.gov/?nhtsaId=11640984",
+   "https://www.nhtsa.gov/?nhtsaId=11650592",
+   "https://www.nhtsa.gov/?nhtsaId=11647654"
+  ]
+ },
+ "gearbox-fluid-change": {
+  "label": "New transmission fluid",
+  "type": "fix",
+  "system": "transmission",
+  "also": "does new fluid help, transmission fluid change, lifetime fluid, drain and fill, flush, ATF change, transmission service, filter, new gearbox fluid",
+  "summary": "The cure for a low level or burnt fluid, not for a moved drum sleeve: one truck flushed at 80,000 miles still had the sleeve fault at 99,737.\n- When: Ford's plan says 150,000 miles, and its lists for towing, dust and long idling name no shorter interval, though an example in the manual speaks of 30,000. Some owners choose 30,000 to 60,000; no proof that it helps.\n- Fluid: only MERCON ULV (XT-12-QULV), no additives. A dry transmission takes about 13.1 quarts, a normal change much less.\n- Parts: filter HL3Z-7A098-A, pan gasket HL3Z-7A191-B, seal 7T4Z-7Z302-A.\n- Price: one Raptor owner's estimate is $850 to $1,000.\nThe level is set with hot fluid on a level lift: a job for a shop.",
+  "parts": [
+   "mercon-ulv"
+  ],
+  "related": [
+   "gearbox-level-check",
+   "service-schedule"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11766337",
+   "https://static.nhtsa.gov/odi/tsbs/2023/MC-10234596-0002.pdf",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=438",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=439",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=566",
+   "https://www.fordraptorforum.com/threads/planning-ahead-for-the-cdf-drum-10r80-rebuild.111150/",
+   "https://sonnax.com/tech_resources/1255-tips-for-troubleshooting-ford-10-speed-atf-venting-overheating",
+   "https://www.f150hub.com/maintenance/3.5l-ecoboost-f-150-maintenance-schedule.html"
+  ]
+ },
+ "gearbox-pressure-test": {
+  "label": "Clutch pressure test",
+  "type": "topic",
+  "system": "transmission",
+  "also": "PVT test, CDF calculator, clutch leakage test, line pressure test, leak rate, TSB 25-2475 test, gearbox pressure test",
+  "summary": "The one-hour dealer test from Ford's repair bulletin 25-2475 that shows whether the CDF drum sleeve has moved. It compares the oil pressure of clutches A and C.\n- C against A red: the CDF cylinder is replaced.\n- Green: the fault is elsewhere.\n- A itself red: clutch A is checked; the bulletin does not apply.\nA fault that shows only up to 121°F must be tested that cold: leave the truck overnight. Ask for the printout. Dealers without the test kit can use ordinary pressure gauges. Dealers charged $145 and $250 for a diagnosis.",
+  "related": [
+   "gearbox-shift-codes",
+   "dealer-or-independent",
+   "buy-gearbox-drive"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2025/MC-11024874-0001.pdf",
+   "https://www.nhtsa.gov/?nhtsaId=11779261",
+   "https://www.nhtsa.gov/?nhtsaId=11655872",
+   "https://www.nhtsa.gov/?nhtsaId=11634275"
+  ]
+ },
+ "gearbox-bulletins": {
+  "label": "Transmission bulletins",
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-tsb-18-2274.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-tsb-23-2350.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-tsb-24-2101.shtml",
+   "https://static.nhtsa.gov/odi/tsbs/2026/MC-11032697-0001.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2026/MC-11032750-0001.pdf"
+  ],
+  "same_as": "moving-cdf-sleeve"
+ },
+ "gearbox-level-check": {
+  "label": "Transmission fluid check",
+  "type": "topic",
+  "system": "transmission",
+  "also": "no dipstick, transmission dipstick, fill plug, check transmission fluid, overfilled transmission, fluid indicator, gearbox fluid check",
+  "summary": "There is no dipstick under the hood; the manual leaves this check to a dealer. A marked indicator at the transmission's own fill plug is read with the engine running in Park, the truck level and the fluid at 206 to 215°F. On the 2018 F-150 the level belongs in the middle of area B; other models use other marks.\nOne quart too many can overheat the transmission and push fluid out, so ask for the check after any leak, repair or fluid change. It needs a level lift, never a jack.",
+  "related": [
+   "mercon-ulv",
+   "dealer-or-independent"
+  ],
+  "sources": [
+   "https://sonnax.com/tech_resources/1255-tips-for-troubleshooting-ford-10-speed-atf-venting-overheating",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=359",
+   "https://www.lightningerevforum.com/forum/attachments/10r80-transmission-fluid-level-check-pdf.63955"
+  ]
+ },
+ "mercon-ulv": {
+  "label": "Mercon ULV fluid",
+  "type": "part",
+  "system": "transmission",
+  "also": "transmission fluid type, ATF, XT-12-QULV, WSS-M2C949-A, Mercon LV difference, additive, 10R80 oil, SSM 47093",
+  "summary": "The only fluid Ford allows in the 10-speed: Motorcraft Mercon ULV, XT-12-QULV, specification WSS-M2C949-A. Any other can damage the transmission inside, Ford warns; additives and cleaners are forbidden. Beware with the 2.7: the manual prints Mercon LV on its page, but that belongs in the transfer case. Ford's service message 47093 asks for ULV in every 10-speed.\nA dry transmission holds about 13.1 quarts; a normal change takes much less.",
+  "related": [
+   "axle-transfer-fluids"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-47093.shtml",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=439",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=438",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=359",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=425"
+  ]
+ },
+ "noise-grinding": {
+  "label": "Grinding noise",
+  "type": "symptom",
+  "system": "four-wheel-drive",
+  "also": "grinding front wheel, ratcheting, clicking, metal on metal, buzzing when accelerating, sounds like a bad turbo, IWE noise, grinding in 2WD",
+  "summary": "On a 4x4, grinding or ratcheting from a front wheel in two-wheel drive is mostly a front hub that locks only halfway. It can start before 15,000 miles, often at 55 to 70 mph or while accelerating, and can sound like a bad turbo; Ford says turbos were replaced for nothing.\nTest: shift to 4H on a loose or slippery surface. If the noise stops, it is the hubs.\nGrinding only while braking: worn pads. Rising with speed and changing in curves: a wheel bearing.",
+  "how": [
+   "Note when it comes: in 2H, only when braking, or rising with speed. Each points to a different part.",
+   "On a loose or slippery straight road, shift to 4H. If the noise stops, the front hubs are the cause.",
+   "Look through the wheels at the brake pads and rotors, front and rear.",
+   "Have the vacuum lines, the check valve and both front hubs tested with a hand pump.",
+   "Have it repaired soon: the locking teeth wear with every episode.",
+   "Stop driving if a wheel has play or the brakes grind metal on metal."
+  ],
+  "caused_by": [
+   "half-engaged-front-hub",
+   "worn-wheel-bearing",
+   "worn-or-sticking-brakes",
+   "gearbox-housing-rattle"
+  ],
+  "related": [
+   "noise-whine"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2024/MC-11005305-0001.pdf",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-49355.shtml",
+   "https://www.nhtsa.gov/?nhtsaId=11759735",
+   "https://www.nhtsa.gov/?nhtsaId=11386285",
+   "https://www.nhtsa.gov/?nhtsaId=11422781",
+   "https://www.nhtsa.gov/?nhtsaId=11504947",
+   "https://www.nhtsa.gov/?nhtsaId=11614263"
+  ]
+ },
+ "noise-whine": {
+  "label": "Whine or hum",
+  "type": "symptom",
+  "system": "four-wheel-drive",
+  "also": "whining noise, howl, humming, whirring, gearbox whine, axle howl, noise that rises with speed, transmission pump whine, SSM 47515, SSM 47812, SSM 51419, SSM 51939",
+  "summary": "First find out what it follows.\n- Engine revs, even in Park, louder when warm: gears at the front of the 10-speed. Ford calls a small whine there normal and harmless.\n- Road speed, changing as you go on and off the gas: rear axle, usually the pinion bearing.\n- Road speed, changing in a curve: wheel bearing.\n- Road surface: tires.\nHave a howl that gets louder looked at soon: an axle bearing that seizes can lock the rear wheels.",
+  "how": [
+   "Raise the revs a little in Park: a whine that follows them comes from transmission or engine, not from the axles.",
+   "On the road, hold the speed and lift off the gas. If the noise changes, suspect the rear axle.",
+   "Steer gently left and right on an empty road. If it changes, suspect a wheel bearing.",
+   "Rotate the tires and see whether the hum moves.",
+   "Have the axle oil checked for level and metal, and stop driving if the howl gets loud."
+  ],
+  "caused_by": [
+   "worn-pinion-bearing",
+   "worn-wheel-bearing",
+   "uneven-tire-wear",
+   "transfer-case-fault"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-47812.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-51939.shtml",
+   "https://fordraptorforum.com/threads/gen-2-pinion-bearing-failure-new-part-from-ford.96619/post-2031143",
+   "https://www.nhtsa.gov/?nhtsaId=11194349",
+   "https://www.nhtsa.gov/?nhtsaId=11571961",
+   "https://www.nhtsa.gov/?nhtsaId=11457733"
+  ]
+ },
+ "half-engaged-front-hub": {
+  "label": "Half-engaged front hub",
+  "type": "cause",
+  "system": "four-wheel-drive",
+  "also": "IWE, integrated wheel end, front hub actuator, hub lock, ESOF, TCCM, TOD, SSM 47141, TSB 18-2273, SSM 48082, TSB 19-2252, TSB 20-2013, TSB 20-2028, TSB 20-2189, TSB 20-2278, TSB 20-2307, TSB 21-2076, TSB 22-2219",
+  "summary": "On any 4x4: in two-wheel drive, vacuum keeps the front hubs unlocked. If it is too weak, a locking ring touches the axle teeth and grinds. The 4x4 knob decides the repair:\n- Only 2H, 4H, 4L: newer software for the four-wheel-drive computer, then a vacuum check. The hubs then stay locked for the first half mile after a start above 32°F, on purpose.\n- With 4A: the vacuum line is removed and capped.\nShow the dealer Ford's repair bulletin 24-2188. It leaves out the Raptor; the last one with Raptor parts is 21-2076.",
+  "how": [
+   "When it grinds, shift to 4H on a loose surface: if it stops, this is it.",
+   "Look at the 4x4 knob: does it have a 4A position or only 2H, 4H and 4L?",
+   "With 4A, the dealer takes out the vacuum supply line and caps both ends.",
+   "Without 4A, have the newer four-wheel-drive software loaded, then the check valve, the hoses and each hub tested with a vacuum pump.",
+   "Replace the part that leaks, and worn locking teeth with it."
+  ],
+  "fixed_by": [
+   "front-hub-repair"
+  ],
+  "related": [
+   "using-4wd"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2024/MC-11005305-0001.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2020/MC-10170914-0001.pdf",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-tsb-21-2076.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-tsb-20-2307.shtml",
+   "https://www.nhtsa.gov/?nhtsaId=11422781",
+   "https://www.nhtsa.gov/?nhtsaId=11386285",
+   "https://www.nhtsa.gov/?nhtsaId=11630918",
+   "https://static.nhtsa.gov/odi/tsbs/2022/MC-10214754-0001.pdf"
+  ]
+ },
+ "hub-vacuum-leak": {
+  "label": "Front hub vacuum leak",
+  "type": "cause",
+  "system": "four-wheel-drive",
+  "also": "IWE check valve, vacuum line, vacuum hose, vacuum reservoir, FL3Z-3A788-B, FL3Z-7A785-A, FL3Z-3C125-A, SSM 47360",
+  "summary": "The usual reason for grinding front hubs: a weak check valve, a cracked hose or a leaking hub actuator lets the vacuum drop. Ford says to suspect the check valve first.\n- Test with a hand pump: 20 in Hg may fall by no more than 0.5 per minute. Then test each hub alone.\n- Parts, not for the Raptor: vacuum lines FL3Z-7A785-A, hose to the hubs FL3Z-3C125-A; the check valve goes by VIN.",
+  "how": [
+   "Engine off, wheels chocked, truck on stands: never reach behind a wheel while only a jack holds the truck.",
+   "Follow the small hoses from the vacuum reservoir to both front wheels and look for cracks, rubbing and water.",
+   "Replace the check valve first; it is cheap and quick.",
+   "Test the whole system with a hand vacuum pump, then each hub alone.",
+   "Replace the part that loses vacuum."
+  ],
+  "leads_to": [
+   "noise-grinding",
+   "half-engaged-front-hub"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2020/MC-10170914-0001.pdf",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-47360.shtml",
+   "https://static.nhtsa.gov/odi/tsbs/2024/MC-11005305-0001.pdf"
+  ]
+ },
+ "worn-pinion-bearing": {
+  "label": "Worn rear pinion bearing",
+  "type": "cause",
+  "system": "four-wheel-drive",
+  "also": "rear differential whine, rear end howl, axle bearing, rear axle rebuild cost, differential failure",
+  "summary": "A howl from the rear axle that grows with speed: the bearing where the driveshaft enters is worn. Do not put it off: when the rear axle of one 5.0 locked on the highway, the truck skidded and was on fire when it stopped.\nIt is rare: reported at 7,000 miles with the 3.5 EcoBoost and at 42,000 with the 5.0. Raptor owners name 30,000 to 150,000 miles; a Ford technician blames old or dirty axle oil. Water does it too: one 5.0 let it in through the axle vent, twice.",
+  "how": [
+   "On a flat road, hold a steady speed, then lift off: a howl that changes comes from the axle.",
+   "Rule out tires by rotating them.",
+   "With the truck level on stands, drain a little axle oil: metal flakes or milky oil prove it.",
+   "Have pinion bearing and seal replaced early, before the gears are damaged. That is a job for a differential shop.",
+   "Stop driving if it howls loudly, gets hot or the driveshaft has play."
+  ],
+  "caused_by": [
+   "axle-seal-leak"
+  ],
+  "fixed_by": [
+   "axle-repair"
+  ],
+  "related": [
+   "driveshaft-fault",
+   "axle-transfer-fluids"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11194349",
+   "https://www.nhtsa.gov/?nhtsaId=11571961",
+   "https://www.nhtsa.gov/?nhtsaId=11651257",
+   "https://www.nhtsa.gov/?nhtsaId=11311358",
+   "https://fordraptorforum.com/threads/gen-2-pinion-bearing-failure-new-part-from-ford.96619/post-2031143",
+   "https://fordraptorforum.com/threads/gen-2-pinion-bearing-failure-new-part-from-ford.96619/page-3"
+  ]
+ },
+ "driveshaft-fault": {
+  "label": "Driveshaft fault",
+  "type": "cause",
+  "system": "four-wheel-drive",
+  "also": "drive shaft vibration, U-joint, universal joint, carrier bearing, slip yoke, unbalanced driveshaft, driveline vibration, one-piece driveshaft",
+  "summary": "An unbalanced or worn driveshaft shakes the whole truck, more in the seat than in the steering wheel, and can clunk as you go on and off the gas.\nA new shaft cured two trucks, but two others still shook at 60 mph, so have the tires measured first. On one 2.7 the shaft broke in two while braking: with a loose joint, do not drive.",
+  "how": [
+   "Note the speed of the shake. On an empty, straight road, engine running, select Neutral at that speed: if it stays, it is wheels or driveshaft.",
+   "Have the tires balanced and measured for roundness first.",
+   "Engine off, wheels chocked, truck on stands: feel the joints for play and look for a missing balance weight.",
+   "Let a driveshaft shop check whether the shaft is bent and balance it before you buy a new one.",
+   "Do not drive with a loose joint: the shaft can break or drop."
+  ],
+  "fixed_by": [
+   "driveshaft-repair"
+  ],
+  "related": [
+   "transmission-shudder"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11672015",
+   "https://www.nhtsa.gov/?nhtsaId=11661637",
+   "https://www.nhtsa.gov/?nhtsaId=11118754",
+   "https://www.nhtsa.gov/?nhtsaId=11471859",
+   "https://www.f150forum.com/f118/60mph-vibration-577599/"
+  ]
+ },
+ "front-hub-repair": {
+  "label": "Front hub repair",
+  "type": "fix",
+  "system": "four-wheel-drive",
+  "also": "IWE actuator replacement, HL1Z-3C247-A, HL1Z-3C247-B, cap vacuum line, delete IWE, TCCM reprogram",
+  "summary": "Cures grinding front hubs. The 4x4 knob decides how:\n- Only 2H, 4H, 4L: newer four-wheel-drive software, a vacuum test, then only failed parts, such as hub actuator HL1Z-3C247-A. Ford's 2020 bulletin allowed 0.8 to 2.6 hours; the newest pays the actual time.\n- With 4A (not the Raptor): the vacuum line is removed and capped. The hubs then stay locked; one owner lost 3 to 4 mpg.\nBrake and axle nut come off: use stands.",
+  "fixes": [
+   "noise-grinding",
+   "hub-vacuum-leak"
+  ],
+  "related": [
+   "worn-wheel-bearing",
+   "poor-fuel-economy"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2024/MC-11005305-0001.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2020/MC-10170914-0001.pdf",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-tsb-20-2307.shtml",
+   "https://www.nhtsa.gov/?nhtsaId=11496164",
+   "https://www.nhtsa.gov/?nhtsaId=11484972"
+  ]
+ },
+ "using-4wd": {
+  "label": "Using 4H, 4L and locker",
+  "type": "topic",
+  "system": "four-wheel-drive",
+  "also": "shift on the fly, 4x4 high, 4x4 low, electronic locking differential, e-locker, 4A, 4WD on dry pavement, axle code, limited slip, ESOF",
+  "summary": "XL and XLT have 2H, 4H and 4L, from the Lariat up also 4A.\n- 4H and 4L: only on loose or slippery ground, never on dry pavement.\n- Into 4H: on the move, foot off the gas, not while the rear wheels spin.\n- Into 4L: 3 mph or less, in Neutral. If asked, roll forward 5 feet in gear.\n- Rear locker, if equipped (axle code with an L on the door label): pull the knob, not on dry pavement. It locks below 20 mph, in 4L below 56.",
+  "related": [
+   "tire-limits",
+   "winter-care"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=215",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=216",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=223",
+   "https://fifthwheelst.com/documents/ford/2018_Ford_F150.pdf",
+   "https://www.f150forum.com/attachments/2015-2020-ford-f150-118/2019-f-150-order-guide-revised-12-1-18-433130/2018-f150-order-guide-050218-551220d1543778068dl"
+  ]
+ },
+ "vibration": {
+  "label": "Vibration while driving",
+  "type": "symptom",
+  "system": "suspension",
+  "also": "shimmy, shakes at 60 mph, steering wheel shakes, seat vibrates, wobble, highway vibration, shakes when braking",
+  "summary": "Where and when it shakes tells most of it.\n- Steering wheel, at highway speed: front tires, wheels or a hub bearing.\n- Seat and floor, at 60 to 70 mph: rear tires or driveshaft.\n- Only at certain revs or gears: engine or transmission.\n- Only while braking: uneven rotors.\nStart with the tires. One owner had them balanced three times in vain and then ruled them out; a machine that also measures roundness finds what plain balancing misses (rule of thumb). A new driveshaft cured two trucks, but not two others. If it starts suddenly or a wheel wobbles, stop.",
+  "how": [
+   "Check the lug nuts, tire pressures, and all tires for bulges and lost weights.",
+   "Note speed, gear and place: steering wheel, seat or brake pedal.",
+   "At the speed where it shakes, select Neutral on an empty, straight road, engine running. If it stays, it is wheels or driveshaft; if not, engine or transmission.",
+   "Have the wheels balanced on a machine that also measures roundness.",
+   "Then have driveshaft, wheel bearings and front joints checked.",
+   "Stop at once if it starts suddenly or a wheel wobbles."
+  ],
+  "caused_by": [
+   "bad-tire-or-wheel",
+   "driveshaft-fault",
+   "worn-wheel-bearing",
+   "uneven-brake-rotors"
+  ],
+  "sources": [
+   "https://www.f150forum.com/f118/60mph-vibration-577599/",
+   "https://www.nhtsa.gov/?nhtsaId=11672015",
+   "https://www.nhtsa.gov/?nhtsaId=11118754",
+   "https://www.nhtsa.gov/?nhtsaId=11559308",
+   "https://www.f150forum.com/f118/2018-deceleration-vibration-shudder-449360/"
+  ]
+ },
+ "noise-clunk": {
+  "label": "Clunk or knock",
+  "type": "symptom",
+  "system": "suspension",
+  "also": "clunk over bumps, front end clunk, knock when turning, thud when starting, clunk on and off gas, rattle over bumps, pop from the front",
+  "summary": "When it clunks shows where to look.\n- Over bumps, from the front: loose arm bolts, a worn ball joint, bushing, bar link or shock mount.\n- As you go on and off the gas, or stop: play in the driveshaft, the transmission or its mount.\n- Once, while the engine starts in Park: Ford calls a light rocking normal; mostly the 5.0 does it.\n- In the steering wheel: a loose bolt, which is dangerous.\nA clunk together with wandering steering is urgent: have it checked before you drive.",
+  "how": [
+   "Rule out loose things first: jack, spare wheel, hitch, bed load.",
+   "Parked, with the parking brake set, have a helper rock the truck and turn the steering wheel while you listen at each corner. Keep hands and head away from wheels and springs.",
+   "With the truck on stands, check arm bolts, ball joints, bar links and strut mounts for play.",
+   "Repair what moves, then have the alignment measured.",
+   "Do not drive with a loose arm, ball joint or steering wheel."
+  ],
+  "caused_by": [
+   "loose-control-arm-bolts",
+   "worn-ball-joint",
+   "worn-struts-links",
+   "driveshaft-fault",
+   "loose-steering-wheel-bolt"
+  ],
+  "sources": [
+   "https://www.f150forum.com/f118/front-end-clunk-521430/",
+   "https://www.f150forum.com/f118/clunk-over-bumps-490268/",
+   "https://www.nhtsa.gov/?nhtsaId=11269273",
+   "https://www.f150forum.com/f118/single-clunk-when-starting-engine-383628/index45/",
+   "https://www.nhtsa.gov/?nhtsaId=11220245"
+  ]
+ },
+ "pulling-to-one-side": {
+  "label": "Pulls or wanders",
+  "type": "symptom",
+  "system": "suspension",
+  "also": "drifts left, drifts right, wanders on the highway, lane drift, steering pulls, pulls when braking, loose steering, darting, SSM 47638",
+  "summary": "The truck drifts to one side or needs constant small corrections. Look first at tires, pressures, a dragging brake and loose arm bolts. One truck pulled left on front tires that had worn wavy within six months.\nA new steering gear is a poor first guess: one 5.0 got one, plus three alignments, and still wandered. Ask the dealer for the pull and drift test in Ford's service message 47589. With lane keeping switched on, a gentle tug at the wheel is normal.",
+  "how": [
+   "Set all tires to the door label pressure and switch lane keeping off, if equipped, for the test.",
+   "Drive a flat road in both directions: a pull that changes sides comes from the road.",
+   "Swap the front tires left to right. If the pull changes sides, it is a tire.",
+   "After a drive without hard braking, hold your hand near each wheel without touching it: a hot one means a dragging brake.",
+   "Have arm bolts, ball joints and the alignment checked.",
+   "Stop driving if the steering feels loose or jerks by itself."
+  ],
+  "caused_by": [
+   "misalignment",
+   "loose-control-arm-bolts",
+   "worn-or-sticking-brakes",
+   "bad-tire-or-wheel"
+  ],
+  "fixed_by": [
+   "wheel-alignment"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-47589.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-47638.shtml",
+   "https://www.nhtsa.gov/?nhtsaId=11186840",
+   "https://www.nhtsa.gov/?nhtsaId=11502738",
+   "https://www.nhtsa.gov/?nhtsaId=11141554",
+   "https://www.nhtsa.gov/?nhtsaId=11597032"
+  ]
+ },
+ "heavy-steering": {
+  "label": "Heavy steering",
+  "type": "symptom",
+  "system": "suspension",
+  "also": "hard to steer, no power steering, steering stiff after auto stop, power steering delay, steering assist fault, U3003, SSM 49662",
+  "summary": "Two different faults:\n- For 1 to 5 seconds after auto stop-start the wheel is hard to turn, often in the middle of a left turn. Ford blames a low battery: have it tested and charged, then the steering software updated. Show the dealer Ford's service message 49662. Owners report it with the 5.0 and the 3.5 EcoBoost.\n- The wheel stays heavy and a steering message shows: the electric assist has failed.\nWithout assist you can still steer, but with much more force.",
+  "how": [
+   "Switch auto stop-start off at the start of each drive until it is cured.",
+   "Have the battery tested and charged, and replace a weak one.",
+   "Have the steering module software updated.",
+   "If a steering message stays on, stop safely, switch the ignition off for at least ten seconds and start again.",
+   "If the message returns or the wheel stays heavy, have the truck towed."
+  ],
+  "caused_by": [
+   "weak-battery",
+   "failed-steering-assist"
+  ],
+  "related": [
+   "auto-stop-no-restart",
+   "warning-lights-random",
+   "p0562-u3003"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-49662.shtml",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=265",
+   "https://www.nhtsa.gov/?nhtsaId=11165067",
+   "https://www.nhtsa.gov/?nhtsaId=11297711",
+   "https://www.nhtsa.gov/?nhtsaId=11597527",
+   "https://www.nhtsa.gov/?nhtsaId=11377914",
+   "https://www.nhtsa.gov/?nhtsaId=11172831"
+  ]
+ },
+ "failed-steering-assist": {
+  "label": "Failed electric steering",
+  "type": "cause",
+  "system": "suspension",
+  "also": "EPAS failure, power steering fault, service power steering, steering rack, steering gear, rack and pinion, steering locked up, steering assist fault",
+  "summary": "The electric steering gear, its computer or its wiring fails: a message, then a heavy wheel, sometimes in mid-turn. On some trucks the wheel bound or locked. There is no steering fluid to check. Owners report it from 24,300 to 157,000 miles.\nThe manual warns that a serious fault may not be felt: one broken gear was found only at an oil change. If the message returns after a restart, or the wheel binds, have the truck towed.",
+  "how": [
+   "Stop safely, switch the ignition off for at least ten seconds and start again.",
+   "Test the battery and its terminals: low voltage alone can set steering messages.",
+   "Look for chewed or rubbed wires at the steering gear.",
+   "Have the steering module's codes read before you buy a gear.",
+   "A new gear needs programming and an alignment afterward.",
+   "Do not drive on if the message returns or the wheel binds; have it towed."
+  ],
+  "caused_by": [
+   "rodent-wiring-damage"
+  ],
+  "fixed_by": [
+   "steering-repair"
+  ],
+  "related": [
+   "pulling-to-one-side",
+   "scan-tool"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=265",
+   "https://www.nhtsa.gov/?nhtsaId=11278323",
+   "https://www.nhtsa.gov/?nhtsaId=11365272",
+   "https://www.nhtsa.gov/?nhtsaId=11600606",
+   "https://www.nhtsa.gov/?nhtsaId=11329440",
+   "https://www.nhtsa.gov/?nhtsaId=11458588",
+   "https://www.nhtsa.gov/?nhtsaId=11123411",
+   "https://carcomplaints.com/Ford/F-150/2018/steering/power_steering_failure.shtml",
+   "https://www.nhtsa.gov/?nhtsaId=11677791"
+  ]
+ },
+ "loose-steering-wheel-bolt": {
+  "label": "Loose steering wheel bolt",
+  "type": "cause",
+  "system": "suspension",
+  "also": "steering wheel came off, steering wheel wobbles, steering wheel play, clicking steering wheel, steering column bearing",
+  "summary": "Rare but dangerous: the steering wheel works loose. On one 3.5 EcoBoost it came off at 20 mph and the truck hit a tree. On two 2.7 trucks the center bolt was so loose that one owner took it out by hand; on a third a plastic bearing in the column had broken. No recall covers the 2018 F-150.\nThe bolt sits behind the driver airbag, which can fire and injure you: leave the job to a shop.",
+  "how": [
+   "Parked, push and pull the steering wheel gently up, down and toward you.",
+   "If it moves or clicks, do not drive. Have it towed.",
+   "A shop disarms and removes the airbag, installs a new bolt and tightens it to Ford's torque spec.",
+   "Have the column bearing checked at the same time, and report the case to NHTSA."
+  ],
+  "fixed_by": [
+   "steering-repair"
+  ],
+  "related": [
+   "failed-steering-assist",
+   "recall-check"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11670580",
+   "https://www.nhtsa.gov/?nhtsaId=11297828",
+   "https://www.nhtsa.gov/?nhtsaId=11521034",
+   "https://www.nhtsa.gov/?nhtsaId=11605804",
+   "https://www.nhtsa.gov/?nhtsaId=11560248",
+   "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=f-150&modelYear=2018"
+  ]
+ },
+ "broken-coil-spring": {
+  "label": "Broken front coil spring",
+  "type": "cause",
+  "system": "suspension",
+  "also": "front spring snapped, coil spring cracked, truck leans to one side, sagging corner, strut spring replacement cost",
+  "summary": "A front spring can snap without warning, even while the truck is parked; four owners with the 3.5 EcoBoost reported it. One corner sits low, it clunks, and the broken end can cut the tire or the axle boot.\nDo not drive on it: the end moves as you steer. The spring is still under great force, so keep your hands off.",
+  "how": [
+   "On level ground, compare the height of both front corners.",
+   "Look at the lowest and highest coil with a flashlight. Only look; do not touch the spring.",
+   "Check tire, brake hose and axle boot for marks from the broken end.",
+   "Do not drive it. Have it towed.",
+   "Have both front springs replaced by a shop, then the wheels aligned."
+  ],
+  "leads_to": [
+   "noise-clunk",
+   "pulling-to-one-side"
+  ],
+  "fixed_by": [
+   "front-strut-replacement"
+  ],
+  "related": [
+   "worn-struts-links"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11535288",
+   "https://www.nhtsa.gov/?nhtsaId=11587625",
+   "https://www.nhtsa.gov/?nhtsaId=11668133",
+   "https://www.nhtsa.gov/?nhtsaId=11766076",
+   "https://www.fordraptorforum.com/threads/broken-coil.93234/post-2124915"
+  ]
+ },
+ "loose-control-arm-bolts": {
+  "label": "Loose control arm bolts",
+  "type": "cause",
+  "system": "suspension",
+  "also": "lower control arm, suspension arm, front end loose, alignment bolt",
+  "summary": "The bolts of the front lower control arms can work loose: the front end clunks and the steering wanders. One 3.5 EcoBoost had it before 12,300 miles, and again after a first tightening; then a second dealer installed new parts.\nHave these bolts checked before anybody sells you ball joints, struts or a steering gear, and have the alignment measured afterward.",
+  "how": [
+   "Put the truck on stands, never on the jack alone.",
+   "Look for shiny marks or movement at the arm bolts while a helper rocks the wheel.",
+   "Have a shop replace bolts and nuts that were loose. The final tightening is done to Ford's torque spec while the truck stands on its wheels.",
+   "Have the alignment measured.",
+   "Do not drive on with a clunk and loose steering."
+  ],
+  "leads_to": [
+   "misalignment"
+  ],
+  "fixed_by": [
+   "front-end-repair"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11269273",
+   "https://www.f150forum.com/f118/front-end-clunk-521430/"
+  ]
+ },
+ "worn-ball-joint": {
+  "label": "Worn ball joint",
+  "type": "cause",
+  "system": "suspension",
+  "also": "upper ball joint, lower ball joint, MOOG K500359, 21E-027, control arm ball joint, front end play",
+  "summary": "Play in a front ball joint, the swivel between wheel and arm, knocks over bumps, lets the truck wander and wears one edge of a tire. Have it measured before you pay: Ford allows 0.8 mm at the lower joint, 0.2 mm at the upper. One owner of a 2018 replaced all four joints and the outer tie rods at 94,000 miles, and the clunk stayed.\nCertain MOOG upper joints K500359, if ever installed, are under recall 21E-027, because the stud can break: free inspection, and replacement if needed, 1-877-489-6659.",
+  "how": [
+   "With the wheel off the ground and the truck on stands, pry under the tire and feel for play.",
+   "Look for a torn boot or lost grease.",
+   "Go through old bills for aftermarket joints and check them for a parts recall.",
+   "Replace a worn joint, often with its arm, and have the wheels aligned.",
+   "Stop driving if the wheel moves visibly: a joint that lets go folds the wheel."
+  ],
+  "leads_to": [
+   "pulling-to-one-side"
+  ],
+  "fixed_by": [
+   "front-end-repair"
+  ],
+  "related": [
+   "recall-check",
+   "leveling-kit-effects",
+   "mods-that-hurt"
+  ],
+  "sources": [
+   "https://www.f150forum.com/attachments/2015-2020-ford-f150-118/looking-alignment-specs-440956/specifications-552796d1551731352dl",
+   "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://www.f150forum.com/f118/front-end-clunk-521430/"
+  ]
+ },
+ "worn-struts-links": {
+  "label": "Worn struts or bar links",
+  "type": "cause",
+  "system": "suspension",
+  "also": "leaking shocks, front struts, strut mount, stabilizer bar link, sway bar link, shock bushing, bouncy ride, leaf spring noise",
+  "summary": "Ordinary wear. Tired front struts let the truck bounce; worn mounts, bushings or stabilizer bar links knock on small bumps. The links are the cheap part, so have them checked first. One 2.7 got new struts under warranty for leaks, and one leaked again a year later.\nThere is no rear stabilizer bar: a knock from behind comes from shocks, leaf springs or the spare wheel.",
+  "how": [
+   "Push each front corner down hard: it should come back once and stay.",
+   "Look for oil drops on the struts and torn rubber at mounts and links.",
+   "With the truck on its wheels, never on a jack, have a helper rock it while you feel each link for play. Keep your fingers out of the springs.",
+   "Replace the cheap links and bushings first, struts in pairs.",
+   "The spring on a strut is under great force: buy complete struts or let a shop swap it. Then have the wheels aligned."
+  ],
+  "fixed_by": [
+   "front-strut-replacement",
+   "front-end-repair"
+  ],
+  "related": [
+   "worn-leaf-springs"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11449201",
+   "https://www.f150forum.com/f118/clunk-over-bumps-490268/",
+   "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2020/specs/2020-F-150-Technical-Specs.pdf",
+   "https://www.f150forum.com/attachments/2015-2020-ford-f150-118/2019-f-150-order-guide-revised-12-1-18-433130/2018-f150-order-guide-050218-551220d1543778068dl"
+  ]
+ },
+ "misalignment": {
+  "label": "Wheels out of alignment",
+  "type": "cause",
+  "system": "suspension",
+  "also": "toe off, camber off, crooked steering wheel, bad alignment, off center steering wheel",
+  "summary": "The wheels no longer point straight. As a rule of thumb it comes after a pothole, loose arm bolts, new front parts or a leveling kit, and shows as a crooked steering wheel, a pull, and tire edges that feel like saw teeth. It can also set code C0051.\nHave loose parts and bad tires sorted out first. If the pull stays after the alignment, have the electric steering checked: one 2018 still pulled after three alignments.",
+  "how": [
+   "On a straight, flat road, see whether the steering wheel is centered.",
+   "Run your hand across the tread: sharp edges in one direction mean that the wheels point in or out.",
+   "Have loose or worn front parts repaired first.",
+   "Have all four wheels measured and set, and ask for the before and after printout."
+  ],
+  "leads_to": [
+   "c0051"
+  ],
+  "fixed_by": [
+   "wheel-alignment"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-47701.shtml",
+   "https://www.nhtsa.gov/?nhtsaId=11186840",
+   "https://www.nhtsa.gov/?nhtsaId=11502738"
+  ]
+ },
+ "wheel-alignment": {
+  "label": "Wheel alignment",
+  "type": "fix",
+  "system": "suspension",
+  "also": "alignment specs, camber, caster, toe, thrust angle, alignment cost, ride height",
+  "summary": "Cures a pull, a crooked steering wheel and one-sided tire wear; needed after front repairs or a leveling kit. Ford's values for 4x4 SuperCab and SuperCrew, not the Raptor:\n- Camber: -0.10° ± 0.75°.\n- Caster: 3.4° left, 3.8° right, ± 1.0°; the difference is intended.\n- Total front toe: 0.20° ± 0.20°.\n- Rear thrust angle: 0° ± 0.50°.\nAsk for the printout. One dealer wanted $203.",
+  "fixes": [
+   "uneven-tire-wear"
+  ],
+  "sources": [
+   "https://www.f150forum.com/attachments/2015-2020-ford-f150-118/looking-alignment-specs-440956/specifications-552796d1551731352dl",
+   "https://www.fordraptorforum.com/threads/broken-coil.93234/post-2124915"
+  ]
+ },
+ "leveling-kit-effects": {
+  "label": "Leveling kit side effects",
+  "type": "cause",
+  "system": "suspension",
+  "also": "leveling kit problems, lifted truck, spacer lift, CV angle, lift kit wear, raised front",
+  "summary": "A leveling kit shifts the wheel alignment and the headlight aim: have both set right away, or the tires wear unevenly. The raised front also strains arms, ball joints and axle boots. In one poll 17 owners of leveled 2015-2016 trucks reported no trouble with axles or driveshafts, but a dealer can refuse warranty on those parts.\nAs a rule of thumb, a tall lift also needs longer driveshafts and brake lines.",
+  "how": [
+   "Measure the height at all four corners and note what was installed.",
+   "Have the alignment set and the headlights aimed.",
+   "Have the kit's bolts tightened again after the first few hundred miles.",
+   "At full steering lock, look for tight brake hoses, tires that touch them, and torn axle boots.",
+   "If a hose is tight or a joint binds, have a shop lower the truck again: the springs are under great force."
+  ],
+  "caused_by": [
+   "leveling-lift-kits"
+  ],
+  "leads_to": [
+   "misalignment",
+   "uneven-tire-wear"
+  ],
+  "fixed_by": [
+   "wheel-alignment"
+  ],
+  "sources": [
+   "https://www.americantrucks.com/rough-country-25in-leveling-strut-extension-2015-manu-install.html",
+   "https://www.roughcountry.com/lift-kits/ford/f-150/2020",
+   "https://www.f150forum.com/f118/real-world-long-term-leveling-results-issues-361876/",
+   "https://www.f150forum.com/f118/cv-axle-issue-362502/"
+  ]
+ },
+ "front-strut-replacement": {
+  "label": "New struts or springs",
+  "type": "fix",
+  "system": "suspension",
+  "also": "strut replacement cost, coil spring replacement, complete strut assembly, Bilstein 5100, leaf spring replacement, rear shocks",
+  "summary": "A strut holds the front spring under great force and can kill when opened without the right compressor: buy complete struts or leave it to a shop. Replace both sides, front or rear; after the front, align the wheels.\nRaptor owners paid $1,250 for both front springs at a local shop; a dealer wanted about $2,650 for one strut.",
+  "related": [
+   "wheel-alignment"
+  ],
+  "sources": [
+   "https://www.fordraptorforum.com/threads/broken-coil.93234/post-2124915"
+  ]
+ },
+ "soft-brake-pedal": {
+  "label": "Soft brake pedal",
+  "type": "symptom",
+  "system": "brakes",
+  "also": "spongy brakes, brake pedal goes to the floor, long pedal travel, brake failure, no brakes, low brake fluid warning, brake fluid level low",
+  "summary": "The pedal goes too far, feels spongy or sinks to the floor. With missing or leaking fluid, stop now.\n- Fluid disappears without a puddle, sometimes with white exhaust smoke: the master cylinder leaks into the brake booster. 25 owners blame it, 21 with the 2.7.\n- A puddle at one wheel: a burst brake hose.\n- Long travel since new, nothing leaks, truck built March 8 to June 18, 2018: air in the lines (Ford message 47450).\nNo brakes while driving? Pull up the parking brake switch and hold it until the truck stops (the Raptor has no such switch).",
+  "how": [
+   "While driving: pump the pedal, shift to a lower gear, use the parking brake and stop off the road.",
+   "Look at the fluid level, and for fluid at the inside of all four wheels.",
+   "Fluid low or a leak: do not drive. Have it towed.",
+   "If the pedal sinks to the floor, do not drive, even with a full reservoir. Have it towed and the master cylinder tested.",
+   "Check the VIN for the brake recalls.",
+   "Only long travel, no leak and a full reservoir: have the brakes bled."
+  ],
+  "caused_by": [
+   "leaking-master-cylinder",
+   "burst-brake-hose"
+  ],
+  "fixed_by": [
+   "brake-bleeding",
+   "master-cylinder-replacement"
+  ],
+  "sources": [
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=F-150%20SUPER%20CREW&modelYear=2018",
+   "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=227",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-47450.shtml",
+   "https://www.nhtsa.gov/?nhtsaId=11538938",
+   "https://www.nhtsa.gov/?nhtsaId=11589872",
+   "https://www.nhtsa.gov/?nhtsaId=11607932",
+   "https://www.nhtsa.gov/?nhtsaId=11759856",
+   "https://www.nhtsa.gov/?nhtsaId=11755476"
+  ]
+ },
+ "brake-noise": {
+  "label": "Brake noise or pulsing",
+  "type": "symptom",
+  "system": "brakes",
+  "also": "brakes squeal, squeak, grinding when braking, brake pulsation, steering wheel shakes when braking, brake judder, SSM 50064, SSM 51120, SSM 51261",
+  "summary": "- A squeal on the first stops after rain or a cold night: rust that wears off.\n- Grinding: a pad is down to the metal. Stop, and look at the rear wheels too; on one 5.0 only the rear pads were worn out.\n- A pulsing pedal or a shaking steering wheel: uneven rotors.\n- One wheel much hotter or dustier than the rest: a sticking caliper.\nNoise alone is no reason for new rotors, so ask what was measured.",
+  "how": [
+   "Look through the wheels at pads and rotors, front and rear, inner side too.",
+   "If the pads still have lining, make a few firm stops from medium speed on an empty road to clean the rotors.",
+   "After a normal drive, hold your hand near each wheel: one hot wheel means a dragging brake. Do not touch the rotor.",
+   "Replace worn pads and damaged rotors on both sides of the axle.",
+   "Stop driving with metal on metal or a burning smell."
+  ],
+  "caused_by": [
+   "worn-or-sticking-brakes",
+   "uneven-brake-rotors"
+  ],
+  "fixed_by": [
+   "brake-service"
+  ],
+  "related": [
+   "noise-grinding"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-50064.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-51261.shtml",
+   "https://www.nhtsa.gov/?nhtsaId=11398682",
+   "https://www.nhtsa.gov/?nhtsaId=11338029"
+  ]
+ },
+ "parking-brake-warning": {
+  "label": "Parking brake warning",
+  "type": "symptom",
+  "system": "brakes",
+  "also": "park brake limited function, parking brake engaged message, electric parking brake fault, EPB, hill start assist not available, emergency brake",
+  "summary": "\"Park Brake Limited Function\" or \"Park Brake Malfunction\" means that the system has found a fault and needs service. Our guess from owner reports: low voltage, wiring or a brake fault. One 2.7 showed it more than 24 times together with stalling; on another it came after a new master cylinder.\n- With a low battery the brake can be neither set nor released: jump-start the truck.\n- \"Maintenance Mode\": the brake was left in its service position.\nOnly the Raptor has a mechanical parking brake.",
+  "how": [
+   "Foot on the brake, release and set the parking brake once with the ignition on.",
+   "Have the battery tested.",
+   "Read the codes in the brake module, not only in the engine.",
+   "Chock the wheels, then look at the plugs and wires of both rear calipers.",
+   "Until it is repaired, park on level ground in Park, with wheel chocks."
+  ],
+  "caused_by": [
+   "weak-battery"
+  ],
+  "related": [
+   "abs-traction-lights",
+   "epb-service-mode",
+   "parking-brake-switch-short"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=139",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=226",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=228",
+   "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2020/specs/2020-F-150-Technical-Specs.pdf",
+   "https://www.nhtsa.gov/?nhtsaId=11306700",
+   "https://www.nhtsa.gov/?nhtsaId=11772703"
+  ]
+ },
+ "abs-traction-lights": {
+  "label": "ABS or AdvanceTrac light",
+  "type": "symptom",
+  "system": "brakes",
+  "also": "ABS light, traction control light, stability control, service AdvanceTrac, hill descent control fault, drive modes not available",
+  "summary": "ABS, traction and stability control share their sensors, so one small fault turns on several lights and can switch off drive modes and hill start assist. Usual causes: a wheel speed sensor, a worn front hub bearing, chewed wires or a weak battery.\nThe normal brakes still work, but the wheels can lock and the truck skids more easily. A simple engine reader does not show these codes; the brake module must be read.\nIf the red brake light is on too, check the fluid before you drive.",
+  "how": [
+   "Check the brake fluid level first.",
+   "Read the codes in the brake module while the light is on; a simple engine reader does not show them.",
+   "Have the battery tested.",
+   "Look at the wires and plugs behind each wheel for rubbing or bites.",
+   "Check the front hubs for play and growling.",
+   "Red brake light or soft pedal: do not drive."
+  ],
+  "caused_by": [
+   "bad-wheel-speed-sensor",
+   "weak-battery"
+  ],
+  "related": [
+   "wheel-speed-codes",
+   "c0051"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11480076",
+   "https://www.nhtsa.gov/?nhtsaId=11785535",
+   "https://www.nhtsa.gov/?nhtsaId=11323420",
+   "https://www.f150forum.com/f118/abs-diagnostic-trouble-codes-570489/",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-47701.shtml"
+  ]
+ },
+ "leaking-master-cylinder": {
+  "label": "Leaking master cylinder",
+  "type": "cause",
+  "system": "brakes",
+  "also": "brake master cylinder failure, brake booster full of fluid, internal brake leak, 22S11, 25S37, white smoke brake fluid",
+  "summary": "The master cylinder, the pump behind the brake pedal, leaks fluid unseen into the brake booster. The pedal sinks, the front brakes fade, and the engine can suck the fluid in and smoke white.\nTwo recalls, 22V-150 and 25V-236, cover only a few early trucks with the 3.5 EcoBoost: those built in Dearborn January 5 to 26, 2017, and those built February 1 to June 30, 2017. Yet 25 owners of 2018 trucks blame this part, 21 of them with the 2.7. Outside the recalls you pay.",
+  "how": [
+   "Watch the reservoir: a level that falls while all wheels stay dry is the sign.",
+   "Check the VIN for brake recalls, and again every year.",
+   "Have the master cylinder pulled off the booster to look for fluid behind it.",
+   "Replace the master cylinder, and the booster if it is wet, then bleed the brakes.",
+   "Do not drive with it: the pedal can go to the floor at the next stop."
+  ],
+  "leads_to": [
+   "exhaust-smoke"
+  ],
+  "fixed_by": [
+   "master-cylinder-replacement"
+  ],
+  "related": [
+   "recall-check"
+  ],
+  "sources": [
+   "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://static.nhtsa.gov/odi/rcl/2022/RCMN-22V150-4118.pdf",
+   "http://auto-recalls.justia.com/ford/f-150/2018/25v236000/",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=F-150%20SUPER%20CREW&modelYear=2018",
+   "https://www.nhtsa.gov/?nhtsaId=11538938",
+   "https://www.nhtsa.gov/?nhtsaId=11589872",
+   "https://www.nhtsa.gov/?nhtsaId=11656133",
+   "https://www.nhtsa.gov/?nhtsaId=11759856",
+   "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V236-6954.PDF"
+  ]
+ },
+ "burst-brake-hose": {
+  "label": "Burst brake hose",
+  "type": "cause",
+  "system": "brakes",
+  "also": "brake line burst, brake hose rupture, brake line leak, hole in brake line",
+  "summary": "A brake hose or line lets go while you brake: the pedal drops to the floor and fluid runs down at one wheel. Four 2018 owners reported it, one 5.0 at only 40,000 miles. Once the low fluid message came about seven minutes after the pedal had dropped, so do not wait for it. No recall covers it.\nA lift kit without longer brake lines, or a caliper left hanging by its hose, can start the damage.",
+  "how": [
+   "Stop off the road and do not drive again. Have it towed.",
+   "Look for wet, cracked, bulging or rubbed hoses, at full steering lock on both sides.",
+   "Replace the hoses in pairs, left and right.",
+   "Bleed the brakes and check that the pedal is firm before the truck moves."
+  ],
+  "fixed_by": [
+   "brake-hose-replacement"
+  ],
+  "related": [
+   "leveling-kit-effects",
+   "frame-rust"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11678221",
+   "https://www.nhtsa.gov/?nhtsaId=11535099",
+   "https://www.nhtsa.gov/?nhtsaId=11755476",
+   "https://www.nhtsa.gov/?nhtsaId=11519118",
+   "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://www.roughcountry.com/lift-kits/ford/f-150/2020"
+  ]
+ },
+ "c0051": {
+  "label": "C0051 steering angle code",
+  "type": "code",
+  "system": "brakes",
+  "also": "C0051, C0051:54, C0051:64, steering angle sensor, service AdvanceTrac code, SSM 47701, TSB 19-2394",
+  "summary": "Two computers disagree about the steering angle, and the AdvanceTrac message comes on. Look first at towing, strong wind, loose steering or suspension parts, alignment and wiring. Ford warns not to replace the steering module because of this code alone: it must fail its own test first.\nOnly XL and STX trucks with 3.5 EcoBoost, 145-inch wheelbase and max tow, built July 2017 to August 2019, get new ABS software: Ford's repair bulletin 20-2046.",
+  "how": [
+   "Think back: were you towing or driving in strong wind? Clear the code and see if it returns.",
+   "Check for loose steering and suspension parts.",
+   "Have alignment and steering wheel position measured.",
+   "Look at the wiring and plugs of the steering and the brake module.",
+   "Ask a dealer for a software update before any module is replaced."
+  ],
+  "fixed_by": [
+   "wheel-alignment"
+  ],
+  "related": [
+   "trailer-sway"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-47701.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-tsb-20-2046.shtml"
+  ]
+ },
+ "master-cylinder-replacement": {
+  "label": "New brake master cylinder",
+  "type": "fix",
+  "system": "brakes",
+  "also": "JL3Z-2140-A, 22S11, 25S37, 22V-150, 25V-236, 20V-332, brake recall, brake booster replacement",
+  "summary": "Free for a few early 2018 trucks with the 3.5 EcoBoost under recalls 22V-150 (Ford 22S11) and 25V-236 (25S37): a shop visit, plus a booster if fluid has leaked. Ford checks your VIN at 1-866-436-7332.\nEverybody else pays: part JL3Z-2140-A. Keep the bill and tell NHTSA; the recall was widened twice.\nThe brakes must be bled and the pedal firm before the first drive.",
+  "related": [
+   "brake-bleeding",
+   "recall-check"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/rcl/2022/RCMN-22V150-4118.pdf",
+   "http://auto-recalls.justia.com/ford/f-150/2018/25v236000/",
+   "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://www.nhtsa.gov/?nhtsaId=11772703",
+   "https://www.fordpartsgiant.com/parts/ford-cylinder-asy-master_jl3z-2140-a.html",
+   "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V236-6954.PDF"
+  ]
+ },
+ "brake-bleeding": {
+  "label": "Brake bleeding",
+  "type": "fix",
+  "system": "brakes",
+  "also": "bleed brakes, brake fluid change, DOT 4 LV, PM-20, air in brake lines, SSM 47450, SSM 47466, SSM 51962",
+  "summary": "Cures a soft, long pedal when nothing leaks. Built March 8 to June 18, 2018? Show the dealer Ford's service message 47495.\n- Only DOT 4 LV fluid (Motorcraft PM-20); it eats paint and hurts the eyes.\n- Never press the pedal with a pressure bleeder connected: that can damage the master cylinder.\nDo not drive until the pedal is firm.",
+  "related": [
+   "brake-service"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-47450.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-51962.shtml",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=439",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-47495.shtml"
+  ]
+ },
+ "uneven-tire-wear": {
+  "label": "Uneven tire wear",
+  "type": "symptom",
+  "system": "wheels",
+  "also": "tires wear on the inside, outer edge wear, cupping, scalloped tires, feathering, tire wear on one side, choppy tires",
+  "summary": "The pattern names the cause.\n- Both edges: too little pressure or too much load. Middle: too much pressure.\n- One edge: a leaning wheel (camber) or a worn joint.\n- Saw teeth you can feel by hand: wheels pointing in or out (toe).\n- Cups or scallops: balance, weak struts or a loose part.\nA leveled truck that was not aligned afterward eats tires too. Set the pressures by the label on the driver's door, and cure the cause before you buy tires.",
+  "how": [
+   "Set the pressures cold to the door label.",
+   "Run your hand across each tread in both directions and compare the four tires.",
+   "Check ball joints, struts and wheel bearings for play.",
+   "Repair what is loose, then have the alignment set.",
+   "Replace tires with bulges, visible cords or worn-out tread before you drive on."
+  ],
+  "caused_by": [
+   "misalignment",
+   "worn-ball-joint",
+   "worn-struts-links"
+  ],
+  "related": [
+   "tire-limits"
+  ],
+  "sources": [
+   "https://realtruck.com/blog/tire-wear-patterns-and-causes/",
+   "https://www.americantrucks.com/rough-country-25in-leveling-strut-extension-2015-manu-install.html",
+   "https://www.nhtsa.gov/?nhtsaId=11502738",
+   "https://www.f150forum.com/attachments/2015-2020-ford-f150-118/looking-alignment-specs-440956/specifications-552796d1551731352dl"
+  ]
+ },
+ "tire-pressure-warning": {
+  "label": "Tire pressure warning",
+  "type": "symptom",
+  "system": "wheels",
+  "also": "TPMS light, low tire light, flashing tire light, tire light in cold weather, tire symbol, exclamation mark light",
+  "summary": "Watch how the light behaves.\n- It stays on: a tire is low. Set all tires cold to the door label, then drive above 20 mph for at least 2 minutes.\n- It flashes for about a minute at each start and then stays on: the system itself has a fault, or the spare is on the truck. It may then miss a low tire, so use a gauge.\nAfter a rotation the sensors must relearn their places if front and rear pressures differ. Cold weather alone can set the light.",
+  "how": [
+   "Measure all tires cold and set them to the door label. Look for nails.",
+   "Drive for a few minutes; a steady light should go out.",
+   "If it flashes, have the sensors read. Old ones often have an empty battery.",
+   "After a rotation, teach the sensors their places as the manual describes.",
+   "Stop if a tire loses air quickly or shows a bulge."
+  ],
+  "caused_by": [
+   "slow-tire-leak",
+   "dead-tire-sensor",
+   "bad-tire-or-wheel"
+  ],
+  "related": [
+   "tire-sensor-relearn",
+   "winter-care"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=401",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=403",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=404"
+  ]
+ },
+ "swollen-lug-nuts": {
+  "label": "Swollen lug nuts",
+  "type": "symptom",
+  "system": "wheels",
+  "also": "lug wrench does not fit, two-piece lug nuts, capped lug nuts, chrome lug nuts, stuck lug nut, cannot remove wheel",
+  "summary": "The lug wrench no longer fits, often discovered at the roadside with a flat. The factory nuts are steel with a thin shiny cap; water creeps under it, and rust swells the nut by up to 1 mm. More than 30 owners of 2018 trucks complained.\nTry the truck's own wrench on every nut at home, now. Owners paid from $35 for all nuts to over $270 at a dealer. There is no recall, and a class action was dismissed in 2019.",
+  "how": [
+   "Try the truck's own wrench on every nut at home, before you need it.",
+   "If it does not fit, put on eye protection and tap on a snug six-point socket. Do not file the nut or use a loose size.",
+   "Replace the whole set, not single nuts.",
+   "Clean the threads and tighten in a star pattern with a torque wrench. Check them again after the first trips.",
+   "If a nut spins or a stud breaks, leave it to a shop. Never crawl under a truck on a jack."
+  ],
+  "fixed_by": [
+   "solid-lug-nuts"
+  ],
+  "related": [
+   "bad-tire-or-wheel",
+   "tire-pressure-warning",
+   "tire-rotation"
+  ],
+  "sources": [
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=F-150%20SUPER%20CREW&modelYear=2018",
+   "https://www.motor1.com/news/762705/new-2-piece-lugnuts-ford/",
+   "https://www.nhtsa.gov/?nhtsaId=11500883",
+   "https://www.nhtsa.gov/?nhtsaId=11610227",
+   "https://www.nhtsa.gov/?nhtsaId=11489352",
+   "https://www.nhtsa.gov/?nhtsaId=11396378",
+   "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=f-150&modelYear=2018"
+  ]
+ },
+ "worn-wheel-bearing": {
+  "label": "Worn front wheel bearing",
+  "type": "cause",
+  "system": "wheels",
+  "also": "hub bearing, wheel hub assembly, front hub, bearing growl, wheel hum, hub back order",
+  "summary": "A growl or whir that follows road speed and changes in curves. It can shake the steering and turn on the ABS light. Owners with the 5.0 report it at 40,000 to 80,000 miles; with the 3.5 EcoBoost at 45,000, on a truck whose front hubs stayed locked for good, and at 106,000.\nDo not wait: with play in it the wheel wobbles, and the bearing can seize.",
+  "how": [
+   "At steady speed on an empty road, steer gently left and right: the noise changes when the bad side is loaded.",
+   "With the wheel off the ground and the truck on stands, rock it and spin it by hand.",
+   "Rotate the tires to rule them out.",
+   "Replace the hub, and on a 4x4 check the hub lock teeth behind it.",
+   "Stop driving if the wheel has play or gets hot."
+  ],
+  "caused_by": [
+   "half-engaged-front-hub"
+  ],
+  "leads_to": [
+   "abs-traction-lights"
+  ],
+  "fixed_by": [
+   "wheel-hub-replacement"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11496164",
+   "https://www.nhtsa.gov/?nhtsaId=11614263",
+   "https://www.nhtsa.gov/?nhtsaId=11480076",
+   "https://www.nhtsa.gov/?nhtsaId=11494929",
+   "https://www.nhtsa.gov/?nhtsaId=11559308",
+   "https://www.nhtsa.gov/?nhtsaId=11624143",
+   "https://static.nhtsa.gov/odi/tsbs/2020/MC-10170914-0001.pdf"
+  ]
+ },
+ "bad-tire-or-wheel": {
+  "label": "Bad tire or bent wheel",
+  "type": "cause",
+  "system": "wheels",
+  "also": "tire out of balance, out of round, road force, sidewall bulge, bubble in tire, cracked rim, bent rim, flat spot, wheel weights",
+  "summary": "A tire that is out of balance, out of round or damaged inside, or a bent rim. A new 3.5 EcoBoost truck got bulges in two Hankook tires, size 275/55R20, at 5,000 and 7,500 miles. On another a rear factory rim broke at about 98,000 miles and 60 mph.\nA bulge means broken cords, and such a tire can burst: change it before you drive on.",
+  "how": [
+   "Look at both sidewalls and the rim for bulges, cuts, cracks and lost weights.",
+   "Have all wheels balanced, best on a machine that presses a roller against the tire.",
+   "Swap front and rear wheels and see whether the shake moves.",
+   "Replace a bulged tire or a cracked rim at once and do not drive on it."
+  ],
+  "fixed_by": [
+   "tire-service"
+  ],
+  "related": [
+   "tire-recall"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11233255",
+   "https://www.nhtsa.gov/?nhtsaId=11497977",
+   "https://www.f150forum.com/f118/60mph-vibration-577599/"
+  ]
+ },
+ "solid-lug-nuts": {
+  "label": "One-piece lug nuts",
+  "type": "part",
+  "system": "wheels",
+  "also": "solid lug nuts, steel lug nuts, M14x1.5, lug nut size, lug nut torque, McGard, Gorilla",
+  "summary": "They have no cap that can swell. You need 24, thread M14 x 1.5, with the same seat shape as the old ones; sets cost under $60. The manual allows only nuts that Ford recommends.\nTighten crosswise to 150 lb-ft on clean, rust-free threads, and again within 100 miles. An impact wrench set too high damages nuts, studs and rotors.",
+  "related": [
+   "tire-rotation",
+   "wheel-fitment",
+   "first-mods"
+  ],
+  "sources": [
+   "https://www.motor1.com/news/762705/new-2-piece-lugnuts-ford/",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=414",
+   "https://www.nhtsa.gov/?nhtsaId=11618306"
+  ]
+ },
+ "tire-recall": {
+  "label": "Spare tire recall",
+  "type": "topic",
+  "system": "wheels",
+  "also": "21V-155, 21S10, Continental tire recall, General AmeriTrac, tread separation, sidewall break, overcured tires",
+  "summary": "On the 2018 F-150 this concerns the spare: a General AmeriTrac TR 265/70R17, made by Continental and cured too long. Its sidewall can burst, or its tread can come off. Ford called in 6,345 F-150s, built April 12 to September 4, 2018, to find six suspect tires. Under recall 21V-155 (Ford 21S10), running since March 2021, a dealer checks all five tires and replaces a bad one free, in a shop visit. The dealer has to see the original spare, so keep it. In 2024 Ford still did this free.\nCheck the VIN before you rely on the spare. A bulge means stop.",
+  "related": [
+   "recall-check",
+   "tire-limits"
+  ],
+  "sources": [
+   "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://static.nhtsa.gov/odi/rcl/2021/RCMN-21V155-2280.pdf",
+   "https://static.nhtsa.gov/odi/rcl/2021/RCLRPT-21V155-9805.PDF"
+  ]
+ },
+ "tire-limits": {
+  "label": "Tire and spare limits",
+  "type": "topic",
+  "system": "wheels",
+  "also": "tire size, 275/65R18, 275/55R20, 265/70R17, load index, different size spare, full-size spare, mixing tires on 4x4",
+  "summary": "Factory sizes on the XLT 4x4: 265/70R17, 275/65R18 or 275/55R20. A tire with a lower load rating cuts what the truck may carry; a higher one does not raise it.\nThe trap is the spare: a 4x4 on 20-inch wheels carries a 275/65R18. With such a different spare drive no more than 70 mph, in 4WD 50; engage 4WD only at a standstill, never on dry pavement, and put the right tire back on soon. For towing Ford wants a spare identical to the road tires.",
+  "related": [
+   "towing-limits",
+   "wheel-fitment"
+  ],
+  "sources": [
+   "https://www.f150forum.com/attachments/2015-2020-ford-f150-118/2019-f-150-order-guide-revised-12-1-18-433130/2018-f150-order-guide-050218-551220d1543778068dl",
+   "https://pictures.dealer.com/kellehermotorfordfd/76db74b60a0e0ca3664f2f8fb20f6c12.pdf",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=276",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=406",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=407",
+   "https://fifthwheelst.com/documents/ford/2018_Ford_F150.pdf"
+  ]
+ },
+ "trailer-sway": {
+  "label": "Trailer sway",
+  "type": "symptom",
+  "system": "bed-towing",
+  "also": "fishtailing, trailer swings, trailer wags, snaking, trailer sway control, unstable when towing, TRAILER SWAY REDUCE SPEED",
+  "summary": "The trailer swings from side to side and pushes the truck around. Usual causes: too little weight on the hitch ball, speed, side wind, soft tires.\nHold the wheel straight, ease off the gas and press the brake gradually. Never use the slider of the trailer brake controller for it: Ford warns that this can make truck and trailer unstable.\nThe truck's sway control shows TRAILER SWAY REDUCE SPEED and brakes single wheels, but it only calms a sway that has begun. Leave it on; do not rely on it.",
+  "how": [
+   "Hold the wheel straight, ease off the gas and press the brake pedal gradually. Do not steer against the sway or brake hard.",
+   "When it has calmed down, stop in a safe place.",
+   "Check tongue weight, load, tire pressures and the weight distribution bars.",
+   "Move heavy things ahead of the trailer axle and tie them down.",
+   "If it sways again at moderate speed, do not go on with this load."
+  ],
+  "caused_by": [
+   "badly-loaded-trailer"
+  ],
+  "related": [
+   "pulling-to-one-side",
+   "trailer-brakes-not-working"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=294",
+   "https://fifthwheelst.com/documents/ford/2018_Ford_F150.pdf"
+  ]
+ },
+ "phantom-trailer-message": {
+  "label": "Phantom trailer message",
+  "type": "symptom",
+  "system": "bed-towing",
+  "also": "trailer connected, trailer disconnected, trailer wiring fault, false trailer warning, trailer module, blind spot off trailer, TSB 18-2106, TSB 20-2374",
+  "summary": "The screen reports a trailer connected or disconnected although none is there. Look into the 4-pin and 7-way sockets first: on Ford's Ranger, moisture and rust there do it.\n- Built up to March 3, 2018: Ford replaces the trailer socket (repair bulletin 18-2106, 0.3 hours).\n- Later trucks, or if that does not help: new software for the trailer module (Ford's service message 49708).",
+  "how": [
+   "After unhitching, press the brake pedal for about five seconds, so that the truck notices that the trailer is gone.",
+   "Open both sockets under the bumper and look for water, green pins and dirt.",
+   "With the ignition off, clean and dry them and add electrical contact grease.",
+   "Follow the wires along the frame and look for damage or old splices.",
+   "Have a dealer load the newest trailer module software.",
+   "Do not tow until all trailer lights and the trailer brakes are tested."
+  ],
+  "caused_by": [
+   "corroded-trailer-socket"
+  ],
+  "related": [
+   "warning-lights-random"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-tsb18-2106.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-49708.shtml",
+   "https://static.nhtsa.gov/odi/tsbs/2020/MC-10181937-0001.pdf",
+   "https://www.nhtsa.gov/?nhtsaId=11490807",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=309",
+   "https://static.nhtsa.gov/odi/tsbs/2018/MC-10137119-9999.pdf"
+  ]
+ },
+ "trailer-brakes-not-working": {
+  "label": "Trailer brakes not working",
+  "type": "symptom",
+  "system": "bed-towing",
+  "also": "trailer brake controller, no trailer brakes, integrated brake controller, 67T, trailer does not brake, gain setting",
+  "summary": "First check that the truck has a controller: a slider with gain buttons at the dash. A 7-way socket alone does not work electric brakes. It came with Max Trailer Tow (53C) and the top trims, otherwise as an option.\nThen check socket, wiring and gain. A trailer wiring fault message with no trailer connected points to the truck's own wires.\nThe manual requires working brakes on any trailer over 1,500 pounds loaded, so do not tow without them.",
+  "how": [
+   "Look for the controller, its fuse and its messages on the dash.",
+   "Clean the 7-way socket and the trailer's plug.",
+   "At walking speed on an empty lot, use the slider: the trailer must brake by itself.",
+   "Set the gain on a dry, level, empty road at 20 to 25 mph with the slider fully over: lower it if the trailer wheels lock, raise it if they turn freely.",
+   "No reaction: have fuses, wiring and the trailer's magnets tested, and do not tow until it works."
+  ],
+  "caused_by": [
+   "corroded-trailer-socket"
+  ],
+  "fixed_by": [
+   "brake-controller-add"
+  ],
+  "related": [
+   "towing-limits"
+  ],
+  "sources": [
+   "https://www.f150forum.com/attachments/2015-2020-ford-f150-118/2019-f-150-order-guide-revised-12-1-18-433130/2018-f150-order-guide-050218-551220d1543778068dl",
+   "https://fifthwheelst.com/documents/ford/2018_Ford_F150.pdf",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=308",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=310",
+   "https://www.nhtsa.gov/?nhtsaId=11139296",
+   "https://www.nhtsa.gov/?nhtsaId=11093910"
+  ]
+ },
+ "badly-loaded-trailer": {
+  "label": "Badly loaded trailer",
+  "type": "cause",
+  "system": "bed-towing",
+  "also": "tongue weight too low, tongue weight too high, tail heavy trailer, nose heavy trailer, overloaded trailer, truck squats with trailer",
+  "summary": "Too much weight behind the trailer axle lifts the hitch ball and makes the trailer swing; too much in front pushes the truck's rear down and makes the steering light. Put about 60 percent of the cargo in the front half and 10 to 15 percent of the trailer's weight on the ball, where it counts as payload.\nThe hitch alone carries 5,000 lb with 500 on the ball; with weight distribution bars up to 13,200 and 1,320 (Raptor 8,000 and 800), if the truck is rated for it.",
+  "how": [
+   "Weigh the loaded trailer and its tongue.",
+   "Put heavy things low and just ahead of the axle, light things behind.",
+   "Tie the load down so that it cannot move.",
+   "Use weight distribution bars for heavy trailers, set so that the truck stands level.",
+   "If the rear of the truck sags or the door label limit is passed, take weight out before you drive."
+  ],
+  "related": [
+   "towing-limits"
+  ],
+  "sources": [
+   "https://fifthwheelst.com/documents/ford/2018_Ford_F150.pdf",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=307"
+  ]
+ },
+ "corroded-trailer-socket": {
+  "label": "Corroded trailer socket",
+  "type": "cause",
+  "system": "bed-towing",
+  "also": "7-pin connector, 7-way plug, 4-pin connector, trailer wiring, green pins, water in trailer plug, trailer plug corroded",
+  "summary": "Water and road salt get into the 4-pin and 7-way sockets under the bumper. Then trailer lights or brakes fail, or false trailer messages appear. On F-150s built up to March 3, 2018 Ford replaces the socket (FU5Z-14489-A, repair bulletin 18-2106).\nOne 3.5 EcoBoost shifted wildly and overheated its transmission only with the trailer lights plugged in; three rebuilds and another transmission did not cure it.",
+  "how": [
+   "Open the caps and look at the pins with a flashlight.",
+   "With the ignition off and the trailer unplugged, spray them with contact cleaner, let them dry and grease them lightly.",
+   "Do the same with the trailer's own plug.",
+   "Test every light and the trailer brakes with a helper.",
+   "Replace a socket with loose or eaten pins."
+  ],
+  "related": [
+   "gearbox-overheating"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2020/MC-10181937-0001.pdf",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-tsb18-2106.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-49708.shtml",
+   "https://www.nhtsa.gov/?nhtsaId=11596814",
+   "https://static.nhtsa.gov/odi/tsbs/2018/MC-10137119-9999.pdf"
+  ]
+ },
+ "towing-limits": {
+  "label": "Towing limits",
+  "type": "topic",
+  "system": "bed-towing",
+  "also": "towing capacity, max trailer weight, payload, GCWR, GVWR, tongue weight, 53A, 53B, 53C, max tow, frontal area",
+  "summary": "The 3.5 EcoBoost SuperCrew 4x4 pulls 10,700 lb with the Trailer Tow Package (53A; a Limited with the 3.31 axle 10,400); with 53C, 3.55 axle and 20-inch wheels 12,700 (5.5-foot bed) or 13,000 (6.5-foot).\n- Plain hitch (53B): 5,000 lb by the towing guide; the manual allows 7,000 with the 3.5 or 5.0. Stay at the lower figure.\n- Payload usually runs out first: people, cargo and ball weight count. The door label has the limit.\n- Above 5,000 lb: weight distribution hitch.\n- Trailer front: at most 60 square feet with a tow or payload package (55 if the truck is rated 7,700 lb or less), about 36 without.\n- Mountains: truck and trailer together 2 percent lighter per 1,000 feet.",
+  "related": [
+   "tow-package-check",
+   "towing-range"
+  ],
+  "sources": [
+   "https://fifthwheelst.com/documents/ford/2018_Ford_F150.pdf",
+   "https://www.f150forum.com/attachments/2015-2020-ford-f150-118/2019-f-150-order-guide-revised-12-1-18-433130/2018-f150-order-guide-050218-551220d1543778068dl",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=294"
+  ]
+ },
+ "worn-or-sticking-brakes": {
+  "label": "Worn or sticking brakes",
+  "type": "cause",
+  "system": "brakes",
+  "also": "rear brakes worn, seized caliper, stuck caliper, slide pins, rear brake pads, uneven pad wear, brake drag",
+  "summary": "Look at the rear pads first: on a 5.0 they were finished while the front ones looked new. If only one wheel is worn out, its caliper or slide pins stick; the truck can pull to that side, and the wheel runs hot. One diesel lost a rear rotor at 34,500 miles while all other pads were fine.\nThe rear calipers hold the parking brake motors (not on the Raptor): put them into service mode first.",
+  "how": [
+   "Compare all eight pads, the inner ones too.",
+   "One wheel much thinner than its partner means a sticking caliper or slide pin.",
+   "For the rear, put the parking brake into service mode and never touch its switch while a caliper is off. Use stands.",
+   "Clean and grease the slide pins, free the pads in their bracket, replace pads and worn rotors on both sides. End the service mode, then pump the pedal until it is firm before you drive.",
+   "Replace a caliper that does not let go.",
+   "Stop driving when metal grinds or a wheel gets very hot."
+  ],
+  "leads_to": [
+   "poor-fuel-economy",
+   "burning-smell"
+  ],
+  "fixed_by": [
+   "brake-service"
+  ],
+  "related": [
+   "brake-bleeding"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11398682",
+   "https://www.nhtsa.gov/?nhtsaId=11597032",
+   "https://www.nhtsa.gov/?nhtsaId=11338029",
+   "https://www.f150forum.com/f118/rear-brake-changes-565081/",
+   "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2020/specs/2020-F-150-Technical-Specs.pdf"
+  ]
+ },
+ "wrong-gear-column-shift": {
+  "label": "Wrong gear on quick shift",
+  "type": "cause",
+  "system": "transmission",
+  "also": "17V-669, 17S35, 26V-375, 26S42, 3.3 shifter recall, reverse instead of drive, blank gear display, column shifter, 6R80, 6-speed",
+  "summary": "Only certain 2018 trucks with the 3.3 V6, the 6-speed and the shifter on the steering column. A quick move from Park to Drive can blank the gear display and select Reverse or Neutral for a moment. Under recall 17V-669 (Ford 17S35) a dealer loads new software, free.\nSome trucks were repaired wrongly: recall 26V-375 (26S42) loads the software again, and its letters went out on July 9, 2026. So check the VIN even if the first recall was done.",
+  "how": [
+   "Foot on the brake, move the lever slowly, and read the gear on the display before you let the brake go.",
+   "Check the VIN for open recalls, also if one was done years ago.",
+   "Have a dealer load the software; it costs nothing.",
+   "If the truck still takes a wrong gear afterward, do not drive it, and report it to Ford and NHTSA."
+  ],
+  "fixed_by": [
+   "recall-check"
+  ],
+  "sources": [
+   "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=f-150&modelYear=2018"
+  ]
+ },
+ "gearbox-speed-codes": {
+  "label": "P0715-P0722 speed codes",
+  "type": "code",
+  "system": "transmission",
+  "also": "P0715, P0716, P0717, P0720, P0721, P0722, P0700, input speed sensor, turbine speed sensor, output shaft speed sensor, OSS, HL3Z-7H103-C, TSB 18-2119, P0500, vehicle speed sensor",
+  "summary": "The transmission computer misses a speed signal, input (P0715 to P0717) or output (P0720 to P0722): late or hard shifts, one gear only, sometimes a dead speedometer. P0700 only means that a transmission code is stored.\nP0721 on a 2018 10-speed built up to November 30, 2017: show the dealer Ford's repair bulletin 18-2119, a new output sensor, 2.9 hours.",
+  "how": [
+   "Read the codes of the transmission computer too, not only those of the engine.",
+   "Check the transmission plug and harness for oil, water, loose clips and rubbed wires.",
+   "Have the fluid level checked.",
+   "Have both speed signals watched on a scan tool during a drive. If one drops out, replace that sensor; it sits inside the transmission.",
+   "If the speedometer dies or the transmission stays in one gear, drive gently to a shop."
+  ],
+  "caused_by": [
+   "loose-gearbox-harness"
+  ],
+  "fixed_by": [
+   "wiring-repair"
+  ],
+  "related": [
+   "harsh-shifting",
+   "transmission-limp-mode",
+   "scan-tool"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/tsbs/2018/MC-10137122-9999.pdf",
+   "https://www.obd-codes.com/p0715",
+   "https://www.obd-codes.com/p0720",
+   "https://www.obd-codes.com/p0700",
+   "https://www.obd-codes.com/p0500"
+  ]
+ },
+ "gearbox-fluid-leak": {
+  "label": "Transmission fluid leak",
+  "type": "cause",
+  "system": "transmission",
+  "also": "transmission leak, red fluid on driveway, transmission pan leak, cooler line leak, output shaft seal, transmission seal, fluid on exhaust, gearbox fluid leak",
+  "summary": "Oily spots under the middle of the truck, later slow shifts or a hot transmission. Seals, pan and cooler lines age: ordinary wear, not a known fault of this truck. One 5.0 needed a new seal at 79,900 miles after fluid had reached the exhaust; another had been overfilled.\nSmoke or a burnt smell: stop, because fluid on a hot exhaust can catch fire.",
+  "how": [
+   "Lay cardboard under the parked truck overnight and see where the drops land.",
+   "With the engine off and cool, look for wet spots at the pan, the cooler lines and both ends of the transmission.",
+   "Ask who last filled it: too much fluid is pushed out as well.",
+   "Repair the leak, then have the level set with warm fluid on a level lift.",
+   "Do not drive with smoke, a burning smell or shifts that slip."
+  ],
+  "leads_to": [
+   "burning-smell"
+  ],
+  "fixed_by": [
+   "gearbox-leak-repair"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11520190",
+   "https://www.nhtsa.gov/?nhtsaId=11529081",
+   "https://www.nhtsa.gov/?nhtsaId=11625860"
+  ]
+ },
+ "gearbox-leak-repair": {
+  "label": "Transmission leak repair",
+  "type": "fix",
+  "system": "transmission",
+  "also": "transmission leak repair, pan gasket HL3Z-7A191-B, output shaft seal, cooler line, transmission seal cost, gearbox leak repair",
+  "summary": "The price depends on what leaks. A pan gasket, cooler line or the seal at the driveshaft is changed from below; for the seal at the engine the transmission comes out. Topping up is no repair.\nThe level is set with warm fluid on a level lift, on a 10-speed only with Mercon ULV. Hot fluid burns: let it cool.",
+  "parts": [
+   "mercon-ulv"
+  ],
+  "related": [
+   "gearbox-level-check",
+   "dealer-or-independent"
+  ],
+  "sources": [
+   "https://sonnax.com/tech_resources/1255-tips-for-troubleshooting-ford-10-speed-atf-venting-overheating",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=438"
+  ]
+ },
+ "worn-gearbox-mount": {
+  "label": "Worn transmission mount",
+  "type": "cause",
+  "system": "transmission",
+  "also": "transmission mount, trans mount, broken mount, clunk on and off gas, Raptor transmission mount, worn gearbox mount",
+  "summary": "The rubber block that carries the transmission goes soft or tears: a thump as you go on and off the gas or select Reverse, sometimes a shake on the highway. Ordinary wear, not a known fault of this truck.\nA new one is no sure cure for a shake at 60 mph: one owner installed the stiffer Raptor mount and a new driveshaft in vain.",
+  "how": [
+   "With the engine off, look at the rubber above the crossmember for cracks, oil and gaps.",
+   "Have a shop load the transmission in Drive and Reverse and watch it move. Never stand in front of or behind a truck that is in gear.",
+   "Check the driveshaft joints at the same time, because they make the same noise.",
+   "Have a torn mount replaced; the transmission must be held up while it is done."
+  ],
+  "leads_to": [
+   "noise-clunk",
+   "vibration"
+  ],
+  "fixed_by": [
+   "driveshaft-repair"
+  ],
+  "related": [
+   "worn-engine-mounts"
+  ],
+  "sources": [
+   "https://www.f150forum.com/f118/60mph-vibration-577599/"
+  ]
+ },
+ "gearbox-housing-rattle": {
+  "label": "Bellhousing grinding, 5.0",
+  "type": "cause",
+  "system": "transmission",
+  "also": "bellhousing rattle, spacer plate, torque converter studs, flexplate noise, metallic grinding front of transmission, TSB 19-2093, TSB 19-2170, TSB 19-2230",
+  "summary": "Only 2018-2019 trucks with the 5.0 V8, built up to February 12, 2019: a metallic grinding or rattle where engine and transmission meet. The studs of the torque converter touch a thin plate between the two.\nThe cure is a changed plate, not another transmission. Show the dealer Ford's repair bulletin 19-2358.",
+  "how": [
+   "Listen with the truck standing still and the engine running: is the noise there too?",
+   "Check the build date on the driver's door label.",
+   "Have a shop listen at the front of the transmission with the truck on a lift.",
+   "Have the plate replaced; the transmission must be moved back for it."
+  ],
+  "related": [
+   "dealer-or-independent",
+   "torque-converter-fault",
+   "other-engine-bulletins"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-tsb-19-2358.shtml"
+  ]
+ },
+ "check-4x4-message": {
+  "label": "CHECK 4X4 message",
+  "type": "symptom",
+  "system": "four-wheel-drive",
+  "also": "4x4 not working, won't go into 4WD, stuck in 4 low, 4x4 light flashing, shift delayed pull forward, four wheel drive won't engage",
+  "summary": "CHECK 4X4 means that the four-wheel drive has a fault. It usually stays in the mode it was in, but not always, so do not count on it.\nIf the display says \"Shift Delayed Pull Forward\", nothing is broken: the gears inside do not line up. Roll forward about 5 feet, then return to Neutral.\nCauses to check, cheap ones first: a weak battery, a fuse, the plugs on the transfer case, then its electric shift motor. Grinding is a different fault: the front hubs.",
+  "how": [
+   "Stop, foot on the brake, switch the ignition off and on, and select the mode again exactly as the manual says.",
+   "Test the battery and look at the 4x4 fuses in the box under the hood.",
+   "Have the codes of the four-wheel-drive computer read.",
+   "With the truck on stands and in Park, look at the plugs and wires on the transfer case for water and rust.",
+   "Do not tow or climb in 4L until it works, and never test 4H or 4L on dry pavement."
+  ],
+  "caused_by": [
+   "transfer-case-fault",
+   "weak-battery"
+  ],
+  "related": [
+   "using-4wd",
+   "half-engaged-front-hub",
+   "scan-tool",
+   "fuse-boxes"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=215",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=216",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=339"
+  ]
+ },
+ "transfer-case-fault": {
+  "label": "Transfer case fault",
+  "type": "cause",
+  "system": "four-wheel-drive",
+  "also": "shift motor, encoder motor, transfer case motor, 4x4 motor, transfer case leak, transfer case noise, 4WD actuator",
+  "summary": "The transfer case sends power to the front wheels; an electric motor on it shifts between 2H, 4H and 4L. If that motor or its plug fails, CHECK 4X4 comes on or the truck stays in one mode. On a 2011 F-150 a new motor cured the message.\nThe case itself fails rarely. On one 2.7 its aluminum housing had rotted around the steel bolts, so look for leaks there.",
+  "how": [
+   "Have the codes read: they tell the motor from the wiring.",
+   "Clean and dry the plugs on the case.",
+   "Have the oil level checked, and look for wet spots around the housing.",
+   "Replace the motor if it does not move, then test every mode on a loose surface.",
+   "With whining, metal in the oil or a big leak, do not drive on: the case can lock up."
+  ],
+  "fixed_by": [
+   "transfer-case-repair"
+  ],
+  "related": [
+   "axle-transfer-fluids"
+  ],
+  "sources": [
+   "http://www.tigerdroppings.com/rant/outdoor/f150-4wd-issue---update-and-new-question-in-op/81367984/",
+   "https://www.nhtsa.gov/?nhtsaId=11518177"
+  ]
+ },
+ "transfer-case-repair": {
+  "label": "Transfer case repair",
+  "type": "fix",
+  "system": "four-wheel-drive",
+  "also": "shift motor replacement, encoder motor, used transfer case, remanufactured transfer case",
+  "summary": "Start with the electric shift motor and its plug, and test every mode afterward on a loose surface.\nIf the case itself is broken, compare a remanufactured with a used one. It must have the same drive modes: trucks with 4A carry a different case. Oil: Mercon LV, not the transmission's ULV. A job for a shop with a lift.",
+  "related": [
+   "dealer-or-independent",
+   "axle-transfer-fluids"
+  ],
+  "sources": [
+   "https://www.f150forum.com/attachments/2015-2020-ford-f150-118/2019-f-150-order-guide-revised-12-1-18-433130/2018-f150-order-guide-050218-551220d1543778068dl",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=439"
+  ]
+ },
+ "torn-axle-boot": {
+  "label": "Torn CV axle boot",
+  "type": "cause",
+  "system": "four-wheel-drive",
+  "also": "CV boot, CV axle, CV joint, half shaft, clicking when turning, grease inside the wheel, axle shaft leaking",
+  "summary": "On a 4x4, rubber boots keep the grease in the joints of the front axle shafts. When one tears or slips off, dirt gets in and the joint clicks in tight turns. Ordinary wear, but a leveling kit makes it more likely: in 2016 one F-150 lost grease at 12,000 miles; other owners guess that the shaft was pulled too far when the kit went in.",
+  "how": [
+   "Look at the inside of both front wheels and tires for grease.",
+   "With the engine off and the steering at full lock, look at all boots with a flashlight.",
+   "Drive slow, tight circles on an empty lot: clicking means that the joint is worn.",
+   "If the joint is still quiet, have a new boot and grease put on; if it clicks, replace the whole shaft.",
+   "Stop driving if it grinds or knocks: a joint can break apart."
+  ],
+  "caused_by": [
+   "leveling-kit-effects"
+  ],
+  "leads_to": [
+   "noise-clunk"
+  ],
+  "fixed_by": [
+   "axle-repair"
+  ],
+  "sources": [
+   "https://www.f150forum.com/f118/cv-axle-issue-362502/"
+  ]
+ },
+ "axle-seal-leak": {
+  "label": "Leaking axle seal",
+  "type": "cause",
+  "system": "four-wheel-drive",
+  "also": "rear differential leak, pinion seal, gear oil leak, axle vent, water in differential, diff leak, SSM 47903",
+  "summary": "Gear oil under the middle of an axle or inside a rear wheel: a seal has worn out. Ordinary wear, not a known fault of this truck. An axle that runs low howls and then fails.\nOil on a rear brake makes that brake weak: do not drive on. Water can also get in through a seal or the axle's vent, for example at a boat ramp.",
+  "how": [
+   "Look for wet, dusty streaks where the driveshaft enters the axle and at the inside of the rear wheels. Wipe them off and look again after a drive.",
+   "On stands, check whether the driveshaft end can be moved up and down: play means that the bearing is worn too.",
+   "Have the oil level checked. Milky oil means water: change it at once.",
+   "Clean the axle's vent and hose, then have the seal replaced.",
+   "With oil on a brake, have the pads replaced as well."
+  ],
+  "leads_to": [
+   "noise-whine"
+  ],
+  "fixed_by": [
+   "axle-repair"
+  ],
+  "related": [
+   "axle-transfer-fluids"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11311358",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-47903.shtml"
+  ]
+ },
+ "axle-repair": {
+  "label": "Axle and seal repair",
+  "type": "fix",
+  "system": "four-wheel-drive",
+  "also": "pinion bearing replacement cost, rear differential rebuild, axle shaft replacement, CV boot repair, pinion seal",
+  "summary": "- Howling rear axle: Raptor owners were asked $900 to about $1,000 for a pinion bearing, $3,000 for all bearings, over $5,100 at a dealer.\n- Leaking seal: new seal and oil; have the bearing behind it checked.\n- Torn front boot: a new boot, or a complete shaft if the joint clicks.\nChoose a shop that does axles often.",
+  "related": [
+   "axle-transfer-fluids",
+   "dealer-or-independent"
+  ],
+  "sources": [
+   "https://fordraptorforum.com/threads/gen-2-pinion-bearing-failure-new-part-from-ford.96619/post-2031143"
+  ]
+ },
+ "driveshaft-repair": {
+  "label": "Driveshaft or mount repair",
+  "type": "fix",
+  "system": "four-wheel-drive",
+  "also": "driveshaft balancing, universal joint, u-joint replacement, new driveshaft, gearbox mount replacement",
+  "summary": "- Shake: have the shaft checked and balanced; on one diesel with 48,000 miles that removed 80 percent of it, and only a complete new shaft cured the rest.\n- Clunk: new universal joints or a complete shaft.\n- Torn transmission mount: a small part, but the transmission must be held up.\nMark the shaft's position before it comes off. With it off, Park no longer holds the truck: chock the wheels and set the parking brake.",
+  "related": [
+   "bad-tire-or-wheel"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11672015",
+   "https://www.1aauto.com/how-to-replace-rear-drive-shaft-2009-2014-ford-f-150/video/61154",
+   "https://www.ifixit.com/Guide/Ford+F-150+Drive+Shaft+Replacement/24873"
+  ]
+ },
+ "steering-repair": {
+  "label": "Steering gear or bolt fix",
+  "type": "fix",
+  "system": "suspension",
+  "also": "steering rack replacement cost, new steering gear, rack and pinion replacement, EPAS programming, steering belt kit, steering wheel bolt",
+  "summary": "Work for a shop.\n- Dead assist: check battery, wiring and codes first. A new steering gear must be programmed and the wheels aligned; one bill for a 3.5 EcoBoost was $3,000, paid by an extended warranty. On a 2016 only the belt inside had broken: a $150 kit cured it.\n- Loose steering wheel: the airbag comes out and a new bolt goes in.",
+  "related": [
+   "dealer-or-independent",
+   "wheel-alignment"
+  ],
+  "sources": [
+   "https://carcomplaints.com/Ford/F-150/2018/steering/power_steering_failure.shtml",
+   "https://www.f150forum.com/f118/power-steering-failure-575313/",
+   "https://www.f150forum.com/f118/errors-after-rack-pinion-replacement-461415/",
+   "https://www.nhtsa.gov/?nhtsaId=11605804"
+  ]
+ },
+ "worn-control-arm-bushing": {
+  "label": "Worn control arm bushing",
+  "type": "cause",
+  "system": "suspension",
+  "also": "control arm bushings, lower control arm bushing, torn bushing, front end clunk, cracked rubber",
+  "summary": "The rubber bushings that carry the front control arms crack with age, and the arm shifts: a dull clunk over bumps, loose steering, an alignment that does not hold, tires worn on one edge. Ordinary wear, not a known fault of this truck. Loose arm bolts, ball joints and bar links sound the same, so rule them out first.",
+  "how": [
+   "Have arm bolts, ball joints and bar links checked first.",
+   "With the truck on stands, look for cracked or torn rubber where the arms meet the frame.",
+   "Have a shop pry the arm gently: it must not move freely.",
+   "Replace the bushing or the whole arm. The final tightening is done with the truck on its wheels.",
+   "Have the alignment set, and do not drive on if the wheel moves visibly."
+  ],
+  "leads_to": [
+   "noise-clunk",
+   "misalignment",
+   "uneven-tire-wear"
+  ],
+  "fixed_by": [
+   "front-end-repair"
+  ],
+  "sources": [
+   "https://blog.1aauto.com/bad-control-arm-bushing-symptoms-car-clunking-noise/"
+  ]
+ },
+ "worn-tie-rod": {
+  "label": "Worn tie rod",
+  "type": "cause",
+  "system": "suspension",
+  "also": "tie rod end, inner tie rod, outer tie rod, steering play, loose steering, shimmy",
+  "summary": "Tie rods turn the front wheels. Worn joints give play: the truck wanders, the front end knocks and tires wear unevenly. Ordinary wear, not a known fault of this truck. One 2018 owner got new tie rods and ball joints against a clunk, and it stayed, so have the play shown to you.\nDo not drive with visible play: if a tie rod lets go, that wheel no longer steers.",
+  "how": [
+   "With the front wheel off the ground and the truck on stands, push and pull the tire at the 3 and 9 o'clock positions.",
+   "Have a helper watch the joints: the one that moves before the wheel does is worn.",
+   "Look for torn rubber boots and dried-out grease.",
+   "Replace the worn joint and have the alignment set at once.",
+   "If the wheel has visible play, have the truck towed."
+  ],
+  "leads_to": [
+   "pulling-to-one-side",
+   "uneven-tire-wear",
+   "noise-clunk"
+  ],
+  "fixed_by": [
+   "front-end-repair"
+  ],
+  "sources": [
+   "https://www.1aauto.com/how-to-diagnose-bad-wheel-hub-front-end-suspension-problem-ford-f-150/video/47125",
+   "https://www.f150forum.com/f118/front-end-clunk-521430/"
+  ]
+ },
+ "worn-leaf-springs": {
+  "label": "Worn leaf springs",
+  "type": "cause",
+  "system": "suspension",
+  "also": "rear springs sagging, leaf spring squeak, broken leaf, shackle, spring bushing, truck sits low in back, rear shocks",
+  "summary": "The rear sits low or leans, bottoms out with a load, or squeaks and knocks over bumps: leaf springs, their bushings or the rear shocks are worn. Ordinary wear on a truck that hauls, not a known fault of this one.\nA broken leaf lets the axle shift: do not load or tow with it. Stiffer springs do not raise the payload on the door label.",
+  "how": [
+   "Empty the bed, park on level ground and compare the height of both rear corners.",
+   "Look along each spring for a cracked leaf, rust between the leaves and torn bushings. Keep your fingers out.",
+   "Rule out the spare wheel, the hitch and loose things in the bed.",
+   "Have springs, bushings or shocks replaced on both sides.",
+   "Do not drive with a broken leaf or an axle that sits crooked."
+  ],
+  "leads_to": [
+   "noise-clunk"
+  ],
+  "fixed_by": [
+   "front-strut-replacement"
+  ],
+  "related": [
+   "badly-loaded-trailer"
+  ],
+  "sources": []
+ },
+ "front-end-repair": {
+  "label": "New joints and bushings",
+  "type": "fix",
+  "system": "suspension",
+  "also": "ball joint replacement, control arm replacement, tie rod replacement, stabilizer link replacement, front end rebuild",
+  "summary": "New ball joints, tie rods, arm bushings or bar links. Have the play measured and replace only what moves; often the whole arm is the better buy.\nThe arm bolts are tightened with the truck on its wheels, or the new rubber tears. Then comes an alignment. Use stands, and never let the steering knuckle hang from the brake hose.",
+  "related": [
+   "wheel-alignment",
+   "jobs-at-home"
+  ],
+  "sources": [
+   "https://blog.1aauto.com/bad-control-arm-bushing-symptoms-car-clunking-noise/",
+   "https://www.1aauto.com/how-to-replace-upper-control-arms-2015-2020-ford-f-150/video/68118"
+  ]
+ },
+ "hard-brake-pedal": {
+  "label": "Hard brake pedal",
+  "type": "symptom",
+  "system": "brakes",
+  "also": "stiff brake pedal, brakes need more force, no power brakes, bad brake booster, hissing at brake pedal, booster vacuum hose",
+  "summary": "The pedal is stiff and the truck stops late: the power assist is missing. Rare on this truck, but serious. The booster behind the pedal leaks, often with a hiss, or its vacuum hose or valve has failed. A leaking master cylinder can fill the booster with fluid, so check the level.\nA few stiff strokes with the engine off are normal.",
+  "how": [
+   "While driving: press with all your force, shift to a lower gear and stop off the road.",
+   "Parked, with the engine off, pump the pedal until it is hard. Keep your foot on it and start the engine: it should sink a little. If not, the assist is missing.",
+   "Look at the fluid level. If it has dropped, suspect the master cylinder.",
+   "Have a shop test the vacuum hose, its valve and the booster.",
+   "Do not drive with a hard pedal; have the truck towed."
+  ],
+  "caused_by": [
+   "leaking-master-cylinder"
+  ],
+  "fixed_by": [
+   "master-cylinder-replacement"
+  ],
+  "related": [
+   "soft-brake-pedal"
+  ],
+  "sources": [
+   "https://www.yourmechanic.com/article/how-to-test-a-power-brake-booster",
+   "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://repairpal.com/brake-booster"
+  ]
+ },
+ "uneven-brake-rotors": {
+  "label": "Uneven brake rotors",
+  "type": "cause",
+  "system": "brakes",
+  "also": "warped rotors, brake pulsation, brake judder, rotor runout, heat spots, steering wheel shakes when braking",
+  "summary": "The pedal pulses and the steering wheel shakes, but only while you brake. Rotors wear unevenly or overheat: from long hard braking, a sticking caliper, rust after standing, or lug nuts tightened unevenly. Ordinary wear, not a known fault of this truck.\nFor brake noise Ford lets dealers machine a rotor only for scoring, heavy rust or pitting, blue spots or heat marks. For a shake, ask for the measured thickness and wobble.",
+  "how": [
+   "Make sure that it shakes only while braking.",
+   "Look at all four rotors for blue spots, grooves and rust.",
+   "Have a shop measure thickness and wobble, and clean the hub face behind the rotor.",
+   "Have the rotors machined or replaced in pairs, with new pads, and a sticking caliper repaired.",
+   "Tighten the lug nuts crosswise with a torque wrench.",
+   "If the pedal gets soft or a wheel smokes, stop where it is safe and do not drive on: check the brake fluid and have the truck towed."
+  ],
+  "caused_by": [
+   "worn-or-sticking-brakes"
+  ],
+  "fixed_by": [
+   "brake-service"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-50064.shtml",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-51261.shtml"
+  ]
+ },
+ "bad-wheel-speed-sensor": {
+  "label": "Bad wheel speed sensor",
+  "type": "cause",
+  "system": "brakes",
+  "also": "ABS sensor, wheel speed sensor wire, tone ring, ABS ring, sensor dirty, BRAB514",
+  "summary": "A small sensor at each wheel tells the brakes how fast it turns. If it dies, its wire breaks or metal dust sticks to it, the ABS and AdvanceTrac lights come on. Ordinary wear, not a known fault of this truck.\nA worn hub bearing gives the same codes: at 65,000 miles one owner installed a new sensor in vain, and a new front left bearing cured it.",
+  "how": [
+   "Read the codes in the brake module: they name the wheel.",
+   "Look behind that wheel for rubbed or chewed wires and a loose plug.",
+   "On stands, rock and spin the wheel: play or growling means the bearing, not the sensor.",
+   "Take the sensor out, wipe off metal dust, and replace it if the code comes back.",
+   "Until then drive gently: the brakes work, but the wheels can lock."
+  ],
+  "fixed_by": [
+   "wheel-hub-replacement"
+  ],
+  "sources": [
+   "https://www.f150forum.com/f118/abs-diagnostic-trouble-codes-570489/",
+   "https://www.1aauto.com/how-to-replace-left-front-abs-wheel-speed-sensor-2015-2020-ford-f-150/video/67723",
+   "https://static.nhtsa.gov/odi/tsbs/2021/MC-10186400-0001.pdf"
+  ]
+ },
+ "wheel-speed-codes": {
+  "label": "C0031-C003A wheel codes",
+  "type": "code",
+  "system": "brakes",
+  "also": "C0031, C0034, C0037, C003A, C0031-14, C0031-38, U0415, ABS codes, wheel speed sensor code",
+  "summary": "The code names the wheel whose speed signal is missing or wrong:\n- C0031 left front, C0034 right front.\n- C0037 left rear, C003A right rear.\nIt does not say whether the sensor, its wire or the wheel bearing is bad. U0415 can appear with it: another computer no longer trusts the brake module.",
+  "how": [
+   "Read the brake module and note the wheel.",
+   "Check the wire and plug at that wheel.",
+   "Check the hub bearing for play and noise.",
+   "Clean or replace the sensor, clear the codes, drive a short way and read again.",
+   "If several wheels are named at once, test the battery and look at the plug of the brake module first."
+  ],
+  "caused_by": [
+   "bad-wheel-speed-sensor",
+   "worn-wheel-bearing"
+  ],
+  "fixed_by": [
+   "wheel-hub-replacement"
+  ],
+  "related": [
+   "scan-tool",
+   "u0140-u0401"
+  ],
+  "sources": [
+   "https://m.carcomplaints.com/Jeep/Compass/2018/tsbs/tsb-05-001-20.shtml",
+   "https://www.f150forum.com/f118/abs-diagnostic-trouble-codes-570489/"
+  ]
+ },
+ "brake-hose-replacement": {
+  "label": "New brake hoses",
+  "type": "fix",
+  "system": "brakes",
+  "also": "brake line replacement, extended brake lines, brake hose replacement, flex hose",
+  "summary": "Replace them in pairs, longer ones if the truck is lifted 4 inches or more. No hose may be twisted, pulled or rubbed at full steering lock.\nThen bleed the brakes with DOT 4 LV fluid, which eats paint and hurts the eyes; the pedal must be firm before the truck moves. Never bled brakes before? Leave it to a shop.",
+  "related": [
+   "brake-bleeding",
+   "jobs-at-home"
+  ],
+  "sources": [
+   "https://www.roughcountry.com/lift-kits/ford/f-150/2020",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=439"
+  ]
+ },
+ "slow-tire-leak": {
+  "label": "Slow tire leak",
+  "type": "cause",
+  "system": "wheels",
+  "also": "nail in tire, tire loses air, leaking valve, bead leak, corroded rim, puncture, flat tire",
+  "summary": "One tire needs air again every few days or weeks: a nail, a leaking valve, or rust and dirt where tire and rim meet. Ordinary, not a known fault of this truck.\nA tire that is driven low runs hot and can burst, above all under load. A hole of up to 1/4 inch in the tread can be repaired from inside, one in the shoulder or sidewall never.",
+  "how": [
+   "Compare the pressures cold: the tire that loses more than the others leaks.",
+   "Brush soapy water on tread, valve and rim edge, and look for bubbles.",
+   "Leave a nail in until you are at the shop.",
+   "Have the hole patched from inside, the rim edge cleaned or the valve replaced.",
+   "Do not drive on a tire that looks low: pump it up or put on the spare."
+  ],
+  "leads_to": [
+   "uneven-tire-wear",
+   "pulling-to-one-side"
+  ],
+  "fixed_by": [
+   "tire-service"
+  ],
+  "related": [
+   "swollen-lug-nuts"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=392",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=394",
+   "https://www.ustires.org/tire-repair-basics"
+  ]
+ },
+ "dead-tire-sensor": {
+  "label": "Dead tire sensor",
+  "type": "cause",
+  "system": "wheels",
+  "also": "TPMS sensor battery, tire pressure sensor fault, TPMS fault, tire monitor fault, 315 MHz",
+  "summary": "Each wheel's pressure sensor has a battery that lasts about 5 to 10 years and cannot be changed. When it is empty, the tire light flashes at every start. Ordinary aging, not a known fault of this truck; the others are as old, so think about changing all with the next tires.\nRule out radio noise first: on one truck a dashcam was the cause, after two new sensors.",
+  "how": [
+   "Unplug dashcams, chargers and other added electronics, and drive for an hour.",
+   "Set all pressures and let the sensors relearn their places.",
+   "Have a tire shop read each sensor with its hand tool.",
+   "Replace the dead sensor; the tire has to come off the rim. Then let the sensors relearn.",
+   "Until then, check the pressures with a gauge."
+  ],
+  "fixed_by": [
+   "tire-service"
+  ],
+  "related": [
+   "tire-sensor-relearn"
+  ],
+  "sources": [
+   "https://jalopnik.com/2211332/how-long-are-direct-tpms-sensors-designed-to-last/",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=402",
+   "https://www.nhtsa.gov/?nhtsaId=11253163"
+  ]
+ },
+ "tire-service": {
+  "label": "Tire repair and balancing",
+  "type": "fix",
+  "system": "wheels",
+  "also": "road force balancing, tire patch, TPMS sensor replacement cost, wheel balancing, plug a tire",
+  "summary": "- Shake: road force balancing; it also finds out-of-round tires.\n- Hole in the tread, up to 1/4 inch: patch and plug from inside; a plug alone is no repair. Damaged sidewall: a new tire.\n- Dead sensor: about $70 to $150 each plus $50 to $100 labor per tire, cheapest with new tires; then a relearn.\nHave the lug nuts tightened again within 100 miles.",
+  "fixes": [
+   "vibration"
+  ],
+  "related": [
+   "tire-rotation",
+   "tire-limits"
+  ],
+  "sources": [
+   "https://jalopnik.com/2211332/how-long-are-direct-tpms-sensors-designed-to-last/",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=414",
+   "https://www.f150forum.com/f118/60mph-vibration-577599/",
+   "https://www.ustires.org/tire-repair-basics"
+  ]
+ },
+ "wheel-hub-replacement": {
+  "label": "New hub or speed sensor",
+  "type": "fix",
+  "system": "wheels",
+  "also": "wheel bearing replacement cost, hub assembly, JL3Z-1104-U, ABS sensor replacement, BRAB514, front hub replacement",
+  "summary": "Hub and bearing are one part, different for 4x4 (JL3Z-1104-U, for example) and 4x2 (JL3Z-1104-V): order by VIN. One owner paid $750; Ford's part alone was $400 a side in 2022. On a 4x4 have the hub lock behind it checked.\nOne bolt holds the speed sensor in the hub.\nFor both the brake comes off: use stands, hang up the caliper, and pump the pedal firm before you drive.",
+  "related": [
+   "front-hub-repair",
+   "dealer-or-independent"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11496164",
+   "https://www.nhtsa.gov/?nhtsaId=11494929",
+   "https://www.nhtsa.gov/?nhtsaId=11480076",
+   "https://www.f150forum.com/f118/abs-diagnostic-trouble-codes-570489/",
+   "https://www.1aauto.com/how-to-replace-left-front-abs-wheel-speed-sensor-2015-2020-ford-f-150/video/67723",
+   "https://www.fordpartsgiant.com/parts/ford-hub-asy-wheel_jl3z-1104-u.html",
+   "https://www.fordpartsgiant.com/parts/ford-hub-asy-wheel_jl3z-1104-v.html"
+  ]
+ },
+ "trailer-lights-out": {
+  "label": "Trailer lights not working",
+  "type": "symptom",
+  "system": "bed-towing",
+  "also": "trailer lights out, trailer turn signal dead, 7-way no power, 4-pin no power, trailer lamp fuse, trailer brake lights",
+  "summary": "One dead light is mostly its bulb or a bad ground on the trailer. If all are dead, suspect the plug, a fuse or the truck's trailer module. Try a plug tester or another trailer first: it shows which side is at fault.\nThe truck's fuses for trailer lights are 43, 53 and, for turn signals and brake lights, 103, in the box under the hood. Never tap the truck's tail light wires: the manual warns of fire. Do not tow without brake lights and turn signals.",
+  "how": [
+   "Test each function with a helper: running lights, both turn signals, brake lights.",
+   "Put a plug tester or another trailer on the truck. If that works, the fault is on your trailer: check bulbs and the ground wire.",
+   "Open the truck's sockets and look for water, green pins and dirt.",
+   "Switch the ignition off, disconnect the battery and check the trailer light fuses.",
+   "If the fuse blows again or the socket stays dead, have the wiring and the trailer module tested."
+  ],
+  "caused_by": [
+   "corroded-trailer-socket"
+  ],
+  "fixed_by": [
+   "wiring-repair"
+  ],
+  "related": [
+   "phantom-trailer-message",
+   "trailer-brakes-not-working"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=339",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=341",
+   "https://www.startmycar.com/us/ford/f-150/info/fusebox/2018",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=311",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=307"
+  ]
+ },
+ "torque-converter-replacement": {
+  "label": "New torque converter",
+  "type": "fix",
+  "system": "transmission",
+  "also": "torque converter replacement cost, TCC repair, flexplate, SSM 47976, converter hub grease",
+  "summary": "Only after proof that the converter slips or shudders: the transmission has to come out for it. One 5.0 got a new converter and valve body, and the shudder stayed.\nThe shop must grease the converter's hub; otherwise, Ford warns, the drive plate behind the engine can crack. Fresh fluid and a relearn of the shifts belong to the job.",
+  "related": [
+   "gearbox-replacement",
+   "dealer-or-independent"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-47976.shtml",
+   "https://www.nhtsa.gov/?nhtsaId=11234312"
+  ]
+ },
+ "weight-distribution-hitch": {
+  "label": "Weight distribution hitch",
+  "type": "part",
+  "system": "bed-towing",
+  "also": "weight distributing hitch, equalizer hitch, load leveling hitch, spring bars, sway bars, anti sway hitch, tongue weight",
+  "summary": "Needed for trailers above 5,000 lb: spring bars press part of the ball weight onto the front axle, so the steering stays firm.\nSet it up on level ground, all loaded. The front rises when the trailer goes on; tighten the bars until a quarter of that rise is gone. A rear bumper higher than without the trailer makes the truck handle unpredictably.",
+  "related": [
+   "towing-limits",
+   "badly-loaded-trailer",
+   "trailer-sway",
+   "tow-package-check"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=307",
+   "https://fifthwheelst.com/documents/ford/2018_Ford_F150.pdf"
+  ]
+ },
+ "bad-brake-light-switch": {
+  "label": "Bad brake light switch",
+  "type": "cause",
+  "system": "brakes",
+  "also": "brake lamp switch, stop lamp switch, brake pedal switch, P0571, P0572, P0573, brake lights stay on, brake lights not working, cruise control will not set, shifter stuck in park",
+  "summary": "A switch at the brake pedal tells the truck that you are braking. When it fails, the brake lights stay dark or stay on, cruise control does not set, the shifter stays locked in Park, or a truck with a start button does not start. Ordinary wear, not a known fault of this truck.\nWithout brake lights nobody behind you sees you slow down: do not drive until they work.",
+  "how": [
+   "Have a helper watch all three brake lights while you press and release the pedal.",
+   "If only one is dark, change its bulb; an LED lamp has none and is replaced as a unit. If all are dark, check the fuse first.",
+   "If they stay on after you let go, see whether a floor mat or dirt holds the pedal down.",
+   "If the fuse is good, have the switch at the pedal and its wires tested, and the switch replaced or set.",
+   "Do not drive without brake lights. If the shifter is stuck in Park, use the override only to move the truck."
+  ],
+  "leads_to": [
+   "no-start"
+  ],
+  "related": [
+   "shift-lock-override",
+   "exterior-bulbs",
+   "fuse-boxes"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=213",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=173",
+   "https://www.obd-codes.com/p0571",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=368"
+  ]
+ }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "2018 Ford F-150",
+  "short": "F-150",
+  "make": "Ford",
+  "systems": {
+    "engine": "Engine",
+    "turbo": "Turbos and intake",
+    "transmission": "10-speed transmission",
+    "four-wheel-drive": "4WD and axles",
+    "suspension": "Steering and suspension",
+    "brakes": "Brakes",
+    "wheels": "Wheels and tires",
+    "electrical": "Electrical",
+    "interior": "Interior",
+    "infotainment": "Screen and audio",
+    "hvac": "Heating and A/C",
+    "lighting": "Lighting",
+    "body": "Body and doors",
+    "bed-towing": "Bed and towing",
+    "maintenance": "Maintenance",
+    "buying": "Buying and owning",
+    "modding": "Mods and upgrades",
+    "hidden-features": "Hidden features"
+  },
+  "common": [
+    "harsh-shifting",
+    "noise-cold-start",
+    "door-wont-latch",
+    "harsh-engagement",
+    "sudden-downshift",
+    "check-engine-light",
+    "loss-of-power",
+    "vibration",
+    "oil-consumption",
+    "tailgate-opens-itself"
+  ]
+}

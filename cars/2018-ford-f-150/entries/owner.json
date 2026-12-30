@@ -1,0 +1,1422 @@
+{
+ "cluster-test-mode": {
+  "label": "Gauge cluster test mode",
+  "type": "topic",
+  "system": "hidden-features",
+  "also": "engineering test mode, hidden menu, gauge sweep, ETM, secret menu, exact temperature",
+  "summary": "A hidden menu in the gauge cluster of 2015-2020 trucks shows what the normal gauges leave out, such as exact coolant and transmission temperature and battery voltage. It also tests gauges and warning lamps.\n- Shifter in P, ignition off, driver door closed.\n- Press OK on the steering wheel for about 5 seconds and keep holding it.\n- Switch the ignition on. The engine can stay off.\n- Clear any warning on the screen with the up arrow, still holding OK.\n- When the test menu shows, let go and scroll with the down arrow.\nIt may take several tries. Only look, change nothing: the line AFE BIAS, for example, shifts the mpg display.",
+  "related": [
+   "scan-tool",
+   "overheating",
+   "weak-battery",
+   "sync3-test-menu"
+  ],
+  "sources": [
+   "https://www.f150forum.com/f118/engineering-test-mode-569964/",
+   "https://www.slashgear.com/2133474/how-find-ford-f-150-hidden-menu-diagnostic-test-mode",
+   "https://www.f150forum.com/f118/hints-tips-tricks-285634/index180/"
+  ]
+ },
+ "sync3-test-menu": {
+  "label": "SYNC 3 test menu",
+  "type": "topic",
+  "system": "hidden-features",
+  "also": "hidden radio menu, diagnostic screen, speaker test, change theme, frozen screen, reboot, soft reset",
+  "summary": "Finds a dead speaker, only with the 8-inch SYNC 3 touchscreen. An owner of a 2017 describes it; not confirmed on a 2018.\n- Hold the right arrow on the steering wheel and the right arrow on the radio panel together until the menu opens.\n- A tone moves from speaker to speaker. The one that stays silent is dead.\nA frozen or black screen needs a restart instead: see SYNC 3 restart.",
+  "related": [
+   "sync-black-screen",
+   "screen-cluster-upgrade",
+   "sync-restart"
+  ],
+  "sources": [
+   "https://www.f150forum.com/f118/hints-tips-tricks-285634/index180/"
+  ]
+ },
+ "door-keypad-codes": {
+  "label": "Door keypad codes",
+  "type": "topic",
+  "system": "hidden-features",
+  "also": "SecuriCode, keyless entry pad, forgot door code, factory 5-digit code, change code, lock with keypad",
+  "summary": "For trucks with the five-button keypad on the driver door. Each button stands for two digits, such as 3-4. The factory code, on a card in the glove box or from a dealer, always keeps working.\n- Unlock: enter the code. For the other doors press 3-4 within 5 seconds.\n- Lock without a code: driver door closed, hold 7-8 and 9-0 together.\n- Own code: factory code, 1-2 within 5 seconds, five new digits, 1-2 again. The locks move to confirm.\n- Erase all own codes, for example on a used truck: factory code, 1-2 within 5 seconds, then hold 1-2 for 2 seconds.\nSeven wrong codes block the keypad for a minute, or until you unlock with the fob.",
+  "related": [
+   "key-fob-tricks",
+   "remote-start-kit",
+   "mykey-clear",
+   "buying-checklist"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=73",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=74"
+  ]
+ },
+ "key-fob-tricks": {
+  "label": "Key fob tricks",
+  "type": "topic",
+  "system": "hidden-features",
+  "also": "remote, find my truck, key battery size, CR2032, CR2450, panic button, push-button key",
+  "summary": "What the fob can do besides lock and unlock:\n- Find the truck: press lock twice within 3 seconds.\n- Panic button: works only with the ignition off.\n- New battery: CR2032 in the flip key, CR2450 in the push-button key, plus side up. The truck does not forget the key.\n- Push-button key (upper trims, not the XLT): with it within 3 feet, touch the back of the door handle, then pull. To lock, touch the sensor on the outside of the handle for about a second.",
+  "related": [
+   "remote-start-tricks",
+   "fob-windows",
+   "no-start",
+   "no-key-detected",
+   "spare-key-programming"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=60",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=61",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=62",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=71",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=72",
+   "https://www.f150forum.com/attachments/2015-2020-ford-f150-118/2019-f-150-order-guide-revised-12-1-18-433130/2018-f150-order-guide-050218-551220d1543778068dl"
+  ]
+ },
+ "fob-windows": {
+  "label": "Windows down by key fob",
+  "type": "topic",
+  "system": "hidden-features",
+  "also": "global window open, global open close, lower windows with remote, vent windows from outside",
+  "summary": "Not from the factory: a 2018 moves its windows by fob only after you switch this on with FORScan, a program for a Windows laptop. Owners call it global window open and close.\n- Front windows only: press unlock (open) or lock (close), then press the same button again and hold it.\n- It changes the body computer and both front door modules, so save their original values first.\nBefore you close windows from outside, make sure that no hand or head is in the way.",
+  "related": [
+   "forscan-settings",
+   "scan-tool",
+   "window-reset"
+  ],
+  "sources": [
+   "https://www.f150forum.com/f118/program-keypad-control-windows-451676/",
+   "https://www.f150forum.com/f2/forscan-global-window-open-close-510622/",
+   "https://docs.google.com/spreadsheets/d/1uDSQ1Z5a2Wt8-kjrSiVSlDFGFHnfeuhb3RTMVz95730/edit",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=99"
+  ]
+ },
+ "remote-start-tricks": {
+  "label": "Remote start by key fob",
+  "type": "topic",
+  "system": "hidden-features",
+  "also": "remote starter, start with key, extend run time, remote start not working, horn sounds, preheat, warm up the truck",
+  "summary": "For trucks with factory remote start: Lariat 501A and up, XLT 302A, some XLT 301A.\n- Start: press lock, then remote start twice, each within 3 seconds. If the horn sounds, it refused: see Remote start fails.\n- Stop: press remote start once.\n- It runs 5, 10 or 15 minutes, as set in the gauge cluster. Start again to extend, 30 minutes at most.\n- With a start button: press it with your foot on the brake before you drive.\nNever use it in a garage: the exhaust can kill. In the cold the rear defroster can come on by itself. Four owners found the rear window shattered after a remote start; the cause is not proven.",
+  "related": [
+   "remote-start-kit",
+   "winter-care"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=63",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=64",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=151",
+   "https://www.f150forum.com/attachments/2015-2020-ford-f150-118/2019-f-150-order-guide-revised-12-1-18-433130/2018-f150-order-guide-050218-551220d1543778068dl",
+   "https://www.nhtsa.gov/?nhtsaId=11504512",
+   "https://www.nhtsa.gov/?nhtsaId=11567817",
+   "https://www.nhtsa.gov/?nhtsaId=11443060",
+   "https://www.nhtsa.gov/?nhtsaId=11572098"
+  ]
+ },
+ "oil-life-reset": {
+  "label": "Oil life reset",
+  "type": "topic",
+  "system": "hidden-features",
+  "also": "change engine oil soon message, oil monitor, reset oil light, after oil change",
+  "summary": "Do this after every oil change, or the monitor keeps counting from the old oil. Ignition on, then with the steering wheel buttons:\n- Main menu in the gauge cluster, then Settings, Convenience, Oil Life Reset.\n- Hold OK until the display says Reset Successful.\nNever reset it without new oil. On a used truck the percentage proves nothing, because anybody can reset it: ask for dated receipts.",
+  "related": [
+   "oil-interval",
+   "jobs-at-home",
+   "buying-checklist",
+   "service-schedule"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=354"
+  ]
+ },
+ "tire-sensor-relearn": {
+  "label": "Tire sensor relearn",
+  "type": "topic",
+  "system": "hidden-features",
+  "also": "TPMS reset, tire pressure light, sensor training, after tire rotation, new sensors, horn honks",
+  "summary": "Teaches the truck where each tire sensor sits. Needed after new sensors, and after a rotation if front and rear pressures differ.\n- Drive above 20 mph for 2 minutes. Park at least 3 feet from other Fords doing the same.\n- Ignition off, then on, engine off.\n- Within 10 seconds switch the hazard flashers on and off three times. The horn sounds once and a message appears.\n- Left front tire: valve cap off, let out air until the horn sounds.\n- Then right front, right rear, left rear, at most 2 minutes apart.\n- Ignition off. Two short beeps mean failure: start again.\nThen set all pressures. In cold weather the light usually just means low air.",
+  "related": [
+   "tire-rotation",
+   "wheel-fitment",
+   "jobs-at-home"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=403",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=404",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=405"
+  ]
+ },
+ "auto-stop-off": {
+  "label": "Turn auto stop-start off",
+  "type": "topic",
+  "system": "hidden-features",
+  "also": "disable auto start stop for good, autostop eliminator, engine shuts off at lights, A with arrow button",
+  "summary": "No menu switches auto stop-start off for good; the button does it until you switch the ignition off. Other ways:\n- Free: in Sport or Tow/Haul mode, or with Hill Descent Control on, the engine keeps running.\n- A plug-in module such as the Autostop Eliminator, easy to remove again.\n- Not advised: one value in the body computer (726-48-02, with FORScan) or unplugging the battery sensor. The truck then no longer knows how full its battery is.\nYou lose little fuel: one owner measured 0.2 mpg.",
+  "related": [
+   "auto-stop-inactive",
+   "auto-stop-no-restart",
+   "forscan-settings",
+   "drive-modes",
+   "heavy-steering"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=183",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=184",
+   "https://www.f150forum.com/f118/2018-2019-f150-auto-start-stop-mess-fix-425608/index25/",
+   "https://www.f150forum.com/f118/disable-auto-start-stop-419657/index3/?nojs=1",
+   "https://www.f150forum.com/f118/auto-start-stop-question-556315/",
+   "https://docs.google.com/spreadsheets/d/1uDSQ1Z5a2Wt8-kjrSiVSlDFGFHnfeuhb3RTMVz95730/edit"
+  ]
+ },
+ "drive-modes": {
+  "label": "Drive modes and gear limit",
+  "type": "topic",
+  "system": "hidden-features",
+  "also": "Tow/Haul, Sport, EcoSelect, Snow/Wet, lock out gears, gear hunting, manual shifting, plus minus button",
+  "summary": "Tow/Haul is for trailers and long hills. It and Sport end when you switch the truck off. Some modes loosen the skid control; then its lamp comes on. The 3.3 V6 has no Snow/Wet and no EcoSelect, the Raptor its own set.\n- Keep the transmission out of its top gears: leave the shifter in D and press its minus button. Each press takes away the highest gear, plus gives it back.\n- See which shift bangs: press plus alone, and the cluster shows the gear you are in (an owner's tip).",
+  "related": [
+   "harsh-shifting",
+   "shift-relearn",
+   "towing-range",
+   "buy-gearbox-drive"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=209",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=210",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=212",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=271",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=183",
+   "https://www.f150forum.com/attachments/2015-2020-ford-f150-118/2019-f-150-order-guide-revised-12-1-18-433130/2018-f150-order-guide-050218-551220d1543778068dl",
+   "https://www.f150forum.com/f118/hints-tips-tricks-285634/index180/"
+  ]
+ },
+ "mykey-clear": {
+  "label": "Clear a MyKey",
+  "type": "topic",
+  "system": "hidden-features",
+  "also": "MyKey active, speed limited, volume limited, admin key, teen key, reset key",
+  "summary": "A MyKey is a second key with limits for young drivers, such as top speed and radio volume. A former owner may have left one behind, and its limits can look like a fault. To clear it you need an admin key, that is, one without limits:\n- Start the truck with the admin key.\n- Press the left arrow on the steering wheel.\n- Open Settings, then MyKey, then Clear MyKeys, and hold OK.\nEvery key is then an admin key. The same menu counts the keys of each kind: compare that with the keys you were given.",
+  "related": [
+   "key-fob-tricks",
+   "buying-checklist",
+   "loss-of-power"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=65",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=66",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=67",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=68"
+  ]
+ },
+ "flat-tow-neutral": {
+  "label": "Neutral for flat towing",
+  "type": "topic",
+  "system": "hidden-features",
+  "also": "neutral tow, towing behind an RV, dinghy towing, transfer case neutral, four wheels down",
+  "summary": "Only for a 4x4 on all four wheels (the Raptor has other instructions). Danger: the truck then rolls away even in P, so hitch it up first.\n- Ignition on, engine off, foot on the brake, 4x4 switch at 2H, shifter in N.\n- Switch from 2H to 4L and back five times within 7 seconds, until the neutral tow message appears.\n- Leave it in N, battery connected. Turn the key toward off as far as it goes and leave it in; start button: press once without the brake.\nTo end it, still hitched: ignition on, foot on the brake, P, foot off. The display must show 4X2 and Neutral Tow Disabled, or repeat. Parking brake on, unhitch, release it, start, shift to D. No pull? Parking brake on until repaired.",
+  "related": [
+   "axle-transfer-fluids",
+   "using-4wd",
+   "shift-lock-override",
+   "tow-truck"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=314",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=315"
+  ]
+ },
+ "tailgate-tricks": {
+  "label": "Tailgate tricks",
+  "type": "topic",
+  "system": "hidden-features",
+  "also": "power tailgate release, remove tailgate, take off tailgate, tailgate step, tailgate step weight limit",
+  "summary": "Power release: press the tailgate button on the fob twice within 3 seconds, or the button on the tailgate once the truck is unlocked. With a weak battery it does nothing. If frost or a bed cover holds the tailgate, help by hand.\nTo take it off, with a helper:\n- With power locks, first unplug the connector under the right side of the bed near the spare, fit the cap from the glove box and feed the cable out.\n- Open it. Pry the spring clip of each side cable past its screw head and unhook both.\n- At 45 degrees lift the right side off its hinge; at 80 degrees slide it right, off the left hinge.\nThe step holds 350 pounds, cargo included.",
+  "related": [
+   "tailgate-program",
+   "tailgate-stuck",
+   "weak-battery",
+   "tailgate-opens-itself"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=75",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=76",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=77"
+  ]
+ },
+ "battery-saver": {
+  "label": "Battery saver",
+  "type": "topic",
+  "system": "hidden-features",
+  "also": "system off to save battery, accessories shut off, low battery message, radio turns off, BMS, stored truck",
+  "summary": "When the battery runs low, the truck switches off comfort items by itself, such as heated seats, rear defroster, climate and audio. That is not a fault; the battery needs charge.\n- Drive longer or put a charger on. Its negative clamp, like the ground of extra equipment, belongs on bare metal of the body, not on the negative battery post: the sensor there would count wrong.\n- Parked for more than 30 days without a charger: disconnect the battery.\nIf the message keeps coming back, have the battery tested.",
+  "related": [
+   "weak-battery",
+   "battery-drain",
+   "battery-replacement",
+   "auto-stop-inactive",
+   "warning-lights-random"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=361",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=362",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=363",
+   "https://servicemanuals-backend.fly.storage.tigris.dev/manuals/Ford/Ranger/2019/PX3/414-00%20Charging%20System%20General%20-%20Description%20and%20Operation%20-%20Charging%20System%20Operation.pdf"
+  ]
+ },
+ "window-reset": {
+  "label": "Reset one-touch windows",
+  "type": "topic",
+  "system": "hidden-features",
+  "also": "auto up lost, window stops halfway, after battery change, express window, wind throb",
+  "summary": "After a flat or changed battery the front windows can forget one-touch, which opens or closes them fully with one press. With the door closed, teach each one again:\n- Pull the switch fully up and hold it until the glass has closed, then 2 seconds more.\n- Push the switch fully down.\n- Try one-touch both ways, with no fingers near the glass.\nA window that you move many times in a row stops for up to 5 minutes. If the wind throbs with one window open, lower the opposite one a little.",
+  "related": [
+   "battery-replacement",
+   "weak-battery",
+   "wind-noise"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=99",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=100"
+  ]
+ },
+ "shift-lock-override": {
+  "label": "Stuck in Park override",
+  "type": "topic",
+  "system": "hidden-features",
+  "also": "shifter will not move, shift interlock, dead battery, column shifter, floor shifter, stuck in park, move truck without power",
+  "summary": "When the shifter will not leave P, first check the brake lamps and their fuse: without that signal it stays locked. To move the truck anyway, chock the wheels, set the parking brake and switch the ignition off.\n- Column shifter: tilt the column down and toward you. Remove the lever boot, the upper cover, three fasteners and the lower cover. Foot on the brake, pull the white disk, shift to N.\n- Floor shifter: lift the rubber mat between shifter and cup holder and pry up the panel. Foot on the brake, push the white lever forward and pull the shifter to N.\nThen start the engine. Do not drive until the brake lamps work, and have the cause repaired.",
+  "related": [
+   "weak-battery",
+   "no-start",
+   "exterior-bulbs",
+   "fuse-boxes"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=213",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=214"
+  ]
+ },
+ "epb-service-mode": {
+  "label": "Parking brake service mode",
+  "type": "topic",
+  "system": "hidden-features",
+  "also": "EPB maintenance mode, electric parking brake, change rear pads, retract rear caliper, wind back piston",
+  "summary": "Do this before any rear brake work: the electric parking brake can clamp without warning and injure your hands. For every 2018 but the Raptor; Ford's text is for the 2016 F-150.\n- Level ground, shifter in P, front wheels chocked: the parking brake will not hold.\n- Ignition on, engine off.\n- Hold the accelerator down and the parking brake switch pushed down (release).\n- Ignition off, and on again within 5 seconds. The yellow lamp and Maintenance Mode appear.\n- Ignition off, then let go.\nTo end it, do the same with the switch pulled up (apply), but leave the ignition on; let go once the brake has closed and opened.\nNever touch the switch while a caliper is off. A scan tool works too.",
+  "related": [
+   "brake-service",
+   "worn-or-sticking-brakes",
+   "scan-tool",
+   "jobs-at-home"
+  ],
+  "sources": [
+   "https://www.f150forum.com/attachments/2015-2020-ford-f150-118/rear-brake-changes-565081/electronic-parking-brake-service-mode-579898d1728695446dl",
+   "https://www.f150forum.com/attachments/2015-2020-ford-f150-118/2019-f-150-order-guide-revised-12-1-18-433130/2018-f150-order-guide-050218-551220d1543778068dl",
+   "https://www.f150forum.com/f118/rear-brake-changes-565081/"
+  ]
+ },
+ "scan-tool": {
+  "label": "Scan tool for Fords",
+  "type": "part",
+  "system": "maintenance",
+  "also": "FORScan, OBD2 reader, OBDLink EX, OBDLink MX+, vLinker, code reader, adapter, ELM327, diagnostic software, MS-CAN, laptop",
+  "summary": "Reads the fault codes of all the truck's computers, not only the engine's. Ford owners use FORScan on a Windows laptop: free for codes, about $20 a year to change settings, after a free trial of two months. The phone version cannot change any.\n- Adapter: the test site OBD Advisor puts the vLinker FS first (USB, about $40). FORScan itself advises against ELM327 adapters.\n- OBDLink EX: units made after June 2026 can be faulty.",
+  "related": [
+   "forscan-settings",
+   "buying-checklist",
+   "abs-traction-lights",
+   "harsh-shifting",
+   "warning-lights-random"
+  ],
+  "sources": [
+   "https://forscan.org/home.html",
+   "https://forscan.org/download.html",
+   "https://obdadvisor.com/forscan-review/",
+   "https://obdadvisor.com/obdlink-ex-adapter-review/",
+   "https://www.f150forum.com/f118/epb-error-576746/"
+  ]
+ },
+ "service-schedule": {
+  "label": "Service schedule",
+  "type": "topic",
+  "system": "maintenance",
+  "also": "maintenance intervals, what is due when, 100,000 mile service, severe duty, Ford maintenance plan",
+  "summary": "Ford's plan for the 2018 3.5 EcoBoost with the 10-speed:\n- Oil, oil filter, tire rotation: when the monitor says so, at the latest after 10,000 miles or a year, with towing, dust or long idling after 3,000 to 7,500.\n- Cabin air filter 20,000 miles, engine air filter 30,000.\n- Spark plugs 100,000 miles, 60,000 with towing or long idling.\n- Coolant 100,000 miles or 6 years (by age every 2018 is due), then every 50,000 or 3 years.\n- Transmission fluid and filter, axles, transfer case, drive belts: 150,000 miles. For hard use an example in the manual (no rule) changes the transmission fluid at 30,000.\nBrake fluid has no interval in this plan. Once a month look at oil, tires, lamps and washer fluid.",
+  "related": [
+   "oil-interval",
+   "coolant-type",
+   "spark-plug-change",
+   "transmission-fluid",
+   "axle-transfer-fluids",
+   "filters-belts-wipers"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=560",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=565",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=566",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=567",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=568",
+   "https://www.f150hub.com/maintenance/3.5l-ecoboost-f-150-maintenance-schedule.html",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=564"
+  ]
+ },
+ "transmission-fluid": {
+  "label": "10-speed fluid change",
+  "also": "10R80 service, ATF, Mercon ULV, transmission flush, pan drop, filter change, lifetime fluid",
+  "same_as": "gearbox-fluid-change",
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=566",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=438",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=439",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=359",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-ssm-47093.shtml",
+   "https://static.nhtsa.gov/odi/tsbs/2023/MC-10234596-0002.pdf",
+   "https://www.f150gen14.com/forum/threads/10r80-frequent-fluid-changes-to-help-prevent-problems.37240/post-640958",
+   "https://texags.com/forums/46/topics/3607627"
+  ]
+ },
+ "axle-transfer-fluids": {
+  "label": "Axle and 4x4 fluids",
+  "type": "topic",
+  "system": "maintenance",
+  "also": "differential fluid, gear oil, transfer case fluid, 75W-85, rear diff service, front diff",
+  "summary": "Three small fills on a 4x4, a home job with a hand pump. Due at 150,000 miles (the site F150 Hub says 60,000 for the transfer case if you tow a lot); after deep water, or if one leaks, have them checked at once.\n- Rear axle 5.5 pints, front axle 3.5 pints: synthetic 75W-85 gear oil (XY-75W85-QL).\n- Transfer case 1.5 quarts: MERCON LV (XT-10-QLVC), not the ULV of the transmission.\nOpen the fill plug before the drain plug, or you may not get new oil in. The truck must stand level on jack stands, never on a jack alone.",
+  "related": [
+   "noise-whine",
+   "jobs-at-home"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=359",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=438",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=439",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=566",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=572",
+   "https://www.f150hub.com/maintenance/3.5l-ecoboost-f-150-maintenance-schedule.html"
+  ]
+ },
+ "filters-belts-wipers": {
+  "label": "Filters, belts, wipers",
+  "type": "part",
+  "system": "maintenance",
+  "also": "air filter, cabin filter, pollen filter, oil filter, serpentine belt, wiper size, part numbers, Motorcraft",
+  "summary": "Motorcraft part numbers for the 3.5 EcoBoost:\n- Engine air filter FA-1883, every 30,000 miles, on dusty roads sooner.\n- Cabin air filter FP-79, every 20,000.\n- Oil filter FL-500-S.\n- Wiper blades WW-2242.\n- Belts JK6505 and JK4377B (A/C), tensioner BT-135: check from 100,000 miles, replace at 150,000.\nNever touch a belt with the engine running.",
+  "related": [
+   "weak-ac",
+   "poor-fuel-economy",
+   "jobs-at-home"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=418",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=420",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=565",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=566",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=567",
+   "https://www.f150hub.com/maintenance/3.5l-ecoboost-f-150-maintenance-schedule.html"
+  ]
+ },
+ "brake-service": {
+  "label": "Brake pads and rotors",
+  "type": "fix",
+  "system": "maintenance",
+  "also": "front brakes, rear brakes, brake job, rotor size, rotor thickness, pad change, DIY brakes, worn pads",
+  "summary": "New pads, and rotors where worn.\n- Rear: parking brake in service mode first. Push the pistons straight back; they need no turning.\n- Front: the pad with two small ears goes inside; outside it binds and pulls.\n- Rotors: front 350 mm, rear 336 or 347, so order by VIN. A 336 is worn out at 22.5 mm thickness.\n- Fluid: DOT 4 LV only.\nUse jack stands, never hang a caliper by its hose, and pump the pedal firm before you drive.",
+  "related": [
+   "jobs-at-home"
+  ],
+  "sources": [
+   "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2020/specs/2020-F-150-Technical-Specs.pdf",
+   "https://www.f150forum.com/attachments/2015-2020-ford-f150-118/rear-brake-changes-565081/electronic-parking-brake-service-mode-579898d1728695446dl",
+   "https://www.mightyautoparts.com/wp-content/uploads/2019/10/tt-195-brake-solutions.pdf",
+   "https://www.americantrucks.com/dynamic-friction-f150-oe-replacement-hi-carbon-alloy-geomet-coated-6-lug-rotor-rear-900-54267.html",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=439",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=414"
+  ]
+ },
+ "battery-replacement": {
+  "label": "Battery replacement",
+  "type": "fix",
+  "system": "maintenance",
+  "also": "new battery, BMS reset, battery monitor reset, AGM battery, H6, battery light, relearn, idle relearn, rough idle after battery change",
+  "summary": "AGM battery for the 3.5 EcoBoost: BAGM-48H6-760. King Ranch, Lariat and \"Premium\" (probably Platinum and Limited) take the bigger BAGM-94RH7-800. Compare the label on the old one.\n- Acid and explosive gas: no sparks, protect eyes and hands.\n- Ignition off. Negative cable off first and on last.\n- No extra ground wires on the negative post, or the truck misjudges its battery.\n- Then let the engine learn its idle again: warm it up, idle for a minute, drive 10 miles. Reset the windows too.\n- Lock the truck for 8 hours, ignition off, so that it learns the new battery.",
+  "fixes": [
+   "weak-battery",
+   "no-start"
+  ],
+  "related": [
+   "jobs-at-home",
+   "battery-monitor-reset",
+   "smog-test-ready",
+   "rough-idle",
+   "window-reset"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=420",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=362",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=363",
+   "https://www.f150forum.com/f118/forscan-reset-bms-code-437277/",
+   "https://www.acg.aaa.com/connect/blogs/4c/auto/replacing-your-car-battery",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=361"
+  ]
+ },
+ "tire-rotation": {
+  "label": "Tire rotation and pressure",
+  "type": "topic",
+  "system": "maintenance",
+  "also": "rotate tires, lug nut torque, wheel nuts, low tire light, tire pressure, PSI",
+  "summary": "Rotate at every oil change and check the brakes at the same time, on level ground with chocks and jack stands.\n- Lug nuts: 150 lb-ft on threads free of dirt and rust, crosswise, and again within 100 miles.\n- Clean wheel and hub where they touch: with rust or dirt there the nuts can loosen and the wheel can come off.\n- Pressure: set it cold, by the label at the driver's door. 30°F colder takes about 3 psi.\n- If front and rear pressures differ, the sensors must relearn.\nUneven wear: have the alignment checked before you rotate. A spare that differs from the other four stays out of the rotation.",
+  "related": [
+   "uneven-tire-wear",
+   "pulling-to-one-side",
+   "tire-pressure-warning"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=399",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=404",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=405",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=414"
+  ]
+ },
+ "jobs-at-home": {
+  "label": "Easy jobs at home",
+  "type": "topic",
+  "system": "maintenance",
+  "also": "DIY, do it yourself, home mechanic, what can I do myself, tools, torque wrench",
+  "summary": "With ordinary tools, a torque wrench and jack stands an owner can do most routine work.\n- Easy: wipers, both air filters, bulbs, battery, oil and filter.\n- Medium: tire rotation, front pads, rear pads with the parking brake in service mode, axle fluids, spark plugs.\n- For a shop: transmission fluid level, cam phasers, high-pressure fuel parts, A/C, struts and springs, anything with an airbag.\nNever work under a truck held only by a jack, and never open the cooling system while it is hot.",
+  "related": [
+   "dealer-or-independent",
+   "spark-plug-change",
+   "leaking-drain-plug"
+  ],
+  "sources": [
+   "https://www.f150forum.com/f118/rear-brake-changes-565081/",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=359",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=414"
+  ]
+ },
+ "dealer-or-independent": {
+  "label": "Dealer or independent",
+  "type": "topic",
+  "system": "maintenance",
+  "also": "shop prices, labor rate, where to repair, quote, cheaper shop, diagnosis fee",
+  "summary": "For a big repair ask both.\n- Cam phasers: one Chicago shop asks $2,400 to $2,750, with new timing chains up to $3,200, and puts dealers at $3,800 to $5,200.\n- 10-speed replaced: one owner was quoted $11,000 by the dealer and $9,500 elsewhere, another $6,600 by the dealer for a remanufactured one and $8,200 elsewhere for a new one.\n- Finding the fault: $100 to $250 at dealers.\nRecalls, software and the transmission pressure test need a dealer. An independent is fine for fluids, brakes and phasers, if it loads the matching engine software and gives a written warranty.",
+  "related": [
+   "phaser-replacement",
+   "yearly-cost",
+   "recall-check"
+  ],
+  "sources": [
+   "https://www.autosofchicago.com/blog/how-much-does-it-cost-to-fix-cam-phasers-ford-f150-3-5-ecoboost",
+   "https://www.nhtsa.gov/?nhtsaId=11647654",
+   "https://www.nhtsa.gov/?nhtsaId=11650592",
+   "https://www.nhtsa.gov/?nhtsaId=11655872",
+   "https://www.nhtsa.gov/?nhtsaId=11634275",
+   "https://static.nhtsa.gov/odi/tsbs/2025/MC-11024874-0001.pdf",
+   "https://www.nhtsa.gov/?nhtsaId=11768226"
+  ]
+ },
+ "winter-care": {
+  "label": "Winter with this truck",
+  "type": "topic",
+  "system": "maintenance",
+  "also": "cold weather, snow, ice, frozen door, block heater, cold start, 4x4 on snow",
+  "summary": "What cold does to this truck:\n- Door latches freeze. Never drive until every door has latched. Ford repairs frozen ones free, once: trucks built up to early April 2018 until October 31, 2028, later ones until October 31, 2029.\n- Worn cam phasers rattle most after a cold night, and the starter can freeze and work again once warm.\n- The block heater can start a fire: leave it unplugged until recalls 18V-894 and 19V-278 are done.\n- 30°F colder takes about 3 psi from the tires.\n- Where it gets to -22°F or colder, Ford recommends 0W-30 oil for the 3.5 EcoBoost.\nXL and XLT: use 4H only on snow or loose ground.",
+  "related": [
+   "noise-cold-start",
+   "block-heater-cord",
+   "oil-grade",
+   "door-latch-repair"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11636040",
+   "https://www.nhtsa.gov/?nhtsaId=11505504",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/",
+   "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=441",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=404",
+   "https://static.nhtsa.gov/odi/tsbs/2018/MC-10149786-9999.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2019/MC-10167305-0001.pdf",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=215"
+  ]
+ },
+ "recall-check": {
+  "label": "Check for open recalls",
+  "type": "fix",
+  "system": "buying",
+  "also": "recall by VIN, safety recall, free repair, NHTSA lookup, open campaign, seat back 19V-633, cylinder heads 17V-672, spare tire 21V-155, headlights 20V-097 26V-373, airbag label 24V-852, 3.3 shifter 17V-669 26V-375, Raptor roof 17V-598, Moog ball joint 21E-027",
+  "summary": "Enter the VIN in NHTSA's recall search (first source below). 19 recalls name the 2018 F-150, none covers every truck. Dealers repair them free, also for later owners. The ones not to put off:\n- Brake fluid leak, only with the 3.5 EcoBoost: 22V-150, 25V-236. Owners of the 2.7 report the same leak, without a recall.\n- Rolls away in P: 18V-213, 18V-214.\n- Fire: block heater 18V-894 and 19V-278, seat belts 18V-568, fuel pump 18V-392.\n- Tailgate opens: 21V-983.\n- Wrong gear, 3.3 V6 with column shifter: 17V-669, 26V-375.\n- Spare tire (General, made by Continental) can burst: 21V-155. The dealer has to see the original tire, so do not throw it away. In 2024 Ford still did this free.\nCam phasers and harsh shifts are in no recall. Check again every year.",
+  "related": [
+   "soft-brake-pedal",
+   "warranty-left",
+   "buying-checklist"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/recalls",
+   "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://www.law.cornell.edu/uscode/text/49/30120",
+   "https://static.nhtsa.gov/odi/rcl/2021/RCMN-21V155-2280.pdf",
+   "https://static.nhtsa.gov/odi/rcl/2021/RCRN-21V155-7978.pdf"
+  ]
+ },
+ "buying-checklist": {
+  "label": "Checks before you buy",
+  "type": "topic",
+  "system": "buying",
+  "also": "used truck inspection, pre-purchase inspection, PPI, what to look for, test drive list",
+  "summary": "Plan an hour, and come when the engine has stood for at least six hours.\n- VIN: open recalls, window sticker, invoices.\n- Cold start: a rattle of 2 to 5 seconds at the front of the engine is bad.\n- Mileage: does it fit the service papers? Three owners report a turned-back odometer.\n- Transmission: cold, then warm.\n- Steady speed in 2WD, radio off: grinding in front points to the 4x4 hub locks. Try 4H and 4L on loose ground.\n- All doors several times, tailgate, moonroof.\n- Brake pedal: high and firm.\n- Oil pan: look from the side, never under a jacked-up truck.\n- Scan tool: codes of all computers.",
+  "related": [
+   "buy-cold-start",
+   "buy-gearbox-drive",
+   "noise-grinding",
+   "soft-brake-pedal",
+   "window-sticker",
+   "door-wont-latch",
+   "oil-pan-leak",
+   "cluster-repair"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11422781",
+   "https://www.nhtsa.gov/?nhtsaId=11386285",
+   "https://www.nhtsa.gov/?nhtsaId=11395873",
+   "https://www.nhtsa.gov/?nhtsaId=11759856",
+   "https://www.nhtsa.gov/?nhtsaId=11662839",
+   "https://www.nhtsa.gov/?nhtsaId=11400118",
+   "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://static.nhtsa.gov/odi/tsbs/2023/MC-10236037-0001.pdf",
+   "https://www.nhtsa.gov/?nhtsaId=11655181",
+   "https://www.nhtsa.gov/?nhtsaId=11758222",
+   "https://www.nhtsa.gov/?nhtsaId=11775269"
+  ]
+ },
+ "buy-cold-start": {
+  "label": "Cold-start test",
+  "type": "topic",
+  "system": "buying",
+  "also": "listen for phaser rattle, engine must be cold, startup noise, buying a 3.5 EcoBoost, TSB 23-2143",
+  "summary": "The most important minute when you buy a 3.5 EcoBoost. The engine must have stood for at least six hours, best overnight: feel the hood. Listen in front, clear of belts and fan, while somebody else starts it.\n- A rattle of 2 to 5 seconds points to worn cam phasers. One dealer asked $5,414 for the repair.\n- \"Already done\" needs an invoice with date and part numbers: some repaired trucks rattled again, one got the old design back.\nWithout proof, take the repair off the price.",
+  "related": [
+   "noise-cold-start",
+   "worn-cam-phasers",
+   "phaser-programs",
+   "cam-phaser-parts"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11766591",
+   "https://static.nhtsa.gov/odi/tsbs/2023/MC-10236037-0001.pdf",
+   "https://www.nhtsa.gov/?nhtsaId=11604505",
+   "https://www.nhtsa.gov/?nhtsaId=11769152"
+  ]
+ },
+ "buy-gearbox-drive": {
+  "label": "Transmission test drive",
+  "type": "topic",
+  "system": "buying",
+  "also": "10R80 check, test drive transmission, hard shift test, relearn, buying a 10-speed",
+  "summary": "For the 10-speed, so every engine but the 3.3. Start cold and drive half an hour.\n- Standing, foot on the brake, nobody in front or behind: D, wait, R, wait, D. A bang or long pause is bad.\n- Pull away gently, then firmly, and roll to a stop: no bang, no slip.\n- \"Just had a relearn\" is a warning: one lasted only 7,000 to 8,000 miles.\n- In doubt pay a dealer for the one-hour pressure test in Ford's repair bulletin 25-2475.\nOwners were quoted $9,500 to $11,000 for a new transmission; one names $7,300.",
+  "related": [
+   "harsh-shifting",
+   "harsh-engagement",
+   "shift-relearn"
+  ],
+  "sources": [
+   "https://www.nhtsa.gov/?nhtsaId=11558947",
+   "https://static.nhtsa.gov/odi/tsbs/2025/MC-11024874-0001.pdf",
+   "https://www.nhtsa.gov/?nhtsaId=11745829",
+   "https://www.nhtsa.gov/?nhtsaId=11650592",
+   "https://www.nhtsa.gov/?nhtsaId=11762071"
+  ]
+ },
+ "high-mileage-reports": {
+  "label": "High-mileage reports",
+  "type": "topic",
+  "system": "buying",
+  "also": "how long does it last, 200,000 miles, longevity, high miles 3.5 EcoBoost, life expectancy",
+  "summary": "With the 3.5 EcoBoost 200,000 miles are possible, but the odds are modest. The site iSeeCars gives a 2018 F-150, all engines together, a 26 percent chance, a Silverado 37, a Tundra 59.\n- One 2017 3.5 reached 229,000 miles after new starters, water pumps and heater hoses.\n- Between 120,000 and 150,000 miles owners of the 2018 3.5 report worn phasers (9), a failed transmission (7) and bad shifts (4), own count. Two trucks then needed their second phasers, at 125,000 and 132,000.\nFew trucks have come that far, so few reports do not mean safety.",
+  "related": [
+   "engine-by-mileage",
+   "yearly-cost",
+   "market-price",
+   "service-schedule"
+  ],
+  "sources": [
+   "https://www.iseecars.com/compare/2018-ford-f__150-vs-2018-ram-ram_pickup_1500",
+   "https://www.iseecars.com/compare/2018-chevrolet-silverado_1500-vs-2018-toyota-tundra",
+   "https://www.f150forum.com/f2/how-2017-2020-3-5s-after-100-000-miles-587386/",
+   "https://www.nhtsa.gov/?nhtsaId=11659369",
+   "https://www.nhtsa.gov/?nhtsaId=11568033",
+   "https://www.nhtsa.gov/?nhtsaId=11592681",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=F-150%20SUPER%20CREW&modelYear=2018"
+  ]
+ },
+ "good-bad-years": {
+  "label": "Good and bad years",
+  "type": "topic",
+  "system": "buying",
+  "also": "best year F-150, years to avoid, 2015 2016 2017 2018 2019 2020, which model year to buy, TSB 23-2143, TSB 25-2475",
+  "summary": "For a 3.5 EcoBoost of the 2015-2020 generation:\n- 2015-2016: the older 3.5 with a 6-speed. Forum members report less phaser trouble.\n- 2017: first year of the new engine and the 10-speed.\n- 2018: rated the worst F-150 year by CarComplaints.\n- 2019: the same weak points.\n- 2020: trucks built after November 30, 2019 (driver's door label) are outside Ford's phaser bulletin; the one on harsh shifts still applies.\nBest bets: a late 2020, or an older truck with proof of new phasers and a transmission that shifts well.",
+  "related": [
+   "engine-generation",
+   "engine-choice",
+   "worn-cam-phasers",
+   "harsh-shifting"
+  ],
+  "sources": [
+   "https://www.carcomplaints.com/Ford/F-150/",
+   "https://www.f150forum.com/f2/how-2017-2020-3-5s-after-100-000-miles-587386/",
+   "https://static.nhtsa.gov/odi/tsbs/2023/MC-10236037-0001.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2025/MC-11024874-0001.pdf"
+  ]
+ },
+ "engine-choice": {
+  "label": "The engines compared",
+  "type": "topic",
+  "system": "buying",
+  "also": "3.5 EcoBoost vs 5.0 V8 vs 2.7 vs 3.3, which engine to buy, best engine F-150, Coyote, 3.0 diesel, Power Stroke, EcoBoost or V8",
+  "summary": "All but the 3.3 have the 10-speed with its harsh shifts. Towing is the best rating of any version, mpg is for 4x4s, complaint figures are an own count.\n- 3.5 EcoBoost: 375 hp, 470 lb-ft, 13,200 lb (4x4: 13,000), 19 mpg. Phasers in about a quarter of its complaints.\n- 5.0 V8: 395 hp, 400 lb-ft, 11,600 lb, 18 mpg. Oil use in at least 54 of 574 complaints, phasers in 2 percent.\n- 2.7 EcoBoost: 325 hp, 400 lb-ft, 9,100 lb, 21 mpg. No phaser complaints, but leaking oil pans and brake master cylinders.\n- 3.3 V6: 290 hp, 265 lb-ft, 7,700 lb, 20 mpg, 6-speed.\n- 3.0 diesel, from spring 2018: 250 hp, 440 lb-ft, 11,400 lb, 25 mpg as a 4x2.",
+  "related": [
+   "other-engine-bulletins",
+   "harsh-shifting",
+   "oil-consumption",
+   "leaking-master-cylinder",
+   "tow-package-check"
+  ],
+  "sources": [
+   "https://xr793.com/wp-content/uploads/2018/12/2018-Ford-F150-V2.pdf",
+   "https://speedlux.com/2018-ford-f-150-fuel-details-revealed/",
+   "https://www.nhtsa.gov/?nhtsaId=11639248",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/tsb-tsb-19-2365.shtml",
+   "https://www.nhtsa.gov/?nhtsaId=11538938",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/",
+   "https://fifthwheelst.com/documents/ford/2018_Ford_F150.pdf",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=F-150%20SUPER%20CREW&modelYear=2018"
+  ]
+ },
+ "warranty-left": {
+  "label": "Warranty still running",
+  "type": "topic",
+  "system": "buying",
+  "also": "extended coverage, emission warranty, 8 years 80,000 miles, goodwill, bumper to bumper, powertrain warranty, customer satisfaction program, 18N03, 19N02, 19N06, 20M04, 20N03, 21M06, 25N17",
+  "summary": "Practically every 2018 is past the 3-year and the 5-year/60,000-mile warranty. Still free in late 2026, if the fault is there and a dealer finds the VIN covered. Years count from the first sale; of two limits the first one reached counts:\n- Frozen door latches: once, until October 31, 2028 or 2029 by build date.\n- Power door locks that froze or corroded, power tailgate that opens by itself: 10 years or 150,000 miles.\n- Failed rear camera: once within 15 years. Paid for one already? Ford wants the original receipt before April 30, 2027.\n- Catalysts, engine computer: 8 years or 80,000 miles, which most 2018 trucks have passed.\nThe phaser programs have ended. Asking can pay: Ford covered $2,880 of one transmission repair just out of warranty.",
+  "related": [
+   "phaser-programs",
+   "lawsuits-lemon-law"
+  ],
+  "sources": [
+   "https://static.nhtsa.gov/odi/inv/2024/INRD-PE24030-27773.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2026/MC-11030282-0002.pdf",
+   "https://www.carcomplaints.com/Ford/F-150/2018/tsbs/",
+   "https://www.nhtsa.gov/?nhtsaId=11634275",
+   "https://static.nhtsa.gov/odi/tsbs/2022/MC-10209366-0001.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2019/MC-10167305-0001.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2021/MC-10199478-0001.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2022/MC-10211996-0001.pdf"
+  ]
+ },
+ "lawsuits-lemon-law": {
+  "label": "Lawsuits and lemon law",
+  "type": "topic",
+  "system": "buying",
+  "also": "class action 10R80, transmission lawsuit, O'Connor v. Ford, oil consumption lawsuit, buyback, BBB Auto Line, arbitration, sue Ford",
+  "summary": "As of December 2026 no class action is known that pays 2018 owners.\n- 10-speed: O'Connor v. Ford was refused as a class action on September 14, 2026, and Ford's lawyers say the appeals court will not step in. McCabe v. Ford has lost most claims, partly because owners never took the truck to a dealer for it. Each owner would have to sue alone; as a rule deadlines run, so ask a lawyer soon.\n- Brake master cylinder: dismissed in 2024.\n- Oil use of the 2018-2020 5.0 V8: still running.\nComplaint? First the dealer, then Ford's customer line, 800-392-3673. Lemon laws are made for new trucks: BBB AUTO LINE (800-955-5100), which Ford's guide requires before such a suit, takes most claims only while the warranty runs.",
+  "related": [
+   "harsh-shifting",
+   "harsh-engagement",
+   "gearbox-bulletins",
+   "oil-consumption"
+  ],
+  "sources": [
+   "https://pickuptrucktalk.com/2026/11/ford-f-150-10-speed-lawsuit-10r80-vs-6r80/",
+   "https://www.carcomplaints.com/news/2026/ford-f-150-transmission-class-action-lawsuit-is-over.shtml",
+   "https://www.cohenmilstein.com/case-study/baus-et-al-v-ford-motor-company/",
+   "https://carcomplaints.com/news/2024/ford-f-150-brake-master-cylinder-class-action-dismissed.shtml",
+   "https://static.nhtsa.gov/odi/inv/2024/INRD-PE24030-27773.pdf",
+   "https://bbbprograms.org/getmedia/ee18504f-643a-4c4e-ae5b-b469798b47e0/Ford-US-progsum.pdf",
+   "https://www.carcomplaints.com/news/2026/ford-10-speed-transmission-class-action-lawsuit-over.shtml"
+  ]
+ },
+ "market-price": {
+  "label": "What it is worth",
+  "type": "topic",
+  "system": "buying",
+  "also": "used value, resale, asking price, depreciation, fair price 2018 F-150",
+  "summary": "Asking prices in December 2026, not sale prices:\n- All 2018 F-150s: $22,672 on average, 6 percent less than a year before.\n- XLT SuperCrew 4x4 with the 3.5: $26,340 at 39,000 miles, $19,997 at 122,000.\n- Any XLT at 160,000 to 185,000 miles: $10,875 to $12,298.\n- 4x4 adds about $6,600; a SuperCab asks about $6,600 less than a SuperCrew.\nOne owner names $4,600 for phasers and $7,100 for a transmission, so invoices for them are worth real money. Without them, offer less than the average.",
+  "related": [
+   "yearly-cost",
+   "window-sticker",
+   "good-bad-years",
+   "phaser-replacement",
+   "gearbox-replacement"
+  ],
+  "sources": [
+   "https://www.cargurus.com/Cars/l-Used-2018-Ford-F-150-c26666",
+   "https://www.iseecars.com/used_cars-t5698-2018-ford-f-150-for-sale",
+   "https://www.nhtsa.gov/?nhtsaId=11774150"
+  ]
+ },
+ "yearly-cost": {
+  "label": "Yearly running cost",
+  "type": "topic",
+  "system": "buying",
+  "also": "cost of ownership, maintenance cost, repair budget, how much per year",
+  "summary": "Plan $1,500 to $1,700 a year for upkeep and repairs, and keep a reserve for one big job. The chance of a repair over $500 climbs from 24 percent in year 8 to 32 in year 10. What owners name:\n- Cam phasers: $2,000 to $8,000, the middle about $4,400 (own count).\n- New or rebuilt 10-speed: the middle is about $8,800 (own count).\n- Oil pan: $1,200 at a dealer.\n- Door latch: $472 for the part alone (Ford repairs frozen ones free, once).",
+  "related": [
+   "phaser-replacement",
+   "gearbox-replacement",
+   "oil-pan-replacement"
+  ],
+  "sources": [
+   "https://caredge.com/ford/f-150/maintenance",
+   "https://www.nhtsa.gov/?nhtsaId=11766591",
+   "https://www.nhtsa.gov/?nhtsaId=11745829",
+   "https://www.nhtsa.gov/?nhtsaId=11662839",
+   "https://www.nhtsa.gov/?nhtsaId=11768226",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=F-150%20SUPER%20CREW&modelYear=2018"
+  ]
+ },
+ "window-sticker": {
+  "label": "Original window sticker",
+  "type": "topic",
+  "system": "buying",
+  "also": "Monroney, build sheet, original options, sticker by VIN, what did it come with",
+  "summary": "It lists equipment group, factory options with prices and the axle, so it settles what a used ad only claims. One ad for a plain XLT promised heated seats, navigation and remote start; its sticker shows none of them.\n- Free from Ford: open the first source below and add the VIN to the end of the address. It worked for 10 of 15 trucks, all ten on sale at Ford dealers.\n- Otherwise ask a Ford dealer, which printed one free for an owner. Paid copies cost about $7.",
+  "related": [
+   "tow-package-check",
+   "recall-check"
+  ],
+  "sources": [
+   "https://www.windowsticker.forddirect.com/windowsticker.pdf?vin=",
+   "https://www.f150forum.com/f118/window-sticker-lookup-471830/",
+   "https://www.cars.com/vehicledetail/2f99edc9-4264-4ef9-832b-fd43c8adf44e/"
+  ]
+ },
+ "tow-package-check": {
+  "label": "Which tow package is it",
+  "type": "topic",
+  "system": "buying",
+  "also": "53A, 53B, 53C, max trailer tow, hitch receiver, towing capacity, axle code, payload",
+  "summary": "A hitch alone says nothing about the tow rating. With the 3.5 EcoBoost:\n- 53B: hitch and wiring. 5,000 lb by Ford's towing guide, 7,000 by the manual; use the lower.\n- 53A: stronger cooling, stiffer front stabilizer bar. SuperCrew 4x4: 10,700 lb (Limited with the 3.31 axle: 10,400).\n- 53C: locking 3.55 axle, 36-gallon tank, brake controller. SuperCrew 4x4 on 20-inch wheels: 12,700 lb with the 5.5-foot bed, 13,000 with the 6.5.\nSome of these parts were also sold singly, so only the window sticker proves 53C. Above 5,000 lb you need weight distribution bars. Payload (people, cargo, hitch weight) often runs out first.",
+  "related": [
+   "towing-range",
+   "brake-controller-add"
+  ],
+  "sources": [
+   "https://fifthwheelst.com/documents/ford/2018_Ford_F150.pdf",
+   "https://www.f150forum.com/attachments/2015-2020-ford-f150-118/2019-f-150-order-guide-revised-12-1-18-433130/2018-f150-order-guide-050218-551220d1543778068dl",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=294"
+  ]
+ },
+ "fuel-grade": {
+  "label": "Regular or premium gas",
+  "type": "topic",
+  "system": "buying",
+  "also": "octane, 87 or 91, E85, ethanol, ping, knock, what gas, what gas should I use, which gas, premium fuel",
+  "summary": "Regular gas with 87 octane is allowed in the 3.5 EcoBoost. Ford recommends premium, 91 or more, for the best performance, above all with a trailer.\n- Never use less than 87, which some mountain areas sell, or more than 15 percent ethanol. E85 is only for the flex-fuel 3.3 and 5.0.\n- Light knocking now and then is normal; heavy knocking belongs in a shop.\n- Premium does not save the cam phasers: they failed on two trucks that got nothing else.",
+  "related": [
+   "poor-fuel-economy",
+   "engine-tune",
+   "worn-cam-phasers",
+   "towing-range"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=189",
+   "https://xr793.com/wp-content/uploads/2018/12/2018-Ford-F150-V2.pdf",
+   "https://www.nhtsa.gov/?nhtsaId=11537631",
+   "https://www.nhtsa.gov/?nhtsaId=11676758"
+  ]
+ },
+ "towing-range": {
+  "label": "Range when towing",
+  "type": "topic",
+  "system": "buying",
+  "also": "towing mpg, travel trailer fuel economy, miles per tank, 26 gallon, 36 gallon tank",
+  "summary": "With a travel trailer the 3.5 EcoBoost burns about twice as much gas as usual. Owners report:\n- 2017, trailer rated at 4,500 lb: 10.2 mpg at 60 mph, 8.5 at 65.\n- 2018, 30-foot trailer of about 7,000 lb: 10.5 mpg at 62 mph.\n- 2018 with the 3.73 axle, about 8,000 lb: 7.5 to 8.5 mpg.\nThat is 195 to 270 miles on the 26-gallon tank and 270 to 380 on the 36-gallon one, to the last drop, so stop earlier. Slowing down helps most.",
+  "related": [
+   "poor-fuel-economy"
+  ],
+  "sources": [
+   "https://community.goodsam.com/t5/travel-trailer-group/ecoboost-3-5-towing-mpg-sucks/td-p/3126942/page/2",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=438"
+  ]
+ },
+ "cabin-space": {
+  "label": "Tall drivers, child seats",
+  "type": "topic",
+  "system": "buying",
+  "also": "legroom, headroom, car seat, LATCH, rear seat space, SuperCab back seat, inflatable seat belt",
+  "summary": "In front every cab is roomy: 43.9 inches of legroom, 40.8 of headroom. In the back the SuperCrew has 43.6 inches of legroom, enough for tall adults or a rear-facing child seat; the SuperCab has 33.5.\n- IIHS rates the SuperCrew's child-seat anchors Marginal: the upper ones, on the back wall, are hard to find, and other hardware can be mistaken for them. Practice before the first trip.\n- Inflatable rear belts were an option there. Ask the child seat's maker whether they suit it.\n- In freezing weather check that the rear doors have latched before you drive with a child.",
+  "related": [
+   "door-wont-latch",
+   "winter-care",
+   "buying-checklist",
+   "window-sticker"
+  ],
+  "sources": [
+   "https://xr793.com/wp-content/uploads/2018/12/2018-Ford-F150-V2.pdf",
+   "https://www.iihs.org/ratings/vehicle/ford/f-150-crew-cab-pickup/2018",
+   "https://www.f150forum.com/attachments/2015-2020-ford-f150-118/2019-f-150-order-guide-revised-12-1-18-433130/2018-f150-order-guide-050218-551220d1543778068dl",
+   "https://www.nhtsa.gov/?nhtsaId=11498843",
+   "https://www.nhtsa.gov/?nhtsaId=11172437"
+  ]
+ },
+ "first-mods": {
+  "label": "Popular first changes",
+  "type": "topic",
+  "system": "modding",
+  "also": "best first mods, accessories, upgrades, tonneau cover, floor mats, bed liner, what to buy first",
+  "summary": "What owners tend to buy first:\n- Bed cover: from $200 as a soft roll-up to $2,600 as a retractable one. Match the bed length. With a cover on you cannot see that the tailgate has dropped.\n- Bed mat $100 to $160, drop-in liner $400 to $640.\n- Deep floor liners, from about $100. Look under them now and then: they hide water.\n- One-piece lug nuts instead of the factory nuts that swell.\nThen FORScan settings, a leveling kit, an engine tune: read their drawbacks first.",
+  "related": [
+   "forscan-settings",
+   "leveling-lift-kits",
+   "engine-tune",
+   "tailgate-opens-itself",
+   "water-leak"
+  ],
+  "sources": [
+   "https://realtruck.com/v/ford/f150/2018/",
+   "https://www.fordpartsgiant.com/parts-list/2018-ford-f_150/body_and_paint/pick_up_box_tailgate_and_tonneau.html",
+   "https://www.nhtsa.gov/?nhtsaId=11190416",
+   "https://www.nhtsa.gov/?nhtsaId=11669357",
+   "https://www.nhtsa.gov/?nhtsaId=11463074"
+  ]
+ },
+ "forscan-settings": {
+  "label": "FORScan settings to change",
+  "type": "topic",
+  "system": "modding",
+  "also": "As-Built, module configuration, double honk, bambi mode, fog lights with high beam, coding, BdyCM",
+  "summary": "Popular on 2015-2020 trucks; the numbers are lines in the body computer (BdyCM).\n- No double honk: 726-41-02. You lose the warning that the engine still runs when you get out.\n- Fog lamps with the high beams: 726-27-01. They can dazzle others.\n- Windows by key fob: needs the door modules too.\n- Auto stop-start off: 726-48-02. Not advised, it stops the battery management.\nSave all original values first, keep the battery charged, and change one thing at a time, only the digits named in the owners' list (first source below). Leave airbag, belt chime, odometer, key and emission settings alone.",
+  "related": [
+   "led-headlight-swap",
+   "screen-cluster-upgrade"
+  ],
+  "sources": [
+   "https://docs.google.com/spreadsheets/d/1uDSQ1Z5a2Wt8-kjrSiVSlDFGFHnfeuhb3RTMVz95730/edit",
+   "https://forum.forscan.org/viewtopic.php?p=59999",
+   "https://www.f150forum.com/f118/program-keypad-control-windows-451676/",
+   "https://ohptools.com/blogs/news/list-of-ford-double-honk-and-keyless-entry-modifications-via-forscan"
+  ]
+ },
+ "engine-tune": {
+  "label": "Engine tune",
+  "type": "topic",
+  "system": "modding",
+  "also": "tuner, SCT BDX, Whipple Stage 1, COBB, 5 Star, more horsepower, 0-60, flash",
+  "summary": "New engine software has the biggest effect of all changes to a 3.5 EcoBoost, but it strains cam phasers and transmission: cure a rattle or a bang first.\n- A 2017 SuperCrew 4x4 with a 91-octane tune went from 7.07 to 5.77 seconds to 60 mph, a mile above sea level.\n- A 2018 with 307 hp at the wheels gained 94 with Whipple's package (software, intercooler, airbox), legal in California.\n- An SCT BDX tuner costs $377 with SCT's own ready-made tunes; a custom tune costs extra.\nNever fuel below the octane of the tune. One that hides catalyst faults is illegal.",
+  "related": [
+   "intercooler-intake",
+   "mods-that-hurt",
+   "worn-cam-phasers",
+   "harsh-shifting"
+  ],
+  "sources": [
+   "https://tfltruck.com/2018/10/ford-f150-does-tuning-your-truck-work-0-60-mph-and-1-4-mile-results-video/",
+   "https://www.fordmuscle.com/news/unpacking-the-power-potential-of-an-ecoboost-f-150/",
+   "https://morepowertuning.com/2017-f150-ecoboost-tune-descriptions",
+   "https://natlawreview.com/article/doj-curbs-criminal-prosecutions-motor-vehicle-tampering-noncompliance-remains"
+  ]
+ },
+ "intercooler-intake": {
+  "label": "Intercooler and intake",
+  "type": "part",
+  "system": "modding",
+  "also": "cold air intake, FMIC, charge air cooler, PRL, Garrett, heat soak, bigger intercooler",
+  "summary": "On a 3.5 EcoBoost that tows or is tuned, a bigger intercooler is worth its money; a new intake hardly is. The makers' figures:\n- Intercooler: up to 21 hp at high revs on a 2018, and air 20 to 26°F cooler on a long climb with a trailer. No tune needed. Garrett's costs $1,044 and is legal in California.\n- Intake: 5.5 hp at the peak, 22 at the redline.\nA loose hose clamp costs boost.",
+  "related": [
+   "boost-leak",
+   "p0299",
+   "mods-that-hurt"
+  ],
+  "sources": [
+   "https://prlmotorsports.com/blogs/news/prl-f-150-intake-intercooler-dyno-proven-power-gains-you-can-feel",
+   "https://www.garrettmotion.com/news/newsroom/article/making-power-with-the-garrett-powermax-twin-turbo-and-intercooler-upgrade-for-3-5l-f-150/"
+  ]
+ },
+ "mods-that-hurt": {
+  "label": "Mods that cause trouble",
+  "type": "topic",
+  "system": "modding",
+  "also": "bad mods, delete cats, downpipe, bigger turbos, warranty void, illegal mods, tampering",
+  "summary": "Changes that often bring trouble:\n- Exhaust pipes without catalysts, or a tune that hides their codes: illegal by federal and often state law.\n- Bigger turbos: above about 550 hp at the wheels the stock engine is at risk; much boost at low revs can bend connecting rods.\n- A tune with the stock intercooler: turbo air rose from 175 to 270°F on one test truck, presumably an older 3.5.\n- Moog K500359 upper ball joints: certain ones are recalled (21E-027), inspected free and replaced if needed.\n- Extra equipment grounded at the negative battery post: the truck misjudges its battery.",
+  "related": [
+   "engine-failure",
+   "p0420-p0430",
+   "battery-saver",
+   "leveling-lift-kits"
+  ],
+  "sources": [
+   "https://natlawreview.com/article/doj-curbs-criminal-prosecutions-motor-vehicle-tampering-noncompliance-remains",
+   "https://8020automotive.com/ford-3-5-ecoboost-twin-turbo-upgrade-guide/",
+   "https://www.garrettmotion.com/news/newsroom/article/making-power-with-the-garrett-powermax-twin-turbo-and-intercooler-upgrade-for-3-5l-f-150/",
+   "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=f-150&modelYear=2018",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=363"
+  ]
+ },
+ "leveling-lift-kits": {
+  "label": "Leveling and lift kits",
+  "type": "part",
+  "system": "modding",
+  "also": "level kit, 2 inch level, Bilstein 5100, ReadyLift, Rough Country, lift, spacer, raise front",
+  "summary": "A leveling kit raises only the front, by about 2 inches, a lift kit the whole truck.\n- Leveling: spacers from $50, complete struts $350 to $550.\n- Lift for a 4x4: 3 inches from $600, 6 from $1,200, plus tires and labor.\n- 33-inch tires fit a leveled truck on 9-inch wheels with +25 mm offset, with +18 only some of them; farther out they rub at full lock.\nThen have alignment, headlight aim and speedometer set. As a rule of thumb, a higher truck tips over more easily and wears its front shafts faster. The spring in a strut can kill: buy complete struts.",
+  "related": [
+   "wheel-fitment",
+   "front-strut-replacement",
+   "poor-fuel-economy",
+   "headlight-aim"
+  ],
+  "sources": [
+   "https://www.roughcountry.com/lift-kits/ford/f-150/2020",
+   "https://www.performanceplustire.com/Blog/f150-wheel-offset-guide",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=364",
+   "https://www.thedrive.com/guides-and-gear/how-to-use-a-spring-compressor"
+  ]
+ },
+ "wheel-fitment": {
+  "label": "Wheels and tires that fit",
+  "type": "topic",
+  "system": "modding",
+  "also": "bolt pattern, 6x135, offset, 33 inch tires, hub bore, Raptor wheels, lug thread",
+  "summary": "Bolt pattern 6x135, center bore 87.1 mm, thread M14 x 1.5. Factory offset is +44 mm; a smaller number moves the wheel outward.\n- Even with the fender: 9 inches wide, +18 to +25, with 275 or 285 tires. With a 2 to 2.5-inch leveling kit it takes 33x12.50 or 305/55R20 tires.\n- Raptor wheels (17x8.5, +34) with 295/70R17 tires fit one truck at stock height.\n- Zero or negative offset with 33-inch or bigger tires can touch the crash bars. Do not cut those: they protect you in a crash.\nUse the wheel maker's nuts and hub rings. Tire sensors may not work in other makers' wheels.",
+  "related": [
+   "sister-parts",
+   "vibration"
+  ],
+  "sources": [
+   "https://www.performanceplustire.com/Blog/f150-wheel-offset-guide",
+   "https://www.f150forum.com/f118/2015-wheel-tire-fitment-guide-381968-post6048202/",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=414",
+   "https://www.americantrucks.com/15f150-6-spoke-replica-aluminum-silver-6-lug-wheel-20x85-44mm-offset-560-10005.html",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=397"
+  ]
+ },
+ "sister-parts": {
+  "label": "Parts from sister models",
+  "type": "topic",
+  "system": "modding",
+  "also": "parts swap, 2015-2017 parts, Raptor parts, Expedition parts, used parts, console swap, heated steering wheel",
+  "summary": "Many parts from other 2015-2020 F-150s fit.\n- Hood and bed sides are the same from 2015 to 2019.\n- Grille, bumper and headlights changed for 2018: the older and the newer front end swap only as a complete set with wiring harness.\n- Raptor wheels bolt on.\n- Console instead of the front bench: $250 to $1,000 used, in 2018. The driver's seat has to come out for it. In the reverse swap four dash pieces changed too.\n- Heated steering wheel: done on 2015-2017 trucks, not confirmed for 2018.\nDanger: steering wheel and front seats hold airbags, which can go off and injure you. Leave work on them to a trained shop.",
+  "related": [
+   "screen-cluster-upgrade",
+   "led-headlight-swap",
+   "panel-replacement",
+   "airbag-light"
+  ],
+  "sources": [
+   "https://www.f150forum.com/f118/2015-2017-2019-conversion-456096/",
+   "https://www.fordpartsgiant.com/parts/ford-hood-asy~fl3z-16612-a.html",
+   "https://www.fordpartsgiant.com/parts/ford-panel-asy-body-side-rear~fl3z-9527840-a.html",
+   "https://www.f150forum.com/f118/2015-wheel-tire-fitment-guide-381968-post6048202/",
+   "https://www.f150forum.com/f118/2018-f-150-stx-center-console-swap-444361/",
+   "https://www.f150forum.com/f118/installing-center-console-new-f150-433382/",
+   "https://www.f150forum.com/f118/heated-steering-wheel-installation-419608/"
+  ]
+ },
+ "screen-cluster-upgrade": {
+  "label": "Bigger screen or cluster",
+  "type": "topic",
+  "system": "modding",
+  "also": "SYNC 3 retrofit, 4.2 inch to 8 inch, CarPlay, 8 inch gauge cluster, Lariat cluster, digital dash, APIM, 4-inch screen, SSM 47201",
+  "summary": "Both fit trucks with the small screens.\n- SYNC 3 with CarPlay instead of the 4.2-inch radio screen: 4D Tech makes a plug-in kit for the 2018 at $1,700 to $1,800, set up for your VIN. The small screen must already have SYNC with Bluetooth. Ford does not support such changes (SSM 47201). Buying a truck that has SYNC 3 is easier.\n- The 8-inch gauge cluster of a Lariat, King Ranch or Platinum: about $300 used, plus $100 for programming.\nBy law the new cluster must show the same mileage; if that is impossible, zero, with a note of the old figure and the date on the driver's door frame. Use a specialist who asks for proof, and keep the invoice.",
+  "related": [
+   "sync-module-replacement",
+   "scan-tool"
+  ],
+  "sources": [
+   "https://www.f150forum.com/f118/8-cluster-swap-questions-556717/",
+   "https://www.f150forum.com/f122/2015-2018-8-f150-instrument-clusters-400378/index3/",
+   "https://www.law.cornell.edu/uscode/text/49/32704",
+   "https://www.4dtech.com/18-ford-f150-4-to-8-touchscreen-conversion-w-sync-3",
+   "https://static.nhtsa.gov/odi/tsbs/2018/MC-10137113-9999.pdf"
+  ]
+ },
+ "remote-start-kit": {
+  "label": "Add remote start",
+  "type": "part",
+  "system": "modding",
+  "also": "remote starter install, Start-X, EVO-All, FordPass start, start from phone",
+  "summary": "- FordPass app: with SYNC 3 and the built-in modem a truck may start by phone although its key has no button (shown on a 2019).\n- Kits such as Start-X or EVO-All plug into the diagnostic port and use the factory fob. Have it set to lock-unlock-lock: on lock three times, anybody can start the truck at the door keypad.\nFord warns that such kits can cause starting trouble and weaken the theft protection. As a rule of thumb: if the truck will not start, unplug the kit first. Never run it in a garage.",
+  "related": [
+   "no-start",
+   "remote-start-fails",
+   "fordpass-offline",
+   "battery-drain"
+  ],
+  "sources": [
+   "https://www.f150forum.com/f118/easiest-way-add-remote-start-capability-450909/index2/",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=68",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=80"
+  ]
+ },
+ "led-headlight-swap": {
+  "label": "LED headlight swap",
+  "type": "topic",
+  "system": "modding",
+  "also": "halogen to LED, factory LED headlights, Lariat headlights, better headlights, dim headlights",
+  "summary": "A big job for a modest gain: the institute IIHS rates every 2018 headlight Poor, the halogens for too little light, Ford's LEDs for dark curves and glare.\n- Two housings (black: JL3Z-13008-AK and -AJ), two ballasts and extra wiring on each side. Lamps of 2015-2017 trucks do not plug in.\n- New settings in the body computer, other values with blind-spot radar. With ordinary tail lamps they need adapters too, or only two of the four tail lamps light up.\n- About $1,000 used without ballasts, $2,000 new, at 2019 prices.\nAim them afterward. Never put LED bulbs into halogen housings: they dazzle others.",
+  "related": [
+   "exterior-bulbs",
+   "headlight-aim"
+  ],
+  "sources": [
+   "https://www.f150forum.com/f118/halogen-oem-led-headlights-forscan-way-394074/",
+   "https://blackflamecustoms.com/?p=24962",
+   "https://www.f150forum.com/f118/2015-2017-2019-conversion-456096/",
+   "https://www.iihs.org/ratings/vehicle/ford/f-150-crew-cab-pickup/2018",
+   "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=f-150&modelYear=2018"
+  ]
+ },
+ "brake-controller-add": {
+  "label": "Add a brake controller",
+  "type": "part",
+  "system": "modding",
+  "also": "trailer brake controller, ITBC, TBC, electric trailer brakes, 67T, tow a camper, jumper kit",
+  "summary": "For trailers with electric brakes. It came with Max Trailer Tow and from the King Ranch up, elsewhere as a $275 option.\nFord's own dash unit JL3Z-19H332-AA needs a factory hitch with the 7-pin socket and has to be switched on with FORScan or by a dealer. Some 2018s have no fuse or contacts at F24 and also need the jumper kit JL3Z-14A411-C.\nSet it on a dry, level, empty road at 20 to 25 mph, just below the point where the trailer wheels lock. Never use its lever against sway: Ford warns that this can make truck and trailer unstable.",
+  "related": [
+   "trailer-sway",
+   "forscan-settings"
+  ],
+  "sources": [
+   "https://www.f150forum.com/attachments/2015-2020-ford-f150-118/2019-f-150-order-guide-revised-12-1-18-433130/2018-f150-order-guide-050218-551220d1543778068dl",
+   "https://fifthwheelst.com/documents/ford/2018_Ford_F150.pdf",
+   "https://www.cargurus.com/Cars/2018-Ford-F-150-Trims-c26666",
+   "https://americantrucks.com/ford-f150-electronic-trailer-brake-controller-jl3z-19h332-aa.html",
+   "https://ford.com/product/trailer-brake-control-jumper-wire-kit-p2785645847",
+   "https://ford.com/product/trailer-brake-control-p2992250920",
+   "https://www.f150forum.com/f82/enabling-trailer-brake-controllers-using-forscan-476892/",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=310"
+  ]
+ },
+ "bulletins-explained": {
+  "label": "What TSB and SSM mean",
+  "type": "topic",
+  "system": "maintenance",
+  "also": "technical service bulletin, special service message, customer satisfaction program, recall difference, Dearborn or Kansas City, plant, build date, what is a TSB, what does TSB mean, what does SSM mean",
+  "summary": "Ford has four kinds of notices, and only the first two mean a free repair:\n- Recall (such as 18V-392): a safety defect. Dealers repair it free.\n- Customer program or extended coverage (such as 21M06): Ford pays until a set date or mileage, some only once.\n- TSB, technical service bulletin: tells dealers how to repair a known fault. Outside the warranty you pay, but any shop can work by it.\n- SSM, special service message: the same in short.\nMany cover only certain build dates (driver's door label) or one plant (11th VIN character: F Dearborn, K Kansas City).",
+  "related": [
+   "recall-check",
+   "warranty-left",
+   "phaser-bulletins",
+   "gearbox-bulletins",
+   "dealer-or-independent",
+   "door-latch-repair"
+  ],
+  "sources": [
+   "https://www.cargurus.com/Cars/articles/what-is-a-technical-service-bulletin-tsb",
+   "https://www.nhtsa.gov/recalls",
+   "https://static.nhtsa.gov/odi/tsbs/2021/MC-10199480-0001.pdf",
+   "https://vpic.nhtsa.dot.gov/mid/home/displayfile/e2dbebec-b6f2-4727-a217-1c50eeb3ad46",
+   "https://www.law.cornell.edu/uscode/text/49/30120",
+   "https://static.nhtsa.gov/odi/tsbs/2022/MC-10211996-0001.pdf"
+  ]
+ },
+ "oil-change": {
+  "label": "Changing the oil yourself",
+  "type": "topic",
+  "system": "maintenance",
+  "also": "oil change, DIY oil change, oil filter, FL-500-S, oil capacity, how much oil, drain oil, dipstick",
+  "summary": "An easy job on the 3.5 EcoBoost: 6.0 quarts of 5W-30 and filter FL-500-S.\n- Warm engine, switched off, truck level on jack stands, never on a jack alone. Hot oil burns the skin.\n- Drain, change the filter, fill up, run the engine and look for drips.\n- Switch it off, wait 15 minutes and read the dipstick. Never fill above MAX: it can damage the engine.\n- Reset the oil life monitor and keep the receipts.",
+  "related": [
+   "oil-interval",
+   "oil-grade",
+   "oil-life-reset",
+   "leaking-drain-plug",
+   "jobs-at-home"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=352",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=353",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=420",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=438"
+  ]
+ },
+ "clogged-air-filters": {
+  "label": "Clogged air filters",
+  "type": "cause",
+  "system": "maintenance",
+  "also": "dirty air filter, engine air filter, cabin air filter, pollen filter, FA-1883, FP-79, weak airflow",
+  "summary": "Ordinary wear, not a known fault of this truck, which has two air filters.\n- Engine: a dirty one costs power and gas. Due every 30,000 miles, on dusty roads as soon as it is dirty.\n- Cabin: a dirty one means weak air from the vents and a musty smell. Due every 20,000 miles. Never run the fan without a filter.",
+  "how": [
+   "Look up when each filter was last changed.",
+   "Engine off: release the clamps of the air filter housing and hold the filter against a bright light. Replace it if hardly any light comes through.",
+   "Keep dirt out of the open housing, and never start the engine while it is open.",
+   "Replace the cabin filter if it is gray or full of leaves.",
+   "If the truck still pulls weakly, look for a turbo leak; if the vents stay weak, for a fault in the climate system."
+  ],
+  "leads_to": [
+   "poor-fuel-economy",
+   "loss-of-power",
+   "weak-ac",
+   "musty-smell",
+   "cabin-fan-fault"
+  ],
+  "fixed_by": [
+   "filters-belts-wipers"
+  ],
+  "related": [
+   "service-schedule"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=151",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=371",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=565",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=566",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=567",
+   "https://www.yourmechanic.com/article/symptoms-of-a-bad-or-failing-air-filter",
+   "https://www.yourmechanic.com/article/symptoms-of-a-bad-or-failing-cabin-air-filter"
+  ]
+ },
+ "streaking-wipers": {
+  "label": "Wipers streak or chatter",
+  "type": "symptom",
+  "system": "electrical",
+  "also": "wiper blades, wipers smear, wipers squeak, wipers skip, blade size, WW-2242, bad view in rain",
+  "summary": "Ordinary wear, not a known fault of this truck: the rubber gets hard and rough. First clean the glass and the blades with washer fluid. If an edge still feels rough to the fingertip, replace both blades (Motorcraft WW-2242). One owner had no clear view even with the fourth set; then a film of wax or oil on the glass is a likelier cause.",
+  "how": [
+   "Clean the windshield and both blades with washer fluid and a soft cloth.",
+   "Feel the rubber edges. Replace both blades if they are rough, torn or loose.",
+   "Lift the arm, not the blade, and lay a towel on the glass: an arm that snaps back without its blade can crack it.",
+   "Lift the first clip, press the second one and slide the blade off. The new one must click into place.",
+   "If new blades chatter too, clean the glass again and have the wiper arms checked."
+  ],
+  "fixed_by": [
+   "filters-belts-wipers"
+  ],
+  "related": [
+   "wipers-dead",
+   "wipers-run-on",
+   "winter-care"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=363",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=364",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=420",
+   "https://www.nhtsa.gov/?nhtsaId=11281756"
+  ]
+ },
+ "old-tires": {
+  "label": "Old or worn tires",
+  "type": "cause",
+  "system": "wheels",
+  "also": "tire age, DOT date code, bald tires, cracked sidewall, dry rot, tread depth, wear bars, old spare tire, when to replace tires",
+  "summary": "Ordinary wear. Ford wants tires replaced after six years even with good tread, and the spare too, even if never used. The first tires of a 2018 are past that.\n- Age: the last four digits after DOT on the sidewall are week and year; 2517 is week 25 of 2017.\n- Wear: replace at 1/16 inch of tread, level with the wear bars.\n- Cracks, bulges, loose tread: do not drive on it, it can burst.",
+  "how": [
+   "Read the date code on all five tires, the spare under the bed included. It may be on the inner side.",
+   "Look for wear bars level with the tread, cracks, bulges and nails.",
+   "If you are not sure, have a tire shop look at them.",
+   "Replace tires that are too old or worn out, on a 4x4 all four together.",
+   "If the truck suddenly shakes or pulls while you drive, slow down gently without heavy braking, stop and look."
+  ],
+  "leads_to": [
+   "vibration"
+  ],
+  "related": [
+   "tire-rotation",
+   "tire-limits",
+   "tire-recall",
+   "bad-tire-or-wheel"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=395",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=396",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=397"
+  ]
+ },
+ "tire-replacement": {
+  "label": "New tires",
+  "type": "fix",
+  "system": "wheels",
+  "also": "tire replacement, buy tires, tire size, load index, all four tires, valve stem, replace tires in pairs",
+  "summary": "Buy the size, load index and speed rating on the label at the driver's door. On a 4x4 replace all four at once: different tires can damage the four-wheel drive. A 4x2 can take a new pair, front or rear.\nGet new valve stems, have the pressure sensors checked, and include the spare once it is six years old. Lug nuts: 150 lb-ft, again within 100 miles.",
+  "fixes": [
+   "old-tires",
+   "bad-tire-or-wheel"
+  ],
+  "related": [
+   "uneven-tire-wear",
+   "tire-limits",
+   "wheel-fitment",
+   "tire-rotation",
+   "wheel-alignment",
+   "tire-sensor-relearn",
+   "tire-service",
+   "dead-tire-sensor"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=396",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=397",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=406",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=414"
+  ]
+ },
+ "spare-key-programming": {
+  "label": "Program a spare key",
+  "type": "topic",
+  "system": "hidden-features",
+  "also": "lost key, duplicate key, new fob, copy a key, SecuriLock, PATS, key programming, second key",
+  "summary": "You can teach the truck a new key yourself only with two keys that already work; otherwise a dealer has to do it. For a key that you turn, six at most:\n- First working key: ignition on for 3 to 10 seconds, off, key out.\n- After 3 to 10 seconds the same with the second working key.\n- After 3 to 10 seconds put in the new key, ignition on for at least 6 seconds, until the door locks move.\nIf it fails, wait 20 seconds and start again.\nWith a start button, four keys at most, see pages 78 and 79 of the owner's manual.\nIf all keys are lost, the truck must be towed to a dealer: keep a spare, but not in the truck.",
+  "related": [
+   "key-trouble",
+   "no-key-detected",
+   "mykey-clear",
+   "buying-checklist"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=80",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=81",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=82"
+  ]
+ },
+ "jump-start": {
+  "label": "Jump start",
+  "type": "fix",
+  "system": "electrical",
+  "also": "jumper cables, dead battery, boost battery, flat battery, booster pack, push start",
+  "summary": "For a flat battery, only from another 12-volt battery. Protect your eyes, keep sparks and flames away, and do not let the two vehicles touch.\n- Red cable: first the plus post of the flat battery (not the studs or eyelet above it), then the plus post of the good one.\n- Black cable: first the minus post of the good battery, then bare metal of your engine, away from battery and fuel parts.\n- Run the other engine at 2,000 to 3,000 rpm and start yours. Let both run for 3 minutes.\n- Take the cables off in reverse order.\nDo not disconnect the flat battery. Never push-start: it can ruin the transmission. Afterward have the battery tested.",
+  "fixes": [
+   "no-start"
+  ],
+  "related": [
+   "weak-battery",
+   "battery-drain",
+   "battery-replacement",
+   "charging-fault"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=325",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=326",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=327"
+  ]
+ },
+ "flat-tire-change": {
+  "label": "Change a flat tire",
+  "type": "fix",
+  "system": "wheels",
+  "also": "flat tire, puncture, spare tire, jack location, lower the spare, jacking points, where is the jack, change a wheel",
+  "summary": "Stop on firm, level ground away from traffic. Hazard lights on, P, parking brake set, power running boards off, everybody out.\n- Block the wheel diagonally opposite, front and back.\n- Jack and tools: in the cab, rear passenger side.\n- Spare: remove the lock in the rear bumper with your key, push the jack handle through and turn it counterclockwise.\n- Loosen the nuts half a turn, then lift. In front the jack goes under the frame rail at the arrow, never under the control arm; for the rear see page 408 of the manual.\n- Lower the truck, tighten to 150 lb-ft, again within 100 miles.\nNever get under a truck on a jack. On a different spare: 70 mph at most, 50 in 4WD, never 4WD on dry pavement.",
+  "fixes": [
+   "bad-tire-or-wheel"
+  ],
+  "related": [
+   "tire-limits",
+   "swollen-lug-nuts",
+   "tire-pressure-warning",
+   "old-tires",
+   "running-boards-off",
+   "slow-tire-leak"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=406",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=407",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=408",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=409",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=410",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=411",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=414"
+  ]
+ },
+ "headlight-aim": {
+  "label": "Aim the headlights",
+  "type": "fix",
+  "system": "lighting",
+  "also": "headlight adjustment, headlights too low, headlights too high, blinding oncoming traffic, headlamp aiming",
+  "summary": "Needed after a leveling kit, new lamps or a front-end crash.\n- Park on level ground 25 feet from a wall and tape the height of the lamp centers on it.\n- Low beams on, hood open, one lamp covered.\n- The level upper edge on the right side of the light must sit on the tape: too low and you see little, too high and you dazzle others. Turn the vertical adjuster with a #2 Phillips screwdriver.\n- Same for the other lamp. There is no sideways adjustment.",
+  "fixes": [
+   "weak-headlights"
+  ],
+  "related": [
+   "leveling-kit-effects",
+   "headlight-replacement"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=364",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=365"
+  ]
+ },
+ "smog-test-ready": {
+  "label": "Ready for the smog test",
+  "type": "topic",
+  "system": "maintenance",
+  "also": "emissions test, state inspection, I/M readiness, drive cycle, monitors not ready, not ready after battery change, P1000",
+  "summary": "After a flat or new battery, a repair or cleared codes the truck must first check itself again. Until then it can fail a smog test.\n- Check: ignition on for 15 seconds, engine off. If the engine light blinks eight times, it is not ready; if it stays on, it is.\n- Get ready: 15 minutes at a steady highway speed, then 20 minutes of stop-and-go with at least four 30-second stops. Let it stand for 8 hours, then drive the same again without switching off. It can take several days.\nWhen you buy a truck, \"not ready\" can mean that somebody has just cleared the codes.",
+  "related": [
+   "check-engine-light",
+   "scan-tool",
+   "buying-checklist",
+   "p0420-p0430"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=198"
+  ]
+ },
+ "fuel-cutoff-reset": {
+  "label": "Restart after a crash",
+  "type": "fix",
+  "system": "engine",
+  "also": "fuel pump shutoff, fuel cutoff reset, inertia switch, will not start after accident, no fuel after a bump",
+  "summary": "In a moderate or hard crash the truck can shut off its fuel pump. First look and smell for gas. If any leaks, do not start, get everybody away and call for help. If all is dry:\n- With a key: ignition off, on, off, on. Then start.\n- With a start button: off; on with your foot on the brake; foot off, off again. Then start.\nAfter three failed tries call a technician. Have the fuel system checked in any case: a leak can start a fire.",
+  "fixes": [
+   "no-start"
+  ],
+  "related": [
+   "fuel-smell",
+   "tow-truck"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=324",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=325"
+  ]
+ },
+ "fuse-boxes": {
+  "label": "Where the fuses are",
+  "type": "topic",
+  "system": "electrical",
+  "also": "fuse box location, fuse panel, blown fuse, power distribution box, fuse diagram, relay, radio fuse, dead outlet",
+  "summary": "There are two:\n- In the cab, right side of the passenger footwell, behind a trim panel that you pull toward you: locks, windows, radio, SYNC, tailgate release, trailer brake controller.\n- Under the hood: fans, starter, horn, wipers, power outlets, power steering. Disconnect the battery before you touch its big fuses, and put the cover back before you reconnect it.\nA blown fuse has a broken wire inside. Install only the same amperage: a stronger one can start a fire. If the new one blows too, have the short repaired. The owner's manual lists every fuse on pages 333 to 341.",
+  "related": [
+   "no-start",
+   "wipers-dead",
+   "trailer-brakes-not-working",
+   "battery-replacement",
+   "horn-fault",
+   "cabin-fan-fault",
+   "trailer-lights-out"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=336",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=337",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=342",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=343",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=344"
+  ]
+ },
+ "tow-truck": {
+  "label": "If it has to be towed",
+  "type": "topic",
+  "system": "bed-towing",
+  "also": "tow truck, flatbed, breakdown, wheel lift, dollies, recovery hooks, stuck in mud, pull out, recovery strap",
+  "summary": "Ask for a flatbed. Ford wants a 4x4 moved with all four wheels off the ground (flatbed, or wheel lift with dollies); wrong towing can ruin the transmission.\n- XL and XLT 4x4 lifted only at the rear: 4x4 switch to 2H first.\n- 4x2: may roll on its front wheels.\n- Rear wheels on the road, only a 4x2 or an XL or XLT 4x4: 50 miles and 35 mph at most.\n- Never with a sling belt.\nStuck? Pulling it out by the front hooks is dangerous: a hook or strap that lets go can kill. Only for people who know how: strap without metal ends, slack taken up slowly, a straight pull, everybody to the sides and two strap lengths away.",
+  "related": [
+   "transmission-limp-mode",
+   "no-start",
+   "shift-lock-override",
+   "using-4wd"
+  ],
+  "sources": [
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=327",
+   "https://www.manualslib.com/manual/1376745/Ford-F-150-2018.html?page=328"
+  ]
+ },
+ "garage-fit": {
+  "label": "Will it fit the garage?",
+  "type": "topic",
+  "system": "buying",
+  "also": "dimensions, how long, how wide, how tall, garage height, parking deck clearance, car wash, length, width with mirrors",
+  "summary": "Measure before you buy. In inches:\n- Length: SuperCrew 231.9 with the 5.5-foot bed, 243.7 with the 6.5. SuperCab 231.9 with the 6.5-foot bed, 250.5 with the 8. Regular Cab 209.3 or 227.9.\n- Width: 96.8 with the mirrors out, 83.5 folded; with tow mirrors 105.9 and 85.5.\n- Height: a 4x4 up to 77.3, a 4x2 up to 75.7.\n- Raptor: 220.0 or 231.9 long, 86.3 wide with the mirrors folded, 78.5 high.\nA leveling kit, bigger tires and a roof rack come on top. The tailgate needs room behind the truck too.",
+  "related": [
+   "cabin-space",
+   "buying-checklist",
+   "leveling-lift-kits",
+   "window-sticker"
+  ],
+  "sources": [
+   "https://xr793.com/wp-content/uploads/2018/12/2018-Ford-F150-V2.pdf"
+  ]
+ }
+}
