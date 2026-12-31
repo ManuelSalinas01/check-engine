@@ -126,11 +126,15 @@ def watch():
                 car = from_issue(issue["body"])
                 if not car:
                     raise RuntimeError("the form does not name a car")
+                subprocess.run(["git", "pull", "--rebase"], cwd=ROOT, check=True)  # a car removed on the website is gone here too
                 print("Researching", car[0], flush=True)
                 mark("researching")
                 folder = research(*car, stage=lambda s: mark(s, "researching"))
                 for command in (["add", "--", str(folder)], ["commit", "-m", f"Add {car[0]}", "--", str(folder)], ["pull", "--rebase"], ["push"]):
                     subprocess.run(["git", *command], cwd=ROOT, check=True)
+                done = ROOT / "work" / (folder.name + ".done")  # kept to look at; the same car added again is researched afresh
+                shutil.rmtree(done, ignore_errors=True)
+                (ROOT / "work" / folder.name).rename(done)
                 gh("issue", "close", number, "--comment", f"{car[0]} is in the garage.")
             except (Exception, SystemExit) as error:
                 print("Stopped:", error, flush=True)

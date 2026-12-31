@@ -22,12 +22,18 @@ form{padding:clamp(16px,3vw,28px)}.fields{display:grid;grid-template-columns:rep
 label{display:block;font-size:.92rem}input,textarea,select{display:block;width:100%;margin-top:4px;padding:10px 12px;min-height:44px;font:inherit;color:var(--ink);background:#05070f;border:1px solid var(--line);border-radius:10px}
 button,.send{font:inherit;font-weight:600;min-height:44px;padding:9px 18px;border-radius:10px;border:1px solid #7fe6ff88;background:#152048;color:var(--ink);cursor:pointer}
 .wide{grid-column:1/-1}#said{min-height:1.5em}
+#mute{flex:none;display:grid;place-items:center;width:44px;min-height:42px;padding:0}#mute[aria-pressed=true] .off,#mute[aria-pressed=false] .on{display:none}#mute[aria-pressed=false]{color:var(--dim)}
+.top{display:flex;justify-content:space-between;gap:16px;align-items:start}#cars li{position:relative}
+.drop{position:absolute;top:10px;right:10px;min-height:40px;padding:6px 13px;font-size:.88rem;font-weight:500;border-color:var(--line);background:#0a0d1ed0;color:var(--dim)}.drop:hover,.drop:focus-visible,.danger{border-color:#ff7186;color:#ffc2ca}
+.leaving .car{opacity:.45}button,a.car{transition:border-color .2s,transform .18s}button:active,a.car:active{transform:scale(.98)}
+dialog{max-width:min(92vw,460px);padding:26px;color:var(--ink);background:#0d1230;border:1px solid var(--line);border-radius:18px}dialog::backdrop{background:#000b}dialog div{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
 </style>
 </head>
 <body>
 <main>
-  <h1>Your garage</h1>
-  <p>Pick a car to see what goes wrong with it, why, and how to fix it.</p>
+  <div class="top"><div><h1>Your garage</h1>
+  <p>Pick a car to see what goes wrong with it, why, and how to fix it.</p></div><button id="mute" class="sq" aria-label="Sound" data-sound=""><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500z"/><path class="on" d="M15.500 9.200a4 4 0 0 1 0 5.600M18.300 6.500a8 8 0 0 1 0 11"/><path class="off" d="M16 9.500l5 5m0-5l-5 5"/></svg></button></div>
+  <p id="note" role="status"></p>
   <ul id="cars"></ul>
   <form id="add">
     <h2>Add a car</h2>
@@ -42,16 +48,24 @@ button,.send{font:inherit;font-weight:600;min-height:44px;padding:9px 18px;borde
       <label>Drive<select name="drive"><option value="">Not sure</option><option>Front-wheel</option><option>Rear-wheel</option><option>All-wheel</option><option>Four-wheel</option></select></label>
       <label>Country<input name="country" required maxlength="40" value="United States"></label>
     </div>
-    <button>Research this car</button>
+    <button data-sound="">Research this car</button>
     <p id="said" role="status"></p>
   </form>
 </main>
+<dialog id="ask" aria-labelledby="ask-title">
+  <h2 id="ask-title"></h2>
+  <p>It leaves your garage on every device. Its research stays in the project's history on GitHub, so it can be brought back.</p>
+  <div><button id="yes" class="danger" data-sound="">Remove car</button><button id="no" data-sound="back" autofocus>Keep it</button></div>
+</dialog>
 <script id="data" type="application/json">{{DATA}}</script>
+<script>
+{{SOUND}}</script>
 <script>
 const D=JSON.parse(document.getElementById('data').textContent),$=id=>document.getElementById(id),F=$('add');
 const HEX={symptom:'#ff7186',cause:'#ffb75a',code:'#c793ff',fix:'#3fe0b2',part:'#c0c9dc',topic:'#72c8ff'};
 const el=(tag,text)=>{const e=document.createElement(tag);if(text)e.textContent=text;return e};
-const say=(text,href)=>{$('said').textContent=text;if(href){const a=el('a',' Open it on GitHub');a.href=href;a.style.color='#72c8ff';$('said').append(a)}};
+const say=(text,href,to='said')=>{$(to).textContent=text;if(href){const a=el('a',' Open it on GitHub');a.href=href;a.target='_blank';a.rel='noopener';a.style.color='#72c8ff';$(to).append(a)}};
+const no=text=>{SOUND.play('error');say(text)};
 // one dot per entry of the car, in the colour of its kind, so a bigger galaxy means more research
 function galaxy(cv,c){
   const w=cv.width=640,h=cv.height=400,x=cv.getContext('2d'),dots=Object.entries(c.kinds).flatMap(([k,n])=>Array(n).fill(HEX[k]));
@@ -62,14 +76,33 @@ function galaxy(cv,c){
 }
 // The desktop app starts here with ?last and goes on to the car that was open last.
 if(location.search==='?last'){let last;try{last=localStorage.getItem('last')}catch{}if(D.cars.some(c=>c.id===last))location.replace(last+'/')}
+// Removing works like adding: a GitHub issue that only the owner's account can turn into a change (.github/workflows/remove.yml).
+let leaving=null;
+function ask(c){leaving=c;$('ask-title').textContent=`Remove ${c.name}?`;$('ask').showModal()}
+$('no').onclick=()=>$('ask').close();
+$('yes').onclick=()=>{
+  $('ask').close();if(!D.repo){SOUND.play('error');return say('This copy of the garage is not connected to GitHub, so it cannot remove a car.',null,'note')}
+  SOUND.play('remove');const url=`https://github.com/${D.repo}/issues/new?${new URLSearchParams({template:'remove-car.yml',title:'Remove car: '+leaving.name,car:leaving.id})}`;
+  open(url,'_blank','noopener');say(`One more step: press "Create" on the GitHub page that opened. ${leaving.name} is gone about two minutes later.`,url,'note');scrollTo({top:0});
+};
+const asked=()=>{const c=D.cars.find(c=>location.hash==='#remove-'+c.id);if(c){history.replaceState(null,'',location.pathname);ask(c)}};
+addEventListener('hashchange',asked);asked();
 for(const c of D.cars){
-  const li=el('li'),a=el('a'),cv=el('canvas');a.className='car';a.href=c.id+'/';cv.setAttribute('aria-hidden','true');
-  a.append(cv,el('h2',c.name),el('p',`${c.entries} entries in ${c.systems} systems`));li.append(a);$('cars').append(li);galaxy(cv,c);
+  const li=el('li'),a=el('a'),cv=el('canvas'),drop=el('button','Remove');li.id='car-'+c.id;a.className='car';a.dataset.sound='warp';a.href=c.id+'/';drop.className='drop';drop.setAttribute('aria-label','Remove '+c.name);drop.onclick=()=>ask(c);cv.setAttribute('aria-hidden','true');
+  a.append(cv,el('h2',c.name),el('p',`${c.entries} entries in ${c.systems} systems`));li.append(a,drop);$('cars').append(li);galaxy(cv,c);
 }
 // Cars still being researched are open GitHub issues with the label "car"; its workflow adds the stage as a second label.
 const STAGE={researching:'Being researched',checking:'Almost done',failed:'Stopped, see GitHub'};
 if(D.repo)fetch(`https://api.github.com/repos/${D.repo}/issues?labels=car&state=open&per_page=30`).then(r=>r.ok?r.json():[]).then(list=>{
   for(const i of list){if(i.author_association!=='OWNER')continue;const li=el('li'),a=el('a'),s=i.labels.map(l=>STAGE[l.name]).find(Boolean)||'Waiting for the PC';a.className='car';a.href=i.html_url;a.style.paddingTop='18px';a.append(el('h2',i.title.replace(/^Add car: /,'')),el('p',s));li.append(a);$('cars').append(li)}
+}).catch(()=>{});
+// The website is rebuilt after a removal, but a browser may show the old page for some minutes: hide what is already gone.
+if(D.repo)fetch(`https://api.github.com/repos/${D.repo}/issues?labels=remove&state=all&per_page=30`).then(r=>r.ok?r.json():[]).then(list=>{
+  for(const i of list){
+    const li=$('car-'+(i.body||'').match(/^[a-z0-9]+(-[a-z0-9]+)*$/m)?.[0]);if(!li||i.author_association!=='OWNER')continue;
+    if(i.state==='closed'){if(i.state_reason==='completed'&&i.closed_at>D.built)li.remove()}
+    else{li.className='leaving';li.querySelector('p').textContent=i.labels.some(l=>l.name==='failed')?'Could not be removed, see GitHub':'Being removed';li.querySelector('.drop').hidden=true}
+  }
 }).catch(()=>{});
 F.vin.addEventListener('change',async()=>{
   const v=F.vin.value.trim().toUpperCase();if(!/^[A-HJ-NPR-Z0-9]{17}$/.test(v))return say(v?'A VIN has 17 letters and digits, without I, O and Q.':'');
@@ -87,10 +120,10 @@ F.vin.addEventListener('change',async()=>{
 });
 F.addEventListener('submit',e=>{
   e.preventDefault();const f=Object.fromEntries(new FormData(F)),car=`${f.year} ${f.make.trim()} ${f.model.trim()}`;
-  const have=D.cars.find(c=>c.name.toLowerCase()===car.toLowerCase());if(have)return say(`${have.name} is already in the garage.`);
-  if(!D.repo)return say('This copy of the garage is not connected to GitHub yet, so it cannot start research.');
+  const have=D.cars.find(c=>c.name.toLowerCase()===car.toLowerCase());if(have)return no(`${have.name} is already in the garage.`);
+  if(!D.repo)return no('This copy of the garage is not connected to GitHub yet, so it cannot start research.');
   const q=new URLSearchParams({template:'add-car.yml',title:'Add car: '+car});for(const k of ['year','make','model','engine','transmission','drive','country'])if(f[k])q.set(k,f[k].trim()); // never the VIN
-  const url=`https://github.com/${D.repo}/issues/new?${q}`;open(url,'_blank','noopener');say('One more step: press "Create" on the GitHub page that opened.',url);
+  SOUND.play('launch');const url=`https://github.com/${D.repo}/issues/new?${q}`;open(url,'_blank','noopener');say('One more step: press "Create" on the GitHub page that opened.',url);
 });
 </script>
 </body>

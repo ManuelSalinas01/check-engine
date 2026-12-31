@@ -1,0 +1,6 @@
+name: Remove a car
+description: Take a car out of the garage. Only the owner's requests count.
+title: "Remove car: "
+labels: [remove]
+body:
+  - {type: input, id: car, attributes: {label: Car, description: "The car's folder name, like 2016-honda-accord"}, validations: {required: true}}

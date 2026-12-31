@@ -138,7 +138,8 @@ def build(car, files, bulletins=()):
 
 def render(page, graph):
     data = json.dumps(graph, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
-    for key, value in (("NAME", html.escape(graph["car"]["name"])), ("SHORT", html.escape(graph["car"]["short"])), ("DATA", data)):
+    sound = (KIT / "sound.js").read_text(encoding="utf-8")
+    for key, value in (("SOUND", sound), ("NAME", html.escape(graph["car"]["name"])), ("SHORT", html.escape(graph["car"]["short"])), ("DATA", data)):
         page = page.replace("{{" + key + "}}", value)
     return page
 

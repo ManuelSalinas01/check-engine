@@ -1,0 +1,30 @@
+name: Remove a car
+on:
+  issues: {types: [opened]}
+permissions: {contents: write, issues: write, actions: write}
+concurrency: {group: remove}
+jobs:
+  remove:
+    if: contains(github.event.issue.labels.*.name, 'remove') && github.event.issue.author_association == 'OWNER'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      ISSUE: ${{ github.event.issue.number }}
+      BODY: ${{ github.event.issue.body }}
+    steps:
+      - uses: actions/checkout@v7
+      - run: |
+          car=$(printf '%s\n' "$BODY" | tr -d '\r' | grep -m1 -xE '[a-z0-9]+(-[a-z0-9]+)*')
+          test -f "cars/$car/car.json"
+          git config user.name github-actions
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git rm -rq -- "cars/$car"
+          git commit -qm "Remove $car"
+          git pull -q --rebase
+          git push -q
+          gh workflow run site.yml
+          gh issue close "$ISSUE" --comment "$car is out of the garage. Its research is still in this repository's history."
+      - if: failure()
+        run: gh issue edit "$ISSUE" --add-label failed
