@@ -1,0 +1,899 @@
+{
+  "no-start": {
+    "label": "Won't start",
+    "type": "symptom",
+    "system": "electrical",
+    "also": "no crank, just clicks, dead car, turns over but won't start, nothing happens when I turn the key",
+    "summary": "First notice what the starter does.\n- Clicks or turns slowly: weak battery or dirty terminals in the trunk.\n- Silence, but the lights are bright: clutch switch, ignition switch or starter. The manual car cranks only with the clutch pedal fully down, the automatic only in P or N.\n- Cranks normally but does not fire: fuel, spark or a sensor.\nThe 2000 car has no chip key, so the key itself does not block the engine.",
+    "how": ["Turn on the headlights and try to start: if they go almost dark, charge and test the battery.", "Clean and tighten both battery terminals.", "Set the parking brake, put the lever in neutral, press the clutch all the way to the floor (manual) and try again.", "If the starter turns well but the engine does not fire, read the fault codes and check the fuses.", "If the starter stays silent with a good battery, have a shop measure the start signal at the starter."],
+    "caused_by": ["weak-battery", "battery-corrosion", "starter-failure", "clutch-switch-fault", "ignition-switch-wear", "blown-fuse"],
+    "related": ["keys-no-chip", "scan-tool"],
+    "sources": ["https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=19"]
+  },
+  "weak-battery": {
+    "label": "Weak battery",
+    "type": "cause",
+    "system": "electrical",
+    "also": "dead battery, battery died, slow crank, old battery, won't hold a charge",
+    "summary": "The battery sits in the trunk and is small: 32 Ah in the 2002 manual. Weeks of parking can empty it.\n- In a Miata driven often, the factory battery was known to last around ten years; replacements last more like five.\n- One 1999 owner reported a dead battery at only 5,800 miles.\n- A battery that is fine after charging but flat again soon points to a drain or a poor alternator.",
+    "how": ["Check the age printed on the battery and look for a swollen case or damp spots.", "Never charge or jump a frozen, leaking, cracked or swollen battery: it can explode. Replace it.", "Clean the terminals, then charge with a charger that suits the battery type: trunk lid open, no sparks or flames, plus to plus and minus to minus, charger switched on last.", "Have it load-tested; most parts stores can do this.", "If it passes, measure the charging voltage with the engine running, then look for a drain with everything off."],
+    "caused_by": ["battery-drain", "alternator-failure"],
+    "fixed_by": ["battery-replacement"],
+    "leads_to": ["clock-resets"],
+    "sources": ["https://www.drifted.com/miata-battery/", "https://www.nhtsa.gov/?nhtsaId=10044852", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=240"]
+  },
+  "battery-replacement": {
+    "label": "Replace the battery",
+    "type": "fix",
+    "system": "electrical",
+    "also": "AGM battery, 51R, U1R, 8AMU1R, PC925MJT, Westco, Panasonic, trunk battery size",
+    "summary": "Buy a sealed AGM type made for this car, or one with vent tubes: the battery sits in the closed trunk, and the gas it gives off can explode. Mazda's 2002 manual accepts only the proper Mazda battery.\n- Sold for 1999-2005: Deka 8AMU1R (320 cold cranking amps) and Odyssey PC925MJT (330; may need a longer bracket bolt). Measure your tray, because listings disagree on size.\n- Connect the vent tubes if the battery has ports for them.\n- Minus cable off first and on last. Check plus and minus before connecting: swapped cables ruin the electronics. Bolt the battery down.\n- The clock and radio presets are lost.\n- A new battery tray costs about $55, part only.",
+    "fixes": ["battery-corrosion"],
+    "sources": ["https://low-offset.com/mazda/best-miata-battery-replacement", "https://www.drifted.com/miata-battery/", "https://mossmiata.com/1999-2005-mx-5-miata/electrical-lighting-ignition/starting-charging-system", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=196"]
+  },
+  "battery-corrosion": {
+    "label": "Battery leak and corrosion",
+    "type": "cause",
+    "system": "electrical",
+    "also": "white powder on terminals, battery acid in trunk, vent tube off, rust under battery, green terminals",
+    "summary": "A battery without a working vent can corrode the metal around it, and a leaking one eats the trunk floor. Loose or furry terminals also cause slow cranking and odd electrical faults.\nOne 1999 owner had water coming through rubber grommets into the trunk and onto the battery terminal; it came back after a repair.\nBattery acid burns skin and eyes: wear gloves and glasses.",
+    "how": ["Take the trunk trim aside and look at the terminals, the tray and the floor below.", "Leave the trunk open to air out, keep sparks and flames away, and disconnect the minus cable first.", "Lift the battery out. Neutralize acid on the metal with baking soda and water, never inside the battery; rinse, dry and treat bare metal.", "Replace a battery that leaks.", "Clean and tighten the terminals, plus cable first and minus last, grease them lightly and connect the vent tubes."],
+    "caused_by": ["trunk-water"],
+    "related": ["trunk-battery-care"],
+    "sources": ["https://www.drifted.com/miata-battery/", "https://www.nhtsa.gov/?nhtsaId=8020762", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=197"]
+  },
+  "battery-drain": {
+    "label": "Battery drains when parked",
+    "type": "cause",
+    "system": "electrical",
+    "also": "parasitic draw, battery dead overnight, dead after a week, something stays on",
+    "summary": "Something keeps drawing power while the car is parked. Ordinary wear, not a known fault of this car.\nThe ROOM fuse (10 A) is the first suspect, because it feeds several things that are always live: interior light, radio memory, power antenna, instrument cluster and engine computer memory. Hazard lights, door locks, Bose amplifier, brake lights, taillights and headlights are live too, on fuses of their own. An added alarm or stereo is just as likely.",
+    "how": ["Check that the interior light goes out and the antenna motor goes quiet.", "Unplug added equipment such as an alarm, stereo or charger.", "Key out: connect a current meter between the minus post and its cable, close everything and wait for the reading to settle. Never start the car or switch on big loads with the meter connected.", "Pull one fuse at a time until the draw falls; that circuit holds the fault.", "Use a battery maintainer if the car is parked for weeks."],
+    "caused_by": ["power-antenna-fault"],
+    "sources": ["https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=59", "https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=17"]
+  },
+  "charge-light": {
+    "label": "Charge light on",
+    "type": "symptom",
+    "system": "electrical",
+    "also": "battery light on, red battery symbol, not charging, battery warning light while driving",
+    "summary": "The battery symbol lights with the engine running: the alternator is not charging the battery.\nThe belt that turns the alternator also turns the water pump. If it is loose or broken, the engine overheats within minutes, so stop where it is safe and switch off.\nIf the belt is in place, the car runs on the battery alone and will quit when that is empty. On this car the engine computer controls the charging, so a wiring fault can look like a bad alternator.",
+    "how": ["Stop where it is safe, switch the engine off and look at the belts.", "Do not drive on if the alternator belt is loose, broken or missing.", "If the belt is there, turn off heater fan, defroster and radio and go only to the nearest safe place.", "Check the plug and the large cable at the alternator and the battery terminals.", "Have the charging voltage measured and the fault codes read before buying an alternator."],
+    "caused_by": ["alternator-failure", "accessory-belt-wear", "blown-fuse", "battery-corrosion"],
+    "related": ["weak-battery", "overheating"],
+    "sources": ["https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=102", "https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=19"]
+  },
+  "alternator-failure": {
+    "label": "Worn alternator",
+    "type": "cause",
+    "system": "electrical",
+    "also": "alternator dead, generator, 80 amp, charging fault, P1631, P1633, P1634",
+    "summary": "Ordinary wear, not a known fault of this car.\nBuy the 1999-2000 version: a new one costs about $234, part only, and the 2001-2005 part is listed separately. Output is controlled by the engine computer, so the plug and wiring count as much as the alternator. The 2002 manual rates it at 80 amps.",
+    "how": ["With the engine off, check the belt for cracks, shiny spots and slack.", "Measure the battery voltage at rest and with the engine running; it should rise clearly.", "Switch on lights and fan: a voltage that keeps falling means it is not keeping up.", "Disconnect the battery before you touch the alternator, because its large cable is always live.", "Then check the plug, the large cable and the main fuse before replacing the alternator."],
+    "leads_to": ["noise-whine"],
+    "sources": ["https://mossmiata.com/1999-2005-mx-5-miata/electrical-lighting-ignition/starting-charging-system", "https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=19"]
+  },
+  "starter-failure": {
+    "label": "Worn starter",
+    "type": "cause",
+    "system": "electrical",
+    "also": "starter clicks, solenoid, starter grinds, single click, BPD4-18-400B",
+    "summary": "Ordinary wear, not a known fault of this car. A single click with bright lights, or a start that works only on the third try, points to the starter.\nA new aftermarket starter for 1999-2005 costs about $203, part only. Mazda's own part for 2000 is BPD4-18-400B.",
+    "how": ["Charge and test the battery first; a weak one gives the same clicking.", "Rule out the clutch switch or the gear selector.", "Disconnect the battery, then check the thick cable and the small wire at the starter for dirt and looseness.", "Have the voltage at the small wire measured while the key is held at START.", "If the signal is there and the starter is silent, replace it with the battery disconnected and the car on stands."],
+    "sources": ["https://mossmiata.com/1999-2005-mx-5-miata/electrical-lighting-ignition/starting-charging-system", "https://www.mazdapartsnow.com/oem-2000-mazda-miata-starter.html"]
+  },
+  "clutch-switch-fault": {
+    "label": "Clutch switch fault",
+    "type": "cause",
+    "system": "electrical",
+    "also": "starter interlock switch, clutch safety switch, no crank manual, clutch pedal switch",
+    "summary": "Manual cars only: the starter gets power through an interlock switch at the clutch pedal. If the switch fails, moves, or the pedal does not go all the way down, there is only silence when you turn the key.\nA second, separate clutch switch informs the engine computer and the cruise control. Not reported as a frequent fault.",
+    "how": ["Lever in neutral, parking brake on: move the floor mat away and press the pedal hard to the floor while turning the key.", "Look at the switch at the pedal for a loose plug or a missing rubber stop.", "Have a helper listen for the switch click as the pedal reaches the floor.", "Test the switch with a meter with its plug removed.", "Replace or adjust it. Do not bridge it for good: the car could then start in gear and jump forward."],
+    "related": ["cruise-control-fault", "clutch-wont-release"],
+    "sources": ["https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=19", "https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=25"]
+  },
+  "ignition-switch-wear": {
+    "label": "Worn ignition switch",
+    "type": "cause",
+    "system": "electrical",
+    "also": "key switch, dash goes dead, wipers and airbag light act up, cuts out when key is touched, IG KEY fuse",
+    "summary": "Ordinary wear, not a known fault of this car. Poor contacts in the electrical part behind the lock make several things fail at once.\nOn a 1990 car the airbag light flashed and the wipers misbehaved together; cleaning the switch cured both. A new Mazda switch for 1999-2005 costs about $66, part only.\nDangerous: it can also cut the engine while driving. The steering then turns heavy and the brakes soon need much more force.",
+    "how": ["Take heavy items off the key ring.", "Parked, with the parking brake on and the engine idling in park or neutral, wiggle the key gently and watch for flickering lights.", "Check the battery terminals and the ignition fuse, which can look the same.", "Look at the switch plug for brown or melted spots.", "Have the switch replaced. If the engine cuts out when the key is touched, do not drive until that is done."],
+    "leads_to": ["stalling"],
+    "sources": ["https://groups.google.com/g/rec.autos.makers.mazda.miata/c/YEePWZs_Hpc", "https://mossmiata.com/1999-2005-mx-5-miata/electrical-lighting-ignition/switches"]
+  },
+  "blown-fuse": {
+    "label": "Blown fuse",
+    "type": "cause",
+    "system": "electrical",
+    "also": "fuse keeps blowing, main fuse, MAIN 80A, fusible link, several things stopped at once",
+    "summary": "When unrelated things stop together, think of a shared fuse:\n- STOP 15 A: brake lights and horn (do not drive without brake lights)\n- RADIO 10 A: radio and mirrors\n- METER 15 A: instruments and reverse lights\nThe 80 A main fuse in the engine bay is bolted to its cables: disconnect the battery before you touch it. If it blows, look for a short circuit or a jump start with crossed cables.\nNever fit a larger fuse: the wire then burns instead.",
+    "how": ["Switch everything off and take the key out.", "Find the fuse in the lid diagram and hold it to the light or test it.", "Fit one of the same rating, once.", "If it blows again, unplug what it feeds, one item at a time.", "If nothing explains it, or a wire is hot or smells, disconnect the battery and have the short found."],
+    "leads_to": ["brake-lights-dead", "horn-dead", "no-sound"],
+    "related": ["fuse-guide"],
+    "sources": ["https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=17", "https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=47", "https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=71"]
+  },
+  "fuse-guide": {
+    "label": "Which fuse does what",
+    "type": "topic",
+    "system": "electrical",
+    "also": "fuse box location, fuse diagram, fuse chart, relay box, under dash fuses",
+    "summary": "Ratings for the 2000 car; the 2001-2005 boxes differ.\n- Engine bay, passenger-side rear: MAIN 80, HEAD 40, IG KEY 40, FUEL INJ 30, BLOWER 30, FAN 30, BTN1 20, BTN2 20, ABS 20, STOP 15.\n- Under the dash, driver's side: P.WIND (windows) 30, WIPER 20, CIGAR (lighter) 20, front fog 20, AUDIO 20 (Bose only), DEFOG (rear window) 15, TAIL (taillights) 15, ENGINE 15, METER 15, HEAD RH 15, HEAD LH 15, ROOM 10, A/C 10, ST.SIG 10, HAZARD 10, D.LOCK (door locks) 10, TURN 10, RADIO 10, A/B (airbag) 10.\nEach headlight has its own fuse.",
+    "related": ["slow-window", "turn-signal-fault", "dim-headlights"],
+    "sources": ["https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=17", "https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=85"]
+  },
+  "keys-no-chip": {
+    "label": "Keys without a chip",
+    "type": "topic",
+    "system": "electrical",
+    "also": "immobilizer, spare key, transponder, key fob, remote, keyless entry, lost key",
+    "summary": "The 2000 US wiring diagrams show no immobilizer and no keyless entry receiver. The immobilizer came for 2001.\n- A plain key cut to match should start the car, and there is no programming to pay for.\n- It also means less theft protection; an added alarm or a steering wheel lock makes sense.\n- A remote on a 2000 car most likely belongs to an added system.\nA key that will not turn is often held by the steering lock: move the wheel gently while turning.",
+    "related": ["ignition-switch-wear", "door-lock-fault"],
+    "sources": ["https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=69", "https://redlineautoparts.com/blog/nb-miata-buyers-guide-1999to2005", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=79"]
+  },
+  "slow-window": {
+    "label": "Slow or stuck window",
+    "type": "symptom",
+    "system": "electrical",
+    "also": "window won't go up, power window crawls, window tilts, window noisy, window stuck down",
+    "summary": "Power windows that crawl, tilt or stop are a common complaint on older Miatas. As a rule of thumb:\n- Both slow: worn guide bushings and dry channels.\n- A crunch, or glass that drops: broken regulator.\n- One side dead: switch, wiring in the door hinge, or motor. Both windows share one 30 A fuse and one switch unit on the console.\nKeep fingers clear while testing.",
+    "how": ["Compare both windows, and check the shared fuse if both are dead.", "Help the glass by hand while pressing the switch: if it then moves, there is friction or a weak motor.", "Clean the rubber channels and use a silicone lubricant made for rubber.", "Take off the door panel and look at guides, cable and regulator.", "If the motor gets voltage but does not turn, replace it. Prop the glass securely before loosening anything."],
+    "caused_by": ["worn-window-guides", "window-regulator-fail", "window-switch-fault", "blown-fuse"],
+    "sources": ["https://flyinmiata.com/blogs/news/slow-windows-aint-nobody-got-time-for-that", "https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=67"]
+  },
+  "worn-window-guides": {
+    "label": "Worn window guides",
+    "type": "cause",
+    "system": "electrical",
+    "also": "window bushings, Delrin bushings, 909-925, window slider, slow window fix",
+    "summary": "The small plastic guides that steer the glass wear out. The window then binds, tilts and moves slowly.\nGuides of Delrin, a harder plastic, cost about $38 for a set that does both doors, parts only; the seller puts the job at about half an hour. Clean and lubricate the channels at the same time, or the new guides work against old grit.",
+    "how": ["Remove the door panel; its clips break easily, so have spares.", "Watch the glass move and look for tilt and play at the guides.", "Support the glass so that it cannot drop.", "Swap the guides, clean the tracks and lubricate them.", "Run the window several times before refitting the panel."],
+    "leads_to": ["window-regulator-fail", "wind-noise"],
+    "sources": ["https://mossmiata.com/909-925-delrin-window-bushings-by-cobalt-set-of-2"]
+  },
+  "window-regulator-fail": {
+    "label": "Broken window regulator",
+    "type": "cause",
+    "system": "electrical",
+    "also": "window cable snapped, window fell into the door, 907-118, 907-119, window motor 907-260",
+    "summary": "The mechanism that lifts the glass breaks and the window drops or jams.\nBuy it assembled: a shop that ordered the dealer part for a 2000 car got the spool and cables loose, twice. How that ended is not public.\nA regulator with motor costs about $137 per side; a motor alone about $162 to $172, so the complete unit is usually the better buy. Prices are for parts only.",
+    "how": ["Listen: a motor that whirs while the glass stays still means the mechanism is broken.", "Remove the door panel and support the glass.", "Check cable, drum and rail for broken strands and pieces.", "Replace the regulator, with a new motor if the old one is weak.", "Until then, wedge the glass shut and leave the switch alone."],
+    "sources": ["https://www.iatn.net/techhelp/26/384/2000-mazda-miata-1-8l-widow-regulator", "https://mossmiata.com/1999-2005-mx-5-miata/doors/door-components"]
+  },
+  "window-switch-fault": {
+    "label": "Window switch fault",
+    "type": "cause",
+    "system": "electrical",
+    "also": "power window switch, 902-890, 902-891, window works only sometimes, console switch",
+    "summary": "One switch unit on the console runs both windows, and the passenger motor returns its current through it. Dirt or a spilled drink there can stop either side. Ordinary wear, not a known fault of this car.\nMazda's switch for 1999-2000 costs about $113 in black or $116 in tan, part only; the 2001-2005 switch is a different part.",
+    "how": ["Check the window fuse and try both switches several times.", "Press the switch while watching the interior light: a slight dimming means the motor is being fed.", "Lift the switch out and look for sticky residue or burned contacts.", "Test for voltage at the switch and at the door plug.", "Clean or replace the switch, and check the wires at the door hinge if it still cuts out."],
+    "sources": ["https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=67", "https://mossmiata.com/1999-2005-mx-5-miata/electrical-lighting-ignition/switches"]
+  },
+  "door-lock-fault": {
+    "label": "Passenger lock won't move",
+    "type": "symptom",
+    "system": "electrical",
+    "also": "power door lock, central locking, door lock actuator, passenger door won't lock, D.LOCK fuse",
+    "summary": "On cars with power locks only the passenger door has a motor. Locking the driver's door works a switch that sends the signal across. So a dead passenger lock can come from either door.\nIt runs on a 10 A fuse and a small module under the dash. Ordinary wear, not a known fault of this car.",
+    "how": ["Lock and unlock the passenger door by hand: a stiff latch needs cleaning and lubricant first.", "Check the door lock fuse.", "Listen at the passenger door while a helper works the driver's lock.", "Silence means switch, wiring or module; a weak click means a tired motor.", "Test for voltage at the motor plug before buying one."],
+    "caused_by": ["blown-fuse"],
+    "sources": ["https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=69"]
+  },
+  "lighter-socket-damage": {
+    "label": "Damaged lighter socket",
+    "type": "cause",
+    "system": "electrical",
+    "also": "cigarette lighter, 12V socket dead, phone charger doesn't work, CIGAR fuse, power outlet",
+    "summary": "On 1999-2001 cars a plug of the wrong size easily damages the lighter socket. It can then short and blow its 20 A fuse.\nThe socket has power only with the key at ACC or ON. A replacement costs about $53, part only. The 2002 manual advises against plugging accessories into it; a separately fused outlet is the better home for a charger.",
+    "how": ["Check the fuse first.", "With the key off, look into the socket for bent contacts, coins or burn marks.", "Replace a loose or burned socket instead of bending it.", "Fit a new fuse of the same rating and test with the lighter only.", "Stop using the socket if it gets hot or smells."],
+    "leads_to": ["blown-fuse", "burning-smell"],
+    "sources": ["https://consumerguide.com/used/1999-05-mazda-miata/", "https://mossmiata.com/1999-2005-mx-5-miata/dash-center-console/center-console-components", "https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=57"]
+  },
+  "horn-dead": {
+    "label": "Horn doesn't work",
+    "type": "symptom",
+    "system": "electrical",
+    "also": "no horn, horn silent, horn stays on, horn failed inspection",
+    "summary": "The horn shares its 15 A fuse with the brake lights, so check those at once: if they are out too, do not drive.\nIf the airbag light is on as well, the clock spring behind the steering wheel is the likely link, because horn and airbag wires both pass through it. Otherwise it is the horn relay or the horn itself.",
+    "how": ["Have someone check the brake lights; if they are dead too, replace the shared fuse before driving.", "Listen for a relay click when you press the horn.", "Test the horn itself with battery voltage and clean its plug and ground.", "Look at whether the airbag light is on.", "Leave work behind the steering wheel to a shop: the airbag there can fire."],
+    "caused_by": ["clock-spring-failure"],
+    "related": ["brake-lights-dead", "airbag-light"],
+    "sources": ["https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=47"]
+  },
+  "cruise-control-fault": {
+    "label": "Cruise control fault",
+    "type": "cause",
+    "system": "electrical",
+    "also": "cruise won't set, cruise speeds up by itself, set speed drifts, cruise drops out",
+    "summary": "On 1999 cars the set speed could creep upward and the slow-down function fail, because transistors in the control module had failed. Not confirmed on 2000, which uses a similar vacuum system.\nIf the car speeds up on its own, press the brake, switch cruise off and leave it off. If it still pulls, shift to neutral, stop where it is safe, switch the engine off and do not drive on.\nCruise also refuses to work with a bad speed signal, brake switch or clutch switch.",
+    "how": ["If the speed creeps up, brake, switch cruise off and do not use it again until repaired.", "Check that the speedometer and brake lights work.", "Look at the vacuum hose and the cable at the actuator in the engine bay.", "Check the brake and clutch pedal switches.", "Have a shop test the module and actuator."],
+    "caused_by": ["speed-sensor-failure", "brake-switch-fault"],
+    "sources": ["https://consumerguide.com/used/1999-05-mazda-miata/", "https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=77"]
+  },
+  "wiper-fault": {
+    "label": "Wipers smear or stop",
+    "type": "symptom",
+    "system": "electrical",
+    "also": "wiper blades, streaks, 18 inch blades, wipers stuck, washer not spraying, wiper motor",
+    "summary": "Streaks and chatter are ordinary wear, not a known fault of this car: both blades are 18 inches, about $10 to $30 each.\nIf the wipers stop, a breaker in the motor may have tripped from ice or snow; according to the 2002 manual it resets after about five minutes. The interval relay is built into the column switch, so an interval that fails alone points there.\nDo not drive in rain without wipers.",
+    "how": ["Clean glass and blades; replace blades with hard or torn edges.", "If the wipers stopped, switch them off and take the key out before you clear ice and snow, because they can start suddenly; then wait a few minutes.", "Check the wiper fuse.", "Check the nuts at the base of the arms if the motor runs but an arm does not.", "If the motor is silent with power present, replace it."],
+    "caused_by": ["blown-fuse", "ignition-switch-wear"],
+    "related": ["foggy-windows"],
+    "sources": ["https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=35", "https://mossmiata.com/1999-2005-mx-5-miata/body/wiper-washers", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=107"]
+  },
+  "speedometer-dead": {
+    "label": "Speedometer drops to zero",
+    "type": "symptom",
+    "system": "electrical",
+    "also": "speedometer not working, odometer stopped, speedo jumps, P0500, no speed reading",
+    "summary": "The needle falls to zero while driving, returns, then dies for good. The usual cause is the speed sensor on the transmission, not the gauge.\nThe odometer and cruise control use the same signal. With code P0500 the engine computer has lost it as well.\nMiles driven meanwhile are not counted, so write them down: the mileage must be stated honestly when you sell.",
+    "how": ["See whether the odometer still counts and cruise still works.", "Read the codes, and watch the speed value on a scan tool while a passenger drives.", "Check the sensor plug and wires at the transmission.", "Repair or replace the sensor if the speed value drops out too.", "If the scan tool shows the right speed, the instrument cluster is the problem."],
+    "caused_by": ["speed-sensor-failure"],
+    "fixed_by": ["speedometer-replacement"],
+    "related": ["scan-tool"],
+    "sources": ["https://revlimiter.net/blog/2012/09/dead-nb-speedometer-fix", "https://www.700r4transmissionhq.com/?p=82337", "https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=31"]
+  },
+  "speed-sensor-failure": {
+    "label": "Speed sensor failure",
+    "type": "cause",
+    "system": "electrical",
+    "also": "VSS, vehicle speed sensor, speedometer sender, P0500, cold solder joint",
+    "summary": "On manual cars the speed sensor sits on the passenger side of the transmission, at its rear end. The two wires soldered inside can come loose.\nA 2001 owner opened it, resoldered them and sealed it with silicone; about 500 miles later the speedometer still worked. Budget sellers wanted about $200 for a new one in 2012; a reader names about $20 for a used one.\nIf you fit a differential with another ratio, the sensor has to match.",
+    "how": ["Let the exhaust cool, block the front wheels, raise the rear and support it on stands; never work under a car held by a jack.", "Check the plug for oil and loose pins.", "Keep a drain pan ready: some transmission oil can run out.", "Mark the wires, then remove the sensor and repair or replace it.", "Check the transmission oil level and test drive."],
+    "leads_to": ["check-engine-light"],
+    "sources": ["https://revlimiter.net/blog/2012/09/dead-nb-speedometer-fix"]
+  },
+  "speedometer-replacement": {
+    "label": "Replace the speedometer",
+    "type": "fix",
+    "system": "electrical",
+    "also": "09-038-24, 11006987, odometer replacement, used cluster, wrong mileage, white gauges",
+    "summary": "A new speedometer from Mazda starts at zero miles, so the true mileage must go on a label on the car. Mazda's bulletin 09-038-24 describes this, and an optional service that sets the new unit; it may end up 10 to 31 miles above the car's true mileage.\nA used cluster shows another car's miles. Record the change and disclose it when you sell; setting it lower than the truth is illegal.\nThe white gauges with chrome rings belong to the Special Edition.",
+    "related": ["high-mileage", "special-trim-parts"],
+    "sources": ["https://www.nhtsa.gov/?nhtsaId=11006987", "https://www.theautochannel.com/news/press/date/20000306/press009555.html"]
+  },
+  "clock-resets": {
+    "label": "Clock and presets reset",
+    "type": "symptom",
+    "system": "electrical",
+    "also": "clock keeps resetting, radio forgets stations, trip meter resets, clock wrong",
+    "summary": "The clock, radio presets and trip meter lose their memory when battery power is interrupted. Once, after battery work, is normal.\nIf it keeps happening, suspect a loose battery terminal, a very weak battery, or the 10 A ROOM fuse, which feeds the radio memory and the instrument cluster.",
+    "how": ["Think back: was the battery disconnected or jump-started?", "Clean and tighten the battery terminals.", "Watch whether it resets while cranking; if so, test the battery.", "Check the interior light fuse, which also feeds the memory.", "If only the radio forgets, check its plug and any adapter behind it."],
+    "caused_by": ["battery-corrosion", "blown-fuse"],
+    "related": ["trip-meter-reset"],
+    "sources": ["https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=59", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=95", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=132", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=134"]
+  },
+  "water-leak": {
+    "label": "Water leaks inside",
+    "type": "symptom",
+    "system": "soft-top",
+    "also": "wet seats, drips on my leg, top leaks, water after rain, leaks at the windshield",
+    "summary": "Where the water shows tells you where to look.\n- Behind the seats or in the footwells: blocked top drains or a cracked rain rail.\n- On your knee or along the windshield: flat seals or a latch that does not clamp.\n- In the trunk: rain rail or rubber grommets.\nFind it soon. Water that stays inside rusts the rockers and floor. Owners also warn that it can reach the engine computer under the passenger carpet.",
+    "how": ["Dry everything, then let a helper run a garden hose from low to high while you watch inside. No pressure washer.", "Clean both drains behind the seats and see that water comes out under the car.", "Check that the front edge of the top clamps firmly at both latches.", "Look for flat, torn or shifted seals along the windows.", "Lift the carpets and dry the padding, or it will smell and rust."],
+    "caused_by": ["clogged-top-drains", "rain-rail-damage", "worn-top-seals", "top-latch-fault", "soft-top-wear"],
+    "leads_to": ["wet-carpet", "rocker-rust"],
+    "related": ["trunk-water"],
+    "sources": ["https://forum.mx5oc.co.uk/t/water-drainage-mx5-2002-arizona/96030", "https://na-miata-rain-rail.pages.dev/", "https://www.nhtsa.gov/?nhtsaId=8020762"]
+  },
+  "clogged-top-drains": {
+    "label": "Clogged top drains",
+    "type": "cause",
+    "system": "soft-top",
+    "also": "drain holes behind seats, trumpet drains, soft top drain tube, water pools behind seats",
+    "summary": "Rain from the top runs into a tray behind the seats and out through two tubes near the seat belt towers. Leaves and grit block them, and the water then overflows into the cabin.\nA 2002 owner had water pooling behind the driver's seat and found both holes hidden under debris; a trimmed trombone brush cleared them. The passenger side matters most: owners warn that water there can reach the engine computer under the carpet.\nWork gently: hard tools can push the tube off, and pushing from below can dislodge the one-way flap at its end, so go in from above. Refitting a loose tube means removing the belt towers.",
+    "how": ["Lower the top and pull back the carpet trim behind the seats.", "Pick out leaves and dirt by hand or with a vacuum.", "Pour a little water in each side and look under the car for a steady flow.", "If it backs up, clear the tube with a soft, flexible brush.", "Repeat this regularly, more often if you park under trees."],
+    "fixed_by": ["drain-cleaning"],
+    "leads_to": ["rocker-rust", "wet-carpet"],
+    "sources": ["https://na-miata-rain-rail.pages.dev/","https://forum.mx5oc.co.uk/t/water-drainage-mx5-2002-arizona/96030", "https://forum.mx5oc.co.uk/t/hood-drains/83162?page=2"]
+  },
+  "rain-rail-damage": {
+    "label": "Cracked rain rail",
+    "type": "cause",
+    "system": "soft-top",
+    "also": "rain gutter, 240-245, 910-391, plastic rail behind seats, top gutter broken",
+    "summary": "The rain rail is the U-shaped plastic gutter that holds the rear edge of the top and leads water to the drains. With age it turns brittle and cracks, and water runs into the car or trunk.\nA new rail costs about $153 to $234, part only. It comes out with the rear of the top, so owners usually do it together with a new top; many tops are sold with a rail already attached. Do not patch it with duct tape or silicone. That advice comes from a guide to the 1990-1997 car.",
+    "how": ["Clean the drains first; a blocked drain looks the same.", "Lift the carpet on the shelf behind the seats and look for water stains.", "Run a hose over the rear of the top and watch for the entry point.", "Feel along the plastic gutter for cracks and torn fastening holes.", "Replace the rail. As a rule of thumb, tighten it from the middle outward."],
+    "fixed_by": ["soft-top-replacement"],
+    "leads_to": ["trunk-water", "wet-carpet"],
+    "related": ["drain-cleaning"],
+    "sources": ["https://mossmiata.com/miata-tops", "https://mossmiata.com/1999-2005-mx-5-miata/convertible-tops/components-seals", "https://na-miata-rain-rail.pages.dev/"]
+  },
+  "worn-top-seals": {
+    "label": "Flat or torn top seals",
+    "type": "cause",
+    "system": "soft-top",
+    "also": "weatherstrip, 909-855, 904-816, 903-620, window seal, drip on my knee, header seal",
+    "summary": "Rubber seals around the side windows and windshield frame go flat and hard. Ordinary wear, not a known fault of this car. The result is drips and wind noise.\nThe top has six side seals, three per side. A set costs about $281; single Mazda seals $92 to $117. A factory hardtop has its own: rear about $150, windows $113 and $203. The windshield header and pillar seal is about $316, a door seal about $170. Prices are for parts only.",
+    "how": ["Close the top and pull a strip of paper through each seal: where it slides out freely, the seal does not press.", "Look for tears, flat spots and seals out of their channel.", "Clean them and treat the rubber with silicone made for seals.", "Check latch tension and window position before buying seals.", "Replace the ones that stay flat."],
+    "leads_to": ["wind-noise"],
+    "sources": ["https://mossmiata.com/1999-2005-mx-5-miata/convertible-tops/components-seals", "https://mossmiata.com/1999-2005-mx-5-miata/body/body-seals"]
+  },
+  "top-latch-fault": {
+    "label": "Top latch lets go",
+    "type": "cause",
+    "system": "soft-top",
+    "also": "soft top latch, header latch, 903-235, 903-236, top flew open, latch won't lock, top pops open",
+    "summary": "Dangerous: a latch that is not locked can let the top fly up at speed. One 2000 owner reported that both latches failed to lock when closed. Owners of 2001 cars report failures too; one had four in five years, and another warns that the top can snap open at highway speed.\nEach time you close the top, push each latch until its button clicks, then push the top upward at both front corners; nothing may move. If a latch does not lock, do not drive with the top up. If it rattles although locked, have it inspected.\nThere is no recall. Latches for cars built up to November 1, 2002 cost about $255 to $259 each, part only.",
+    "how": ["If the top moves while driving, slow down gently, stop where it is safe and latch it again.", "Close both latches and press up on the front of the top; nothing may move.", "Look for worn hooks, a cracked lock button and dirt in the catches.", "Adjust the clamping tension if the latch locks but feels loose.", "Replace a latch that does not lock by itself. Until then do not drive with the top up; fold it down completely and cover it, or leave the car parked."],
+    "leads_to": ["wind-noise", "noise-rattle"],
+    "related": ["top-down-habits", "buying-checklist"],
+    "sources": ["https://www.nhtsa.gov/?nhtsaId=752707", "https://www.nhtsa.gov/?nhtsaId=10161939", "https://www.nhtsa.gov/?nhtsaId=10112546", "https://mossmiata.com/1999-2005-mx-5-miata/convertible-tops/components-seals", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=55"]
+  },
+  "soft-top-wear": {
+    "label": "Worn soft top",
+    "type": "cause",
+    "system": "soft-top",
+    "also": "torn top, cracked vinyl, worn folds, hole in convertible top, faded top",
+    "summary": "Ordinary wear, not a known fault of this car: vinyl cracks at the folds, threads give way and small holes appear above the windows.\nCold makes vinyl stiff; the 2002 manual says neither to raise nor to lower the top below 41 F, nor to fold it wet.\nA small tear can be patched from inside. Brittle vinyl or open seams along the rear window mean a new top.",
+    "how": ["Look at the folds and corners in daylight, and from inside against the light.", "Check the seams and the edge of the rear glass.", "Patch a small hole before it grows.", "Clean and treat the top, and keep the drains clear.", "Replace the top when the material is stiff, leaks in several places or tears further."],
+    "fixed_by": ["soft-top-replacement"],
+    "leads_to": ["glass-separating"],
+    "related": ["top-care"],
+    "sources": ["https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=52"]
+  },
+  "glass-separating": {
+    "label": "Rear glass coming loose",
+    "type": "cause",
+    "system": "soft-top",
+    "also": "back window separating, glass coming unglued, rear window falling out, gap around glass",
+    "summary": "The heated glass window is bonded into the top. When the bond ages, a gap opens and water gets in. Not confirmed as frequent on this car.\nA short, clean gap in sound material can be bonded again with a flexible adhesive made for tops and glass; ordinary silicone is not suitable. If the vinyl is brittle, the gap is long or an earlier repair has failed, replace the top.\nDo not drive with glass that is hanging loose.",
+    "how": ["Stop folding the top as soon as you see a gap.", "Check how long it is and whether the material around it is still soft.", "Clean both surfaces without scratching the heater lines.", "Bond and clamp it, and let it cure fully before folding or driving.", "If the glass hangs loose, support it, leave the car parked and have the top replaced."],
+    "fixed_by": ["soft-top-replacement"],
+    "leads_to": ["water-leak", "defroster-dead"],
+    "sources": ["https://www.carparts.com/blog/how-to-fix-a-convertible-rear-window-quickref/", "https://mossmiata.com/miata-tops"]
+  },
+  "soft-top-replacement": {
+    "label": "Replace the soft top",
+    "type": "fix",
+    "system": "soft-top",
+    "also": "new convertible top, Robbins, Stayfast, Haartz, cabrio vinyl, cloth top, top price",
+    "summary": "Prices are for the top only, with heated glass and no zipper:\n- Robbins vinyl: about $1,111 with rain rail, $749 to $883 without.\n- Cloth: $1,130 to $1,333 with rail, $1,014 to $1,117 without.\n- Budget vinyl with a plastic window: from $381 without rail, $434 with it; no defroster is listed.\nIf you fit it yourself, a top with the rail attached is much easier. Change flat seals and tension cables at the same time.\nA parts seller says a used 2003-2005 cloth top bolts on complete with its frame. The latches changed in November 2002, so check that both lock on your car before you drive.",
+    "fixes": ["water-leak", "wind-noise"],
+    "related": ["hardtop"],
+    "sources": ["https://mossmiata.com/1999-2005-mx-5-miata/convertible-tops/robbins-factory-style-tops", "https://mossmiata.com/909-715-vinyl-convertible-top-by-xtreme-black-without-rain-rail", "https://mossmiata.com/908-410-economy-vinyl-convertible-top-with-rain-rail-black", "https://mossmiata.com/1999-2005-mx-5-miata/convertible-tops/components-seals", "https://mossmiata.com/miata-tops", "https://redlineautoparts.com/blog/nb-miata-compatibility-guide-nb2-to-nb1"]
+  },
+  "defroster-dead": {
+    "label": "Rear defroster dead",
+    "type": "symptom",
+    "system": "soft-top",
+    "also": "rear window won't clear, heated glass, defogger, DEFOG fuse, unplugged top connector",
+    "summary": "First look at the plug behind the seats: the glass connects to the car there, and it is often left unplugged after the top or a hardtop has been changed.\nThen check the 15 A DEFOG fuse. The defroster relay is switched through the A/C fuse, so if A/C, cabin fan and defroster fail together, look at that one.\nA budget top with a plastic window has no defroster at all.",
+    "how": ["Find and reconnect the plug at the rear beside the seats.", "Check both fuses.", "Switch it on in damp weather and see which lines clear.", "A single dead line can be mended with conductive paint made for this.", "If the plug has power and ground but nothing warms, the glass is at fault."],
+    "caused_by": ["blown-fuse"],
+    "related": ["foggy-windows", "hardtop"],
+    "sources": ["https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=57", "https://mossmiata.com/909-715-vinyl-convertible-top-by-xtreme-black-without-rain-rail", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=55"]
+  },
+  "wind-noise": {
+    "label": "Wind noise",
+    "type": "symptom",
+    "system": "soft-top",
+    "also": "whistling, loud on the highway, air leak at window, roaring at speed, top flaps",
+    "summary": "Some roar is normal under a thin folding top. New whistling means air passes a seal.\n- At the front corner: a loose latch or a flat header seal.\n- Along the side window: a flat seal, or glass that sits too low or leans out.\n- Flapping: stretched material or tired tension cables.\nIf the top lifts or moves, slow down gently, stop where it is safe and check the latches. Do not drive on with the top up unless both lock.",
+    "how": ["Check both latches and push up on the front of the top.", "On a quiet road, let a passenger press on the glass and seals to find the spot.", "At home, cover seals with masking tape one by one and drive again.", "Clean, reposition or replace the seal that made the difference.", "Have the window glass adjusted if it does not meet the seal."],
+    "caused_by": ["soft-top-wear"],
+    "related": ["water-leak", "highway-noise"],
+    "sources": []
+  },
+  "frame-rail-rust": {
+    "label": "Front frame rail rust",
+    "type": "cause",
+    "system": "body",
+    "also": "chassis rail, frame rot, rust near sway bar mount, rusted subframe rails, structural rust",
+    "summary": "The most serious rust on this car, and a danger in a crash. The front rails are made of two layers of steel; water gets between them and they rot from inside, unseen until the metal is rusted through. Look between the sway bar brackets and the strut brackets.\n- One 2000 car had been bought with 44,000 miles. Its owner found rust patches on both rails, and a screwdriver went through the driver's side one.\n- 1999 owners report rusted rails at 117,000 miles, on both sides, and at 165,000.\nThere is no recall. If the metal is soft, holed or cracked, do not drive: that owner feared the rail could break in a crash and take the steering with it. Have the car towed on a flatbed.",
+    "how": ["Raise the car on stands at sound jacking points, never on the rusty rails. Remove the plastic undertray and look at both rails from the sway bar brackets back.", "Look for swelling, bubbles and cracks; what shows outside is usually worse inside.", "Tap and probe firmly with a screwdriver, and look inside through the holes with a small camera.", "Light surface rust: clean it, treat it, and spray cavity wax inside.", "Soft metal, a hole, a crack or a loose sway bar bracket: do not drive. Have it towed to a certified welder who knows this repair."],
+    "fixed_by": ["front-rail-repair"],
+    "leads_to": ["noise-clunk"],
+    "sources": ["https://www.nhtsa.gov/?nhtsaId=10761937", "https://www.nhtsa.gov/?nhtsaId=10567825", "https://www.nhtsa.gov/?nhtsaId=10467914", "https://www.nhtsa.gov/?nhtsaId=10398207", "https://lucacarmods.com/en/blogs/blog/verroeste-kokerbalken-repareren-mazda-mx-5-nb"]
+  },
+  "front-rail-repair": {
+    "label": "Weld in new front rails",
+    "type": "fix",
+    "system": "body",
+    "also": "rail repair panels, chassis rail repair cost, frame rust repair, LucaCarMods",
+    "summary": "The proper repair cuts out both rusted layers and welds in new steel, then protects it with cavity wax. A plate welded over the rust is only a stopgap.\n- One European specialist asks about 1,095 euros including tax; with A/C it may be 1,350 (not confirmed). Its panel set alone is about 110 euros. No US price is confirmed.\n- A 1999 owner had a body shop add metal reinforcement; the cost is not given.\nCrash safety depends on this work, and it is done next to fuel lines, which must be shielded: only for a certified welder, battery disconnected. Ask to see earlier welds. Have the car towed there if the rails are soft or holed. Check the rockers first and weigh the bill against the car's value.",
+    "related": ["rocker-rust", "rust-check"],
+    "sources": ["https://lucacarmods.com/en/blogs/blog/verroeste-kokerbalken-repareren-mazda-mx-5-nb", "https://www.nhtsa.gov/?nhtsaId=10398207", "https://forum.mx5oc.co.uk/t/rust-chassis-rails-nb/140823"]
+  },
+  "rocker-rust": {
+    "label": "Rocker and fender rust",
+    "type": "cause",
+    "system": "body",
+    "also": "sill rust, rear wheel arch rust, bubbles ahead of rear wheel, 905-327, 905-371, quarter panel",
+    "summary": "Bubbles in the rockers and rear wheel arches come from inside, where water stays between spot-welded layers. What you see is the small part.\n- Panels: rocker $198 to $223, rear fender repair panel about $255, small fender repair patch $56 to $58, each per side and part only.\n- A European specialist asks 500 to 1,000 euros per side, without color paint: about 450 to 500 if only the underside is rusted, over 1,000 if the inner sill, quarter panel or wheel arch needs replacing too.\nOn a convertible the rockers help hold the car together. If they are soft or holed, do not drive until the car has been inspected.",
+    "how": ["Look at a clean car in low light for bubbles ahead of the rear wheels and along the arch edges.", "Press the lower edges and the jacking points; they must not give.", "Clear the drain slots under the rockers and the top drains behind the seats.", "Treat small spots early; cut out and weld deeper rust, then wax the inside.", "If a rocker or jacking point is soft, do not lift the car there and do not drive until it has been inspected."],
+    "related": ["rust-check"],
+    "sources": ["https://lucacarmods.com/en/blogs/blog/verroeste-dorpels-bij-een-mazda-mx-5-na-en-nb-herstellen", "https://mossmiata.com/1999-2005-mx-5-miata/body/body-panels"]
+  },
+  "underbody-rinse": {
+    "label": "Rinse and wax underneath",
+    "type": "fix",
+    "system": "body",
+    "also": "undercarriage wash, road salt, cavity wax, rust proofing, undercoating",
+    "summary": "The cheapest protection for this car if you see road salt.\n- Rinse the underside at least at the end of winter, better every month; let it dry. Wash the grime right off: Mazda's 2002 manual says that only wetting it does more harm than good.\n- Keep the drain holes in doors, rockers and frame members open.\n- Spray cavity wax into the front rails and rockers. Never seal over rust or close drain holes. Keep the spray off brakes and hot exhaust parts, and away from flames.\nIt slows rust, but does not repair metal that is already thin.",
+    "related": ["frame-rail-rust", "rocker-rust", "subframe-rust", "winter-driving"],
+    "sources": ["https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=215", "https://lucacarmods.com/en/blogs/blog/verroeste-dorpels-bij-een-mazda-mx-5-na-en-nb-herstellen"]
+  },
+  "clear-coat-peeling": {
+    "label": "Peeling clear coat",
+    "type": "cause",
+    "system": "body",
+    "also": "paint peeling, delamination, white patches on hood, faded paint, sunburned paint",
+    "summary": "The clear top layer of the paint lifts in white, flaky patches, first on surfaces that face the sun. One 2000 owner reported it to CarComplaints.\nPolish and wax cannot bring it back. The panel has to be sanded, repainted and clear-coated. Wax and a shaded parking place only delay it on the panels that are still good.",
+    "how": ["Look at the hood, trunk lid and tops of the fenders in daylight.", "Feel the edge: a lifting layer is peeling clear coat, a smooth dull surface may only need polishing.", "Do not pick at it or aim a pressure washer at the edge.", "Get quotes for the whole panel, not a spot.", "Protect the other panels with wax or a sealant."],
+    "related": ["mahogany-mica-paint"],
+    "sources": ["https://www.carcomplaints.com/Mazda/MX-5_Miata/2000/body_paint/"]
+  },
+  "mahogany-mica-paint": {
+    "label": "Mahogany Mica paint, 23E",
+    "type": "topic",
+    "system": "body",
+    "also": "Special Edition color, paint code, 23E, touch-up paint, mahogany metallic",
+    "summary": "Special Edition only. The code is 23E; it stands on the label in the driver's door jamb.\nA mica color changes with the light, so a painter should blend into the next panel instead of stopping at an edge. Ask for a sprayed test card first and hold it against the car.\nTouch up chips early, before bare metal rusts. A different code on the label means that the car did not leave the factory in this color.",
+    "related": ["real-special-edition"],
+    "sources": ["https://www.paintscratch.com/colors/mazda/mahoghany-metallic-23e", "https://www.theautochannel.com/news/press/date/20000306/press009555.html"]
+  },
+  "noise-rattle": {
+    "label": "Rattles",
+    "type": "symptom",
+    "system": "body",
+    "also": "squeaks, buzzing, rattle over bumps, something loose, dash rattle, door rattle",
+    "summary": "A small convertible flexes, so a few squeaks are normal. The usual sources:\n- Doors: worn latch bushings.\n- Behind you: seat back hinge, top latches or hardtop mounts.\n- Under the car: a loose heat shield or muffler; 1999 mufflers were known to rattle inside.\n- Trunk: jack, spare wheel, battery bracket.\nA rattle that comes with loose steering, brakes or a wheel is not a cabin rattle: have it checked at once.",
+    "how": ["Empty the trunk, console and door pockets and drive again.", "Drive the same bump with the top up and down, and with the seats empty and loaded.", "Let a passenger press on panels, latches and seat backs.", "With the exhaust cold and the car on stands, never only on a jack, tap the heat shields and muffler underneath.", "If it comes from the wheels, brakes or steering, do not drive until it has been inspected."],
+    "caused_by": ["worn-door-bushings", "seat-hinge-loose"],
+    "related": ["noise-clunk"],
+    "sources": ["https://us.haynes.com/blogs/tips-tutorials/mazda-mx-5-miata-common-problems-1990-2005", "https://consumerguide.com/used/1999-05-mazda-miata/", "https://mossmiata.com/1999-2005-mx-5-miata/body/body-fittings"]
+  },
+  "worn-door-bushings": {
+    "label": "Worn door bushings",
+    "type": "cause",
+    "system": "body",
+    "also": "door latch bushing, dovetail, striker bushing, 910-804, 910-803, door rattles over bumps",
+    "summary": "Small plastic pieces at the striker and latch wedge the door tight. When they wear or fall off, the door rattles over bumps. Ordinary wear, not a known fault of this car.\nA Mazda dovetail bushing costs about $8, a set of harder Delrin striker bushings about $31, parts only.",
+    "how": ["Close the door and pull it in and out: movement with a click means worn bushings.", "Look for a missing sleeve on the striker.", "Fit new bushings; mark the striker position before you loosen it.", "Close the door gently at first and adjust until it latches fully.", "If the door does not latch securely, do not drive."],
+    "sources": ["https://mossmiata.com/1999-2005-mx-5-miata/body/body-fittings"]
+  },
+  "trunk-release-dead": {
+    "label": "Trunk release won't work",
+    "type": "symptom",
+    "system": "body",
+    "also": "trunk won't open, fuel door won't open, gas door stuck, release lever in console, trunk cable",
+    "summary": "The trunk and fuel door open by cable from levers in the console box, so no fuse is involved.\nIf the trunk lever does nothing, it may only be locked out: on the 2002 car, turning the trunk key counterclockwise disables it, and opening the trunk clockwise with the key brings it back. A console lid that is locked or jammed also keeps you from the levers.\nThe battery is in the trunk, so always carry the metal key.",
+    "how": ["Open the trunk with the key, turning it clockwise, then try the lever again.", "Pull the lever while a helper presses down on the lid.", "For a stuck fuel door, have a helper pull the lever while you ease the door open.", "Lubricate the latch and hinge.", "If the lever moves without resistance, the cable is loose or broken."],
+    "caused_by": ["console-lid-broken"],
+    "related": ["trunk-release-lockout", "jump-start-point"],
+    "sources": ["https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=46","https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=49"]
+  },
+  "trunk-water": {
+    "label": "Water in the trunk",
+    "type": "symptom",
+    "system": "body",
+    "also": "wet trunk carpet, spare tire well full of water, musty trunk, trunk leak, rusty trunk floor",
+    "summary": "Wet trunk carpet or a pool under the spare. Look here early, because the battery stands in this space.\n- One 1999 owner had water entering through rubber grommets and reaching the battery terminal.\n- A cracked rain rail can also send water to the trunk.\n- Then come the trunk seal and the gaskets of the taillights and third brake light.",
+    "how": ["Take out the carpet, spare wheel and trim, and dry everything.", "Dust the seams with chalk, cover the battery, close the lid and run a garden hose over one area at a time.", "Follow the track in the chalk to the entry point.", "Reseat or replace the grommet, gasket or seal.", "Check the battery tray and the floor for rust."],
+    "related": ["lamp-condensation"],
+    "sources": ["https://www.nhtsa.gov/?nhtsaId=8020762", "https://mossmiata.com/miata-tops"]
+  },
+  "mirror-fault": {
+    "label": "Mirror loose or dead",
+    "type": "symptom",
+    "system": "body",
+    "also": "power mirror not working, side mirror shakes, mirror vibrates, door mirror",
+    "summary": "Power mirrors share the 10 A RADIO fuse: if the radio is dead too, start there. They work only with the key at ACC or ON.\nOne mirror that moves in one direction only has a worn motor or a bad plug. Loose glass or a shaking housing is ordinary wear, not a known fault of this car.",
+    "how": ["Check whether the radio works; if not, check the shared fuse.", "Try both mirrors in all directions.", "Listen for the motor: noise without movement means stripped gears.", "Tighten the housing at the door if it shakes.", "Replace the mirror if you can no longer set a safe view; do not drive without a clear view behind."],
+    "caused_by": ["blown-fuse"],
+    "leads_to": ["noise-rattle"],
+    "sources": ["https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=71"]
+  },
+  "wet-carpet": {
+    "label": "Wet carpet",
+    "type": "symptom",
+    "system": "interior",
+    "also": "water in footwell, damp floor, moldy smell, musty interior, water under the seats",
+    "summary": "The padding below holds water long after the surface feels dry, and the floor rusts under it.\n- Clear water: rain, usually through the top drains.\n- Sweet, slippery liquid near the center: coolant from the heater core.\n- Clear water after A/C use: a blocked A/C drain.\nOwners warn that water on the passenger side can reach the engine computer. Carpet kits cost about $376 to $725, padding about $156.",
+    "how": ["Find out what it is: color, smell and feel.", "Clear the top drains and check the seals before you dry anything.", "Key off, disconnect the minus battery cable and wait more than one minute before you lift the carpet. Do not unplug or pull airbag wiring under the dash or seats.", "Dry carpet and padding outside the car for days, not hours.", "Treat rust on the floor, and refit the carpet only after a dry hose test."],
+    "caused_by": ["heater-core-leak"],
+    "leads_to": ["foggy-windows"],
+    "sources": ["https://forum.mx5oc.co.uk/t/water-drainage-mx5-2002-arizona/96030", "https://mossmiata.com/1999-2005-mx-5-miata/interior-trim-components/carpet-kits-insulation"]
+  },
+  "seat-wear": {
+    "label": "Worn seats",
+    "type": "cause",
+    "system": "interior",
+    "also": "torn leather, seat bolster worn, cracked leather, parchment seat, seat covers, sagging seat",
+    "summary": "The driver's outer bolster wears first, because everyone slides over it. Ordinary wear, not a known fault of this car.\nNew covers for 1999-2000 seats: vinyl about $325, leather about $411 to $526, without fitting. The seats changed for 2001, so check the years.\nClean leather with mild products and dry it in the shade. The 2000 wiring diagrams show no airbag part in the seats, only the belt buckle switch; still, take the battery cable off before you unplug anything there.",
+    "how": ["Clean the leather before judging it; dirt looks like wear.", "Condition dry leather and touch up color on light cracks.", "Have a split seam sewn before the foam breaks.", "For new covers, choose a set for your exact years.", "Before you unplug any wire under a seat: key off, minus battery cable off, wait more than one minute. Plug everything in again before you reconnect the battery."],
+    "related": ["seat-hinge-loose", "special-trim-parts", "airbag-safety", "later-parts-that-fit"],
+    "sources": ["https://mossmiata.com/1999-2005-mx-5-miata/interior-accessories/seat-covers", "https://redlineautoparts.com/blog/nb-miata-buyers-guide-1999to2005", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=218", "https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=33"]
+  },
+  "seat-hinge-loose": {
+    "label": "Rattling seat back",
+    "type": "cause",
+    "system": "interior",
+    "also": "seat rocks, seat clicks when accelerating, backrest hinge, loose seat",
+    "summary": "The hinge of the seat back can start to rattle with age on 1990-2005 cars.\nA back that only rattles is a nuisance. A seat that moves on its rails, or a back that does not lock, can fail in a crash: do not drive until it is fixed.",
+    "how": ["Hold the empty seat back while a helper drives over a bump.", "Rock the seat cushion: movement at the floor means loose bolts or a worn rail.", "Tighten the floor bolts to the manual's value.", "Clean and lubricate the hinge.", "If the back does not lock or the seat moves, do not drive; replace the frame."],
+    "sources": ["https://us.haynes.com/blogs/tips-tutorials/mazda-mx-5-miata-common-problems-1990-2005"]
+  },
+  "special-trim-parts": {
+    "label": "Special Edition trim",
+    "type": "topic",
+    "system": "interior",
+    "also": "Nardi wood wheel, wood shift knob, parchment interior, white gauges, scuff plates, SE parts",
+    "summary": "Special Edition only: Nardi wood steering wheel, shift knob and brake lever, parchment top and leather, white gauges with chrome rings, chrome inner handles and stainless scuff plates.\nThese parts are hard to match, so repair before you replace, and keep the originals if you fit something else. A new Nardi knob costs about $438 and need not match the original wood.\nA different steering wheel must keep a working airbag; removing it is dangerous.",
+    "related": ["nardi-wood-wear", "mahogany-mica-paint", "real-special-edition", "polished-wheel-corrosion", "aftermarket-steering-wheel"],
+    "sources": ["https://www.theautochannel.com/news/press/date/20000306/press009555.html", "https://mossmiata.com/1999-2005-mx-5-miata/interior-accessories/knobs-shift-handbrake"]
+  },
+  "nardi-wood-wear": {
+    "label": "Dull or cracked wood trim",
+    "type": "cause",
+    "system": "interior",
+    "also": "Nardi wheel cracked, wood steering wheel varnish, refinish wood wheel, shift knob clear coat",
+    "summary": "Special Edition only. Sun, heat and hand sweat dull the varnish of the wood wheel, knob and brake lever, and it can crack. Ordinary wear, not a known fault of this car.\nA light polish helps while the varnish is whole. Once it is cracked, a wood finisher has to strip and revarnish it. The wheel holds an airbag: have a shop take it off and never sand it in the car.",
+    "how": ["Clean with a barely damp cloth and dry at once.", "Look for lifted varnish, dark spots and cracks you can feel.", "Polish light haze by hand.", "Park in the shade or use a sun shade.", "Have cracked wood refinished by a specialist, with the airbag removed by a trained shop."],
+    "related": ["airbag-safety"],
+    "sources": []
+  },
+  "cracked-trim": {
+    "label": "Loose or cracked trim",
+    "type": "cause",
+    "system": "interior",
+    "also": "sun visor falls down, visor won't stay up, door panel loose, broken clips, vent broken, dash crack, plastic trim, air vent 67.99",
+    "summary": "Old plastic turns brittle, and clips break each time a panel comes off. Ordinary wear, not a known fault of this car.\nDoor panel clips cost about $3.50 each, a round dash vent about $68. Warm the cabin before you remove panels, pull next to each clip, and buy spare clips first.\nA sun visor that drops into your view must be tightened or replaced before you drive.",
+    "how": ["Press along the edge of the panel to find the loose spot.", "Pull the panel off near the clips with a plastic tool, in a warm car.", "Replace broken clips and glue cracked tabs from behind.", "Put thin felt tape where plastic rubs.", "Leave the covers over the airbags alone."],
+    "leads_to": ["noise-rattle"],
+    "sources": ["https://mossmiata.com/1999-2005-mx-5-miata/interior-trim-components/door-panels-trim", "https://mossmiata.com/1999-2005-mx-5-miata/dash-center-console/dash-components"]
+  },
+  "console-lid-broken": {
+    "label": "Broken console lid",
+    "type": "cause",
+    "system": "interior",
+    "also": "broken console lid, armrest lid, console latch, cupholder, drink spill, lid won't stay closed",
+    "summary": "The lid doubles as an armrest, so its hinge and latch take the load. Ordinary wear, not a known fault of this car.\nThe lid for 1999-2000 costs about $166, part only, and differs from the 2001-2005 lid. The trunk and fuel door levers are inside the box, so a lid that jams locks you out of both. The trunk key still works.\nReviewers called the cup holders poor. A spill can reach the window switch: key off, soak it up and clean the contacts.",
+    "how": ["See whether the latch, the hinge or the lid itself is broken.", "Clean the latch and check its small spring.", "Tighten the hinge screws; fill worn holes.", "Do not force a locked lid: try the key first.", "Replace the lid with one for the right years."],
+    "leads_to": ["noise-rattle"],
+    "related": ["window-switch-fault"],
+    "sources": ["https://consumerguide.com/used/1999-05-mazda-miata/","https://mossmiata.com/1999-2005-mx-5-miata/dash-center-console/center-console-components"]
+  },
+  "airbag-light": {
+    "label": "Airbag light on",
+    "type": "symptom",
+    "system": "interior",
+    "also": "SRS light, airbag light flashing, code 49, code 06, blinking airbag, air bag warning",
+    "summary": "Normal is about six seconds after switching on, then off. If it flashes, stays on or never lights, the airbags may not work in a crash.\nThe light flashes a two-digit code: long flashes first, then short. On a 2000 car one mechanic read 4 long and 9 short, code 49, as the passenger airbag switch circuit; whether that cured it is not known. With that fault, carry no child on that seat. Code 06 comes from a UK car whose steering wheel had been changed.\nThat owner silenced the light with resistors. This is dangerous and repairs nothing: the airbag may stay dead and nothing warns you.",
+    "how": ["Count the flashes several times and write them down.", "Test the battery and its terminals, because low voltage can set the light.", "Do not measure or unplug airbag wiring yourself: a meter can fire an airbag.", "Have a shop read the airbag module and repair the part it names.", "You can drive to the shop belted in, but do not put off the repair."],
+    "caused_by": ["clock-spring-failure", "weak-battery", "ignition-switch-wear"],
+    "related": ["passenger-airbag-switch", "aftermarket-steering-wheel"],
+    "sources": ["https://2carpros.com/questions/2000-mazda-miata-flashing-lights-air-bag-on-dashboard-mean", "https://forum.mx5oc.co.uk/t/nb-airbag-light/142459", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=18", "https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=79"]
+  },
+  "airbag-safety": {
+    "label": "Working near the airbags",
+    "type": "topic",
+    "system": "interior",
+    "also": "disconnect airbag, SAS module, remove steering wheel, airbag wiring, old airbag",
+    "summary": "Mazda's rules in the 2000 wiring booklet:\n- Key to LOCK, negative battery cable off, then wait more than one minute.\n- Never put a resistance meter on an airbag: it can fire.\n- Damaged airbag wiring is replaced, never spliced.\n- Carry a live airbag with its front facing away from you, and lay it down with its cover facing up.\n- After a deployment the control module must be replaced too (stated for cars with a single crash sensor).\nTwo complaints on 2000 cars show the stakes: in one crash only the passenger airbag fired; in another both fired two minutes after the hit.",
+    "related": ["airbag-light", "clock-spring-failure", "passenger-airbag-switch", "aftermarket-steering-wheel"],
+    "sources": ["https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=79", "https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=80", "https://www.nhtsa.gov/?nhtsaId=10063257", "https://www.nhtsa.gov/?nhtsaId=8002469"]
+  },
+  "clock-spring-failure": {
+    "label": "Broken clock spring",
+    "type": "cause",
+    "system": "interior",
+    "also": "clockspring, spiral cable, steering wheel ribbon, horn and airbag light, rubbing noise when turning wheel",
+    "summary": "This flat cable coil behind the steering wheel links the horn and the driver's airbag to the car. Broken, it leaves the horn dead, the airbag light on, or both, and the driver's airbag may not fire.\nAs a rule of thumb, it breaks when the wheel is refitted without centering the coil. Not reported as a frequent fault on this car.",
+    "how": ["Turn the wheel slowly from side to side and listen for scraping; see if the horn cuts in and out.", "Ask whether the steering wheel or rack was worked on recently.", "Have the airbag code read.", "Let a shop replace the coil and center it: the airbag must come off for this.", "Until then, drive only to the shop."],
+    "sources": ["https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=81", "https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=47", "https://www.700r4transmissionhq.com/?p=100145"]
+  },
+  "seat-belt-slow": {
+    "label": "Seat belt won't retract",
+    "type": "cause",
+    "system": "interior",
+    "also": "slow seat belt, belt stuck, twisted belt, belt retractor, dirty seat belt",
+    "summary": "Belts that pull out hard and crawl back are common on 1990-2005 cars. Dirt on the webbing and guide ring is the usual reason, and washing cures it.\nUse mild soap and lukewarm water, never bleach or dye, and let the belt dry completely before it rolls up. A 1999 owner reported a passenger belt stuck in the retractor. On the 2002 car a passenger belt pulled out all the way locks in child seat mode until it has rolled up fully.\nA belt that is cut or frayed, or does not lock, must be replaced. After a crash have every belt that was worn inspected before you use it again.",
+    "how": ["Pull the belt out fully and look for dirt, frays and cuts.", "Clamp it so it cannot roll in, wash it, and clean the guide ring.", "Let it dry completely.", "Test it: a sharp tug must lock it, and the buckle must click and hold.", "If it does not lock or latch, do not use that seat until the belt is replaced."],
+    "related": ["buying-checklist"],
+    "sources": ["https://us.haynes.com/blogs/tips-tutorials/mazda-mx-5-miata-common-problems-1990-2005", "https://www.nhtsa.gov/?nhtsaId=10065031", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=13", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=14","https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=218"]
+  },
+  "no-sound": {
+    "label": "No sound from the radio",
+    "type": "symptom",
+    "system": "audio",
+    "also": "radio dead, radio lights up but no sound, one speaker out, Bose no sound, crackling",
+    "summary": "- Radio dark: RADIO 10 A fuse, which also feeds the mirrors.\n- Radio lights up but is silent, with Bose: the separate amplifier, its relay or its 20 A AUDIO fuse.\n- One side silent or crackling: speaker, plug or a wire at the door hinge.\nIt also happens after a new radio was fitted without the wire that switches the Bose amplifier on.",
+    "how": ["Check whether the radio lights up and whether the mirrors work.", "Check the radio fuses, and the audio fuse on cars with the premium system.", "Move balance and fader to find out which speakers are silent.", "Open and close the door while the radio plays: cutting out means a wire at the hinge.", "Test the speaker or amplifier before replacing the radio."],
+    "caused_by": ["bose-amp-failure", "worn-speakers", "radio-fault"],
+    "sources": ["https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=61", "https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=63"]
+  },
+  "bose-amp-failure": {
+    "label": "Bose amplifier failure",
+    "type": "cause",
+    "system": "audio",
+    "also": "Bose amp dead, AUDIO 20A, premium sound, amp bypass, light green black wire",
+    "summary": "Cars with Bose only. A separate amplifier low in the center stack feeds the speakers; when it or its relay fails, the radio lights up without sound. Not confirmed as frequent on 1999-2000 cars.\nCheck the 20 A AUDIO fuse first. The choices are a repaired or used amplifier, or bypassing it; owners of the 2006-2015 car discuss the same two. If you bypass it, change the speakers too: the Bose ones are said to have only 0.5 ohm (not confirmed), which can overheat a normal radio.",
+    "how": ["Confirm that the car has the premium system.", "Check its fuse and listen for the relay as the radio comes on.", "Check for power and ground at the amplifier plug.", "Check the turn-on wire if an aftermarket radio is fitted.", "Repair or replace the amplifier, or run new wires to normal speakers."],
+    "related": ["radio-replacement", "fuse-guide"],
+    "sources": ["https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=63", "https://forum.mx5oc.co.uk/t/bypassing-bose-amp/127707"]
+  },
+  "worn-speakers": {
+    "label": "Worn speakers",
+    "type": "cause",
+    "system": "audio",
+    "also": "blown speaker, buzzing door speaker, tweeter, speaker replacement, distorted sound",
+    "summary": "Paper cones and foam age, faster with damp doors and open-top sun. Ordinary wear, not a known fault of this car.\nThe door panel comes off after three clips and three screws; four more screws hold the speaker. Separate tweeters are wired in parallel with the door speakers. On a Bose car do not simply fit standard speakers to the old amplifier.",
+    "how": ["Play one side at a time and listen for buzzing or silence.", "Remove the door panel, with spare clips at hand because old ones break, and press the cone gently: scraping means it is worn out.", "Test the wire with a speaker that works.", "Replace speakers in pairs with the right depth.", "Refit the moisture barrier, or the door will drip inside."],
+    "leads_to": ["noise-rattle"],
+    "sources": ["https://www.ifixit.com/Guide/1999+2000+2001+Mazda+Miata+(MX-5)+Door+Speaker+Replacement/170984", "https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=62"]
+  },
+  "radio-fault": {
+    "label": "Tape or CD player fault",
+    "type": "cause",
+    "system": "audio",
+    "also": "CD won't eject, CD error, cassette eats tapes, radio display dim, disc skips",
+    "summary": "A disc that skips, a tape that sounds dull or a weak display is ordinary wear, not a known fault of this car.\nFrom Mazda's 2002 manual:\n- CD in a cold car just after the heater is turned on: moisture on the lens clears in about an hour.\n- Tape: use a head-cleaning tape; tapes longer than 90 minutes are thin and can break.\n- Never insert a CD cleaning disc.\n- Stuck disc: do not push another one in or pry.\nThe cassette unit was an option. Repair rarely pays, unless you want to keep the car original.",
+    "how": ["Try another clean disc or tape.", "Let the cabin warm up and dry for an hour.", "Tape only: run a head-cleaning tape once. Put no cleaning disc into the CD player.", "Check the plugs behind the radio.", "Replace the unit, or have a car radio specialist repair it."],
+    "fixed_by": ["radio-replacement"],
+    "related": ["clock-resets"],
+    "sources": ["https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=122", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=123", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=124", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=126","https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=61"]
+  },
+  "radio-replacement": {
+    "label": "Fit a new radio",
+    "type": "fix",
+    "system": "audio",
+    "also": "Bluetooth, aux input, phone music, Metra 99-7505, 70-7901, double DIN, CarPlay",
+    "summary": "The factory radio has no input for a phone. An aftermarket unit brings Bluetooth, but you lose the factory look, and probably the clock: on the 2002 car it is part of the radio.\n- Metra 99-7505 dash kit about $15 and 70-7901 plug adapter about $7. Both are listed for a 1999 car, the adapter for 1990-2001 Mazdas; compare the plug before you cut anything.\n- With Bose, connect the amplifier's turn-on wire, or replace amplifier and speakers.\nFirst key off, minus battery cable off, and wait more than one minute: the passenger airbag switch and its wires are in the same center stack. Leave them plugged in.",
+    "related": ["power-antenna-fault", "airbag-safety"],
+    "sources": ["https://www.sonicelectronix.com/find-parts-that-fit-1999-mazda-mx-5-miata", "https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=63"]
+  },
+  "power-antenna-fault": {
+    "label": "Power antenna sticks",
+    "type": "cause",
+    "system": "audio",
+    "also": "antenna won't go down, antenna motor grinding, broken mast, 916-501, 902-476, weak reception",
+    "summary": "The mast rises with the radio. Dirt or a bend makes it stick, and the toothed cord inside breaks: the motor then whirs without moving the mast.\nA new mast costs about $38, or $72 from Mazda, part only; the motor at the left rear of the trunk can often stay.\nTurn the radio off before a car wash and before fitting a hardtop. A motor that keeps running drains the battery.",
+    "how": ["Watch the mast while a helper switches the radio on and off.", "Clean the mast with a cloth; a very light oil is enough.", "A whirring motor without movement means a broken cord: fit a new mast.", "A silent motor: check the interior light fuse, then the trigger wire from the radio.", "Unplug a motor that does not stop, so it cannot empty the battery."],
+    "related": ["hardtop"],
+    "sources": ["https://mossmiata.com/1999-2005-mx-5-miata/audio-video", "https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=65", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=120"]
+  },
+  "ac-not-cold": {
+    "label": "A/C not cold",
+    "type": "symptom",
+    "system": "hvac",
+    "also": "AC blows warm air, air conditioner not working, no cold air, AC cold only while driving",
+    "summary": "Low refrigerant from a leak is the usual reason, and then the pressure switch keeps the compressor off.\n- Compressor clutch does not click: low charge, fuse, relay or clutch.\n- Clutch clicks, air stays warm: leak, weak compressor or a blocked valve in the refrigerant line.\n- Cold on the road, warm at a stop: condenser fan or a dirty condenser.\nThe condenser is the thin radiator at the very front. Topping up without finding the leak loses it all again. The 2002 manual gives 14.1 oz of R-134a at most.",
+    "how": ["With the engine running, switch A/C on and off and listen for the compressor clutch.", "Check the A/C fuse and that the cooling fans at the radiator run.", "Engine off, key out, because the fans can start by themselves: look for damp, oily spots on the condenser and hoses.", "Clean leaves and bugs from the condenser.", "Have a shop recover the refrigerant, find the leak and refill by weight. Never open the lines yourself: refrigerant can freeze skin and eyes."],
+    "caused_by": ["refrigerant-leak", "condenser-damage", "compressor-fault", "cooling-fan-failure", "accessory-belt-wear", "blown-fuse"],
+    "related": ["overheating"],
+    "sources": ["https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=49", "https://www.700r4transmissionhq.com/?p=202287", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=242"]
+  },
+  "refrigerant-leak": {
+    "label": "Refrigerant leak",
+    "type": "cause",
+    "system": "hvac",
+    "also": "AC leak, low freon, R134a, AC o-rings, evaporator leak, recharge AC, AC hose",
+    "summary": "Seals and hoses age, and refrigerant escapes. Ordinary wear, not a known fault of this car.\nParts for 1999-2000: seal kit about $9, discharge line $31, suction line $35, drier (it takes moisture out) $19, without labor or refill. Use the 1999-2000 lines; later years differ. A leak in the evaporator, the cold part behind the dash, costs the most labor.\nNever open the lines yourself: refrigerant can freeze skin and eyes.\nRunning the A/C at least once a month keeps the compressor seal oiled.",
+    "how": ["Look for oily dirt at the hose joints, compressor and condenser.", "Have a shop add dye or use a leak detector.", "Have the shop recover the refrigerant, then replace the leaking part with its seals, and the drier too.", "Have the system vacuumed and refilled by weight.", "Avoid sealer in a can: it can ruin the compressor and a shop's equipment."],
+    "sources": ["https://mossmiata.com/1999-2005-mx-5-miata/heating-ac/ac-system-parts", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=112"]
+  },
+  "condenser-damage": {
+    "label": "Condenser hit by a stone",
+    "type": "cause",
+    "system": "hvac",
+    "also": "AC condenser hole, rock through grille, mouth of bumper, condenser fan, grille mesh",
+    "summary": "The A/C condenser sits right behind the open mouth of the bumper. On a 2000 car a stone at about 75 mph holed it, and refrigerant and oil leaked out.\nA patch does not last; a shop replaces it together with the drier. Keep away from escaping refrigerant: it can freeze skin and eyes. Mesh behind the opening stops stones, but pick an open one, as it also takes some cooling air. The cooling fans can start with the engine off: keep your hands away.",
+    "how": ["Look through the bumper opening for bent fins and oily stains.", "Do not run the A/C once it has leaked out: the compressor needs its oil.", "Check that the radiator behind it was not hit; watch the temperature gauge.", "Have the condenser and drier replaced and the system refilled.", "If coolant is leaking too, do not drive."],
+    "leads_to": ["refrigerant-leak"],
+    "sources": ["https://www.nhtsa.gov/?nhtsaId=888307"]
+  },
+  "compressor-fault": {
+    "label": "A/C compressor fault",
+    "type": "cause",
+    "system": "hvac",
+    "also": "AC clutch not engaging, compressor seized, AC compressor noise, 918-411, magnetic clutch",
+    "summary": "Ordinary wear, not a known fault of this car. A compressor costs about $503, part only; a new drier ($19), labor and a refill come on top.\nThe engine computer switches the clutch, and the pressure switch blocks it when refrigerant is low. So a clutch that stays off is often not the compressor.\nThe belt also drives the power steering: a seized compressor can throw it, and the steering turns heavy.",
+    "how": ["Have the refrigerant pressure checked before anything else.", "With the engine off and the key out, turn the front plate of the clutch by hand; it should move without grinding.", "Check the fuse and relay, then the voltage at the clutch plug.", "Listen for grinding or squealing when the clutch engages, and leave A/C off if you hear it.", "If it has seized or shed metal, have a shop recover the refrigerant, replace compressor and drier and flush the lines."],
+    "leads_to": ["noise-whine", "heavy-steering"],
+    "sources": ["https://mossmiata.com/1999-2005-mx-5-miata/heating-ac/ac-system-parts", "https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=50", "https://www.700r4transmissionhq.com/?p=202287"]
+  },
+  "blower-fault": {
+    "label": "Fan dead or only on high",
+    "type": "symptom",
+    "system": "hvac",
+    "also": "blower motor, heater fan only works on 4, no air from vents, fan stopped, blower noise",
+    "summary": "Fan works only on the highest speed: the resistor has burned out. That top speed bypasses it, so this test is reliable.\nFan dead on all speeds: BLOWER 30 A fuse, A/C 10 A fuse (it feeds the fan relay, so the A/C and rear defroster are dead too), relay, motor or switch.\nChirping or grinding: worn motor or leaves in the fan.\nWithout a fan the windshield will not clear, so do not drive in cold or wet weather until it works.",
+    "how": ["Try all speeds.", "If only the highest works, replace the resistor.", "If none works, check both fuses and the relay, then tap the motor housing lightly.", "If tapping starts it, the motor is worn out.", "Clear leaves from the air inlet at the base of the windshield."],
+    "caused_by": ["blower-resistor", "blower-motor-wear", "blown-fuse"],
+    "leads_to": ["foggy-windows"],
+    "sources": ["https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=49"]
+  },
+  "blower-resistor": {
+    "label": "Burned blower resistor",
+    "type": "cause",
+    "system": "hvac",
+    "also": "NA01-61-B15, 918-410, fan speed resistor, fan works only on high, thermal fuse",
+    "summary": "The resistor makes the lower fan speeds and carries a thermal fuse. When that melts, only the highest speed is left. Ordinary wear, not a known fault of this car.\nPart NA01-61-B15; an aftermarket one costs about $36. It sits in the airflow at the blower. If a new one burns out soon, the motor is drawing too much current. Never bridge the thermal fuse: it prevents a fire.",
+    "how": ["Confirm that only the highest speed works.", "With the key off, let the resistor cool, since it gets very hot; find it at the blower housing and unplug it.", "Look for a brown or melted plug and repair that too.", "Fit the new resistor and clear leaves from around it.", "If it fails again, have the current of the blower motor measured."],
+    "caused_by": ["blower-motor-wear"],
+    "sources": ["https://www.mazdapartsnow.com/oem-2000-mazda-miata-blower_motor_resistor.html", "https://mossmiata.com/1999-2005-mx-5-miata/heating-ac/ac-system-parts", "https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=49"]
+  },
+  "blower-motor-wear": {
+    "label": "Worn blower motor",
+    "type": "cause",
+    "system": "hvac",
+    "also": "heater fan motor, squeaky fan, 918-427, 917-368, NA01-61-B10, blower squeal",
+    "summary": "Ordinary wear, not a known fault of this car: the fan chirps in the cold, slows down, then stops or only starts after a tap on the housing.\nA new motor costs about $42 to $51, part only. Look for leaves first, because they make the same noise.",
+    "how": ["Listen whether the noise follows the fan speed.", "With the key out, check for leaves and nests in the fan.", "Tap the housing while it is switched on: starting up means worn brushes.", "Check for full voltage at the motor plug.", "Replace the motor, and look at the resistor and plug at the same time."],
+    "leads_to": ["noise-rattle"],
+    "sources": ["https://mossmiata.com/1999-2005-mx-5-miata/heating-ac/heater-system-parts", "https://mossmiata.com/1999-2005-mx-5-miata/heating-ac/ac-system-parts"]
+  },
+  "weak-heater": {
+    "label": "Heater blows cold air",
+    "type": "symptom",
+    "system": "hvac",
+    "also": "no heat, lukewarm heater, heat only when driving, temperature lever stiff, heater not working",
+    "summary": "Look at the temperature gauge first.\n- Gauge stays low: the engine never gets warm, usually the thermostat.\n- Gauge normal, air cold: low coolant or trapped air, a clogged heater core, or a control cable or flap that does not move.\n- Heat comes and goes with engine speed: low coolant. Find the leak soon, because overheating follows.\nNever open a hot radiator cap.",
+    "how": ["With the engine cold, check the coolant level.", "Warm the engine up and watch the gauge.", "Switch the engine off and feel both heater hoses at the back of the engine with care, because they can burn you: one hot and one cool means poor flow through the core.", "Move the temperature control and listen for the flap.", "Have a clogged core flushed or replaced, and stop driving if the gauge climbs."],
+    "caused_by": ["thermostat-fault", "coolant-leak", "heater-core-leak"],
+    "fixed_by": ["coolant-bleeding"],
+    "related": ["overheating", "coolant-change"],
+    "sources": []
+  },
+  "heater-core-leak": {
+    "label": "Leaking heater core",
+    "type": "cause",
+    "system": "hvac",
+    "also": "sweet smell inside, coolant on passenger floor, greasy film on windshield, 918-429",
+    "summary": "A sweet smell, a greasy film on the windshield and damp carpet near the center mean coolant is leaking inside. Ordinary wear, not a known fault of this car.\nThe core itself is cheap, about $55, but the dash has to come apart, so labor makes the bill. Heater hoses cost about $12 to $30 each: rule those out first.\nCoolant is poisonous for children and pets.",
+    "how": ["Check the coolant level with the engine cold.", "Feel the carpet by the center tunnel for slippery damp.", "Check the heater hoses and clamps at the firewall.", "Have the cooling system pressure-tested.", "Replace the core. Until then keep a close eye on level and gauge, and stop driving if the gauge rises or the glass films over."],
+    "leads_to": ["foggy-windows", "coolant-leak"],
+    "sources": ["https://mossmiata.com/1999-2005-mx-5-miata/heating-ac/ac-system-parts", "https://mossmiata.com/1999-2005-mx-5-miata/heating-ac/heater-system-parts"]
+  },
+  "ac-smell": {
+    "label": "Bad smell from the vents",
+    "type": "symptom",
+    "system": "hvac",
+    "also": "musty AC, moldy vents, dirty sock smell, smells when AC starts, vinegar smell",
+    "summary": "Musty when the A/C starts: mold on the damp evaporator. Ordinary wear, not a known fault of this car. Drying it helps: switch A/C off a few minutes before you arrive and leave the fan on.\nOther smells need action:\n- Sweet: coolant.\n- Gas: fire risk. Stop where it is safe, engine off, get out, no flames.\n- Burning: switch the fan off, stop where it is safe, engine off.",
+    "how": ["Tell the smell apart: musty, sweet, gas or burning.", "For gas or burning, stop where it is safe, engine off, and do not drive on until the source is found.", "Clear wet leaves from the air inlet below the windshield.", "Check that water drips under the car with the A/C on; if not, clear the drain.", "Treat the evaporator with a cleaner made for it, and dry wet carpets."],
+    "caused_by": ["heater-core-leak"],
+    "related": ["gas-smell", "burning-smell", "wet-carpet"],
+    "sources": []
+  },
+  "foggy-windows": {
+    "label": "Windows fog up",
+    "type": "symptom",
+    "system": "hvac",
+    "also": "windshield fogs, won't defog, condensation inside, fogged glass in rain, greasy windshield",
+    "summary": "A small cabin with a cloth or vinyl top fogs fast. The usual reasons are recirculated air, A/C off, or water in the carpet.\nThe 2002 manual says to use fresh air, not recirculation, in cold weather, and to run the A/C for defogging because it dries the air. Near freezing the A/C may not run.\nA greasy film that returns after cleaning points to coolant. Do not drive until you can see out.",
+    "how": ["Set fresh air, windshield vents, warm air, high fan and A/C on.", "Switch on the rear defroster.", "Clean the inside of the glass.", "Feel under the carpets for water and clear the top drains.", "If the film is greasy or smells sweet, have the heater core checked."],
+    "sources": ["https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=112", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=116"]
+  },
+  "dim-headlights": {
+    "label": "Dim or dead headlight",
+    "type": "symptom",
+    "system": "lighting",
+    "also": "one headlight out, headlights flicker, poor night vision, low beam not working, yellow headlights",
+    "summary": "- One side out: bulb, that side's own 15 A fuse, or a melted plug.\n- Both out or flickering: relay, the 40 A HEAD fuse, or the light switch on the column.\n- Both weak: hazy lenses, old bulbs or poor contacts.\nFeel the plug and switch after a night drive: heat or a burned smell is a fire risk, so do not drive until it is repaired. Do not drive at night with a dead headlight.",
+    "how": ["Lights off, bulb cool: look whether the thin wire in the bulb is broken, and check the fuse of that side.", "Pull the plug off the bulb and look for brown, melted plastic.", "Swap the bulbs left to right and see whether the fault follows.", "Clean or polish cloudy lenses.", "If a plug or switch is hot or melted, switch the lights off and do not drive until it is repaired."],
+    "caused_by": ["headlight-plug-melt", "headlight-switch-heat", "hazy-headlights", "blown-fuse", "lamp-condensation"],
+    "fixed_by": ["headlight-bulbs", "headlight-aim"],
+    "sources": ["https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=37"]
+  },
+  "headlight-plug-melt": {
+    "label": "Melted headlight plug",
+    "type": "cause",
+    "system": "lighting",
+    "also": "H4 connector burned, HB2 socket, headlight harness hot, burnt headlight plug, headlight fire",
+    "summary": "Fire risk. A 1999 owner told NHTSA that the headlight harness ran hot, and replaced its front section. The same owner says another forum member's car had a fire, and names 1999 to 2000 cars. There is no recall for it.\nWorn contacts make heat, and bulbs stronger than the 60/55 watt HB2 make it worse. A replacement plug with wires costs about $16.\nIf you smell burning or see smoke: stop where it is safe, lights and engine off, get out and call for help.",
+    "how": ["After a drive with the lights on, switch off, take the key out and feel both plugs carefully.", "Let them cool, pull them off and look for brown plastic and loose, dull contacts.", "Replace a damaged plug with a heat-proof one, joined with proper crimps, never just tape.", "Fit only bulbs of the standard wattage.", "Do not drive with a plug that is melted or hot, not even by day."],
+    "leads_to": ["burning-smell"],
+    "related": ["headlight-bulbs", "headlight-relay-kit", "led-bulbs"],
+    "sources": ["https://www.nhtsa.gov/?nhtsaId=10297262", "https://mossmiata.com/1999-2005-mx-5-miata/electrical-lighting-ignition/lamps-lighting", "https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=37"]
+  },
+  "headlight-switch-heat": {
+    "label": "Hot headlight switch",
+    "type": "cause",
+    "system": "lighting",
+    "also": "combination switch, light stalk, switch overheating, column switch burned, lights cut out",
+    "summary": "On this car the current of both headlights returns to ground through the switch on the steering column, although a relay feeds them. Worn contacts there get hot, and the lights flicker or go out. Reports on 2000 cars are few.\nStronger bulbs add to the load. The remedy is a new switch, or a relay kit that takes the current off it.",
+    "how": ["After a night drive, feel the light stalk and column cover for heat.", "See whether moving the stalk makes the lights flicker.", "If it is hot or smells burned, switch the lights off and do not drive until it is repaired.", "Fit only bulbs of the standard wattage.", "Have the switch and its plug checked; the airbag sits right beside it, so this is shop work.", "If the lights go out while driving, stop where it is safe with hazard lights on, and do not drive on in the dark."],
+    "fixed_by": ["headlight-relay-kit"],
+    "leads_to": ["burning-smell"],
+    "sources": ["https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=37"]
+  },
+  "headlight-relay-kit": {
+    "label": "Headlight relay harness",
+    "type": "fix",
+    "system": "lighting",
+    "also": "H4 relay kit, brighter headlights, heavy gauge headlight wiring, relay upgrade",
+    "summary": "As a rule of thumb, a relay harness feeds the bulbs straight through a fuse and heavier wire, so the column switch only carries a small control current. That takes the heat off the switch, and the bulbs get full voltage. It does not mend a melted plug: replace that too.\nThis car switches the minus side of the bulbs, not the plus side. Buy a kit made for that, or high beam and the dash light may not work. It needs its own fuse near the power source, or a chafed wire can start a fire. Stay with standard bulbs.",
+    "related": ["dim-headlights"],
+    "sources": ["https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=37"]
+  },
+  "headlight-bulbs": {
+    "label": "Headlight bulbs, HB2",
+    "type": "part",
+    "system": "lighting",
+    "also": "9003, H4, LED headlight bulb, HID kit, xenon, bulb size, 60/55 watt",
+    "summary": "One HB2 bulb per side, also sold as 9003 or H4, 60/55 watts, for low and high beam. The 2002 car takes other bulbs, so do not buy by the later years.\n- Lights off, and let the old bulb cool. Wear eye protection and do not touch the new glass: skin oil can make it overheat and burst when lit.\n- Replace both, so that the light is even.\n- Never fit stronger bulbs: they overheat plugs and switch, a fire risk.\n- No LED or xenon kits: they dazzle others in these housings.",
+    "related": ["headlight-aim", "led-bulbs"],
+    "sources": ["https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=37", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=202", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=242"]
+  },
+  "headlight-aim": {
+    "label": "Aim the headlights",
+    "type": "fix",
+    "system": "lighting",
+    "also": "headlights too low, dazzles others, headlight adjustment, lowered car lights",
+    "summary": "Check the aim after a bulb change, new springs or front-end work. A lowered car shines too short; a loaded trunk makes it dazzle others.\nPark on level ground facing a wall, with normal tire pressure and someone in the driver's seat. On low beam, the upper edge of both light patches should be equally high and slightly below the height of the lamps. Turn the adjusters in small steps. An inspection station can set it exactly.",
+    "sources": []
+  },
+  "hazy-headlights": {
+    "label": "Cloudy headlight lenses",
+    "type": "cause",
+    "system": "lighting",
+    "also": "yellow headlights, foggy lens, headlight restoration, Lamin-X, 902-480, oxidized lens",
+    "summary": "Sun and stones turn the plastic lenses yellow and rough. Ordinary wear, not a known fault of this car, but it costs a lot of light at night.\nSanding and polishing helps for a while; without a new UV coating it soon returns. Clear film for the headlights and fog lights of 1999-2000 cars costs about $35 for four pieces.",
+    "how": ["Wash the lens and see whether the haze is outside or inside.", "Mask the paint around it.", "Wet-sand in finer and finer steps, then polish.", "Seal it with a UV coating or clear film.", "Haze or water inside means a new lamp or a new seal."],
+    "related": ["lamp-condensation"],
+    "sources": ["https://mossmiata.com/1999-2005-mx-5-miata/electrical-lighting-ignition/lamps-lighting"]
+  },
+  "fog-light-heat": {
+    "label": "Fog light overheats",
+    "type": "cause",
+    "system": "lighting",
+    "also": "fog lamp fire, melted bumper, F.FOG 20A, 03V206000, fog lights stopped working",
+    "summary": "Cars with fog lights only. One 2000 owner had a fire at the left fog light and needed an extinguisher; trim, side marker and wiring were damaged.\nThe recall for fog light sockets that fall into the bumper, 03V206000, covers 2001-2003 cars built from July 10, 2000. A 2000 car is not on NHTSA's list, but it is worth asking Mazda with your VIN.\nFog lights that go off with the high beam are normal: they work only with the low beam.\nIf you see smoke: stop where it is safe, lights and engine off, get out and call for help.",
+    "how": ["Fog lights off and cool: look at each one from below; it must sit firmly, with the bulb holder locked.", "Look for melted plastic behind it and on the bumper cover.", "Tug the plug gently and check the wire for damage.", "Fit only the specified bulb.", "If anything is loose or melted, pull the fog light fuse and leave it out until repaired. If other wires are melted too, do not drive."],
+    "leads_to": ["burning-smell"],
+    "related": ["recall-check"],
+    "sources": ["https://www.nhtsa.gov/?nhtsaId=10125923", "https://api.nhtsa.gov/safetyIssues/byNhtsaId?nhtsaId=03V206000&filter=recalls", "https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=43"]
+  },
+  "turn-signal-fault": {
+    "label": "Turn signals act up",
+    "type": "symptom",
+    "system": "lighting",
+    "also": "fast blinking, blinker not working, hazard lights work but not turn signals, flasher relay",
+    "summary": "- One side blinks fast or stays lit: a burned bulb on that side, or LED bulbs that draw too little current.\n- Both sides dead, hazards work: the TURN 10 A fuse or the hazard switch in the dash, because the turn signal feed runs through it.\n- Nothing works: flasher module under the dash.\nUse hand signals only to get to a safe place, then repair it.",
+    "how": ["Switch on the hazard lights and walk around the car.", "Replace a dead bulb and clean its socket.", "Check the turn and hazard fuses.", "Press the hazard switch several times; if the signals return, that switch is worn.", "If neither works with good fuses, replace the flasher module."],
+    "caused_by": ["blown-fuse", "lamp-condensation"],
+    "fixed_by": ["exterior-bulbs"],
+    "sources": ["https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=45", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=106"]
+  },
+  "brake-lights-dead": {
+    "label": "Brake lights don't work",
+    "type": "symptom",
+    "system": "lighting",
+    "also": "no brake lights, brake lights stay on, third brake light out, CHMSL, stop lamp",
+    "summary": "Do not drive without brake lights: nobody behind you sees you stop.\n- All three out: the STOP 15 A fuse (try the horn, it shares it) or the switch at the pedal.\n- Only the third one out: its own bulb or plug.\n- Always on: the switch or its missing rubber stop. The battery will go flat overnight.",
+    "how": ["Have someone watch while you press the pedal, or use a reflection at night.", "Try the horn; if it is dead too, check the shared fuse.", "Look at the switch above the brake pedal and its plug.", "Replace dead bulbs and clean the sockets.", "Do not drive until at least both outer brake lights work."],
+    "caused_by": ["brake-switch-fault", "lamp-condensation"],
+    "fixed_by": ["exterior-bulbs"],
+    "sources": ["https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=47"]
+  },
+  "brake-switch-fault": {
+    "label": "Brake light switch fault",
+    "type": "cause",
+    "system": "lighting",
+    "also": "stop lamp switch, stuck in park, pedal switch, P1703, brake lights stay on",
+    "summary": "The switch at the brake pedal does more than the brake lights: it also informs the engine computer, ABS and cruise control. On automatics the shift lever stays locked in P without its signal.\nOrdinary wear, not a known fault of this car. The switch is a cheap part, but check the fuse, plug and rubber stop first.",
+    "how": ["Watch the brake lights while a helper presses the pedal lightly, then harder.", "Check the fuse and the switch plug.", "See that the pedal rests against the switch and that the rubber stop is there.", "Adjust or replace the switch.", "Do not drive until the brake lights come on and go off correctly."],
+    "leads_to": ["battery-drain"],
+    "related": ["shift-lock-override"],
+    "sources": ["https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=47", "https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=53"]
+  },
+  "exterior-bulbs": {
+    "label": "Outside bulbs",
+    "type": "part",
+    "system": "lighting",
+    "also": "taillight bulb, turn signal bulb, license plate bulb, 194, 3652, 1157, bulb chart",
+    "summary": "From the 2000 wiring booklet:\n- Turn signals, brake lights and third brake light: 21 watts\n- Reverse lights: 21 watts\n- Taillights: 5 watts\n- Front parking lights and license plate lights: type 3652, 5 watts\n- Front side markers: type 194, 3.8 watts\nCompare the old bulb before you buy. The rear bulbs are reached from the trunk after removing the end trim. LED bulbs can make the flasher blink fast.",
+    "sources": ["https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=41", "https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=45", "https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=47","https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=205"]
+  },
+  "lamp-condensation": {
+    "label": "Water inside a lamp",
+    "type": "cause",
+    "system": "lighting",
+    "also": "condensation in headlight, taillight full of water, moisture in side marker, 905-241, foggy taillight",
+    "summary": "A light mist that clears when the lamp warms up is normal. Drops or a pool mean a bad gasket or a crack; bulb and socket will corrode. Ordinary wear, not a known fault of this car.\nA front side marker gasket costs about $15, a side marker about $67, a taillight about $374 to $383, parts only.",
+    "how": ["Switch the lights on for half an hour and see whether the mist clears.", "Look for cracks and check the gasket and rubber caps at the back.", "Take the lamp out, dry it and clean the socket.", "Fit a new gasket; do not seal the vent holes.", "Replace a cracked lamp."],
+    "sources": ["https://mossmiata.com/1999-2005-mx-5-miata/electrical-lighting-ignition/lamps-lighting", "https://mossmiata.com/1999-2005-mx-5-miata/body/body-seals"]
+  }
+}

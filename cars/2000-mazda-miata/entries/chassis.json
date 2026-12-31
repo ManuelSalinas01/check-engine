@@ -1,0 +1,630 @@
+{
+  "hard-shifting": {
+    "label": "Hard to shift",
+    "type": "symptom",
+    "system": "drivetrain",
+    "also": "stiff shifter, notchy, grinds going into gear, won't go into gear, gear lever stuck, crunches",
+    "summary": "First find out whether the clutch or the transmission is to blame.\n- Stiff only for the first miles: usually cold gear oil.\n- Grinds into every gear, reverse too: the clutch is not releasing fully.\n- Grinds into one gear only: a worn synchronizer in the transmission.\n- Vague or gritty lever: worn shifter bushings or torn boots.\nOne 2000 owner reported grinding and very stiff shifts from 1st to 3rd, plus a warm rattle in neutral that stopped with the clutch down.",
+    "how": ["Note whether it is cold or warm, and one gear or all of them.", "Engine off: if every gear now goes in easily, suspect the clutch.", "Check the clutch fluid level and look for leaks at both cylinders.", "Check the age and level of the gear oil and change it if unknown.", "If one gear still grinds when warm, have a transmission shop look. Do not force the lever."],
+    "caused_by": ["six-speed-cold-notchy", "five-speed-gear-crunch", "clutch-wont-release", "shifter-boots-bushings"],
+    "fixed_by": ["transmission-fluid-change"],
+    "related": ["gear-oil-choice"],
+    "sources": ["https://www.nhtsa.gov/?nhtsaId=753339", "https://forum.mx5oc.co.uk/t/stiff-gear-change/66690"]
+  },
+  "clutch-wont-release": {
+    "label": "Clutch won't release",
+    "type": "symptom",
+    "system": "drivetrain",
+    "also": "clutch pedal to the floor, pedal stays down, can't get into gear, car creeps with clutch in, clutch drags",
+    "summary": "The pedal goes down but the engine stays tied to the wheels, so gears grind or refuse.\n- Most likely: the clutch master or slave cylinder, sometimes without any visible leak.\n- Then: air or old fluid in the line, a wrongly set pedal rod, a failed clutch part.\nOn one 2005 car the pedal lost its bite after about 10 minutes. New fluid did not last; a new master and slave cylinder cured it.\nIf the engine stalls when you press the pedal, have the crankshaft checked for too much end play (sliding back and forth) instead.",
+    "how": ["Stop where it is safe. If the car creeps with the pedal down, do not drive in traffic.", "Check the fluid level in the clutch reservoir.", "Look for fluid at the pedal under the dash and at the slave cylinder on the transmission.", "Bleed the line and see whether the pedal stays good.", "If it fades again, replace both cylinders; if the hydraulics are good, a shop must look inside."],
+    "caused_by": ["clutch-cylinder-failure"],
+    "fixed_by": ["clutch-replacement"],
+    "related": ["thrust-bearing-wear"],
+    "sources": ["https://forum.mx5oc.co.uk/t/2005-nb-intermittent-clutch-transmission-problem/132656", "https://mellens.net/mazda/Mazda-Miata-2005/clutch.pdf#page=9", "https://www.carcomplaints.com/Mazda/MX-5_Miata/1999/clutch/power_train-clutch_assembly.shtml"]
+  },
+  "noise-whine": {
+    "label": "Whine, hum or howl",
+    "type": "symptom",
+    "system": "drivetrain",
+    "also": "whining noise, humming, howling, whirring, gear whine, growl, drone at speed",
+    "summary": "What changes the noise tells you the source.\n- Changes with road speed, in any gear: wheel bearing, tires or differential.\n- In neutral, gone with the clutch down: transmission input bearing or gear rattle.\n- Only with the clutch down: release bearing.\n- Changes when you turn the wheel at a standstill: power steering pump.\nA Miata shop calls gear rattle when you lift off the gas annoying but mostly harmless. Worn gears or a light flywheel make it louder.",
+    "how": ["Note speed, gear, and whether it is there in neutral with the car stopped.", "Press and release the clutch and listen for a change.", "Turn the steering at a standstill and check the power steering fluid.", "Check the oil in the transmission and differential.", "Stop driving and have it towed if the noise turns to grinding or a wheel has play."],
+    "caused_by": ["wheel-bearing-wear", "transmission-bearing-wear", "release-bearing-wear", "differential-wear", "power-steering-leak"],
+    "sources": ["https://help.flyinmiata.com/en_us/marbles-in-a-grinder-BJ6KTebGo.md", "https://forum.mx5oc.co.uk/t/clutch/79520", "https://help.flyinmiata.com/en_us/hydraulic-power-steering-maintenance-S1yC0Pabg.md"]
+  },
+  "six-speed-cold-notchy": {
+    "label": "6-speed stiff when cold",
+    "type": "cause",
+    "system": "drivetrain",
+    "also": "6MT notchy, 2nd gear stiff cold, six speed hard to shift in winter, notchy shifter",
+    "summary": "Only the 6-speed of the Special Edition: stiff shifts for the first miles, easing as the oil warms. In a UK owners' forum one member called the 6-speed a bit notchy when cold, and another's shifted better with fresh Redline oil. How common it is on a 2000 is not confirmed.\n- Shift slowly while it is cold.\n- Change the oil if its age is unknown.\nStiffness that stays when warm, or grinding, is something else.",
+    "how": ["Drive gently for the first miles and see whether it goes away.", "Check that the clutch releases fully.", "Change the gear oil if its age is unknown.", "Have a shop look if it stays stiff or grinds when warm."],
+    "related": ["transmission-fluid-change", "gear-oil-choice"],
+    "sources": ["https://forum.mx5oc.co.uk/t/stiff-gear-change/66690"]
+  },
+  "gear-oil-choice": {
+    "label": "Which gear oil",
+    "type": "topic",
+    "system": "drivetrain",
+    "also": "GL-4 or GL-5, 75W-90, Redline MTL, MT-90, Motorcraft XT-M5-QS, transmission oil debate",
+    "summary": "GL-4 75W-90 is the safe choice for both manual transmissions. GL-4 and GL-5 are grades printed on the bottle, and Mazda's books differ:\n- 2002 owner's manual: GL-4 or GL-5, 75W-90, for the 5-speed and the 6-speed.\n- 2005 workshop manual: the same for the 5-speed, but only GL-4 for the 6-speed.\nAmounts:\n- 5-speed: 2.1 quarts, plus a little in the shifter housing.\n- 6-speed: 1.79-1.90 quarts.\n- Differential: 1.1 quarts of GL-5, SAE 90. Keep this oil out of the 6-speed.\nA Miata shop recommends Redline MTL for the street and MT-90 for the track in all 1990-2005 manual transmissions. Motorcraft XT-M5-QS is praised for the 6-speed, but that is not confirmed.",
+    "related": ["transmission-fluid-change", "differential-oil-change"],
+    "sources": ["https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=240", "https://mellens.net/mazda/Mazda-Miata-2005/manual_transmission_6spd.pdf#page=2","https://mellens.net/mazda/Mazda-Miata-2005/manual_transmission_5spd.pdf", "https://mellens.net/mazda/Mazda-Miata-2005/differential.pdf", "https://help.flyinmiata.com/en_us/the-most-asked-question-SJRnauaSel.md"]
+  },
+  "five-speed-gear-crunch": {
+    "label": "5-speed gear crunch",
+    "type": "cause",
+    "system": "drivetrain",
+    "also": "5MT 2nd gear grind, 3rd gear crunch, synchro worn, synchronizer, grinds into second",
+    "summary": "Only the 5-speed: a crunch going into 2nd or 3rd points to a worn synchronizer, the ring that brings a gear up to speed before it engages. It is worst cold and in fast shifts.\nOrdinary wear, not a known fault of this car. Fresh oil may ease it but does not rebuild a worn part. The lasting repair is a rebuilt or good used transmission.",
+    "how": ["Make sure the clutch releases fully: reverse should go in without grinding.", "Change the gear oil and top up the shifter housing.", "Shift more slowly, with a short pause in neutral.", "If the crunch grows or the gear jumps out, get prices for a rebuild and a used unit. Keep out of traffic if it jumps out."],
+    "leads_to": ["gear-pops-out"],
+    "related": ["transmission-fluid-change"],
+    "sources": []
+  },
+  "shifter-boots-bushings": {
+    "label": "Worn shifter parts",
+    "type": "cause",
+    "system": "drivetrain",
+    "also": "shift boot torn, turret oil, shifter bushing, sloppy shifter, hot air from shifter, shifter rebuild kit",
+    "summary": "The lever sits in a housing on top of the transmission, sealed by rubber boots. Worn bushings make it vague; torn boots let in heat, noise and dirt.\n- 5-speed: the housing holds its own oil, 2.7-3.2 fluid ounces (80-95 ml) by the 2005 manual.\n- 6-speed: no oil to fill there; it is splashed up from the transmission.\nA Miata parts seller lists a Mazda bushing kit for the 1999-2005 5-speed and for 6-speeds built before August 1, 2001, at about $58.",
+    "how": ["Feel for sideways slop with the car in gear and the engine off.", "Remove the console trim and look at both rubber boots.", "Replace torn boots and worn bushings together.", "On a 5-speed, renew the oil in the shifter housing.", "Keep dirt and screws out of the open transmission."],
+    "leads_to": ["noise-rattle"],
+    "related": ["transmission-fluid-change"],
+    "sources": ["https://mellens.net/mazda/Mazda-Miata-2005/manual_transmission_5spd.pdf#page=23", "https://mossmiata.com/1999-2005-mx-5-miata/909-933-shifter-bushing-kit-by-mazda", "https://forum.mx5oc.co.uk/t/stiff-gear-change/66690"]
+  },
+  "gear-pops-out": {
+    "label": "Pops out of gear",
+    "type": "symptom",
+    "system": "drivetrain",
+    "also": "jumps out of gear, kicks out of gear, won't stay in gear, falls into neutral",
+    "summary": "The lever jumps to neutral when you press or lift the gas. One 2000 owner reported grinding, kicking out of gear and a blocked lever.\n- Outside the transmission: a tight boot, worn shifter bushings, tired engine or differential mounts.\n- Inside: worn gear teeth, shift forks or bearings, which means a rebuild or another transmission.",
+    "how": ["Note which gear it is, and whether it happens on or off the gas.", "Check the shifter bushings, the boot and the engine mounts.", "Check the gear oil for level and metal.", "Do not hold the lever in gear by hand as a cure.", "If it can drop out while passing or on a hill, have it repaired before you use the car in traffic."],
+    "caused_by": ["shifter-boots-bushings", "worn-engine-mounts", "worn-diff-mounts", "transmission-bearing-wear"],
+    "sources": ["https://www.nhtsa.gov/?nhtsaId=751218"]
+  },
+  "transmission-bearing-wear": {
+    "label": "Transmission bearing wear",
+    "type": "cause",
+    "system": "drivetrain",
+    "also": "input shaft bearing noise, gearbox bearing, rattle in neutral, growl in neutral, noise goes away with clutch in",
+    "summary": "Only manual cars: a growl or rattle in neutral that stops when you press the clutch comes from the front (input) end of the transmission. Owners reported it on a 1999 and, when warm, on a 2000; on a UK car it was louder cold.\n- As a rule of thumb, a light rattle is harmless play between gears and can stay the same for years.\n- A growl that gets louder, or metal in the oil, points to worn bearings.",
+    "how": ["Warm it up, idle in neutral, then press the clutch and listen.", "Change the oil and look for metal on the plug and in the old oil.", "If the noise is light and steady, watch it.", "If the clutch is due anyway, have the bearings checked while the transmission is out.", "Stop driving if it howls or a gear jams."],
+    "related": ["clutch-pedal-rattle", "transmission-fluid-change"],
+    "sources": ["https://www.carcomplaints.com/Mazda/MX-5_Miata/1999/transmission/power_train-manual_transmission.shtml", "https://www.nhtsa.gov/?nhtsaId=753339", "https://forum.mx5oc.co.uk/t/clutch/79520"]
+  },
+  "automatic-shift-trouble": {
+    "label": "Automatic shifts badly",
+    "type": "symptom",
+    "system": "drivetrain",
+    "also": "automatic slips, slams into gear, harsh shift, late shift, won't upshift, whine in 3rd, delayed engagement",
+    "summary": "Only the 4-speed automatic: slow, harsh or slipping shifts.\n- First suspect: low, old or burnt fluid.\n- With a flashing O/D OFF or HOLD light: an electrical fault. Driving on could damage the transmission.\n- Slipping that stays after fresh fluid: worn clutches inside.\nA 1999 whined in 3rd at 29-32 mph and at 5,900 rpm. Synthetic fluid in the transmission and differential cut the high-rpm noise by about two-thirds, but the owner said a problem remained.\nDo not drive if the fluid is below the bottom of the dipstick or the transmission visibly leaks (2002 owner's manual).",
+    "how": ["Check fluid level, color and smell with the engine warm.", "Look for a flashing O/D OFF or HOLD light and read the codes.", "Change the fluid if it is dark; it takes more than one drain to renew it all.", "Have a transmission shop measure pressure if it still slips.", "Stop driving if it slips badly or smells burnt."],
+    "caused_by": ["automatic-p0755"],
+    "leads_to": ["burning-smell"],
+    "fixed_by": ["automatic-fluid-change"],
+    "sources": ["https://help.flyinmiata.com/en_us/automagically-refreshing-B1QUB7BJzg.md", "https://www.carcomplaints.com/Mazda/MX-5_Miata/1999/transmission/power_train-automatic_transmission.shtml", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf", "https://www.iatn.net/techhelp/34/1554/item"]
+  },
+  "automatic-p0755": {
+    "label": "Automatic P0755 code",
+    "type": "code",
+    "system": "drivetrain",
+    "also": "HOLD light flashing, overdrive light, OD off light, shift solenoid B, P0750, transmission light",
+    "summary": "Only the 4-speed automatic: P0755 is an electrical fault at shift solenoid B, one of the small electric valves that change the gears. Shifts may turn erratic. The 2002 owner's manual says a flashing O/D OFF light means an electrical problem, and driving on could damage the transmission.\nOn a 1997 car, whose HOLD light flashed, the cure was the solenoid plus a second transmission part. No case on a 2000 was found, so test before buying parts.",
+    "how": ["Read and write down all codes.", "Check fluid level and condition.", "Look for damaged wires and wet connectors at the transmission.", "Have the solenoid's resistance and its wiring measured before replacing it.", "Drive only gently, straight to a shop. Have it towed if it slips or will not shift up."],
+    "leads_to": ["check-engine-light"],
+    "related": ["scan-tool"],
+    "sources": ["https://www.iatn.net/techhelp/34/1554/item", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf"]
+  },
+  "clutch-cylinder-failure": {
+    "label": "Clutch cylinder failure",
+    "type": "cause",
+    "system": "drivetrain",
+    "also": "clutch master cylinder, clutch slave cylinder leak, spongy clutch pedal, low clutch fluid, NA01-41-400A, NA01-41-920C",
+    "summary": "Only manual cars. The rubber seals in the clutch master or slave cylinder wear, leak or let fluid slip past inside. The pedal gets soft or sinks.\n- Replace both together: the other one is the same age.\n- Mazda parts for 2000, part only: master NA01-41-400A about $185-247, slave NA01-41-920C about $131-174, hose NC10-41-380 about $48-64.\nBrake fluid ruins paint, so rinse spills at once.",
+    "how": ["Check the reservoir; dark or falling fluid is a clue.", "Look for wetness at the pedal rod and under the slave cylinder's rubber boot.", "Replace both cylinders and check the flexible hose.", "Bleed until no bubbles come, then check pedal free play.", "Do not drive if the pedal stays down: you may not be able to take the car out of gear."],
+    "related": ["brake-clutch-fluid-change"],
+    "sources": ["https://www.mazdapartsnow.com/oem-2000-mazda-miata-clutch_master_cylinder", "https://mellens.net/mazda/Mazda-Miata-2005/clutch.pdf#page=3", "https://forum.mx5oc.co.uk/t/2005-nb-intermittent-clutch-transmission-problem/132656"]
+  },
+  "worn-clutch": {
+    "label": "Worn, slipping clutch",
+    "type": "cause",
+    "system": "drivetrain",
+    "also": "clutch slips, revs rise but car doesn't speed up, high bite point, clutch burning smell, clutch judder",
+    "summary": "Only manual cars: the engine revs up but the car does not follow, first in a high gear uphill. Ordinary wear, not a known fault of this car.\nBefore you buy a clutch, check the pedal rod. If it is set too long, the clutch cannot close fully and slips when hot. Oil from the rear main seal also makes it slip.",
+    "how": ["On an empty road, at moderate speed in a high gear, press the gas firmly: revs that jump mean slip.", "Check that the pedal has a little free play before it starts to press the clutch.", "With the car safely on stands, look for oil where engine and transmission meet.", "Plan the clutch job; slipping only gets worse.", "Stop if it smells burnt or the car barely pulls."],
+    "caused_by": ["rear-main-seal-leak"],
+    "leads_to": ["burning-smell", "loss-of-power"],
+    "sources": ["https://help.flyinmiata.com/en_us/push-it-real-good-BJxaIOBpL.md", "https://mellens.net/mazda/Mazda-Miata-2005/clutch.pdf#page=29"]
+  },
+  "clutch-replacement": {
+    "label": "Clutch replacement",
+    "type": "fix",
+    "system": "drivetrain",
+    "also": "new clutch kit, clutch job, pilot bearing, flywheel",
+    "summary": "Manual cars only. The transmission has to come out, so do everything in there at once:\n- New disc, pressure plate, release bearing and pilot bearing.\n- Check the flywheel and the engine's rear main seal.\n- 2005 manual: clean the splines (the grooves the disc slides on) and put molybdenum grease on them, and never wash the release bearing in solvent.\nThe power plant frame, the beam to the differential, must go back at the right height. Use a lift, or stands and a transmission jack, never only a car jack. Do not drive until the frame bolts are tight and the clutch releases fully.",
+    "fixes": ["worn-clutch", "release-bearing-wear"],
+    "related": ["power-plant-frame", "rear-main-seal-leak"],
+    "sources": ["https://mellens.net/mazda/Mazda-Miata-2005/clutch.pdf#page=27", "https://mellens.net/mazda/Mazda-Miata-2005/clutch.pdf#page=30"]
+  },
+  "release-bearing-wear": {
+    "label": "Release bearing wear",
+    "type": "cause",
+    "system": "drivetrain",
+    "also": "throwout bearing noise, squeal with clutch pressed, chirp clutch pedal, clutch bearing",
+    "summary": "Only manual cars: a squeal or growl that begins when you press the clutch pedal points to the release bearing. Ordinary wear, not a known fault of this car. If it seizes, the clutch no longer works. The part is cheap, the labor is that of a clutch job.\nOne UK car grated with the pedal down after a new clutch without a new pilot bearing, the small bearing in the flywheel. New gear oil and clutch fluid did not help; no cure was reported.",
+    "how": ["Idle in neutral and press the pedal slowly: note where the noise starts.", "If it stops with the pedal down, look at the transmission bearings instead.", "Avoid holding the pedal down at lights.", "Have it replaced with the clutch.", "Stop driving if the pedal grinds or the clutch sticks."],
+    "leads_to": ["clutch-wont-release"],
+    "related": ["clutch-pedal-rattle"],
+    "sources": ["https://forum.mx5oc.co.uk/t/clutch/79520", "https://forum.mx5oc.co.uk/t/grating-noise-from-gearbox-clutch/57283"]
+  },
+  "clutch-pedal-squeak": {
+    "label": "Squeaky clutch pedal",
+    "type": "symptom",
+    "system": "drivetrain",
+    "also": "clutch pedal creaks, squeak under the dash, pedal noise",
+    "summary": "A squeak under the dash each time you press the pedal is usually dry pedal bushings or the return spring, not the clutch. Mazda's 2005 manual calls for lithium grease on both. If the noise comes from under the car and only with the engine running, suspect the release bearing.",
+    "how": ["Press the pedal with the engine off. If it squeaks, the source is at the pedal.", "Grease the pivot bushings and spring with lithium grease.", "Look for fluid on the pedal rod while you are there.", "Replace worn bushings if the pedal wobbles.", "Keep grease off the pedal pads and brake parts."],
+    "related": ["release-bearing-wear", "clutch-cylinder-failure"],
+    "sources": ["https://mellens.net/mazda/Mazda-Miata-2005/clutch.pdf#page=11"]
+  },
+  "torsen-or-open": {
+    "label": "Torsen or open diff",
+    "type": "topic",
+    "system": "drivetrain",
+    "also": "limited slip, LSD, Torsen, 3.9, 4.3, 4.1 final drive, one wheel spins, Hard-S sticker",
+    "summary": "A Torsen (limited-slip) differential drives both rear wheels when one starts to spin; an open one does not. What the car should have, with its axle ratio:\n- Special Edition 6-speed: Torsen limited slip, 3.9 ratio\n- LS 5-speed: Torsen, 4.3\n- Base 5-speed: open, 4.3, unless it has the Suspension Package\n- Automatic: open, 4.1\nA Hard-S sticker on the passenger door jamb marks the package. Parts get swapped over the years, so have a shop confirm it before you pay extra for a Torsen car.",
+    "related": ["differential-wear", "spare-tire", "bilstein-shocks", "differential-oil-change", "real-special-edition"],
+    "sources": ["https://www.redlineautoparts.com/blog/miata-torsen-buyers-guide", "https://redlineautoparts.com/blog/nb-miata-buyers-guide-1999to2005"]
+  },
+  "differential-wear": {
+    "label": "Differential leak or wear",
+    "type": "cause",
+    "system": "drivetrain",
+    "also": "rear end whine, diff seal leaking, gear oil smell, oil on rear wheel, rear axle noise, pinion seal",
+    "summary": "A leaking seal lets the oil out, and a dry differential whines and then fails. One 1999 owner reported a failed seal and leak; one 2000 owner a sharp metallic sound from the rear.\n- It holds only 1.1 quarts (2005 manual), so a small leak matters.\n- It takes GL-5 gear oil. Fill and drain plugs: 29-39 lb-ft (both from the 2005 manual).\nA worn unit is usually swapped for a used one with the same ratio.",
+    "how": ["With the car level and safely on stands, look for wet spots at both axle seals and the front seal.", "Check the level at the fill plug; always open it before the drain plug.", "Change the oil and look for metal.", "Have leaking seals replaced.", "Stop driving if it grinds: a locked differential can lock the rear wheels."],
+    "leads_to": ["noise-clunk"],
+    "related": ["differential-oil-change"],
+    "sources": ["https://www.carcomplaints.com/Mazda/MX-5_Miata/1999/drivetrain/power_train-driveline.shtml", "https://www.nhtsa.gov/?nhtsaId=557363", "https://mellens.net/mazda/Mazda-Miata-2005/differential.pdf"]
+  },
+  "worn-diff-mounts": {
+    "label": "Worn differential mounts",
+    "type": "cause",
+    "system": "drivetrain",
+    "also": "diff bushings, driveline shunt, clunk on and off throttle, slack in drivetrain, jerky at low speed",
+    "summary": "The differential hangs in rubber bushings. When they soften, the car thumps or jerks as you go on and off the gas. The owner of a 2000 with 75,000 miles (UK car, 1.6 engine) suspected them and the engine mounts. A jack under the differential lifted it without lifting the car, which points to worn bushings; no cure was reported.\nAs a rule of thumb, harder bushings cut the movement but bring gear whine into the cabin.",
+    "how": ["Roll slowly in 2nd and go gently on and off the gas.", "Check the engine mounts first.", "With the car safely on stands, pry gently at the differential and watch the rubber.", "Check the bolts of the power plant frame.", "Have torn bushings pressed out and replaced. Do not drive if the differential hangs loose or a bolt is missing."],
+    "leads_to": ["noise-clunk", "vibration"],
+    "related": ["worn-engine-mounts"],
+    "sources": ["https://forum.mx5oc.co.uk/t/slack-in-drive-train/25353"]
+  },
+  "driveshaft-wear": {
+    "label": "Driveshaft wear",
+    "type": "cause",
+    "system": "drivetrain",
+    "also": "U-joint, universal joint, prop shaft, driveshaft balance, shake at 70 mph",
+    "summary": "A worn universal joint or a lost balance weight makes the car shake at highway speed, and new wheels or tires do not help. A 1991 shook at 65-75 mph even after other wheels, three sets of tires, suspension parts and a brake caliper; no cure was reported. Another member's earlier car had an out-of-balance driveshaft. As a rule of thumb, it is less common than tire trouble, so check those first.",
+    "how": ["Have the wheels balanced and checked for bends first.", "With the car safely on stands, twist the shaft and feel for play in the joints.", "Look for a clean patch where a balance weight is missing.", "Check that the power plant frame is straight and tight.", "Have a driveshaft shop balance or replace it. Do not drive with a loose joint: the shaft can come off."],
+    "leads_to": ["vibration", "noise-clunk"],
+    "sources": ["https://forum.mx5oc.co.uk/t/shaking-at-motorway-speed/22950"]
+  },
+  "axle-boot-torn": {
+    "label": "Torn axle boot",
+    "type": "cause",
+    "system": "drivetrain",
+    "also": "CV boot, CV joint clicking, grease on inside of rear wheel, half shaft, axle",
+    "summary": "Each rear axle has rubber boots that hold the grease for its joints. A split boot throws grease on the wheel and lets dirt in; then the joint clicks and wears out. Ordinary wear, not a known fault of this car. A boot found early saves the axle.",
+    "how": ["Look for dark grease inside the rear wheels.", "With the car safely on stands, bend each boot and look into the folds for cracks.", "Fit a new boot and grease while the joint is still quiet.", "Replace the axle if it clicks or has play.", "Stop driving if it bangs under power: the axle can break."],
+    "leads_to": ["noise-clunk", "vibration"],
+    "sources": []
+  },
+  "power-plant-frame": {
+    "label": "Loose power plant frame",
+    "type": "cause",
+    "system": "drivetrain",
+    "also": "PPF, PPF bolts, power plant frame alignment, clunk after transmission work",
+    "summary": "A long aluminum beam ties the transmission to the differential. If its bolts are loose or it was refitted at the wrong height, the driveline clunks or vibrates. Suspect it after clutch or transmission work; owners' reports of this are not confirmed on a 2000.\nBy Mazda's 2005 manual:\n- Bolts: 76.7-91.1 lb-ft.\n- Height, from the bottom of the frame up to the line of the floor rails: 2.37-2.83 inches with a manual transmission, 1.99-2.46 with the automatic.\n- Do not remove the spacers pressed into the frame; if they came out, the frame is replaced.",
+    "how": ["Ask whether the transmission or differential was out recently.", "With the car safely on stands, check all bolts at both ends.", "Have the height of the frame measured and set by the manual.", "Do not jack the car up under this beam.", "If a bolt is loose or the clunk is loud, do not drive until the bolts are tightened."],
+    "leads_to": ["noise-clunk", "vibration"],
+    "sources": ["https://mellens.net/mazda/Mazda-Miata-2005/manual_transmission_6spd.pdf#page=9", "https://mellens.net/mazda/Mazda-Miata-2005/manual_transmission_5spd.pdf#page=22", "https://mellens.net/mazda/Mazda-Miata-2005/manual_transmission_5spd.pdf#page=14", "https://mellens.net/mazda/Mazda-Miata-2005/differential.pdf#page=20"]
+  },
+  "noise-clunk": {
+    "label": "Clunk or knock",
+    "type": "symptom",
+    "system": "suspension",
+    "also": "clunk over bumps, knocking suspension, thud, bang from the rear, knock when braking",
+    "summary": "The moment you hear it points to the part.\n- Over small bumps: sway bar links, then shock mounts, ball joints and arm bushings.\n- On and off the gas: differential mounts, engine mounts, driveshaft, power plant frame.\n- When braking: loose caliper or pads.\nAs a rule of thumb, a knock travels through the body: one that seems to come from the rear can start in front. After suspension work, look for a bolt left loose.",
+    "how": ["Find out when: bumps, gas, brakes or turning.", "Press each corner of the car down and listen.", "With the car safely on stands, shake each wheel at top and bottom, then at the sides.", "Check links, mounts and bushings, and all bolts touched in the last repair.", "Do not drive if a wheel has play or a ball joint, tie rod or brake part is loose."],
+    "caused_by": ["worn-sway-bar-links", "shock-mount-wear", "worn-ball-joint", "worn-arm-bushings", "worn-engine-mounts"],
+    "related": ["noise-rattle"],
+    "sources": ["https://forum.mx5oc.co.uk/t/knocking-noise-from-suspension-after-lowering-fitting-coil-overs/139631", "https://forum.mx5oc.co.uk/t/rear-suspension-knock/99778", "https://help.flyinmiata.com/en_us/how-to-index-suspension-bushings-BJkqKQkfl.md"]
+  },
+  "pulling-to-one-side": {
+    "label": "Pulls to one side",
+    "type": "symptom",
+    "system": "suspension",
+    "also": "drifts left, drifts right, steering wheel crooked, car wanders, pulls when braking",
+    "summary": "Pulling all the time and pulling only under braking are two different faults.\n- All the time: tire pressure, a bad tire, then wheel alignment.\n- Only when braking: a sticking caliper, slide pin or old brake hose on one side.\n- Wandering: worn joints or loose steering rack bushings.\nMost roads slope to the right, so a slight drift is normal.",
+    "how": ["Set the tire pressures and look for damaged tires.", "Swap the front wheels side to side, unless the tires have a rolling-direction arrow or an uneven (asymmetrical) tread pattern; if the pull changes, a tire is to blame.", "After a drive, feel for heat near each wheel without touching the disc.", "Have the joints checked, then the alignment set.", "Do not drive if it pulls hard under braking, a joint is loose or a tire bulges."],
+    "caused_by": ["old-tires", "stuck-slide-pins", "old-brake-hoses", "loose-steering-rack", "worn-arm-bushings"],
+    "fixed_by": ["wheel-alignment"],
+    "sources": ["https://help.flyinmiata.com/en_us/alignment-basics-HJpMFphtge.md", "https://forum.mx5oc.co.uk/t/steering-wheel-alignment-issue/93023"]
+  },
+  "worn-ball-joint": {
+    "label": "Worn ball joint or tie rod",
+    "type": "cause",
+    "system": "suspension",
+    "also": "lower ball joint, upper ball joint, tie rod end, loose steering, wheel play, NA01-34-550B",
+    "summary": "These joints hold and steer the front wheels. If one comes apart, the wheel folds over, so do not drive with any play in them.\n- The front lower ball joint is sold separately: NA01-34-550B, about $93-123 for the part.\n- A worn front upper joint means a new upper arm. Without ABS: N066-34-200, about $206-275. With ABS the numbers differ (driver side N068-34-250, about $218-291), so order by VIN.\n- Tie rod ends: check for play and torn boots; have the alignment set after replacing one.\nOrdinary wear, not a known fault of this car.",
+    "how": ["Look for torn rubber boots and missing grease.", "With the front safely on stands, shake the wheel top to bottom, then side to side.", "Have a helper watch each joint while you do it.", "Replace any joint with play and have the alignment set.", "Do not drive with a loose joint."],
+    "leads_to": ["pulling-to-one-side", "uneven-tire-wear"],
+    "related": ["wheel-alignment"],
+    "sources": ["https://mellens.net/mazda/mazda_miata_extra_manual/1997_2000_front_suspension.pdf#page=2", "https://www.mazdapartsnow.com/oem-2000-mazda-miata-ball_joint", "https://www.mazdapartsnow.com/oem-2000-mazda-miata-control_arm", "https://mellens.net/mazda/Mazda-Miata-2005/power_steering.pdf#page=45"]
+  },
+  "worn-arm-bushings": {
+    "label": "Worn arm bushings",
+    "type": "cause",
+    "system": "suspension",
+    "also": "control arm bushings, A-arm bushings, polyurethane bushings, squeaky suspension, vague handling",
+    "summary": "Rubber bushings carry the suspension arms. With age they crack; the car feels loose, clunks and eats tires. Ordinary wear, not a known fault of this car.\n- They are pressed in, so a shop with a press is the easy way.\n- Final tightening is done with the car on its wheels. Otherwise the new rubber is twisted and tears early.\nPolyurethane is firmer but harsher, and squeaks without grease.",
+    "how": ["Look for cracked or bulging rubber at the arm ends.", "Pry gently and watch for movement.", "Soak the alignment bolts with penetrating oil days ahead.", "Replace in sets, tighten at ride height, then have it aligned.", "Do not drive if an arm moves freely in its mount."],
+    "leads_to": ["uneven-tire-wear"],
+    "related": ["seized-alignment-bolts"],
+    "sources": ["https://help.flyinmiata.com/en_us/how-to-index-suspension-bushings-BJkqKQkfl.md", "https://mellens.net/mazda/mazda_miata_extra_manual/1997_2000_front_suspension.pdf#page=3"]
+  },
+  "worn-sway-bar-links": {
+    "label": "Worn sway bar links",
+    "type": "cause",
+    "system": "suspension",
+    "also": "stabilizer bar links, drop links, end links, sway bar bushings, rattle over small bumps",
+    "summary": "A light knock over small bumps at low speed is often a sway bar link with a worn joint, or a dry bar bushing. It is a cheap first repair.\n- Mazda links, part only: front about $77-102, rear about $59-80.\n- Link nuts: 32-44 lb-ft, tightened with the car on its wheels.\nThe links are the same with and without the factory sport suspension, but the rear bar and its bushings differ.",
+    "how": ["Drive slowly over rough pavement and listen.", "With the car on its wheels, wiggle each link by hand.", "Check that the link nuts are tight; loose ones knock too.", "Replace links in pairs and grease or renew the bar bushings.", "A noisy link can wait a short time. Do not drive with a broken one: the car leans more in turns and the loose end can hit other parts."],
+    "sources": ["https://www.mazdapartsnow.com/oem-2000-mazda-miata-sway_bar_link", "https://mellens.net/mazda/mazda_miata_extra_manual/1997_2000_front_suspension.pdf#page=9", "https://forum.mx5oc.co.uk/t/knocking-noise-from-suspension-after-lowering-fitting-coil-overs/139631"]
+  },
+  "worn-shocks": {
+    "label": "Worn shocks or springs",
+    "type": "cause",
+    "system": "suspension",
+    "also": "shock absorbers, leaking shock, bouncy ride, broken spring, sagging spring, floats on the highway",
+    "summary": "Worn shocks let the car bounce and the tires skip; a broken or sagged spring makes it sit crooked. Ordinary wear, not a known fault of this car.\n- Replace in pairs, with fresh bump stops and mounts.\n- Complete 1990-1997 assemblies do not fit a 1999-2005 car.\nThe spring is compressed and can kill: without the right compressor, leave this to a shop.",
+    "how": ["Measure the height of all four fenders on level ground.", "Look for oil on the shock bodies and for broken spring ends.", "Push each corner down; it should settle at once.", "Replace shocks in pairs and have the alignment checked.", "Do not drive with a broken spring: it can cut the tire."],
+    "leads_to": ["uneven-tire-wear", "vibration"],
+    "sources": ["https://help.flyinmiata.com/en_us/nanb-suspension-compatibility-interchange-SkrCYDHHe.md", "https://mellens.net/mazda/mazda_miata_extra_manual/1997_2000_front_suspension.pdf#page=4"]
+  },
+  "shock-mount-wear": {
+    "label": "Shock mounts, bump stops",
+    "type": "cause",
+    "system": "suspension",
+    "also": "top hat, strut mount, bump stop crumbled, bottoms out, NC10-28-340C, thud over bumps",
+    "summary": "The rubber mount on top of each shock and the bump stop inside it harden and crumble. Then the car knocks, or thuds hard over dips.\n- The 1999-2000 mounts, front and rear, have a urethane bump stop built in.\n- Mazda mount NC10-28-340C: about $30-41 each, part only.\nCheap to renew whenever the shocks are out.",
+    "how": ["Listen at the shock towers while a helper rocks the car.", "Check that the mount nuts are tight.", "Look under the dust boot for a missing or crumbled bump stop.", "Renew mounts and stops with the shocks; the spring needs a compressor.", "If the top nut is loose, do not drive until it is fixed."],
+    "related": ["worn-shocks", "lowering"],
+    "sources": ["https://mellens.net/mazda/mazda_miata_extra_manual/1997_2000_front_suspension.pdf#page=1", "https://www.mazdapartsnow.com/oem-2000-mazda-miata-control_arm"]
+  },
+  "bilstein-shocks": {
+    "label": "Bilstein sport suspension",
+    "type": "topic",
+    "system": "suspension",
+    "also": "Hard-S, sport suspension, Suspension Package, yellow shocks, strut tower brace",
+    "summary": "Bilstein shocks and a brace between the front shock towers came in the Suspension Package: $995 on the Base with Torsen and 15-inch wheels, $495 on the LS. The Special Edition did not have them as standard.\n- A Hard-S sticker on the passenger door jamb marks the package.\n- Its shocks, front springs, rear sway bar and some brake parts have their own part numbers, so say so when you order.\nThey ride firmer than the standard shocks.",
+    "related": ["worn-shocks", "worn-sway-bar-links"],
+    "sources": ["https://www.cars.com/research/mazda-mx_5_miata-2000/specs/", "https://www.cars.com/research/mazda-mx_5_miata-2000/specs/5373", "https://www.redlineautoparts.com/blog/miata-torsen-buyers-guide","https://www.mazdapartsnow.com/oem-2000-mazda-miata-sway_bar_link"]
+  },
+  "seized-alignment-bolts": {
+    "label": "Seized alignment bolts",
+    "type": "cause",
+    "system": "suspension",
+    "also": "cam bolts stuck, eccentric bolt, alignment shop can't adjust, rusted control arm bolts",
+    "summary": "The bolts that set the wheel angles rust into the bushing sleeves. Then the alignment cannot be set, or a bolt snaps at the alignment shop. One UK owner was billed 477 pounds after a rear bolt broke: four bolts, four bushing kits, labor and the alignment. He disputed the bill; how it ended is not known.\nSoak them for days before the appointment. If they will not turn, new bolts and bushings go in together.",
+    "how": ["Look for rust at the cam washers on the lower arms.", "Mark the position, then soak the bolts with penetrating oil for several days.", "Try to turn the bolt itself, not only the nut.", "Ask the shop for a price for cut bolts before it starts.", "Do not drive with a broken or loose arm bolt."],
+    "leads_to": ["uneven-tire-wear", "pulling-to-one-side"],
+    "related": ["wheel-alignment"],
+    "sources": ["https://forum.mx5oc.co.uk/t/help-my-geometry-alignment-cost-me-163-477-after-the-garage-snapped-an-alignment-bolt/27274", "https://mellens.net/mazda/mazda_miata_extra_manual/1997_2000_rear_suspension.pdf#page=1"]
+  },
+  "wheel-alignment": {
+    "label": "Wheel alignment",
+    "type": "fix",
+    "system": "suspension",
+    "also": "four wheel alignment, camber, toe, caster, alignment specs, steering wheel off center",
+    "summary": "All four wheels can be adjusted, so ask for a four-wheel alignment. Show the shop this street setting. It comes from a Miata shop and is meant for its own suspension kits; not every car reaches it:\n- Front: caster 5.0 degrees, camber -1.0 degree, total toe-in 1/16 inch\n- Rear: camber -1.5 degrees, total toe-in 1/16 inch\nCheck it every 12 to 18 months or 12,000 to 15,000 miles, and after any change of ride height above 1/4 inch. Have worn joints replaced first; do not drive with a loose one.",
+    "fixes": ["uneven-tire-wear"],
+    "sources": ["https://help.flyinmiata.com/en_us/align-your-suspension-chakras-By4oIc2zj.md", "https://help.flyinmiata.com/en_us/alignment-basics-HJpMFphtge.md", "https://help.flyinmiata.com/en_us/how-to-index-suspension-bushings-BJkqKQkfl.md"]
+  },
+  "steering-rack-leak": {
+    "label": "Steering rack leak",
+    "type": "cause",
+    "system": "suspension",
+    "also": "power steering fluid leak, wet rack boots, leaking rack and pinion, red fluid front of car",
+    "summary": "The seals at the ends of the rack wear and fluid collects in the rubber boots. Pipes, pump, reservoir and hoses leak too, so find the wet spot first.\n- Fluid: Dexron III or M-III automatic transmission fluid (2005 manual), about 0.85 quart in all.\n- After a new rack: bleed the system and have the toe set.\nRemoving only the belt does not cure a leak and leaves heavy steering.",
+    "how": ["Check the reservoir and top up with the right fluid.", "Clean everything, then have a helper turn the wheel while you look for the leak.", "Squeeze the rack boots: fluid inside means the rack seals leak.", "Replace the leaking pipe or hose, or fit a rebuilt rack.", "Stop driving if the steering turns heavy or fluid drips on the exhaust."],
+    "leads_to": ["heavy-steering"],
+    "related": ["power-steering-leak", "loose-steering-rack"],
+    "sources": ["https://mellens.net/mazda/Mazda-Miata-2005/power_steering.pdf#page=4", "https://help.flyinmiata.com/en_us/hydraulic-power-steering-maintenance-S1yC0Pabg.md", "https://help.flyinmiata.com/en_us/depowered-power-steering-rack-S1S6Gwni.md"]
+  },
+  "power-steering-leak": {
+    "label": "Power steering pump, hoses",
+    "type": "cause",
+    "system": "suspension",
+    "also": "power steering whine, foamy fluid, groaning when turning, pump O-ring, power steering hose",
+    "summary": "A groan when you turn the wheel is air or wear in the pump. Foamy fluid without a leak means air gets in at the pump's inlet O-ring or an old hose; dark, sludgy fluid is overdue for a change.\nBy Mazda's 2005 manual, only the pump's O-rings are renewed; a pump worn inside is replaced. The same 2005 manual says never to hold the wheel turned all the way for more than 5 seconds with the engine running.",
+    "how": ["Check level and color; foam means air.", "Look for wet or cracked hoses and check the belt.", "Replace the inlet O-ring and old hoses, then refill.", "Bleed out the air: front wheels up on stands, turn the wheel fully left and right with the engine off, then at idle. Do not hold it at the end.", "If it still groans, replace the pump. Do not drive if the steering turns heavy."],
+    "leads_to": ["heavy-steering"],
+    "sources": ["https://help.flyinmiata.com/en_us/hydraulic-power-steering-maintenance-S1yC0Pabg.md", "https://mellens.net/mazda/Mazda-Miata-2005/power_steering.pdf#page=49"]
+  },
+  "heavy-steering": {
+    "label": "Heavy steering",
+    "type": "symptom",
+    "system": "suspension",
+    "also": "hard to turn the wheel, stiff steering, no power steering, steering gets heavy at idle",
+    "summary": "Check in the order of Mazda's 2005 manual: tire pressure, fluid level, belt, then air in the system, pump and rack.\n- Suddenly heavy: the belt is off, a hose burst or the engine stalled. The car still steers, but needs much more force.\n- Heavy since you bought it: a former owner may have removed the belt or pump.",
+    "how": ["Set the tire pressures.", "Check the fluid level and look for leaks.", "Engine off, check that the belt is there and tight.", "Bleed the air out by turning the wheel fully left and right, without holding it at the end.", "If it turned heavy suddenly or sticks, stop where it is safe and do not drive on."],
+    "caused_by": ["accessory-belt-wear", "compressor-fault", "stalling"],
+    "sources": ["https://mellens.net/mazda/Mazda-Miata-2005/power_steering.pdf#page=10", "https://help.flyinmiata.com/en_us/depowered-power-steering-rack-S1S6Gwni.md"]
+  },
+  "loose-steering-rack": {
+    "label": "Loose steering rack",
+    "type": "cause",
+    "system": "suspension",
+    "also": "steering rack bushings, steering wheel off center, wandering, play in steering, vague steering",
+    "summary": "The rack sits in rubber bushings. When they or the bolts are loose, the steering wheel's center moves and the car wanders. New bushings and tightened bolts cured this on a 21-year-old first-generation car.\nMore than 1.18 inches of free play at the wheel rim is too much (2005 manual). A steady, slightly crooked wheel only needs an alignment.",
+    "how": ["Rock the steering wheel with the engine idling and measure the free play.", "Watch the rack while a helper does it: it must not move on its mounts.", "Check the tie rods and the steering shaft joint.", "Renew the bushings, tighten the bolts, then have it aligned.", "Do not drive if the rack moves or play is large."],
+    "related": ["wheel-alignment"],
+    "sources": ["https://forum.mx5oc.co.uk/t/steering-wheel-alignment-issue/93023", "https://mellens.net/mazda/Mazda-Miata-2005/power_steering.pdf#page=9"]
+  },
+  "lowering-limits": {
+    "label": "Lowering and its limits",
+    "type": "topic",
+    "same_as": "lowering",
+    "system": "suspension",
+    "also": "lowering springs, coilovers, lowered Miata, slammed, KYB AGX, Koni, stance",
+    "summary": "A mild drop is common: one spring set for 1999-2000 lowers 1 inch in front and 3/4 inch in the rear. What it costs you:\n- Mazda's 2002 owner's manual calls changing the height or suspension dangerous: the car may no longer sense a crash correctly, and the airbags may go off wrongly or unexpectedly.\n- Less travel, so the car hits its bump stops; clearance is only about 4 inches to begin with.\n- Knocks: one owner's car knocked only after it was lowered further. Sway bar links were suspected, no cure was reported.\n- A new alignment is needed.\nTighten all bushings at the new height.",
+    "related": ["wheel-alignment", "worn-sway-bar-links"],
+    "sources": ["https://mossmiata.com/1999-2005-mx-5-miata/suspension-steering/coil-overs-shocks", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=26", "https://help.flyinmiata.com/en_us/how-to-index-suspension-bushings-BJkqKQkfl.md", "https://forum.mx5oc.co.uk/t/knocking-noise-from-suspension-after-lowering-fitting-coil-overs/139631", "https://www.cars.com/research/mazda-mx_5_miata-2000/specs/"]
+  },
+  "subframe-rust": {
+    "label": "Subframe rust",
+    "type": "cause",
+    "system": "suspension",
+    "also": "crossmember rust, rusty suspension mounts, corroded sway bar, salt damage, rot underneath",
+    "summary": "On salted roads the steel frames that carry the suspension rust, along with bolts and the sway bar. A 1999 with 117,000 miles had a corroded front sway bar together with rusted frame rails.\nSurface rust is normal at this age. Flaking layers or holes near an arm mount are dangerous: the arm can tear out.",
+    "how": ["With the car safely on stands, clean and light up both subframes.", "Tap with a small hammer near every arm mount; a dull sound or flakes mean deep rust.", "Look at the front frame rails at the same time.", "Treat light rust; have a rotten subframe replaced with a sound used one.", "Do not drive if metal at a suspension mount is holed."],
+    "leads_to": ["noise-clunk"],
+    "related": ["frame-rail-rust", "seized-alignment-bolts", "rust-check"],
+    "sources": ["https://www.nhtsa.gov/?nhtsaId=10467914"]
+  },
+  "wet-brake-delay": {
+    "label": "Brakes slow in the rain",
+    "type": "symptom",
+    "system": "brakes",
+    "also": "no brakes in rain, wet brakes, brakes don't work after puddle, delayed braking wet, splash shield, NC85-33-260A, NC85-33-270A",
+    "summary": "In rain or spray the first press of the pedal may do almost nothing for a moment. Six owners of 2000 cars reported it to NHTSA, and more with 1999 cars; there is no recall.\n- Before you need them, press the brakes lightly now and then, and leave a bigger gap.\n- If they do not bite, keep your foot down firmly. Wet brakes can also pull to one side; then drive very slowly and brake lightly until they work normally (2002 owner's manual).\n- One 2000 owner was offered different splash shields. A 1999 owner named shields used in Europe, NC85-33-260A and NC85-33-270A; that they fit and cure it is not confirmed. The front hub must come off to change them, which needs a new hub nut.",
+    "how": ["In rain slow down, leave a gap and dry the brakes by driving very slowly with light presses until they work normally.", "Check that the splash shields behind the front discs are there and not bent.", "Check pads and discs for wear, glaze and rust.", "Fit good street pads, not race pads, and bed them in.", "If it keeps happening, do not drive in the rain. If it also happens in the dry, or the pedal sinks, do not drive at all; have it towed."],
+    "related": ["recall-check", "brake-pads-and-discs", "soft-brake-pedal", "old-tires"],
+    "sources": ["https://www.nhtsa.gov/?nhtsaId=757048", "https://www.nhtsa.gov/?nhtsaId=745074", "https://www.nhtsa.gov/?nhtsaId=742979", "https://www.nhtsa.gov/?nhtsaId=742891", "https://www.nhtsa.gov/?nhtsaId=742892", "https://www.nhtsa.gov/?nhtsaId=742608", "https://www.nhtsa.gov/?nhtsaId=739591", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=81", "https://help.flyinmiata.com/en_us/common-brake-myths-ryrpNsD3zx.md"]
+  },
+  "abs-brake-lights": {
+    "label": "ABS or brake light on",
+    "type": "symptom",
+    "system": "brakes",
+    "also": "brake warning light, ABS light on, red brake light, parking brake light stays on",
+    "summary": "- Red brake light alone: parking brake not fully released, or low brake fluid, which means worn pads or a leak. If it stays on with the lever fully down, do not drive until the brakes are checked.\n- ABS light alone (only cars with that option): the normal brakes work, but the wheels can lock in a hard stop.\n- Both together: Mazda's 2002 manual says the rear wheels may lock early. Do not drive; have it towed.\nMany 2000 cars have no ABS and so no ABS light.",
+    "how": ["Release the parking brake fully.", "Check the fluid in the brake reservoir and look for leaks at all four wheels.", "Check pad thickness.", "For the ABS light, have the ABS codes read with a tool that can do it.", "Do not drive with the red light on, both lights on, a soft pedal or falling fluid."],
+    "caused_by": ["abs-sensor-fault", "brake-master-cylinder", "old-brake-hoses"],
+    "fixed_by": ["parking-brake-adjustment", "brake-pads-and-discs"],
+    "related": ["scan-tool"],
+    "sources": ["https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf", "https://mellens.net/mazda/mazda_miata_extra_manual/1999_2000_disc_brakes.pdf#page=5", "https://consumerguide.com/used/1999-05-mazda-miata/"]
+  },
+  "abs-sensor-fault": {
+    "label": "ABS wheel sensor fault",
+    "type": "cause",
+    "system": "brakes",
+    "also": "wheel speed sensor, ABS ring, NC14-43-70X, NC14-43-73XA, tone ring",
+    "summary": "Only cars with the ABS option: a dirty, broken or badly wired wheel speed sensor, or a damaged toothed ring, switches the ABS off. Ordinary wear, not a known fault of this car.\nMazda front sensors, part only: about $273-364 on the passenger side, $290-387 on the driver side. So prove the fault before you buy.",
+    "how": ["Have the ABS code read; it names the wheel.", "Clean the sensor tip and look at the toothed ring.", "Follow the wire for breaks and a loose connector.", "Have the sensor measured and compared with the other side.", "Without ABS drive gently and brake early; do not drive if the red light is on too."],
+    "related": ["codes-without-tool"],
+    "sources": ["https://www.mazdapartsnow.com/oem-2000-mazda-miata-brake_caliper"]
+  },
+  "brake-squeal": {
+    "label": "Brake squeal or grinding",
+    "type": "symptom",
+    "system": "brakes",
+    "also": "squeaky brakes, brakes grind, brake noise in the morning, scraping, groan from rear brakes",
+    "summary": "- A short scrape after rain or a wash: surface rust, normal.\n- Screech while braking: this can be the pad wear indicator. By Mazda's 2002 manual the pads are then worn and the brakes could fail: have them replaced as soon as possible.\n- Light squeal with good pads: hard pads, dry contact points or pads not bedded in.\n- Grinding: the pad may be down to metal. Do not drive.\nThe least lining allowed is 0.04 inch for 1999-2000; the 2005 manual asks for 0.08, which is the safer figure. New discs and pads together often end a stubborn squeal, as a rule of thumb.",
+    "how": ["Listen whether it goes away after a few stops.", "Look at all pads, inner ones too; the inner pad often wears first.", "Clean and grease the slide pins and pad contact points.", "Fit new pads, and discs if they are thin or grooved.", "Do not drive if it grinds metal on metal."],
+    "caused_by": ["stuck-slide-pins", "seized-rear-caliper"],
+    "fixed_by": ["brake-pads-and-discs"],
+    "sources": ["https://mellens.net/mazda/mazda_miata_extra_manual/1999_2000_disc_brakes.pdf#page=8", "https://mellens.net/mazda/Mazda-Miata-2005/brakes.pdf", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=84"]
+  },
+  "brake-pulsation": {
+    "label": "Shakes when braking",
+    "type": "symptom",
+    "system": "brakes",
+    "also": "warped rotors, brake pulsation, steering wheel shakes when braking, pedal vibrates",
+    "summary": "Usually not warped discs but an uneven film of pad material, often left by holding the pedal down at a stop with very hot brakes.\n- A Miata shop says clear shuddering means the discs must be resurfaced; then the pads are bedded in again (several firm slowdowns without stopping).\n- If the discs are too thin for that, fit new ones: no thinner than 0.71 inch front, 0.31 rear.\n- Wobble (runout) limit: 0.004 inch for 1999-2000; the 2005 manual allows only 0.002.\nRust from damp parking can also cause it.\nOn a car with ABS, a fast pulse in a panic stop is normal.",
+    "how": ["Check that the lug nuts are evenly tight.", "Have runout and thickness of the discs measured.", "Have the discs resurfaced, or fit new ones if they are too thin.", "Clean rust off the hub face before the discs go on, then bed the pads in.", "If the shaking is strong or stops get longer, do not drive until it is fixed."],
+    "leads_to": ["vibration"],
+    "fixed_by": ["brake-pads-and-discs"],
+    "related": ["changing-a-wheel"],
+    "sources": ["https://help.flyinmiata.com/en_us/common-brake-myths-ryrpNsD3zx.md", "https://help.flyinmiata.com/en_us/how-to-properly-bed-in-new-brake-pads-and-rotors-SyjRquB1j.md", "https://mellens.net/mazda/mazda_miata_extra_manual/1999_2000_disc_brakes.pdf#page=15", "https://mellens.net/mazda/Mazda-Miata-2005/brakes.pdf#page=34"]
+  },
+  "seized-rear-caliper": {
+    "label": "Seized rear caliper",
+    "type": "cause",
+    "system": "brakes",
+    "also": "rear brake stuck, parking brake stuck, brakes dragging, hot rear wheel, smoking brakes, caliper rebuild",
+    "summary": "The rear calipers also carry the parking brake. Water gets in, the piston or lever rusts, and the brake drags or stops working.\nOne UK owner found the piston stuck and the adjuster frozen; a rebuild with a new piston and seals cured it. In the same thread one member warned of cheap copies, and another said some rebuilt calipers leaked or rusted within months.\nA dragging brake can overheat and smoke: do not drive with it.",
+    "how": ["After a drive, feel for heat near each wheel without touching the disc.", "Block the front wheels, put the rear safely on stands, and turn both rear wheels by hand in neutral with the parking brake off.", "Check that the lever on each caliper returns fully.", "Rebuild or replace the caliper, then bleed and adjust.", "Do not drive if a wheel drags, smokes or smells hot."],
+    "leads_to": ["burning-smell", "poor-fuel-economy", "pulling-to-one-side"],
+    "related": ["parking-brake-adjustment"],
+    "sources": ["https://forum.mx5oc.co.uk/t/repair-rear-brake-caliper/36890"]
+  },
+  "stuck-slide-pins": {
+    "label": "Stuck caliper slide pins",
+    "type": "cause",
+    "system": "brakes",
+    "also": "caliper pins, guide pins, uneven pad wear, sticking caliper, one pad worn",
+    "summary": "Each caliper must slide on its pins. When they dry out or rust, one pad does all the work: it wears down fast, and the car may pull or squeal. A Miata shop lists the pins as a regular maintenance item. Clean them and use brake grease each time you change pads.",
+    "how": ["Compare the inner and outer pad: a clear difference points to the pins.", "With the car safely on stands, remove the caliper and tie it up; never let it hang on the hose.", "Pull the pins, clean them and renew torn boots.", "Use only silicone brake grease made for rubber.", "Do not drive if a caliper is stuck fast or a pad is worn through."],
+    "leads_to": ["burning-smell"],
+    "related": ["seized-rear-caliper", "brake-pads-and-discs"],
+    "sources": ["https://help.flyinmiata.com/en_us/brake-caliper-tech-and-faqs-SJ_n1x6Mx.md"]
+  },
+  "parking-brake-adjustment": {
+    "label": "Parking brake adjustment",
+    "type": "fix",
+    "system": "brakes",
+    "also": "emergency brake won't hold, handbrake travel, e-brake loose, lever comes up too high",
+    "summary": "The rear brakes adjust themselves; set the calipers by hand only after new pads, the cable last. Block the front wheels and put the rear on stands, parking brake off.\n- At each rear caliper: remove the plug, turn the adjuster behind it clockwise with an Allen wrench until the pads touch, then back 1/3 turn.\n- Pump the brake pedal several times.\n- At the lever: turn the nut. The brake light on the dash must come on at one notch.\n- 2005 manual: 5-7 notches at a pull of 22 pounds.\nWith the lever down the rear wheels must turn freely; if one drags, do not drive. If the brake still does not hold, look for a stuck caliper or cable, and do not park on a slope until it is fixed.",
+    "related": ["brake-pads-and-discs"],
+    "sources": ["https://mellens.net/mazda/mazda_miata_extra_manual/1999_2000_disc_brakes.pdf#page=5", "https://mellens.net/mazda/mazda_miata_extra_manual/1999_2000_disc_brakes.pdf#page=10", "https://mellens.net/mazda/Mazda-Miata-2005/parking_brake_system.pdf#page=1"]
+  },
+  "brake-pads-and-discs": {
+    "label": "Brake pads and discs",
+    "type": "fix",
+    "system": "brakes",
+    "also": "brake job, rotors, rear pads won't fit, wind back piston, NCY1-33-23Z, NCY1-26-48Z, N026-33-25XC",
+    "summary": "Rear pistons are wound back, not pushed; forcing them ruins the caliper. Remove the plug on the caliper and turn the adjuster behind it counterclockwise with an Allen wrench. With the pads in, turn it clockwise until they touch, then back 1/3 turn.\n- Thinnest disc: 0.71 inch front, 0.31 rear; 0.74 and 0.33 if machined on the car.\n- Mazda parts without sport suspension: front pads about $105-140, rear pads $98-131, front disc $95-127 each. With it, order by VIN.\n- Bracket bolts: front 37-50 lb-ft, rear 34-49.\nWork on stands, never only a jack. Pump the pedal before you move the car; if it stays soft, do not drive. Bed the pads in with several firm slowdowns without stopping. While they are hot, park in gear, not with the parking brake.",
+    "sources": ["https://mellens.net/mazda/mazda_miata_extra_manual/1999_2000_disc_brakes.pdf#page=10", "https://mellens.net/mazda/mazda_miata_extra_manual/1999_2000_disc_brakes.pdf#page=15", "https://www.mazdapartsnow.com/oem-2000-mazda-miata-brake_caliper", "https://www.mazdapartsnow.com/oem-2000-mazda-miata-wheel_hub", "https://help.flyinmiata.com/en_us/how-to-properly-bed-in-new-brake-pads-and-rotors-SyjRquB1j.md"]
+  },
+  "old-brake-hoses": {
+    "label": "Old brake hoses",
+    "type": "cause",
+    "system": "brakes",
+    "also": "cracked brake line, brake hose leak, stainless brake lines, NA75-43-810A, NA75-43-820A, rusted brake line",
+    "summary": "The rubber hoses at the wheels are as old as the car unless someone changed them. They crack, leak, or swell shut inside, which keeps one brake applied. Ordinary wear, not a known fault of this car.\nMazda front hoses, part only: about $51-68 each, or $54-72 for cars with the sport suspension, which take other numbers. Hose to caliper: 16-21 lb-ft, with new sealing washers (2005 manual). Bleed the brakes afterward.",
+    "how": ["Turn the wheel fully and bend each hose: look for cracks and bulges.", "Look for wet spots at both ends and along the steel lines.", "If one brake stays on, open its bleeder: if it lets go, the hose is blocked.", "Replace hoses in pairs and bleed.", "Do not drive with a wet or bulging hose, or with a brake that stays on."],
+    "leads_to": ["soft-brake-pedal"],
+    "related": ["brake-clutch-fluid-change"],
+    "sources": ["https://www.mazdapartsnow.com/oem-2000-mazda-miata-brake_caliper", "https://mellens.net/mazda/mazda_miata_extra_manual/1999_2000_disc_brakes.pdf#page=15", "https://mellens.net/mazda/Mazda-Miata-2005/brakes.pdf"]
+  },
+  "soft-brake-pedal": {
+    "label": "Soft or sinking pedal",
+    "type": "symptom",
+    "system": "brakes",
+    "also": "spongy brakes, brake pedal goes to floor, long pedal travel, brakes feel weak, hard brake pedal",
+    "summary": "- Spongy: air in the lines or old fluid.\n- Sinks slowly while you hold it: the master cylinder leaks inside, or fluid is getting out somewhere.\n- Long travel but firm: rear calipers out of adjustment, or the rod between pedal and master cylinder is set wrong.\n- Very hard: no help from the brake booster. Test: pump with the engine off, hold the pedal, start the engine. It should drop slightly.\nDo not drive with a soft or sinking pedal, or one without booster help.",
+    "how": ["Check the fluid level; falling fluid means worn pads or a leak.", "Look for wetness at all wheels, hoses and under the master cylinder.", "Hold steady pressure for a minute and see whether the pedal sinks.", "Bleed the brakes and adjust the rear calipers.", "Do not drive with a soft or sinking pedal; have it towed."],
+    "caused_by": ["brake-master-cylinder"],
+    "fixed_by": ["brake-clutch-fluid-change", "parking-brake-adjustment"],
+    "sources": ["https://mellens.net/mazda/mazda_miata_extra_manual/1999_2000_disc_brakes.pdf#page=1", "https://mellens.net/mazda/mazda_miata_extra_manual/1999_2000_disc_brakes.pdf#page=7"]
+  },
+  "brake-master-cylinder": {
+    "label": "Brake master cylinder wear",
+    "type": "cause",
+    "system": "brakes",
+    "also": "master cylinder leak, pedal sinks at stop light, fluid on booster, bypassing",
+    "summary": "Its rubber seals wear and let fluid slip past, so the pedal sinks while you hold it. Ordinary wear, not a known fault of this car.\n- Cars with ABS use a different master cylinder: say so when you order.\n- The push rod that works it must be set to length. Too long and the brakes drag, too short and the pedal travels far.\nDo not drive with a sinking pedal.",
+    "how": ["Hold the pedal with steady pressure: sinking with no leak outside points here.", "Look for fluid where the cylinder meets the booster.", "Replace it, check the push rod, then bleed the new cylinder first and the four wheels after it.", "On a car with ABS follow the separate bleeding procedure or use a shop.", "Do not drive until the pedal is firm."],
+    "related": ["brake-clutch-fluid-change"],
+    "sources": ["https://mellens.net/mazda/mazda_miata_extra_manual/1999_2000_disc_brakes.pdf#page=11", "https://mellens.net/mazda/mazda_miata_extra_manual/1999_2000_disc_brakes.pdf#page=1"]
+  },
+  "brake-bleeding": {
+    "label": "Bleeding the brakes",
+    "type": "fix",
+    "same_as": "brake-clutch-fluid-change",
+    "system": "brakes",
+    "also": "brake flush, brake fluid change, DOT 3, DOT 4, dark brake fluid, bleeder screw",
+    "summary": "You need a helper and about 1 quart of fresh fluid. Mazda's 2002 manual names DOT 3 and warns against mixing types; a Miata shop uses DOT 4. Never use DOT 5 silicone.\n- Order: master cylinder, left rear, right rear, right front, left front.\n- Helper presses and holds; open the bleeder; close it before the pedal comes up.\n- Repeat until clear and free of bubbles. Never let the reservoir run low.\n- Bleeder: only 53-78 inch-pounds.\nCars with ABS have a separate procedure. Fluid ruins paint. A Miata shop advises new fluid every year. Drive only with a firm pedal.",
+    "related": ["clutch-cylinder-failure"],
+    "sources": ["https://help.flyinmiata.com/en_us/vanquish-the-bubbles-H1t9Z1kfa.md", "https://help.flyinmiata.com/en_us/brake-fluid-info-ByEwRM89ex.md", "https://mellens.net/mazda/mazda_miata_extra_manual/1999_2000_disc_brakes.pdf#page=1", "https://mellens.net/mazda/mazda_miata_extra_manual/1999_2000_disc_brakes.pdf#page=15", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf"]
+  },
+  "uneven-tire-wear": {
+    "label": "Uneven tire wear",
+    "type": "symptom",
+    "system": "wheels",
+    "also": "inside edge worn, cupping, feathered tires, tires wear out fast, choppy tires",
+    "summary": "The pattern shows the cause.\n- Feathered edges, fast wear: the wheels do not point straight ahead (toe), the biggest tire eater.\n- One edge only: the wheel leans too much (camber), or worn joints and bushings.\n- Cups and dips: weak shocks or poor balance.\n- Center or both edges: too much or too little air.\nOn a lowered car the inner edge often goes first, where you do not see it.",
+    "how": ["Set the pressures from the label on the driver's door.", "Feel across the whole tread, inner edge too.", "With the car safely on stands, shake the wheels for play and check the shocks.", "Repair worn parts first, then have all four wheels aligned.", "Do not drive on a tire with cords showing or a bulge, or if a wheel has play."],
+    "caused_by": ["wheel-imbalance"],
+    "related": ["tire-sizes"],
+    "sources": ["https://help.flyinmiata.com/en_us/alignment-basics-HJpMFphtge.md"]
+  },
+  "vibration": {
+    "label": "Vibration",
+    "type": "symptom",
+    "system": "wheels",
+    "also": "shakes at 65 mph, highway shimmy, steering wheel shake, car shudders, wobble",
+    "summary": "- Shakes at one road speed, often about 60 to 70 mph: wheel balance, a bent wheel or a bad tire. These light cars show it early.\n- Still there with good wheels: driveshaft, power plant frame, worn joints.\n- Only when braking: brake discs.\n- At idle or with engine speed: misfire or engine mounts.\nOne 1999 owner's dealer could not cure a shake above 60 mph, so check in order.",
+    "how": ["Note the speed, and whether it changes with the engine in neutral.", "Check the lug nuts, pressures and tires for bulges.", "Have the wheels balanced, best on a road-force machine, and checked for bends.", "Have joints, bearings and the driveshaft checked.", "Stop where it is safe if a strong shake starts suddenly: a wheel or tire may be failing. Do not drive on until the cause is found."],
+    "caused_by": ["wheel-imbalance", "old-tires", "worn-ball-joint", "wheel-bearing-wear"],
+    "sources": ["https://www.nhtsa.gov/?nhtsaId=857163", "https://forum.mx5oc.co.uk/t/shaking-at-motorway-speed/22950"]
+  },
+  "wheel-imbalance": {
+    "label": "Bent, unbalanced wheel",
+    "type": "cause",
+    "system": "wheels",
+    "also": "wheel balance, road force balance, bent rim, pothole damage, lost wheel weight, cracked wheel",
+    "summary": "A lost weight, a pothole or a tire that is not round makes the car shake at highway speed. Ordinary wear, not a known fault of this car.\n- Ask for a road-force balance: it finds a stiff tire that a normal balancer misses.\n- Wheels must center on the hub: factory bore 54.1 mm, bolt pattern 4x100.\nA cracked wheel is replaced, not welded.",
+    "how": ["Look for fresh marks where a weight fell off, and for bent rim edges.", "Swap front and rear wheels and see whether the shake moves.", "Have all wheels balanced and checked for runout.", "Replace a bent or cracked wheel.", "Do not drive on a cracked wheel or one that loses air."],
+    "related": ["changing-a-wheel"],
+    "sources": ["https://wheel-sizes.com/wheels/mazda/mx-5-miata/"]
+  },
+  "wheel-bearing-wear": {
+    "label": "Wheel bearing wear",
+    "type": "cause",
+    "system": "wheels",
+    "also": "hub bearing, humming at speed, growl in turns, NA01-33-04XA, NA23-33-04XA, hub nut",
+    "summary": "A hum that rises with road speed and often changes in turns. Ordinary wear, not a known fault of this car. When the bearing is badly worn, the wheel can come loose: do not drive if it has play.\n- Front: hub and bearing are one unit. Mazda parts only: about $311-415 without ABS, $304-406 with ABS; the two differ.\n- Rear: the bearing is pressed into the knuckle, a shop job.\n- Play limit 0.002 inch. If there is more, check the hub nut's torque first.\n- Fit a new hub nut every time, front and rear, and stake it: dent its collar at least 0.02 inch into the groove so it cannot turn (2005 manual). Front 123-159 lb-ft, rear 174-235. Mazda nut D06Y-33-042, about $9-13.",
+    "how": ["Rule out tire noise by swapping wheels front to rear.", "With the car safely on stands, shake each wheel and spin it by hand.", "Listen for roughness and feel for play.", "Replace the front hub, or have the rear bearing pressed in.", "Fit a new hub nut, tighten it to the torque and stake it. Do not reuse the old one.", "Do not drive if the wheel has play or grinds."],
+    "leads_to": ["noise-clunk"],
+    "sources": ["https://mellens.net/mazda/mazda_miata_extra_manual/1997_2000_front_suspension.pdf#page=2", "https://mellens.net/mazda/mazda_miata_extra_manual/1997_2000_rear_suspension.pdf#page=1", "https://mellens.net/mazda/Mazda-Miata-2005/front_axle.pdf#page=10", "https://mellens.net/mazda/Mazda-Miata-2005/rear_axle.pdf#page=15", "https://www.mazdapartsnow.com/oem-2000-mazda-miata-wheel_hub", "https://www.mazdapartsnow.com/oem-2000-mazda-miata-brake_caliper", "https://help.flyinmiata.com/en_us/na-nb-front-hub-installation-B1ye5AwTWl.md"]
+  },
+  "old-tires": {
+    "label": "Old or damaged tires",
+    "type": "cause",
+    "system": "wheels",
+    "also": "tire age, DOT date code, dry rot, sidewall bulge, tread separation, hard tires",
+    "summary": "Many Miatas drive few miles, so tires get old before they wear out. Old rubber grips badly in rain and can come apart. Owners reported bulging sidewalls on a 2000, and on a 1999 a tread that came off and spun the car.\nThe last four digits of the DOT number are the week and year of manufacture. As a rule of thumb, replace old tires even with good tread. Buy four alike.",
+    "how": ["Read the date code on all four tires and the spare.", "Look for cracks, bulges and cords, on the inside too.", "Check the pressures once a month.", "Replace old or cracked tires in full sets.", "Do not drive on a tire with a bulge, cords or a loose tread."],
+    "leads_to": ["noise-whine"],
+    "sources": ["https://www.nhtsa.gov/?nhtsaId=743687", "https://www.carcomplaints.com/Mazda/MX-5_Miata/1999/wheels_hubs/tires-sidewall.shtml"]
+  },
+  "tire-sizes": {
+    "label": "Tire sizes and pressure",
+    "type": "topic",
+    "system": "wheels",
+    "also": "185/60R14, 195/50R15, 26 psi, 4x100, wheel offset, what tires fit, snow chains",
+    "summary": "- Base: 185/60R14 on 14x5.5 wheels\n- LS and Special Edition: 195/50R15 on 15x6\n- Bolt pattern 4x100, bore 54.1 mm\nThe label on the driver's door gives the pressure; Mazda's 2002 manual says 26 psi for 195/50R15. The car has no tire pressure sensors, so check by hand monthly.\nWider or lower tires can rub; do not drive if one touches the body. A different height upsets the speedometer. With limited slip, never mix tire sizes or types.\nSnow chains (2002 manual): SAE class S, rear wheels only, steel wheels only, never on the temporary spare, 30 mph at most.",
+    "related": ["old-tires", "spare-tire", "oversized-wheels"],
+    "sources": ["https://www.cars.com/research/mazda-mx_5_miata-2000/specs/", "https://www.cars.com/research/mazda-mx_5_miata-2000/specs/5373", "https://wheel-sizes.com/wheels/mazda/mx-5-miata/", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf"]
+  },
+  "changing-a-wheel": {
+    "label": "Jacking and lug nuts",
+    "type": "topic",
+    "system": "wheels",
+    "also": "jacking points, where to jack, lug nut torque, change a tire, pinch weld, flat tire",
+    "summary": "Steps from Mazda's 2002 manual:\n- Level ground, parking brake on, manual in reverse or automatic in P, block the wheel diagonally opposite, everyone out.\n- Loosen the nuts one turn while the wheel is still on the ground.\n- Jack at the sill notch nearest the wheel: one behind each front wheel, one ahead of each rear wheel.\n- Refit the nuts beveled side in, no oil, crosswise.\nTorque: 66-86 lb-ft (1999-2000). Check it again after a short drive. If a nut will not tighten, do not drive.\nNever get under a car held only by a jack. A rusty sill can give way.",
+    "related": ["spare-tire", "frame-rail-rust"],
+    "sources": ["https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf", "https://mellens.net/mazda/mazda_miata_extra_manual/1997_2000_front_suspension.pdf#page=9"]
+  },
+  "spare-tire": {
+    "label": "The spare tire",
+    "type": "topic",
+    "system": "wheels",
+    "also": "temporary spare, donut, T117/70D14, 60 psi, space saver",
+    "summary": "A small temporary spare, T117/70D14, sits in the trunk with the jack and lug wrench. Limits from Mazda's 2002 manual:\n- 60 psi, 50 mph at most, only one at a time\n- on snow or ice, use it on the front axle\n- with a limited-slip differential, get it off the rear axle as soon as you can\nCheck its pressure and age. If it is as old as the car, cracked or flat, do not drive on it; have the car towed.",
+    "related": ["old-tires"],
+    "sources": ["https://www.cars.com/research/mazda-mx_5_miata-2000/specs/", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf"]
+  },
+  "polished-wheel-corrosion": {
+    "label": "Peeling polished wheels",
+    "type": "cause",
+    "system": "wheels",
+    "also": "wheel corrosion, white worms under clear coat, wheel lacquer peeling, SE wheels, slow air leak",
+    "summary": "Mostly the Special Edition with its polished 15-inch wheels: once the clear lacquer is chipped, white corrosion creeps under it. It is reported for the polished wheels of the 1999 10th Anniversary car; for the 2000 it is not confirmed.\nThe cure is stripping, polishing and new clear coat. Corrosion at the rim edge can also leak air.",
+    "how": ["Wash with mild soap and a soft cloth; no acid cleaner, and no polishing compound on the clear coat.", "Touch up chips before corrosion spreads.", "If a tire slowly loses air, have the rim edge cleaned and sealed.", "Have a wheel shop strip and recoat bad wheels.", "Do not drive on a tire that keeps losing air."],
+    "related": ["changing-a-wheel", "special-trim-parts"],
+    "sources": ["https://en.wikipedia.org/wiki/Mazda_MX-5_(NB)", "https://www.theautochannel.com/news/press/date/20000306/press009555.html", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=216"]
+  },
+  "being-towed": {
+    "label": "Towing the car",
+    "type": "topic",
+    "system": "wheels",
+    "also": "flatbed, tow truck, flat tow, dolly, tow hook, trailer, tow behind RV, towing capacity",
+    "summary": "If it breaks down, ask for a flatbed, or have it towed with the rear wheels off the ground or on dollies.\n- Mazda's 2002 manual: do not tow it forward with the rear wheels rolling on the road, use no sling lift, and do not pull it by the tiedown hooks.\n- A 1999 towed flat behind an RV had its transmission fail and lock both rear wheels after 278 miles. Mazda blamed the towing; the owner says a Mazda representative admitted it could also happen when coasting with the engine off.\nThe car may not pull a trailer: Mazda's manual says never.",
+    "related": ["transmission-bearing-wear", "automatic-shift-trouble"],
+    "sources": ["https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf", "https://www.nhtsa.gov/?nhtsaId=709386"]
+  }
+}

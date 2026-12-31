@@ -1,0 +1,531 @@
+{
+  "scan-tool": {
+    "label": "Which scan tool to use",
+    "type": "topic",
+    "system": "maintenance",
+    "also": "OBD2 port location, OBD-II reader, code reader, Bluetooth dongle, plug in scanner, where is the OBD port, P1000",
+    "summary": "A plain OBD-II code reader works on this car; no Mazda tool is needed for engine codes.\n- The port is at the lower left of the steering wheel, by the fuse box.\n- Before you clear anything, write down the codes and the freeze-frame data, a snapshot of the moment the fault appeared. Clearing also resets the self-tests a smog check looks for.\n- P1000 only means those self-tests are not finished.\n- As a rule of thumb, cheap readers show engine codes only, not ABS or airbag faults.",
+    "related": ["check-engine-light", "codes-without-tool", "readiness-monitors", "emission-test-rules"],
+    "sources": ["https://www.klavkarr.com/location-plug-connector-obd/Mazda-mx-5-nb", "https://mellens.net/mazda/mazda_miata_extra_manual/mazda_trouble_codes.pdf", "https://trackdogracing.com/OBDII.aspx"]
+  },
+  "diagnosis-connector": {
+    "label": "Diagnosis box under hood",
+    "type": "topic",
+    "system": "hidden-features",
+    "also": "diagnostic connector, DLC, TEN GND, F/P terminal, IG- tach signal, jumper fuel pump, data link connector",
+    "summary": "The 1999-2000 car has a small covered plug box under the hood, separate from the OBD-II port. It is for testing, and most owners never need it.\n- F/P joined to GND runs the fuel pump with the ignition on. The 1999-2000 workshop sheet does this for about 10 seconds after fuel system work, to refill the closed system and look for leaks.\n- Owners use IG- as an engine speed signal and TBS for ABS codes.\nNot every position has a terminal. Read the letters in the lid twice: a wrong bridge, above all one to B+ (battery power), can blow a fuse or damage electronics. Never run the pump with an open fuel line: the spray can catch fire. Remove the bridge afterward.",
+    "related": ["codes-without-tool", "scan-tool", "weak-fuel-pump", "fuel-pressure-release"],
+    "sources": ["https://mellens.net/mazda/mazda_miata_extra_manual/1999_2000_engine.pdf#page=6", "https://forum.mx5oc.co.uk/t/17-pin-data-link-connector-dlc-ten-gnd/18861"]
+  },
+  "codes-without-tool": {
+    "label": "Codes without a scan tool",
+    "type": "topic",
+    "system": "hidden-features",
+    "also": "paperclip trick, blink codes, flash codes, jumper TEN to GND, count the flashes, read ABS codes",
+    "summary": "Use a cheap OBD-II reader for engine codes; do not count on the paperclip trick on a US 2000 car. A British guide joins TEN and GND in the under-hood box and reads the flashes from a test LED between B+ and FEN, but Mazda's wiring diagram for 2000 shows no FEN position.\nFor ABS codes, also not confirmed for US cars, the guide gives:\n- Ignition off, join TBS and GND.\n- Ignition on, wait until the ABS light goes out, then count its flashes.\n- Ignition off, remove the bridge.\nA check engine light that flashes while you drive is no code: the engine is misfiring. Stop where it is safe and switch off; do not just ease off and drive on.",
+    "related": ["diagnosis-connector", "scan-tool", "abs-brake-lights", "check-engine-light"],
+    "sources": ["https://mx5diy.blogspot.com/2015/04/retrieving-engine-fault-codes-for-mx5.html?m=1", "https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf#page=83"]
+  },
+  "trunk-release-lockout": {
+    "label": "Lock out the trunk lever",
+    "type": "topic",
+    "system": "hidden-features",
+    "also": "valet mode, trunk lever does not work, trunk release disabled, trunk won't open from inside, lock the trunk",
+    "summary": "You can switch off the trunk lever inside the car, so nobody opens the trunk with the top down. Steps from Mazda's 2002 manual:\n- Close the trunk and put the key in its lock.\n- Turn it counterclockwise, back to center, and pull it out. The lever is now dead.\n- To undo it, turn the key clockwise and lift the lid at the same time.\nIf the lever suddenly does nothing, try this first. The trunk and fuel door levers sit in the center console, which has its own lock.",
+    "related": ["top-down-habits", "trunk-space", "jump-start-point"],
+    "sources": ["https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=46"]
+  },
+  "passenger-airbag-switch": {
+    "label": "Passenger airbag switch",
+    "type": "topic",
+    "system": "hidden-features",
+    "also": "PASS AIR BAG OFF light, airbag off key switch, child seat, car seat in a Miata, deactivate passenger airbag",
+    "summary": "A key switch at the bottom of the center stack turns off the passenger airbag. With the airbag on, a rear-facing child seat there can kill the child; safest is never to put one in front. From Mazda's 2002 manual:\n- Off: turn the switch clockwise with the ignition key, remove the key. The light stays on with the ignition.\n- On: turn it counterclockwise, remove the key. The light goes out after about 6 seconds.\n- OFF is only for children up to 12 and people whose doctor advises it.\n- Child seat: slide the car seat fully back. There is no top strap anchor.\nCheck the light on every trip. If it does not light at OFF, or stays lit at ON, have it inspected and carry no child there.",
+    "related": ["airbag-safety", "aftermarket-steering-wheel", "buying-checklist"],
+    "sources": ["https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=27", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=20", "https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf"]
+  },
+  "windblocker-use": {
+    "label": "Windblocker",
+    "type": "part",
+    "system": "hidden-features",
+    "also": "wind deflector, wind blocker, draft stop, wind behind the seats, cold neck",
+    "summary": "The windblocker is a panel behind the seats that flips up and cuts the cold draft on your neck with the top down. Mazda made it standard on Base cars shipped to dealers from March 3, 2000. Its announcement does not mention the LS, but the parts seller Moss lists it as LS equipment.\nIf it is missing, an aftermarket one costs about $305 at Moss. Many roll bars take its place, so ask before you buy both.",
+    "related": ["top-down-habits", "highway-noise", "roll-bar"],
+    "sources": ["https://www.theautochannel.com/news/press/date/20000306/press009555.html", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=151", "https://mossmiata.com/1999-2005-mx-5-miata/interior/wind-blockers", "https://mossmiata.com/miata-2000"]
+  },
+  "trip-meter-reset": {
+    "label": "Two trip meters",
+    "type": "topic",
+    "system": "hidden-features",
+    "also": "reset trip, trip A trip B, odometer button, trip meter went to zero",
+    "summary": "One button by the gauges does it all, as described in Mazda's 2002 manual:\n- Ignition on, short press: total miles, trip A, trip B.\n- Hold for more than a second: the trip shown goes to zero.\nBoth trips are lost when the battery is disconnected, and start again after 999.9. So a trip that went back to zero by itself can point to a loose or weak battery.\nFor your real mpg, set trip A to zero at each full tank and divide the miles by the gallons of the next fill-up.",
+    "related": ["poor-fuel-economy", "clock-resets", "small-manual-tricks"],
+    "sources": ["https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=94"]
+  },
+  "top-down-habits": {
+    "label": "Top-down habits",
+    "type": "topic",
+    "system": "hidden-features",
+    "also": "how to lower the top, put the roof down, fold the soft top, cold weather top, boot cover, top latches",
+    "summary": "What keeps the top alive, from Mazda's 2002 manual:\n- Stop on level ground off the road, parking brake on, windows and visors down, storage area behind the seats empty.\n- Do not raise or lower it below 41 °F or in strong wind, and do not fold it wet. Keep fingers out of the hinges.\n- Fit the boot cover while the top is down.\n- When closing, push the latches until their buttons click, then push up on the top to check. Drive only with both locked, never with the top half folded.\nNo automatic car wash and no pressure washer. Lock valuables away, not in the open cabin.",
+    "related": ["top-care", "soft-top-wear", "top-latch-fault", "windblocker-use"],
+    "sources": ["https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=51"]
+  },
+  "flooded-engine-start": {
+    "label": "Start a flooded engine",
+    "type": "fix",
+    "system": "hidden-features",
+    "also": "clear flood mode, cranks but won't start, started it for a second and shut it off, moved the car in the driveway",
+    "summary": "If the engine cranks but will not catch, it may be flooded; as a rule of thumb this follows a very short run. From Mazda's 2002 manual:\n- Parking brake on, manual in neutral, automatic in P.\n- Hold the gas pedal to the floor.\n- Crank for up to 10 seconds. If it starts, let go of key and pedal at once, because the engine revs up suddenly.\n- If not, wait 10 seconds, then crank up to 10 seconds without gas.\nIf it still refuses, stop and look for another fault: as a rule of thumb, long cranking drains the battery and wears the starter. With a strong gas smell or a wet spot under the car, do not crank at all: fire risk.",
+    "fixes": ["no-start"],
+    "related": ["worn-spark-plugs", "small-manual-tricks"],
+    "sources": ["https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=165"]
+  },
+  "jump-start-point": {
+    "label": "Jump-start at the trunk",
+    "type": "fix",
+    "system": "hidden-features",
+    "also": "where is the battery, jumper cables, dead battery, boost, battery not under the hood",
+    "summary": "The battery is in the trunk, so open the trunk with the key. Mazda's 2002 manual:\n- 12-volt source only. The cars must not touch. Switch off the good engine and everything electrical.\n- Red clamp on plus (+) of the dead battery, other red on plus of the good one.\n- Black clamp on minus (-) of the good battery.\n- Last black clamp on the metal trunk latch catch of the dead car, not on its battery: a spark can ignite battery gas.\n- Run the good car a few minutes, then start yours. Remove the clamps in reverse order.\nNever swap the clamps or let them touch. Never jump a frozen, cracked or leaking battery: it can explode. Wear glasses, keep flames away. If it happens again, have battery and charging checked.",
+    "fixes": ["no-start"],
+    "related": ["weak-battery", "battery-drain", "trunk-battery-care", "charge-light"],
+    "sources": ["https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=165"]
+  },
+  "shift-lock-override": {
+    "label": "Automatic stuck in Park",
+    "type": "fix",
+    "system": "hidden-features",
+    "also": "shift lock release, shifter won't move out of P, can't shift out of park, dead battery tow",
+    "summary": "Automatic only. The lever leaves Park only with the ignition ON and your foot on the brake. If it still will not move, Mazda's 2002 manual describes a manual release:\n- Parking brake on. Keep your foot on the brake too, because the car can roll once it is out of Park.\n- Pry off the small cover beside the lever.\n- Push a screwdriver down inside, press the lever button and move the lever.\nThen check the brake lights: the same pedal switch and the 15-amp STOP fuse serve both. If they are dead, do not drive until they are repaired. Have a shop check the shift lock even if the release worked.",
+    "related": ["brake-switch-fault", "brake-lights-dead", "blown-fuse", "being-towed"],
+    "sources": ["https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=87"]
+  },
+  "small-manual-tricks": {
+    "label": "Small tricks to know",
+    "type": "topic",
+    "system": "hidden-features",
+    "also": "won't go into reverse, one touch wiper, mist wipe, flash to pass, unlock both doors, 6-speed reverse",
+    "summary": "Little things from Mazda's 2002 manual:\n- Manual car, reverse will not go in: stand still, shift to neutral, let the clutch out, press it and try again. The 6-speed needs extra force for reverse.\n- Push the wiper lever forward for a single wipe.\n- Pull the light lever toward you to flash the high beams.\n- Holding the key in the unlock position of the driver's door for about a second unlocks both doors. This is not confirmed for 2000, which has a lock motor only on the passenger side.",
+    "related": ["hard-shifting", "door-lock-fault"],
+    "sources": ["https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=85", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=108", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=38", "https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf"]
+  },
+  "recall-check": {
+    "label": "Free recall check",
+    "type": "fix",
+    "system": "buying",
+    "also": "06E026000, 00V032000, 98V066000, 03V206000, open recall, VIN lookup, NHTSA recall, Pro-A Motors",
+    "summary": "NHTSA lists no recall on Mazda's own parts for the 2000 Miata. Check your VIN for free at nhtsa.gov/recalls anyway; a dealer does open recall work free.\n- One recall concerns aftermarket parts: 06E026000, Pro-A Motors corner lamps, turn signals and headlights without amber side reflectors. The remedy was a refund.\n- These do not name 2000 cars: 00V032000 (fuel filler pipe) and 98V066000 (under-hood wiring), both for some 1999 cars, and 03V206000 (fog lights, 2001-2003).",
+    "related": ["bulletins-and-programs", "buying-checklist", "good-and-bad-years"],
+    "sources": ["https://api.nhtsa.gov/recalls/recallsByVehicle?make=mazda&model=MIATA&modelYear=2000", "https://www.cars.com/research/mazda-mx_5_miata-2000/recalls", "https://api.nhtsa.gov/safetyIssues/byNhtsaId?nhtsaId=03V206000&filter=recalls"]
+  },
+  "bulletins-and-programs": {
+    "label": "What is still free?",
+    "type": "topic",
+    "system": "buying",
+    "also": "TSB, technical service bulletin, dealer message, warranty extension, special service program, goodwill, 01400R, 014/00R, SA-011-24b",
+    "summary": "- Recall: a safety defect, repaired free. None covers Mazda's own parts on the 2000 car.\n- Bulletin: a repair instruction for dealers. It is not a free repair. Mention 014/00R to the shop if a 1999-2000 engine rattles when you press the clutch; you still pay for the work.\n- Dealer message: advice to dealers. One from 2024 (SA-011-24b) calls services outside Mazda's schedule, such as flushes, unnecessary.\n- Warranty: no extension or free program is known for this car. Do not count on the original warranty at this age; its exact terms for 2000 are not confirmed.",
+    "related": ["recall-check", "dealer-or-independent", "clutch-pedal-rattle", "service-schedule"],
+    "sources": ["https://api.nhtsa.gov/safetyIssues/byNhtsaId?nhtsaId=615640&filter=issueType&filterValue=manufacturerCommunications", "https://api.nhtsa.gov/safetyIssues/byNhtsaId?nhtsaId=11005671&filter=issueType&filterValue=manufacturerCommunications", "https://www.cars.com/research/mazda-mx_5_miata-2000/recalls"]
+  },
+  "service-schedule": {
+    "label": "Service schedule",
+    "type": "topic",
+    "system": "maintenance",
+    "also": "maintenance intervals, 30k service, 60k service, 105k service, severe schedule, when is it due, tune-up",
+    "summary": "Normal use, from Mazda's 2002 manual unless noted:\n- Oil and filter: 7,500 miles or 6 months; 5,000 miles or 4 months for short trips, dust, salt or much idling.\n- Spark plugs, air filter, coolant: 30,000 miles (first coolant 45,000).\n- Manual transmission and differential oil: 60,000; 30,000 in hard use.\n- Valve clearance check: 60,000; Haynes in Britain says 48,000.\n- Timing belt: 60,000 (1999-2000 workshop manual: 105,000 with inspections in some states).\n- Drive belts, ball joints and rubber dust boots: inspect every 30,000. Brakes too, every 15,000 in hard use.\n- Brake fluid: every 2 years, from the schedule for other countries; the US one names no interval.\nAt this age, time counts more than miles. No records? Treat everything as due, the belt first.",
+    "related": ["oil-change", "timing-belt-replacement", "coolant-change", "valve-clearance-off", "plugs-and-wires", "accessory-belt-wear"],
+    "sources": ["https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=174", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=175", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=178", "https://mellens.net/mazda/mazda_miata_extra_manual/1999_2000_engine.pdf#page=30", "https://uk.haynes.com/blogs/tips-tutorials/mazda-mx5-mk1-and-mk2-1989-to-2005-servicing-guide"]
+  },
+  "oil-change": {
+    "label": "Engine oil and filter",
+    "type": "fix",
+    "system": "maintenance",
+    "also": "10W-30, 5W-30, 10W-40, oil capacity 4 quarts, B6Y1-14-302A, how much oil, oil weight",
+    "summary": "About 4.0 quarts with the filter. Mazda's oil for the 2000 car is 10W-30; the 2002 manual also allows 5W-30 in colder climates. The 5W-20 in later manuals is not for this engine. A British guide uses 10W-40, but Mazda's 2002 manual warns that other grades can damage the engine.\n- Interval (2002 manual): 7,500 miles or 6 months; 5,000 miles or 4 months in hard use.\n- Mazda filter: B6Y1-14-302A.\n- Level (2002 manual): engine warm, car level, 5 minutes after switching off. From the low to the full mark is 0.85 quart; do not overfill.\nHot oil burns, so drain it warm, not hot, and wash old oil off your skin. Put the car on jack stands, never only on the jack. Afterward run the engine briefly and look for leaks.",
+    "related": ["oil-leak", "oil-burning", "noise-cold-start", "service-schedule", "easy-jobs"],
+    "sources": ["https://mossmiata.com/miata-2000", "https://mellens.net/mazda/mazda_miata_extra_manual/1999_2000_engine.pdf#page=50", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=183", "https://www.mazdapartsnow.com/oem-2000-mazda-miata-oil_filter", "https://uk.haynes.com/blogs/tips-tutorials/mazda-mx5-mk1-and-mk2-1989-to-2005-servicing-guide", "https://mellens.net/mazda/Mazda-Miata-2005/lubrication.pdf"]
+  },
+  "coolant-change": {
+    "label": "Coolant change",
+    "type": "fix",
+    "system": "maintenance",
+    "also": "antifreeze, flush the radiator, drain coolant, 50/50 mix, coolant capacity 6.3 quarts",
+    "summary": "Never open the radiator cap or drain a hot engine: coolant under pressure scalds.\nThe system holds 6.3 quarts. From Mazda's 2002 manual:\n- Ethylene glycol coolant, mixed with demineralized water. No alcohol or methanol antifreeze.\n- 35 percent coolant protects to 3 °F, 45 percent to -15 °F, 55 percent to -40 °F. Never go over 60 percent.\n- First change at 45,000 miles or 3 years, then every 30,000 miles or 2 years.\nAfter filling, bleed the air out and watch the temperature gauge on the first drive; trapped air can overheat the engine. Coolant is poisonous and tastes sweet to pets, so catch every drop.",
+    "related": ["coolant-bleeding", "overheating", "coolant-leak", "service-schedule", "coolant-hose-failure"],
+    "sources": ["https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=186", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=174", "https://mossmiata.com/miata-2000"]
+  },
+  "transmission-fluid-change": {
+    "label": "Manual transmission oil",
+    "type": "fix",
+    "system": "maintenance",
+    "also": "gear oil, 75W-90 GL-4, GL-5, MT-90, Motorcraft, 6-speed fluid, turret oil, notchy shifting",
+    "summary": "Manual only. Use 75W-90 gear oil: 1.9 quarts in the 6-speed, 2.1 in the 5-speed.\n- GL-4 is the safe choice. Mazda's 2002 manual allows GL-4 or GL-5, the 2005 workshop manual only GL-4 for the 6-speed.\n- The 5-speed also has a small oil fill in the shifter housing; the 6-speed does not.\n- Open the fill plug before you drain anything. If it is stuck, you can still drive.\nFresh oil can ease shifting. Two UK owners say a 6-speed is often notchy while cold. Owners disagree on brands. Put the car level on four jack stands; never get under a car held only by a jack.",
+    "fixes": ["hard-shifting"],
+    "related": ["gear-oil-choice", "which-transmission", "differential-oil-change", "service-schedule"],
+    "sources": ["https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=240", "https://mellens.net/mazda/Mazda-Miata-2005/manual_transmission_6spd.pdf#page=2", "https://mellens.net/mazda/Mazda-Miata-2005/manual_transmission_5spd.pdf#page=4", "https://mellens.net/mazda/Mazda-Miata-2005/manual_transmission_5spd.pdf#page=22","https://forum.mx5oc.co.uk/t/stiff-gear-change/66690"]
+  },
+  "automatic-fluid-change": {
+    "label": "Automatic fluid change",
+    "type": "fix",
+    "system": "maintenance",
+    "also": "ATF, Dexron III, Mercon, M-III, transmission flush, dipstick, 4-speed automatic slips",
+    "summary": "Automatic only. Use Dexron III or M-III fluid. About 4.2 quarts come out when the pan is drained; the whole unit holds about 7.1, so old fluid stays behind.\n- Check the level after 15 minutes of driving: level ground, parking brake on, foot on the brake, engine idling. Move the lever through all positions, then to P. Do not overfill. Keep sleeves and hair away from belts and fans.\n- Mazda's 2002 US schedule sets no change; its schedule for other countries says every 30,000 miles.\nAs a rule of thumb, brown fluid with a burnt smell means wear that new fluid may not cure. Hot fluid burns skin. Work under the car only on jack stands.",
+    "fixes": ["automatic-shift-trouble"],
+    "related": ["which-transmission", "service-schedule"],
+    "sources": ["https://mossmiata.com/miata-2000", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=190", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=179", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=241"]
+  },
+  "differential-oil-change": {
+    "label": "Differential oil change",
+    "type": "fix",
+    "system": "maintenance",
+    "also": "diff fluid, rear end oil, GL-5 90, Torsen oil, limited slip additive",
+    "summary": "About 1.1 quarts of GL-5 SAE 90 gear oil, the same for the open and the Torsen differential in Mazda's figures. Every 60,000 miles, or 30,000 in hard use.\n- Loosen the fill plug first, so you are not left with an empty unit.\n- Fill until oil reaches the edge of the hole, with the car level.\n- While the plug is out, look inside with a flashlight: gears like thick screws mean Torsen (limited slip), plain cone-shaped gears mean open.\nPut the car on jack stands; never get under a car held only by a jack.",
+    "related": ["differential-wear", "torsen-or-open", "gear-oil-choice", "service-schedule"],
+    "sources": ["https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=240", "https://mellens.net/mazda/Mazda-Miata-2005/differential.pdf#page=3", "https://forum.mx5oc.co.uk/t/lsd-or-not/69677"]
+  },
+  "brake-clutch-fluid-change": {
+    "label": "Brake and clutch fluid",
+    "type": "fix",
+    "system": "maintenance",
+    "also": "DOT 3, DOT 4, bleed the brakes, bleed the clutch, spongy pedal, dark brake fluid, brake flush, bleeder screw",
+    "summary": "Brakes: every 2 years by Haynes and Mazda's 2002 schedule for other countries. Use about 1 quart of fresh DOT 3 (Mazda) or DOT 4 (Haynes), never DOT 5 silicone. The manual clutch takes the same fluid.\nBleeding the brakes, with a helper:\n- Order: master cylinder, left rear, right rear, right front, left front.\n- Helper presses and holds the pedal. Open the bleeder screw, close it before the pedal comes up.\n- Repeat until the fluid is clear and bubble-free. Never let the reservoir run low.\n- Bleeder screw: only 53-78 inch-pounds.\nCars with ABS need a separate procedure: leave them to a shop. Fluid ruins paint and eyes and can burn on a hot engine. Use jack stands. Drive only with a firm pedal. A dropping level means a leak.",
+    "fixes": ["soft-brake-pedal"],
+    "related": ["clutch-wont-release", "abs-brake-lights", "clutch-cylinder-failure", "service-schedule", "easy-jobs"],
+    "sources": ["https://help.flyinmiata.com/en_us/vanquish-the-bubbles-H1t9Z1kfa.md", "https://help.flyinmiata.com/en_us/brake-fluid-info-ByEwRM89ex.md","https://mellens.net/mazda/mazda_miata_extra_manual/1999_2000_disc_brakes.pdf#page=1", "https://mellens.net/mazda/mazda_miata_extra_manual/1999_2000_disc_brakes.pdf#page=15", "https://mossmiata.com/miata-2000", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=178", "https://uk.haynes.com/blogs/tips-tutorials/mazda-mx5-mk1-and-mk2-1989-to-2005-servicing-guide"]
+  },
+  "timing-belt-replacement": {
+    "label": "Timing belt replacement",
+    "type": "fix",
+    "system": "maintenance",
+    "also": "cambelt, 60,000 or 105,000 miles, belt and water pump, tensioner, idler, how much is a timing belt",
+    "summary": "Every 60,000 miles in most states. In CA, CT, DE, ME, MD, MA, NH, NJ, NY, PA, RI, VT, VA and DC, Mazda allows 105,000 miles with inspections at 60,000 and 90,000.\nIf unsure, or if the car has moved between states, 60,000 is the safe reading.\n- With no proof of a change, do it now. Age counts too.\n- Replace tensioner and idler with it. Ask for a price with water pump and front seals, behind the same covers.\n- Price guide for 2002-2005 cars: about $1,260-$1,310 from a mobile mechanic, $1,460-$2,080 at a shop or dealer.\nA broken belt stops the engine at once. Sources conflict on bent valves; Mazda's 2002 schedule for countries outside North America says only that the engine may be damaged. No first job.",
+    "related": ["service-schedule", "dealer-or-independent", "buying-checklist", "crank-sensor-gap"],
+    "sources": ["https://mellens.net/mazda/mazda_miata_extra_manual/1999_2000_engine.pdf#page=30", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=174", "https://www.yourmechanic.com/estimates/mazda/miata/timing-belt-replacement", "https://www.autopadre.com/belt-or-chain/mazda-miata", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=178", "https://uk.haynes.com/blogs/tips-tutorials/mazda-mx5-mk1-and-mk2-1989-to-2005-servicing-guide"]
+  },
+  "filter-changes": {
+    "label": "Air and fuel filters",
+    "type": "fix",
+    "system": "maintenance",
+    "also": "FS05-13-Z40, BP4W-13-480, engine air filter, fuel filter location, cabin filter",
+    "summary": "- Air filter: a few minutes of work. Every 30,000 miles by Mazda's 2002 manual; in dusty use look at it every 15,000. Mazda FS05-13-Z40.\n- Fuel filter: Mazda BP4W-13-480. The 2002 US schedule sets no interval; the one for other countries says 24,000 miles, a 1994 Miata manual 60,000.\nFire risk with the fuel filter: the line is under pressure even with the engine off. Release the pressure first, work outside on a cold engine, no flames or sparks, extinguisher at hand. Check for leaks before you start the engine; with any leak, do not drive. If you are unsure, leave this one to a shop.",
+    "fixes": ["weak-fuel-pump", "loss-of-power"],
+    "related": ["fuel-pressure-release", "easy-jobs", "service-schedule"],
+    "sources": ["https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=174", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=178", "https://www.mazdapartsnow.com/oem-2000-mazda-miata-oil_filter", "https://chrisar.neocities.org/Manuals/specs.pdf"]
+  },
+  "top-care": {
+    "label": "Soft top care",
+    "type": "fix",
+    "system": "maintenance",
+    "also": "clean convertible top, wash the top, vinyl dressing, top protectant, cracked vinyl, car wash",
+    "summary": "From Mazda's 2002 manual:\n- Wash the top by hand with a neutral detergent and a soft brush, then rinse.\n- Let it dry before you fold it.\n- Treat it monthly with a water-based dressing.\n- No automatic car wash and no pressure washer. Do not spray straight at the edge where the glass meets the top.\nClean the glass window like any glass, but go gently over the defroster lines inside.",
+    "related": ["soft-top-wear", "glass-separating", "top-down-habits", "drain-cleaning"],
+    "sources": ["https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=216"]
+  },
+  "drain-cleaning": {
+    "label": "Clear the top drains",
+    "type": "fix",
+    "system": "maintenance",
+    "also": "rain rail drain, clogged drains, wet carpet, water behind seats, sloshing sound, trombone brush, weed whacker line",
+    "summary": "Rain from the top runs down two drains, one behind each seat-belt tower. Leaves and grit block them, and then water ends up in the cabin and feeds rust.\n- Lift out loose leaves, then feed a soft trombone brush or thick trimmer line down each drain, gently and only from above. As a rule of thumb, force, a hard tool or compressed air can push the tube off.\n- Pour in a little water and see that it runs out under the car. If it does not, stop, or it ends up in the cabin.\n- Test for leaks with a garden hose, never a pressure washer.\nThe steps come from a guide to the 1990-1997 car, whose top is built much alike.",
+    "fixes": ["clogged-top-drains", "water-leak"],
+    "related": ["rocker-rust", "top-care", "rust-check", "easy-jobs"],
+    "sources": ["https://na-miata-rain-rail.pages.dev/"]
+  },
+  "trunk-battery-care": {
+    "label": "Care of the trunk battery",
+    "type": "topic",
+    "system": "maintenance",
+    "also": "vented battery, AGM, vent tube, small battery 32Ah, battery corrosion, trickle charger, battery tender",
+    "summary": "Fit only a battery made for the Miata: it sits in the closed trunk, where explosive gas from an ordinary battery must not collect. Mazda's 2002 manual accepts only its own battery, but a sealed (AGM) or vented one made for the Miata is fine too. Connect the vent tubes if it has ports for them.\n- It is small (32 Ah in 2002), so weeks of parking can empty it. Use a battery maintainer, or disconnect it; clock, radio settings and trip meters are then lost, and a radio with theft protection asks for its code.\n- Keep the terminals clean and tight, and metal objects away from them.\n- Charge it with the trunk open, no flames or sparks.",
+    "related": ["battery-replacement", "weak-battery", "battery-corrosion", "winter-storage"],
+    "sources": ["https://www.drifted.com/miata-battery/","https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=196", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=240", "https://mellens.net/mazda/mazda_miata_extra_manual/1999_2000_engine.pdf#page=6"]
+  },
+  "easy-jobs": {
+    "label": "Jobs you can do yourself",
+    "type": "topic",
+    "system": "maintenance",
+    "also": "DIY, beginner jobs, what tools do I need, metric sockets, jack stands, torque wrench, first repairs",
+    "summary": "As a rule of thumb:\n- Beginner: air filter, plugs and wires, ignition coil, battery, drain cleaning, engine oil.\n- With care: gear oils, coolant (cold engine only) and brake pads. The rear caliper pistons wind back with an Allen wrench, counterclockwise; pushing them in ruins the caliper. With the new pads in, turn clockwise until they just touch the disc, then back 1/3 turn. Drive only with a firm brake pedal.\n- Leave to someone experienced: timing belt, valve shims, clutch, fuel lines, springs, airbags. A/C refrigerant is for a certified shop.\nTools: metric sockets, torque wrench, low-profile jack, jack stands, OBD-II reader. Never work under a car held only by a jack.",
+    "related": ["plugs-and-wires", "coil-pack-replacement", "brake-pads-and-discs", "changing-a-wheel", "dealer-or-independent"],
+    "sources": ["https://mellens.net/mazda/mazda_miata_extra_manual/1999_2000_disc_brakes.pdf#page=10"]
+  },
+  "dealer-or-independent": {
+    "label": "Dealer or independent shop",
+    "type": "topic",
+    "system": "maintenance",
+    "also": "repair cost, labor price, Miata specialist, how much does a dealer charge, annual repair cost",
+    "summary": "For a car this old, an independent shop that knows Miatas is usually the cheaper choice. Examples:\n- Ignition coil: in 2004 one owner paid a dealer $513 for it, after a $322 tune-up there had not cured the fault. Another bought the genuine coil for $230 and calls the job fairly simple.\n- Timing belt, 2002-2005: about $1,260-$1,310 from a mobile mechanic, $1,460-$2,080 at a shop or dealer.\nRepairPal puts repairs and unplanned maintenance on the average Miata, all years together, at $429 a year; an old car can cost more. A dealer is worth it for recall work and for Mazda-only parts. Ask for a written quote and for the old parts back.",
+    "related": ["timing-belt-replacement", "easy-jobs", "bulletins-and-programs", "coil-pack-replacement"],
+    "sources": ["https://api.nhtsa.gov/complaints/complaintsByVehicle?make=mazda&model=MX-5%20MIATA&modelYear=2000", "https://www.carcomplaints.com/Mazda/MX-5_Miata/2000/engine/ignition_coil_pack_failure.shtml", "https://www.yourmechanic.com/estimates/mazda/miata/timing-belt-replacement", "https://repairpal.com/reliability/mazda/mx-5-miata"]
+  },
+  "buying-checklist": {
+    "label": "Checks before you buy",
+    "type": "topic",
+    "system": "buying",
+    "also": "pre-purchase inspection, what to look for, PPI, used Miata checklist, test drive",
+    "summary": "Condition and records count for more than the year.\n- Rust first: front frame rails, rear fenders, rocker panels.\n- Engine: start it cold, listen for a rattle, and on a manual press the clutch at idle. Look from above, hands clear, whether the crank pulley wobbles.\n- Timing belt: ask for the invoice. Without one, subtract the price of the job.\n- Top: cracks, glue around the rear window, both latches lock, dry carpet.\n- Every gear, cold and warm. Read the codes, and check that they were not just cleared.\n- Airbag light comes on, then goes out; paint and panel gaps match.\nPay for an inspection on a lift.",
+    "related": ["rust-check", "end-play-check", "timing-belt-overdue", "prices", "airbag-light", "crank-pulley-wobble"],
+    "sources": ["https://redlineautoparts.com/blog/nb-miata-buyers-guide-1999to2005", "https://www.cargurus.com/Cars/articles/mazda-mx-5-miata-buying-guide"]
+  },
+  "rust-check": {
+    "label": "Rust check before buying",
+    "type": "topic",
+    "system": "buying",
+    "also": "frame rails, rocker rust, rear quarter rust, undercoating, crash structure, salt belt car",
+    "summary": "Rust can end this car, so look underneath first. One owner, who had bought the car with 44,000 miles, found rust on both front frame rails; on the driver's side a screwdriver went through. It starts inside the rails, unseen.\n- On a lift, follow both front rails, the long steel beams under the engine bay, above all between the sway bar and suspension mounts. Look for bubbles, patches and thick fresh undercoating.\n- As a rule of thumb, also press the rocker panels and the rear fenders ahead of the wheels.\n- Lift the carpet and look for damp under the seats and in the trunk.\nHoles in a frame rail weaken crash protection: walk away, or have a body shop judge it before anyone drives it.",
+    "related": ["frame-rail-rust", "rocker-rust", "subframe-rust", "underbody-rinse"],
+    "sources": ["https://api.nhtsa.gov/complaints/complaintsByVehicle?make=mazda&model=MX-5%20MIATA&modelYear=2000", "https://redlineautoparts.com/blog/nb-miata-buyers-guide-1999to2005"]
+  },
+  "end-play-check": {
+    "label": "Crank end play check",
+    "type": "topic",
+    "system": "buying",
+    "also": "thrust bearing test, crankshaft moves, crank walk, dial gauge, pry the pulley, clutch test at idle",
+    "summary": "The thrust bearing stops the crankshaft from sliding back and forth. A worn one can ruin the engine, so test a manual 1999-2000 car before you buy.\n- Quick test, as a rule of thumb: warm engine at idle, neutral, parking brake on. Press the clutch several times. If the revs drop or the noise changes each time, suspect the bearing.\n- Real test, engine off and key out: a shop puts a dial gauge on the crank pulley while a helper works the clutch. Mazda's limit is 0.012 inch (0.30 mm).\nThe quick test alone proves nothing, because a clutch release bearing also makes noise. If the pulley visibly slides in and out, do not run the engine.",
+    "related": ["thrust-bearing-wear", "clutch-pedal-rattle", "buying-checklist", "used-engine"],
+    "sources": ["https://mellens.net/mazda/mazda_miata_extra_manual/1999_2000_engine.pdf#page=55"]
+  },
+  "real-special-edition": {
+    "label": "Is it a real SE?",
+    "type": "topic",
+    "system": "buying",
+    "also": "Special Edition, Mahogany Mica, 23E, Nardi wood, 3,000 built, fake SE, badge, numbered plaque, 6-speed swap",
+    "summary": "The VIN does not tell. A 2000 Special Edition left the factory with all of these:\n- Paint code 23E, Mahogany Mica, on the driver's door jamb label.\n- Parchment top and leather, Nardi wood wheel, shift knob and brake lever.\n- White gauges with chrome rings, stainless scuff plates, polished 15-inch wheels, oval fender badge.\n- 6-speed and Torsen limited-slip differential.\nMazda built 3,000 at $25,055. ABS and the hardtop were options; sources disagree on fog lights. No numbered plaque is confirmed. A 6-speed in another 2000 car suggests a swap.",
+    "related": ["which-transmission", "prices", "mahogany-mica-paint", "special-trim-parts", "torsen-or-open"],
+    "sources": ["https://www.theautochannel.com/news/press/date/20000306/press009555.html", "https://www.auto-brochures.com/makes/Mazda/MX-5/Mazda_US%20MX-5_2000.pdf", "https://mossmiata.com/miata-2000", "https://www.cars.com/research/mazda-mx_5_miata-2000/"]
+  },
+  "good-and-bad-years": {
+    "label": "Good and bad years",
+    "type": "topic",
+    "system": "buying",
+    "also": "years to avoid, best year Miata, 1999 vs 2000, most reliable NB, 10th Anniversary",
+    "summary": "No second-generation year stands out as one to avoid.\n- 1999: same engine and body as 2000, but some cars fall under two recalls: fuel filler pipe and under-hood wiring. Some early engines had badly machined bearing caps, and one owner reports a failed thrust bearing (a crankshaft bearing).\n- 2000: no recall on Mazda's parts. Watch the ignition coil and front frame rust. Thrust bearing trouble is not proven, but Mazda's bulletin 014/00R on an engine rattle names both years.\n- 2001-2003: more power, stiffer body, but a fog light recall (03V206000).\nNHTSA holds only 29 complaints for 2000; six are about brakes that respond late in rain or when wet.\nA cared-for car of any year beats a neglected one of the right year.",
+    "related": ["earlier-or-later-miata", "coil-pack-failure", "thrust-bearing-wear", "wet-brake-delay", "frame-rail-rust"],
+    "sources": ["https://www.carcomplaints.com/Mazda/MX-5_Miata/1999/clutch/power_train-clutch_assembly.shtml","https://api.nhtsa.gov/complaints/complaintsByVehicle?make=mazda&model=MX-5%20MIATA&modelYear=2000", "https://api.nhtsa.gov/safetyIssues/byNhtsaId?nhtsaId=03V206000&filter=recalls", "https://api.nhtsa.gov/safetyIssues/byNhtsaId?nhtsaId=00V032000&filter=recalls","https://api.nhtsa.gov/safetyIssues/byNhtsaId?nhtsaId=615640&filter=issueType&filterValue=manufacturerCommunications", "https://redlineautoparts.com/blog/nb-miata-buyers-guide-1999to2005", "https://consumerguide.com/used/1999-05-mazda-miata/"]
+  },
+  "earlier-or-later-miata": {
+    "label": "1990s, 2000 or 2001-2005?",
+    "type": "topic",
+    "system": "buying",
+    "also": "NA vs NB, NB1 vs NB2, pop-up headlights, VVT, first generation, which Miata should I buy",
+    "summary": "- 1990-1997: pop-up lamps, less power (about 115 to 133 hp), plastic rear window.\n- 1999-2000: 140 hp, glass window with defroster, no chip key.\n- 2001-2005: 142 hp with variable valve timing (not the turbo Mazdaspeed of 2004-2005), stiffer body, larger brakes on some, chip key (immobilizer); the 6-speed also came on the LS.\nThere was no 1998 model in the US. The power gap between 2000 and 2001 is small. Choose by rust, records and which lamps you like.",
+    "related": ["later-parts-that-fit", "which-transmission", "prices", "keys-no-chip"],
+    "sources": ["https://redlineautoparts.com/blog/nb-miata-buyers-guide-1999to2005", "https://en.wikipedia.org/wiki/Mazda_MX-5_(NB)", "https://cars.com/research/mazda-mx_5_miata-2001"]
+  },
+  "which-transmission": {
+    "label": "6-speed, 5-speed or auto?",
+    "type": "topic",
+    "system": "buying",
+    "also": "six speed vs five speed, 6MT, 5MT, automatic Miata, highway rpm, gear ratios, 0-60",
+    "summary": "Choose by how the car shifts and by its condition; the gap in gas mileage is small.\n- 6-speed: for 2000 only in the Special Edition. The gears are closer together, but in top gear the engine turns only about 6 percent slower than with the 5-speed (own count from the ratios), so it is no quieter cruiser. Two UK owners call it notchy when cold. EPA 21/26 mpg.\n- 5-speed: Base and LS. EPA 22/27. Only for tuned engines: forum advice is about 200 lb-ft, with danger above 230 at the wheels.\n- Automatic: Base and LS. Clearly less responsive, but the engine turns slowest at speed. EPA 20/25.",
+    "related": ["hard-shifting", "six-speed-cold-notchy", "five-speed-gear-crunch", "automatic-shift-trouble", "highway-noise"],
+    "sources": ["https://mossmiata.com/miata-2000", "https://consumerguide.com/used/1999-05-mazda-miata/", "https://driveclean.ca.gov/node/1187125", "https://driveclean.ca.gov/node/1187126", "https://driveclean.ca.gov/node/1187124", "https://forum.mx5oc.co.uk/t/stiff-gear-change/66690", "https://www.miataturbo.net/general-miata-chat-9/what-max-safe-power-5speed-99-motor-51275/"]
+  },
+  "high-mileage": {
+    "label": "High-mileage cars",
+    "type": "topic",
+    "system": "buying",
+    "also": "200,000 miles, 200k Miata, how long does it last, too many miles, longevity",
+    "summary": "Past 200,000 miles is possible. One owner bought a 2000 car at 117,000 and drove it past 210,000, replacing an oxygen sensor, the engine computer, the EGR valve and a leaking radiator; it then needed a top. A 6-speed car with 212,460 miles was still offered for $6,596 in 2026.\nThese are single cars, not proof. At high miles, rust, belt records and engine noise matter more than the odometer. A replacement speedometer comes reading zero; a dealer can have it set to 10 to 31 miles above the old mileage, but not everyone did. Compare the service papers with the reading.",
+    "related": ["engine-mileage-guide", "buying-checklist", "speedometer-replacement", "rust-check"],
+    "sources": ["https://www.cars.com/research/mazda-mx_5_miata-2000/consumer-reviews/", "https://www.cargurus.com/Cars/l-Used-2000-Mazda-MX-5-Miata-c5693", "https://api.nhtsa.gov/safetyIssues/byNhtsaId?nhtsaId=11006987&filter=issueType&filterValue=manufacturerCommunications"]
+  },
+  "prices": {
+    "label": "What it costs to buy",
+    "type": "topic",
+    "system": "buying",
+    "also": "value, how much is a 2000 Miata worth, asking price, Special Edition value, auction",
+    "summary": "- Asking prices at the end of 2026: about $6,600 to $15,000 for 2000 cars; Cars.com shows an average of $9,871.\n- A guide to all 1999-2005 cars puts worn ones at about $4,000 and up, nice ones under 100,000 miles at about $7,500 to $10,000.\n- Special Editions sold at auction: $15,751 with 40,000 miles in 2021, $10,200 with 65,600 miles in 2024.\nMiles and condition count more than the version; too few cars are for sale to show a clear extra price for the Special Edition. Missing wood trim, white gauges or polished wheels are hard to replace. A factory hardtop is worth a good deal by itself.",
+    "related": ["real-special-edition", "hardtop", "insurance", "high-mileage"],
+    "sources": ["https://www.cars.com/research/mazda-mx_5_miata-2000/", "https://www.cargurus.com/Cars/l-Used-2000-Mazda-MX-5-Miata-c5693", "https://www.cargurus.com/Cars/articles/mazda-mx-5-miata-buying-guide", "https://hypercars.io/listing/101981", "https://hypercars.io/listing/1873804"]
+  },
+  "insurance": {
+    "label": "Insurance",
+    "type": "topic",
+    "system": "buying",
+    "also": "Hagerty, agreed value, classic car insurance, how much is insurance, totaled, full coverage",
+    "summary": "- Ordinary policy: pays market value. At this age even modest damage can cost more than the car is worth, and the insurer then writes it off. For 2006-2010 Miatas, Insurify showed about $112-$134 a month for full coverage and $59-$71 for liability in late 2026; no figures for 2000 were found.\n- Collector policy with agreed value: pays the sum you settled on, but limits commuting and daily use.\nTell the insurer about modifications, a hardtop and a roll bar, or they may not be paid for. Keep photos and receipts.",
+    "related": ["prices", "turbo-and-supercharger", "hardtop", "winter-storage"],
+    "sources": ["https://insurify.com/car-insurance/vehicle/mazda/mx-5-miata/", "https://www.hagerty.com/resources/insurance-guides/classic-car-insurance-myths"]
+  },
+  "emission-test-rules": {
+    "label": "Emission test rules",
+    "type": "topic",
+    "system": "buying",
+    "also": "smog check, inspection, California smog, Texas inspection, exempt, CARB, does a 2000 Miata need smog",
+    "summary": "Each state decides, so check yours before buying.\n- California: every other year and at a change of owner. Cars from 2000 on mostly get a test through the OBD-II port. Unapproved engine software fails, and parts that change emissions need a California approval (EO number).\n- Texas: only 18 counties test, and only cars 2 to 24 years old, so a 2000 car is exempt.\nWith a plug-in test the car fails if the check engine light is on, and it may be turned away if codes were cleared too recently.",
+    "related": ["readiness-monitors", "check-engine-light", "catalyst-removal", "federal-or-california", "scan-tool"],
+    "sources": ["http://www.bar.ca.gov/smog-check", "https://www.tceq.texas.gov/airquality/mobilesource/vim/overview.html", "https://trackdogracing.com/OBDII.aspx"]
+  },
+  "highway-noise": {
+    "label": "Highway noise and ride",
+    "type": "topic",
+    "system": "buying",
+    "also": "loud on the highway, wind noise, road noise, cowl shake, buzzes at 70 mph, long trips, commuting",
+    "summary": "It is loud, and that is normal. Consumer Guide rates quietness 2 out of 10 and ride 3 out of 10: road, wind and engine noise are prominent, and the body shakes a little over ripples. At 60 mph with the top down you can still talk.\nBefore blaming the car, check top seals, latches and tires. A hardtop quiets it. Loud mufflers and stiff suspension get tiring on long trips. For hours at speed with the top down, ear plugs are sensible where legal. A new hum that rises with speed is not normal: have the wheel bearings checked.",
+    "related": ["wind-noise", "noise-whine", "vibration", "windblocker-use", "hardtop"],
+    "sources": ["https://consumerguide.com/used/1999-05-mazda-miata/"]
+  },
+  "tall-drivers": {
+    "label": "Tall drivers",
+    "type": "topic",
+    "system": "buying",
+    "also": "6 foot 4, headroom, legroom, foamectomy, knees hit the wheel, does a tall person fit",
+    "summary": "Headroom is 37.1 inches and legroom 42.7 (measured for the 2001 car); people over six feet are short of leg space. Sit in the car with the top up before buying.\n- Cutting seat foam gives about 1 inch: free at home, $100-$200 at a shop.\n- Lower aftermarket seat: $500 to $1,500 or more. It must be bolted down solidly and keep the seat belt buckle and a head restraint.\n- Dropped floor pan: up to 2 inches, about $1,000-$1,500 installed. It means cutting and welding the floor, a job for a certified welder.\nWith a roll bar, your head must clear it, also with a helmet. A smaller aftermarket steering wheel frees your knees but removes the airbag.",
+    "related": ["aftermarket-steering-wheel", "roll-bar", "seat-wear"],
+    "sources": ["https://consumerguide.com/used/1999-05-mazda-miata/", "https://8020automotive.com/na-nb-miata-tall-person-mods/"]
+  },
+  "trunk-space": {
+    "label": "Trunk and storage space",
+    "type": "topic",
+    "system": "buying",
+    "also": "how big is the trunk, luggage, golf clubs, groceries, 5.1 cubic feet, spare tire, daily driver",
+    "summary": "The trunk holds 5.1 cubic feet (figure for the 2001 car): a couple of soft overnight bags. Hard suitcases rarely fit, and the battery and spare tire share the space.\n- Keep loose metal away from the battery terminals: a short there can start a fire. Tie down heavy items.\n- The space behind the seats must be empty before you fold the top.\n- A trailer is no way out: Mazda's 2002 manual says never to tow one.",
+    "related": ["trunk-battery-care", "spare-tire", "top-down-habits", "trunk-water"],
+    "sources": ["https://consumerguide.com/used/1999-05-mazda-miata/", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=76"]
+  },
+  "fuel-grade": {
+    "label": "Regular or premium gas?",
+    "type": "topic",
+    "system": "maintenance",
+    "also": "octane, 87 or 91, premium required, E85, E15, ethanol, pinging, tank size 12.7 gallons",
+    "summary": "Regular 87 is fine in the 2000 car; the EPA rated it on regular. Mazda's 2002 manual prefers 91 but allows 87 to 90 with a slight loss of power, and that engine has higher compression.\nIf the engine pings on regular, a metallic rattle when you accelerate, ease off, fill up with a better grade and have the cause found: lasting pinging can damage the engine. The 2002 manual allows up to 10 percent ethanol, so no E85, and no methanol or additives. A turbo or supercharged car needs premium. The tank holds 12.7 gallons.",
+    "related": ["poor-fuel-economy", "turbo-and-supercharger", "loss-of-power"],
+    "sources": ["https://webharvest.gov/peth04/20041015123837/http:/www.fueleconomy.gov/feg/byclass/Two_Seaters2000.shtml", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=68", "https://mossmiata.com/miata-2000"]
+  },
+  "winter-driving": {
+    "label": "Driving it in winter",
+    "type": "topic",
+    "system": "maintenance",
+    "also": "snow, winter tires, snow tires, chains, salt, is a Miata good in snow, rear-wheel drive in snow",
+    "summary": "It works with winter tires on all four wheels; the factory summer tires are poor on snow. The low body and rear-wheel drive set the limit, not the cold.\nFrom Mazda's 2002 manual:\n- No snow chains on aluminum wheels. On steel wheels only at the rear, 30 mph at most, or the chain maker's limit if lower.\n- Do not raise or fold the top below 41 °F.\n- Where the parking brake may freeze, leave it off: manual in gear, automatic in P, rear wheels blocked.\n- Dry wet brakes by driving slowly with light pedal pressure.\nSalt is the real enemy: rinse the underside thoroughly every month and keep the drain holes open.",
+    "related": ["underbody-rinse", "frame-rail-rust", "winter-storage", "wet-brake-delay", "tire-sizes"],
+    "sources": ["https://consumerguide.com/used/1999-05-mazda-miata/", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=74", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=75","https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=215"]
+  },
+  "winter-storage": {
+    "label": "Winter storage",
+    "type": "fix",
+    "system": "maintenance",
+    "also": "store the car, garage for winter, battery tender, sits for months, mice, flat spots, fuel stabilizer",
+    "summary": "As a rule of thumb for a few months of rest:\n- Wash and dry it, clear the drains, and park it dry with the top up, not folded.\n- Fresh oil, full tank, correct coolant mix, tires well inflated.\n- Battery on a maintainer or disconnected.\n- Parking brake off so it cannot stick; manual in gear, automatic in P, wheels blocked.\nDo not start it now and then for a few minutes; that leaves moisture in the engine and exhaust. Never run it in a closed garage: exhaust gas kills. In spring set the tire pressure, look for leaks and mouse damage, and test the brakes at walking speed first.",
+    "related": ["trunk-battery-care", "drain-cleaning", "weak-battery", "old-tires"],
+    "sources": ["https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=197"]
+  },
+  "first-mods": {
+    "label": "Good first changes",
+    "type": "topic",
+    "system": "modding",
+    "also": "best mods, beginner mods, where to start, sway bars, Koni, brake pads, shift knob, alignment",
+    "summary": "Fix wear first: fresh fluids, timing belt, hoses and good tires do more than any upgrade. Then, prices for parts only:\n- Wheel alignment with street settings.\n- Brake pads: about $96-$152 a set. Track pads bite poorly when cold, so do not use them on the street.\n- Shocks: Koni STR.T about $108 each. The springs are compressed and can kill: use a proper compressor or a shop.\n- Sway bars: about $277-$540 a set. Like stiffer shocks, they make the ride firmer.\n- Shift knob, manual cars: thread M10 x 1.25.\nKeep the original parts, above all on a Special Edition, whose trim is hard to find.",
+    "related": ["wheel-alignment", "worn-shocks", "lowering", "later-parts-that-fit", "service-schedule"],
+    "sources": ["https://mossmiata.com/1999-2005-mx-5-miata/brakes", "https://mossmiata.com/1999-2005-mx-5-miata/suspension-steering/coil-overs-shocks", "https://mossmiata.com/1999-2005-mx-5-miata/suspension/swaybars-end-links", "https://www.drifted.com/miata-shift-knob/", "https://help.flyinmiata.com/en_us/align-your-suspension-chakras-By4oIc2zj.md"]
+  },
+  "later-parts-that-fit": {
+    "label": "2001-2005 parts that fit",
+    "type": "topic",
+    "system": "modding",
+    "also": "NB2 parts on NB1, seat swap, interchange, 2001 headlights on 2000, junkyard parts, donor car",
+    "summary": "According to a Miata parts seller:\n- These bolt on: seats, wheels, hood, fenders, mirrors, trunk lid, console, both manual transmissions, differentials with axles, and a complete 2003-2005 cloth top with its frame (the latches changed on November 1, 2002: ask which ones it needs).\n- These do not fit without other changes: engine computer, ignition coils, air flow meter, EGR valve, fog lights, seat belts, automatic transmission, A/C compressor.\n- Headlights need the 2001+ bumper and wiring.\nUse the shifter that belongs to the transmission, and axles from an ABS car if yours has ABS. Before you unplug an airbag, turn the key to LOCK, disconnect the battery and wait more than one minute. Never reuse a deployed or unknown airbag.",
+    "related": ["later-brakes", "soft-top-replacement", "airbag-safety", "torsen-or-open"],
+    "sources": ["https://redlineautoparts.com/blog/nb-miata-compatibility-guide-nb2-to-nb1", "https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf"]
+  },
+  "later-brakes": {
+    "label": "Bigger 2001+ brakes",
+    "type": "part",
+    "system": "modding",
+    "also": "Sport brakes, NB2 big brakes, brake upgrade, Mazdaspeed brakes, 11 inch rotors, brake swap",
+    "summary": "On the street, fresh pads and fluid do most of the work. If you want more, a parts seller says the Sport brakes of 2001-2005 fit a 2000 car, but only as a full set: calipers, larger brackets, discs, pads and front hoses; the old dust shields can stay. The normal 2001-2002 brakes swap directly.\nThe catch: Sport brakes do not clear 14-inch wheels and some 15-inch ones, and then the spare may not fit either. Try the wheels first. Always change both sides of an axle, better front and rear together, so that the balance stays right. Bleed the brakes, and do not drive until the pedal is firm.",
+    "related": ["brake-clutch-fluid-change", "brake-pads-and-discs", "oversized-wheels", "spare-tire"],
+    "sources": ["https://redlineautoparts.com/blog/nb-miata-compatibility-guide-nb2-to-nb1"]
+  },
+  "hardtop": {
+    "label": "Removable hardtop",
+    "type": "part",
+    "system": "modding",
+    "also": "hard top, OEM hardtop, striker plates, hoist, fiberglass top, winter roof, hardtop price",
+    "summary": "A factory hardtop from any 1990-2005 Miata fits. A car that never had one needs side strikers and rear deck bolts, and the front latches differ from 2003 on.\nFactory tops cost over $2,500 in 2023. The car gets quieter, but you cannot open the roof on the road.\n- Two people lift it on, not in strong wind: soft top down and latched, boot cover off, defroster unplugged. Plug the hardtop's defroster in. Then try to lift the hardtop: every latch must hold before you drive.\n- Mazda's 2002 manual warns that in a rollover it can come off or be crushed.\n- Some roll bars do not fit under it, so ask first.",
+    "related": ["roll-bar", "winter-driving", "defroster-dead", "prices"],
+    "sources": ["https://sites.google.com/site/yourmiata/hardtops-soft-tops/striker-plate-installation", "https://www.thedrive.com/news/you-can-now-3d-print-a-cheap-mazda-mx-5-miata-hardtop", "https://redlineautoparts.com/blog/nb-to-na-miata-compatibility-guide", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=56", "https://www.cars.com/research/mazda-mx_5_miata-2000/consumer-reviews/"]
+  },
+  "roll-bar": {
+    "label": "Roll bar",
+    "type": "part",
+    "system": "modding",
+    "also": "Hard Dog, rollover protection, style bar, track day roll bar, harness bar, broomstick test",
+    "summary": "Real bolt-in bars cost about $360-$805, plus $175-$225 for padding, without fitting. Style bars are decoration and protect nobody.\nThe risk: on the street you wear no helmet, so a bar close to your head can injure you even in a mild crash. Pad it and keep your distance.\n- It can take the place of the windblocker, limit how far the seat goes back, or rule out a hardtop; some fit only under a soft top.\n- Racing harnesses are safe only with the right bar and seat.\n- Track clubs set their own rules, so ask before you buy.",
+    "related": ["hardtop", "windblocker-use", "tall-drivers", "first-mods"],
+    "sources": ["https://mossmiata.com/1999-2005-mx-5-miata/roll-bars"]
+  },
+  "lowering": {
+    "label": "Lowering the car",
+    "type": "topic",
+    "system": "modding",
+    "also": "lowering springs, coilovers, lowered Miata, slammed, stance, ride height, bump stops, rides rough after lowering, scrapes, KYB AGX, Koni",
+    "summary": "Go down only a little: one spring set for 1999-2000 lowers 1 inch in front and 3/4 inch in the rear. Springs cost about $200-$350, coilovers $690-$2,380, parts only.\nWhat gets worse:\n- Mazda's 2002 manual calls a changed ride height dangerous: the car may misjudge a crash, and the airbags may deploy wrongly or unexpectedly.\n- Less suspension travel, so the car hits its bump stops. It also scrapes: clearance is only about 4 inches to begin with.\n- Inner tire edges wear faster, and sway bar links can knock.\n- The headlights aim too low.\nUse matching shocks, tighten the bushings at the new height, then have wheels and headlights aligned. Compressed springs can kill: use a proper compressor or a shop.",
+    "related": ["wheel-alignment", "uneven-tire-wear", "worn-sway-bar-links", "shock-mount-wear", "headlight-aim"],
+    "sources": ["https://mossmiata.com/1999-2005-mx-5-miata/suspension-steering/coil-overs-shocks", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=26", "https://help.flyinmiata.com/en_us/how-to-index-suspension-bushings-BJkqKQkfl.md", "https://forum.mx5oc.co.uk/t/knocking-noise-from-suspension-after-lowering-fitting-coil-overs/139631", "https://www.cars.com/research/mazda-mx_5_miata-2000/specs/"]
+  },
+  "led-bulbs": {
+    "label": "LED headlight bulbs",
+    "type": "topic",
+    "system": "modding",
+    "also": "HB2, 9003, H4, LED conversion, brighter headlights, plug and play LED, HID kit, hyperflash",
+    "summary": "Skip them. The headlights are built for a halogen bulb, HB2 (9003, H4) 60/55 watts. As a rule of thumb, an LED in its place scatters light, blinds others and can put less light far down the road. NHTSA is reported to say that no LED replacement bulb is allowed in a halogen headlight; the wording is not confirmed here.\nXenon (HID) kits dazzle too and run on dangerous high voltage.\nFor better light, polish cloudy lenses, fit fresh halogen bulbs and have the aim set. No bulbs of higher wattage: they overheat the plug and wiring and can start a fire. A plug that has turned brown must be replaced.",
+    "related": ["headlight-bulbs", "hazy-headlights", "headlight-aim", "headlight-plug-melt"],
+    "sources": ["https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf"]
+  },
+  "oversized-wheels": {
+    "label": "Wheels that fit",
+    "type": "topic",
+    "system": "modding",
+    "also": "4x100, 54.1 bore, 15x8, 15x9, 17 inch wheels, offset, rubbing, wheel fitment, tire size",
+    "summary": "Bolt pattern 4x100, center bore 54.1 mm. Sizes are diameter x width in inches:\n- 15 x 7 to 7.5, offset 20 to 40: no trouble, says wheel maker Konig.\n- 15 x 8, offset 25 to 40: usually no body work, but most factory tires are too narrow.\n- 15 x 9, offset 35: needs rolled fender lips and coilovers with slim springs.\nMazda's 2002 manual accepts only the factory wheel and tire size. What gets worse: bigger and heavier wheels cost acceleration and ride comfort, a different tire height makes the speedometer wrong, and tires may rub. Keep the same tire size and make all around, above all with the Torsen differential.\nIf a tire touches the body or suspension, do not drive: it can be cut open.",
+    "related": ["tire-sizes", "lowering", "vibration", "changing-a-wheel"],
+    "sources": ["https://konigwheels.com/blogs/fit-check/here-s-what-wheels-fit-your-mx-5-miata-na-nb-fit-check", "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mx-5/2002-mx-5-miata-owners-manual.pdf#page=199"]
+  },
+  "bolt-on-power": {
+    "label": "Header, exhaust, intake",
+    "type": "topic",
+    "system": "modding",
+    "also": "cold air intake, cat-back, muffler, header horsepower, more power cheap, chip, tune",
+    "summary": "Expect sound, not speed. Prices are for parts only:\n- Muffler behind the catalyst, $270-$590: the easy legal change, if it stays within your state's noise limit.\n- Header (exhaust manifold), $464-$590: estimated at 3 to 5 hp. No California approval is known for the 2000 car, so it can fail the smog check there; Racing Beat's is not shipped to California or Colorado. On a California car a second catalyst sits right behind the manifold; removing it is illegal.\n- Intake, $115-$499: mostly noise. California lists two for 1999-2005: the Racing Beat High Flow (D-450-6) and the Flyin' Miata Randall Cowl (D-601-5).\nLoose joints leak, upset the mixture and rattle; exhaust gas in the cabin can kill. Tires and shocks do more on a twisty road.",
+    "related": ["exhaust-leak", "federal-or-california", "catalyst-removal", "first-mods", "emission-test-rules"],
+    "sources": ["https://8020automotive.com/na-nb-miata-headers-upgrade-guide/", "https://mossmiata.com/1999-2005-mx-5-miata/exhaust", "https://mossmiata.com/1999-2005-mx-5-miata/air-filters-intakes-emissions/air-intakes", "https://www.mazdapartsnow.com/oem-2000-mazda-miata-catalytic_converter", "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-450-6.pdf", "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-601-5.pdf"]
+  },
+  "turbo-and-supercharger": {
+    "label": "Turbo or supercharger",
+    "type": "topic",
+    "system": "modding",
+    "also": "boost, Flyin' Miata turbo, Rotrex, Fast Forward, D-601-4, D-617-2, how much power can the engine take, bent rods",
+    "summary": "Real power, but boost without proper fuel and ignition tuning can destroy the engine.\n- Supercharger kits: about $5,800 to $7,000 without fitting; sellers claim roughly 190 to 225 hp at the wheels.\n- California approvals exist for one Flyin' Miata turbo kit (D-601-4, 8 psi at most) and one Fast Forward supercharger (D-617-2, 10 psi). They cover only that kit, unchanged. On a California car the turbo kit is said to remove one of the two catalysts, which voids the approval (not confirmed).\n- Forum advice for the 5-speed: about 200 lb-ft, danger above 230 at the wheels. The stock connecting rods have no proven limit.\nWhat gets worse: more heat, more load on clutch and gearbox, premium gas only, harder to insure. Check crank end play first.",
+    "related": ["end-play-check", "overheating", "fuel-grade", "federal-or-california", "emission-test-rules", "coolant-reroute"],
+    "sources": ["https://flyinmiata.com/products/stage-1-turbo-system-nb-chassis","https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-601-4.pdf", "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-617-2.pdf", "https://www.fastforwardsuperchargers.com/", "https://trackdogracing.com/superchargerkits.aspx", "https://www.miataturbo.net/general-miata-chat-9/what-max-safe-power-5speed-99-motor-51275/", "https://www.miataturbo.net/engine-performance-56/rods-torque-35954/"]
+  },
+  "engine-swap": {
+    "label": "Engine swaps",
+    "type": "topic",
+    "system": "modding",
+    "also": "K24 swap, LS swap, V8 Miata, Honda engine, KPower, VVT engine swap",
+    "summary": "If you only need a running car, a used 1.8 is far cheaper. The big swaps:\n- Honda K24: KPower's package starts at $6,395, electronics $4,495 more. Ask what is included, the engine above all; labor comes on top.\n- V8 (LS): around $20,000 finished. It also needs another transmission, driveshaft and differential.\nThe legal catch: the EPA wants the result to match a certified car of the same or a newer year, or to pass emission testing. It says that is generally not possible with another maker's engine. California also demands a first inspection by a referee. Insurance and resale can get harder.",
+    "related": ["used-engine", "turbo-and-supercharger", "emission-test-rules", "insurance"],
+    "sources": ["https://www.kpower.industries/", "https://www.jalopnik.com/2314104/mazda-miata-mx-5-engine-swap-ranked-best-to-worst/", "https://www.epa.gov/sites/default/files/2020-12/documents/epatamperingpolicy-enforcementpolicyonvehicleandenginetampering.pdf#page=7", "https://www.bar.ca.gov/engine-changes"]
+  },
+  "catalyst-removal": {
+    "label": "Removing the catalyst",
+    "type": "topic",
+    "system": "modding",
+    "also": "cat delete, test pipe, straight pipe, O2 simulator, spacer, turn off check engine light, decat",
+    "summary": "Do not do it. Removing the catalyst is illegal on any road car in the United States, however old it is, and so is fooling the sensor or tuning the warning light away. The EPA's 2020 policy names civil penalties of up to $4,819 for each act by a private person, far more for dealers, and they rise with inflation.\nAs a rule of thumb you gain a check engine light, a failed smog test and a smell, but hardly any power. If the old catalyst is worn, first cure the misfire or oil burning that ruined it, then fit a legal replacement; California needs an approved one.",
+    "related": ["catalyst-damage", "p0420-catalyst", "check-engine-light", "emission-test-rules", "bolt-on-power"],
+    "sources": ["https://www.epa.gov/sites/default/files/2020-12/documents/epatamperingpolicy-enforcementpolicyonvehicleandenginetampering.pdf"]
+  },
+  "aftermarket-steering-wheel": {
+    "label": "Aftermarket steering wheel",
+    "type": "part",
+    "system": "modding",
+    "also": "Momo, Nardi, quick release, NRG hub, airbag light after steering wheel, smaller wheel",
+    "summary": "Leave it off a road car. A wheel without an airbag takes away the driver's airbag for good and leaves the airbag light on, which can fail an inspection. Moss sells the hub adapters for off-road use only.\nTo keep the airbag, have the original wheel re-covered in leather or fit a used Miata wheel. A parts seller says a 2001-2005 wheel fits a 2000 car directly as a set with its own airbag; Mazda's word on that is not known.\nThis is a shop job, because an airbag that fires in your hands can kill. Mazda's rule: key to LOCK, negative battery cable off, wait more than one minute. Never silence the light with a resistor: it hides real faults.",
+    "related": ["airbag-safety", "airbag-light", "clock-spring-failure", "tall-drivers"],
+    "sources": ["https://mellens.net/mazda/mazda_miata_extra_manual/2000_wiring.pdf","https://mossmiata.com/1990-1997-mx-5-miata/998-516-short-hub-adapter-by-nrg", "https://redlineautoparts.com/blog/nb-miata-compatibility-guide-nb2-to-nb1"]
+  }
+}

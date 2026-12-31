@@ -1,0 +1,26 @@
+{
+  "name": "2000 Mazda Miata",
+  "short": "Miata",
+  "make": "Mazda",
+  "systems": {
+    "engine": "Engine",
+    "cooling": "Cooling system",
+    "fuel-exhaust": "Fuel and exhaust",
+    "drivetrain": "Clutch and drivetrain",
+    "suspension": "Steering and suspension",
+    "brakes": "Brakes",
+    "wheels": "Wheels and tires",
+    "electrical": "Electrical",
+    "soft-top": "Convertible top",
+    "body": "Body and rust",
+    "interior": "Interior",
+    "audio": "Radio and speakers",
+    "hvac": "Heating and A/C",
+    "lighting": "Lighting",
+    "maintenance": "Maintenance",
+    "buying": "Buying and owning",
+    "modding": "Mods and upgrades",
+    "hidden-features": "Hidden features"
+  },
+  "common": ["check-engine-light", "rough-idle", "wet-brake-delay", "stalling", "hard-shifting", "pump-clicks-off", "water-leak", "oil-leak", "gas-smell", "slow-window"]
+}
