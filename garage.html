@@ -22,7 +22,6 @@ form{padding:clamp(16px,3vw,28px)}.fields{display:grid;grid-template-columns:rep
 label{display:block;font-size:.92rem}input,textarea,select{display:block;width:100%;margin-top:4px;padding:10px 12px;min-height:44px;font:inherit;color:var(--ink);background:#05070f;border:1px solid var(--line);border-radius:10px}
 button,.send{font:inherit;font-weight:600;min-height:44px;padding:9px 18px;border-radius:10px;border:1px solid #7fe6ff88;background:#152048;color:var(--ink);cursor:pointer}
 .wide{grid-column:1/-1}#said{min-height:1.5em}
-#mute{flex:none;display:grid;place-items:center;width:44px;min-height:42px;padding:0}#mute[aria-pressed=true] .off,#mute[aria-pressed=false] .on{display:none}#mute[aria-pressed=false]{color:var(--dim)}
 .top{display:flex;justify-content:space-between;gap:16px;align-items:start}#cars li{position:relative}
 .drop{position:absolute;top:10px;right:10px;min-height:40px;padding:6px 13px;font-size:.88rem;font-weight:500;border-color:var(--line);background:#0a0d1ed0;color:var(--dim)}.drop:hover,.drop:focus-visible,.danger{border-color:#ff7186;color:#ffc2ca}
 .leaving .car{opacity:.45}button,a.car{transition:border-color .2s,transform .18s}button:active,a.car:active{transform:scale(.98)}
@@ -32,7 +31,7 @@ dialog{max-width:min(92vw,460px);padding:26px;color:var(--ink);background:#0d123
 <body>
 <main>
   <div class="top"><div><h1>Your garage</h1>
-  <p>Pick a car to see what goes wrong with it, why, and how to fix it.</p></div><button id="mute" class="sq" aria-label="Sound" data-sound=""><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500z"/><path class="on" d="M15.500 9.200a4 4 0 0 1 0 5.600M18.300 6.500a8 8 0 0 1 0 11"/><path class="off" d="M16 9.500l5 5m0-5l-5 5"/></svg></button></div>
+  <p>Pick a car to see what goes wrong with it, why, and how to fix it.</p></div><details id="sound"></details></div>
   <p id="note" role="status"></p>
   <ul id="cars"></ul>
   <form id="add">

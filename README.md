@@ -15,7 +15,7 @@ Now press **Research this car** in your garage from anywhere. The PC picks it up
 
 - **It is a big job.** Expect hours per car. It uses your own Claude account and its limits, and waits when a limit is reached. If usage credits are switched on, it can go on at extra cost.
 - **Only you can start research or remove a car** in your garage. Requests from other people are ignored.
-- **All sounds are made by the app itself** (`kit/sound.js`). The speaker button turns them off.
+- **All sounds are made by the app itself** (`kit/sound.js`). The speaker button holds the volume and turns them off.
 - **Requests and cars are public.** Leave out your VIN and plate. The VIN lookup sends only the first 11 characters to NHTSA, the US road safety agency.
 - **Claude is locked in** while it researches: it can write only in that car's work folder and run two scripts of this project.
 - **This is not a mechanic.** Entries are written by AI from public sources and can be wrong. Check anything that matters for safety, and check recalls by VIN at [nhtsa.gov/recalls](https://www.nhtsa.gov/recalls).
