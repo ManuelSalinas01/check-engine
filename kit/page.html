@@ -15,7 +15,9 @@ body{height:100%;margin:0;background:var(--bg);color:var(--ink);font:1rem/1.5 "S
 h1,h2,h3{font-family:"Segoe UI Variable Display","Segoe UI",system-ui,sans-serif;font-weight:650;line-height:1.15}
 #stage{position:relative;height:100vh}
 #sky{position:absolute;top:0;left:0;width:100vw;height:100vh;display:block;touch-action:none}
-#garage{pointer-events:auto;color:var(--ink);text-decoration:none;border:1px solid #a9b8ff33;border-radius:10px;padding:6px 12px;margin-inline-end:12px;background:#ffffff0d}#garage:hover{border-color:#7fe6ff}
+#cars{position:relative;margin-inline-start:18px}#cars summary{display:flex;align-items:center;gap:8px;white-space:nowrap}#cars summary::after{content:"";width:7px;height:7px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
+#garage{position:absolute;z-index:6;top:calc(100% + 8px);inset-inline-start:0;width:max-content;min-width:100%;max-width:80vw;max-height:60vh;overflow:hidden auto;padding:5px;background:#0a0d1ef7;border:1px solid #a9b8ff33;border-radius:12px;box-shadow:0 18px 50px -18px #000}
+#garage a{display:block;padding:9px 13px;min-height:40px;border-radius:8px;color:var(--ink);text-decoration:none}#garage a:hover,#garage a:focus-visible{background:#ffffff1a}#garage a[aria-current]{color:var(--topic);font-weight:600}#garage .new{margin-top:5px;border-top:1px solid #a9b8ff33;border-radius:0 0 8px 8px}#where:empty{border:0}
 #sky.hover{cursor:var(--hand)}#sky.drag{cursor:grabbing}
 header,#tools{position:absolute;left:0;right:0;display:flex;flex-wrap:wrap;align-items:center;pointer-events:none}
 header,#tools,aside,#chips,#hits{background:linear-gradient(160deg,#1a214594,#0a0d1ea6 45%,#0a0d1eb0);border:1px solid #a9b8ff33;box-shadow:inset 0 1px #ffffff1f,0 18px 50px -18px #000;backdrop-filter:blur(18px) saturate(1.35)}
@@ -91,8 +93,8 @@ ol{margin:0;padding-inline-start:24px}ol li{margin:0 0 9px;padding-inline-start:
 <div id="stage">
   <canvas id="sky" role="img" aria-label="Galaxy map of {{SHORT}} problems, causes and fixes. Everything on it can also be reached with the search box and the panel."></canvas>
   <header>
-    <a id="garage" href="../" hidden>Garage</a>
     <h1><svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7fe6ff"/><stop offset=".55" stop-color="#9a7bff"/><stop offset="1" stop-color="#ff5fae"/></linearGradient></defs><circle cx="16" cy="16" r="8.5" fill="url(#lg)"/><path d="M8.500 20.500C3 24.500 1.500 27 3 28.300c2.500 2 11-3.300 17.500-9.800S31 5.500 29 3.700c-1.300-1.200-4 .3-7.500 3.300" fill="none" stroke="#dfe6ff" stroke-width="1.800" stroke-linecap="round"/></svg>Check Engine</h1>
+    <details id="cars" hidden><summary aria-label="{{NAME}}, change car">{{NAME}}</summary><div id="garage"></div></details>
     <p id="where"></p>
     <div class="search">
       <input id="q" type="search" placeholder="Search a problem, part or code" autocomplete="off" aria-label="Search the galaxy">
@@ -615,7 +617,7 @@ function route(){
   const h=location.hash.slice(1);sel=byId.has(h)?h:null;sys=clusters.find(c=>'system/'+c.name===h)||null;hover=null;$('back').hidden=!history.state?.i;
   if(sys&&hidden.has(sys.name))toggle(sys.name);
   if(sel||sys){aim();focus.t=performance.now()/1000;moveTo(focus.x,focus.y,1,900)}else{focus=null;for(const n of G.nodes){n.tx=n.ty=undefined;n.lit=0}home()}
-  $('where').textContent=sel?nice(byId.get(sel).system)+' / '+byId.get(sel).label:sys?nice(sys.name):G.car.name;
+  $('where').textContent=sel?nice(byId.get(sel).system)+' / '+byId.get(sel).label:sys?nice(sys.name):HERE?'':G.car.name;
   panel();
 }
 function toggle(name){hidden.delete(name)||hidden.add(name);$('chips').querySelector(`[data-s="${name}"]`).setAttribute('aria-pressed',!hidden.has(name));redraw()}
@@ -670,10 +672,10 @@ function panel(){
 }
 document.addEventListener('click',e=>{
   const b=e.target.closest('[data-go],[data-sys]');if(b){keys=!e.detail;$('q').value='';search();go(b.dataset.go||'system/'+b.dataset.sys)}
-  if(!e.target.closest('#hide'))$('hide').open=false;
+  for(const id of ['hide','cars'])if(!e.target.closest('#'+id))$(id).open=false;
   if(!e.target.closest('.search')){$('q').value='';search()}
 });
-addEventListener('keydown',e=>{if(e.key!=='Escape'||!G)return;if($('q').value){$('q').value='';search()}else if($('hide').open)$('hide').open=false;else if(focus)go('');else home()});
+addEventListener('keydown',e=>{if(e.key!=='Escape'||!G)return;if($('q').value){$('q').value='';search()}else if($('hide').open)$('hide').open=false;else if($('cars').open)$('cars').open=false;else if(focus)go('');else home()});
 $('back').addEventListener('click',()=>history.back());
 $('home').addEventListener('click',()=>G&&(focus?go(''):home()));
 $('in').addEventListener('click',()=>G&&zoomAt(1.35));$('out').addEventListener('click',()=>G&&zoomAt(1/1.35));
@@ -697,7 +699,12 @@ function search(){
   let r=find(q);if(!r.length)r=find(q,true);
   $('hits').innerHTML=r.length?r.slice(0,8).map(x=>`<li>${btn(x.n.id)}</li>`).join(''):'<li><p>Nothing matches. Try one word, like “brakes” or “clunk”.</p></li>';
 }
-$('garage').hidden=!document.documentElement.dataset.garage;
+// On the website the car's name is a menu of the whole garage; a galaxy that is one file on its own has none.
+const CARS=JSON.parse(document.documentElement.dataset.cars||'[]'),HERE=document.documentElement.dataset.car;
+if(HERE){
+  $('garage').innerHTML=CARS.map(([id,name])=>`<a href="../${esc(id)}/"${id===HERE?' aria-current="page"':''}>${esc(name)}</a>`).join('')+'<a class="new" href="../#add">+ Add a car</a><a href="../">Whole garage</a>';
+  $('cars').hidden=false;try{localStorage.setItem('last',HERE)}catch{}
+}
 init(JSON.parse($('data').textContent));
 }
 </script>

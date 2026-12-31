@@ -60,6 +60,8 @@ function galaxy(cv,c){
   const g=x.createRadialGradient(w/2,h/2,0,w/2,h/2,190);g.addColorStop(0,'#ffe2c4');g.addColorStop(.12,'#b98bff88');g.addColorStop(1,'#0000');x.fillStyle=g;x.fillRect(0,0,w,h);
   dots.forEach((col,i)=>{const r=Math.sqrt((i+2)/dots.length),a=r*5.5+(i%2)*Math.PI+(rnd()-.5)*.9;x.fillStyle=col;x.shadowColor=col;x.shadowBlur=9;x.beginPath();x.arc(w/2+Math.cos(a)*r*270,h/2+Math.sin(a)*r*150,1.6+rnd()*2.2,0,7);x.fill()});
 }
+// The desktop app starts here with ?last and goes on to the car that was open last.
+if(location.search==='?last'){let last;try{last=localStorage.getItem('last')}catch{}if(D.cars.some(c=>c.id===last))location.replace(last+'/')}
 for(const c of D.cars){
   const li=el('li'),a=el('a'),cv=el('canvas');a.className='car';a.href=c.id+'/';cv.setAttribute('aria-hidden','true');
   a.append(cv,el('h2',c.name),el('p',`${c.entries} entries in ${c.systems} systems`));li.append(a);$('cars').append(li);galaxy(cv,c);

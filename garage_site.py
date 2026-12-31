@@ -4,7 +4,7 @@ Run     python garage_site.py                    writes _site/, ready for GitHub
 Reads   cars/<name>/car.json and entries/*.json, kit/page.html, garage.html
 A car that breaks a rule stops the build, so a bad research run never replaces a working site.
 """
-import json, os, re, shutil, sys
+import html, json, os, re, shutil, sys
 from collections import Counter
 from pathlib import Path
 
@@ -29,12 +29,12 @@ def main():
     if repo and not re.fullmatch(r"[\w.-]+/[\w.-]+", repo):
         sys.exit("GITHUB_REPOSITORY must look like owner/name")
     page, cars = (ROOT / "kit" / "page.html").read_text(encoding="utf-8"), []
-    page = page.replace('<html lang="en">', '<html lang="en" data-garage="1">', 1)
     graphs = {f.name: read_car(f) for f in sorted((ROOT / "cars").iterdir()) if f.is_dir()}
+    menu = html.escape(json.dumps([[name, g["car"]["name"]] for name, g in graphs.items()], ensure_ascii=False))
     shutil.rmtree(out, ignore_errors=True)  # only after every car passed
     for name, graph in graphs.items():
         (out / name).mkdir(parents=True)
-        (out / name / "index.html").write_text(kit.render(page, graph), encoding="utf-8", newline="\n")
+        (out / name / "index.html").write_text(kit.render(page.replace('<html lang="en">', f'<html lang="en" data-car="{name}" data-cars="{menu}">', 1), graph), encoding="utf-8", newline="\n")
         cars.append({"id": name, "name": graph["car"]["name"], "entries": len(graph["nodes"]),
                      "systems": len(graph["car"]["systems"]), "kinds": Counter(n["type"] for n in graph["nodes"])})
     data = json.dumps({"repo": repo, "cars": cars}, ensure_ascii=False).replace("<", "\\u003c")
